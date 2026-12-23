@@ -1,0 +1,52 @@
+name: Daily Stock Quant Update
+
+on:
+  schedule:
+    # 日本時間の毎日午前3:00（UTC 18:00）に自動実行
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stocks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f backend/requirements.txt ]; then
+            pip install -r backend/requirements.txt
+          else
+            pip install yfinance pandas numpy requests pydantic google-genai openpyxl xlrd
+          fi
+
+      - name: Run daily quant and AI enrichment batch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          cd backend
+          python3 batch_runner.py --all
+
+      - name: Commit and push updated stock data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain frontend/data/)" ]; then
+            git add frontend/data/
+            git commit -m "Auto update stock metrics and AI enrichment $(date -u +'%Y-%m-%d')"
+            git push
+          else
+            echo "No changes to commit."
+          fi
