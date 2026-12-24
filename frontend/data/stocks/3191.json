@@ -3,152 +3,153 @@
     "code": "3191",
     "name": "ジョイフル本田",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2318.0,
-    "min_s_kabu_yen": 2318,
-    "unit_lot_yen": 231800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2166.0,
+    "min_s_kabu_yen": 2166,
+    "unit_lot_yen": 216600,
     "dps_yen": 84.0,
-    "dividend_yield_pct": 3.62,
-    "raw_annual_return_pct": 10.13,
-    "capped_annual_return_pct": 10.13,
-    "geometric_growth_pct": 8.36,
-    "annual_volatility_pct": 18.84,
+    "dividend_yield_pct": 3.88,
+    "raw_annual_return_pct": 11.38,
+    "capped_annual_return_pct": 11.38,
+    "geometric_growth_pct": 9.64,
+    "annual_volatility_pct": 18.66,
     "max_drawdown_pct": -22.1,
-    "monthly_var_95_pct": -6.22,
-    "sharpe_ratio": 0.58,
-    "quant_score": 74.7,
+    "monthly_var_95_pct": -5.99,
+    "sharpe_ratio": 0.67,
+    "quant_score": 79.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 143,
-        "nisa_required_capital_yen": 331474,
+        "nisa_required_capital_yen": 309738,
         "specific_required_shares": 180,
-        "specific_required_capital_yen": 417240
+        "specific_required_capital_yen": 389880
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 715,
-        "nisa_required_capital_yen": 1657370,
+        "nisa_required_capital_yen": 1548690,
         "specific_required_shares": 897,
-        "specific_required_capital_yen": 2079246
+        "specific_required_capital_yen": 1942902
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1429,
-        "nisa_required_capital_yen": 3312422,
+        "nisa_required_capital_yen": 3095214,
         "specific_required_shares": 1793,
-        "specific_required_capital_yen": 4156174
+        "specific_required_capital_yen": 3883638
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 9934948,
+        "nisa_required_capital_yen": 9283476,
         "specific_required_shares": 5379,
-        "specific_required_capital_yen": 12468522
+        "specific_required_capital_yen": 11650914
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7143,
-        "nisa_required_capital_yen": 16557474,
+        "nisa_required_capital_yen": 15471738,
         "specific_required_shares": 8964,
-        "specific_required_capital_yen": 20778552
+        "specific_required_capital_yen": 19416024
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128121,
-        "upper_90_yen": 152321,
-        "lower_10_yen": 108056
+        "median_yen": 129212,
+        "upper_90_yen": 153388,
+        "lower_10_yen": 109133
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 272546,
-        "upper_90_yen": 347249,
-        "lower_10_yen": 215148
+        "median_yen": 277121,
+        "upper_90_yen": 352454,
+        "lower_10_yen": 219118
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 435351,
-        "upper_90_yen": 586594,
-        "lower_10_yen": 325942
+        "median_yen": 446435,
+        "upper_90_yen": 600447,
+        "lower_10_yen": 334768
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 618875,
-        "upper_90_yen": 875825,
-        "lower_10_yen": 442432
+        "median_yen": 640248,
+        "upper_90_yen": 904554,
+        "lower_10_yen": 458331
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 825754,
-        "upper_90_yen": 1222087,
-        "lower_10_yen": 566067
+        "median_yen": 862108,
+        "upper_90_yen": 1274036,
+        "lower_10_yen": 591584
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1058960,
-        "upper_90_yen": 1634001,
-        "lower_10_yen": 698127
+        "median_yen": 1116073,
+        "upper_90_yen": 1720137,
+        "lower_10_yen": 736197
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1321845,
-        "upper_90_yen": 2121727,
-        "lower_10_yen": 839848
+        "median_yen": 1406788,
+        "upper_90_yen": 2256254,
+        "lower_10_yen": 893869
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1618185,
-        "upper_90_yen": 2697124,
-        "lower_10_yen": 992493
+        "median_yen": 1739572,
+        "upper_90_yen": 2898238,
+        "lower_10_yen": 1066400
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1952237,
-        "upper_90_yen": 3373962,
-        "lower_10_yen": 1157386
+        "median_yen": 2120512,
+        "upper_90_yen": 3664767,
+        "lower_10_yen": 1255741
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2328800,
-        "upper_90_yen": 4168196,
-        "lower_10_yen": 1335946
+        "median_yen": 2556576,
+        "upper_90_yen": 4577804,
+        "lower_10_yen": 1464029
       }
     ]
   },
   "seo": {
-    "seo_title": "ジョイフル本田(3191)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジョイフル本田(3191)を1株(2,318円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3191",
+    "seo_title": "ジョイフル本田(3191)の配当・新NISA積立データとリスク指標",
+    "meta_description": "ジョイフル本田(3191)の配当利回り3.88%、ボラティリティ18.66%を検証。1株2,166円で始める安定型単元未満株ポートフォリオ。",
     "summary_points": [
-      "最小2,318円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.84%、幾何成長率は8.36%",
-      "新NISAで月1万円の配当金を得るには1,429株（約3,312,422円）が必要"
+      "大規模ホームセンター運営、生活密着型の小売セクター銘柄",
+      "配当利回り3.88%、年間配当84円の安定的なインカム",
+      "年率ボラティリティ18.66%、月次VaR-5.99%の低水準リスク"
     ],
-    "accumulation_strategy_analysis": "ジョイフル本田は単元未満株（S株・かぶミニ等）を利用することで1株（約2,318円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,328,800円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり84.0円（利回り3.62%）です。月次95%VaR（最大想定損失率）は-6.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株2,166円から投資可能で、月1万円の枠組みでは月4〜5株のペースで積み立てが可能です。新NISAを活用し1,429株（元本3,095,214円）を積み上げた場合の10年シミュレーション中央値は2,556,576円です。幾何平均成長率は9.64%と底堅く、小売業特有の底堅いキャッシュフローが積立の原動力となります。",
+    "dividend_and_risk_commentary": "配当利回りは3.88%と程よい水準であり、年間配当は84円です。年率ボラティリティは18.66%、月次VaR（95%）は-5.99%と、極めて限定的なリスク幅に収まっています。内需主導型ビジネスのため、為替急変や海外景気の影響を受けにくく、守りの資産として機能しやすい特性を持ちます。",
     "faqs": [
       {
-        "question": "ジョイフル本田は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,318円から購入可能です。"
+        "question": "月次VaR-5.99%はどのように解釈すべきですか？",
+        "answer": "通常相場において、1か月間の損失が約6%以内に収まる可能性が高いことを意味し、価格急落リスクが比較的小さい銘柄と判断できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,429株（元本目安：約3,312,422円）が必要です。"
+        "question": "1株保有でも株主優待はもらえますか？",
+        "answer": "一般的に多くの小売業銘柄では優待獲得に100株以上の保有が必要となるため、優待目的の場合は単元株への到達を目指す積立設計が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2318.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2166.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3843",
     "name": "フリービット",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2070.0,
-    "min_s_kabu_yen": 2070,
-    "unit_lot_yen": 207000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1903.0,
+    "min_s_kabu_yen": 1903,
+    "unit_lot_yen": 190300,
     "dps_yen": 41.0,
-    "dividend_yield_pct": 1.98,
-    "raw_annual_return_pct": 10.84,
-    "capped_annual_return_pct": 10.84,
-    "geometric_growth_pct": 2.5,
-    "annual_volatility_pct": 40.83,
+    "dividend_yield_pct": 2.15,
+    "raw_annual_return_pct": 13.21,
+    "capped_annual_return_pct": 13.21,
+    "geometric_growth_pct": 5.06,
+    "annual_volatility_pct": 40.38,
     "max_drawdown_pct": -44.52,
-    "monthly_var_95_pct": -16.71,
-    "sharpe_ratio": 0.09,
-    "quant_score": 27.1,
+    "monthly_var_95_pct": -15.84,
+    "sharpe_ratio": 0.15,
+    "quant_score": 30.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 293,
-        "nisa_required_capital_yen": 606510,
+        "nisa_required_capital_yen": 557579,
         "specific_required_shares": 368,
-        "specific_required_capital_yen": 761760
+        "specific_required_capital_yen": 700304
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1464,
-        "nisa_required_capital_yen": 3030480,
+        "nisa_required_capital_yen": 2785992,
         "specific_required_shares": 1837,
-        "specific_required_capital_yen": 3802590
+        "specific_required_capital_yen": 3495811
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2927,
-        "nisa_required_capital_yen": 6058890,
+        "nisa_required_capital_yen": 5570081,
         "specific_required_shares": 3673,
-        "specific_required_capital_yen": 7603110
+        "specific_required_capital_yen": 6989719
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8781,
-        "nisa_required_capital_yen": 18176670,
+        "nisa_required_capital_yen": 16710243,
         "specific_required_shares": 11019,
-        "specific_required_capital_yen": 22809330
+        "specific_required_capital_yen": 20969157
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14635,
-        "nisa_required_capital_yen": 30294450,
+        "nisa_required_capital_yen": 27850405,
         "specific_required_shares": 18365,
-        "specific_required_capital_yen": 38015550
+        "specific_required_capital_yen": 34948595
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122957,
-        "upper_90_yen": 179063,
-        "lower_10_yen": 85510
+        "median_yen": 124810,
+        "upper_90_yen": 181145,
+        "lower_10_yen": 87067
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251547,
-        "upper_90_yen": 425267,
-        "lower_10_yen": 152923
+        "median_yen": 258957,
+        "upper_90_yen": 436260,
+        "lower_10_yen": 157864
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386027,
-        "upper_90_yen": 735121,
-        "lower_10_yen": 211420
+        "median_yen": 403142,
+        "upper_90_yen": 765524,
+        "lower_10_yen": 221141
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 526668,
-        "upper_90_yen": 1111860,
-        "lower_10_yen": 264006
+        "median_yen": 558114,
+        "upper_90_yen": 1176259,
+        "lower_10_yen": 279704
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 673751,
-        "upper_90_yen": 1560744,
-        "lower_10_yen": 312260
+        "median_yen": 724681,
+        "upper_90_yen": 1678479,
+        "lower_10_yen": 335015
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 827571,
-        "upper_90_yen": 2088281,
-        "lower_10_yen": 357158
+        "median_yen": 903710,
+        "upper_90_yen": 2284270,
+        "lower_10_yen": 387977
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 988438,
-        "upper_90_yen": 2701998,
-        "lower_10_yen": 399361
+        "median_yen": 1096135,
+        "upper_90_yen": 3007703,
+        "lower_10_yen": 439203
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1156675,
-        "upper_90_yen": 3410370,
-        "lower_10_yen": 439346
+        "median_yen": 1302956,
+        "upper_90_yen": 3864924,
+        "lower_10_yen": 489139
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1332617,
-        "upper_90_yen": 4222819,
-        "lower_10_yen": 477473
+        "median_yen": 1525251,
+        "upper_90_yen": 4874316,
+        "lower_10_yen": 538126
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1516620,
-        "upper_90_yen": 5149747,
-        "lower_10_yen": 514021
+        "median_yen": 1764178,
+        "upper_90_yen": 6056726,
+        "lower_10_yen": 586434
       }
     ]
   },
   "seo": {
     "seo_title": "フリービット(3843)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フリービット(3843)を1株(2,070円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フリービット(3843)を1株(1,903円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,070円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.83%、幾何成長率は2.5%",
-      "新NISAで月1万円の配当金を得るには2,927株（約6,058,890円）が必要"
+      "最小1,903円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.38%、幾何成長率は5.06%",
+      "新NISAで月1万円の配当金を得るには2,927株（約5,570,081円）が必要"
     ],
-    "accumulation_strategy_analysis": "フリービットは単元未満株（S株・かぶミニ等）を利用することで1株（約2,070円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,516,620円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり41.0円（利回り1.98%）です。月次95%VaR（最大想定損失率）は-16.71%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フリービットは単元未満株（S株・かぶミニ等）を利用することで1株（約1,903円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,764,178円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり41.0円（利回り2.15%）です。月次95%VaR（最大想定損失率）は-15.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フリービットは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,070円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,903円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,927株（元本目安：約6,058,890円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,927株（元本目安：約5,570,081円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2070.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1903.0
   }
 }

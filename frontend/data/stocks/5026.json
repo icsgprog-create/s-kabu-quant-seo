@@ -3,18 +3,18 @@
     "code": "5026",
     "name": "トリプルアイズ",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 402.0,
-    "min_s_kabu_yen": 402,
-    "unit_lot_yen": 40200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 337.0,
+    "min_s_kabu_yen": 337,
+    "unit_lot_yen": 33700,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -38.17,
+    "raw_annual_return_pct": -41.19,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -40.04,
-    "annual_volatility_pct": 70.77,
-    "max_drawdown_pct": -81.82,
-    "monthly_var_95_pct": -26.81,
+    "geometric_growth_pct": -39.79,
+    "annual_volatility_pct": 70.42,
+    "max_drawdown_pct": -85.77,
+    "monthly_var_95_pct": -28.59,
     "sharpe_ratio": -0.58,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 97245,
-        "upper_90_yen": 183488,
-        "lower_10_yen": 53591
+        "median_yen": 97367,
+        "upper_90_yen": 183151,
+        "lower_10_yen": 53804
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 162404,
-        "upper_90_yen": 382095,
-        "lower_10_yen": 75210
+        "median_yen": 162769,
+        "upper_90_yen": 381413,
+        "lower_10_yen": 75620
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 206064,
-        "upper_90_yen": 565902,
-        "lower_10_yen": 85651
+        "median_yen": 206700,
+        "upper_90_yen": 565061,
+        "lower_10_yen": 86199
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 235318,
-        "upper_90_yen": 726002,
-        "lower_10_yen": 91022
+        "median_yen": 236209,
+        "upper_90_yen": 725209,
+        "lower_10_yen": 91662
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 254920,
-        "upper_90_yen": 860593,
-        "lower_10_yen": 93887
+        "median_yen": 256030,
+        "upper_90_yen": 860021,
+        "lower_10_yen": 94587
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 268054,
-        "upper_90_yen": 971049,
-        "lower_10_yen": 95454
+        "median_yen": 269344,
+        "upper_90_yen": 970821,
+        "lower_10_yen": 96192
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 276855,
-        "upper_90_yen": 1060107,
-        "lower_10_yen": 96326
+        "median_yen": 278287,
+        "upper_90_yen": 1060295,
+        "lower_10_yen": 97088
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 282751,
-        "upper_90_yen": 1130933,
-        "lower_10_yen": 96818
+        "median_yen": 284295,
+        "upper_90_yen": 1131567,
+        "lower_10_yen": 97596
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 286703,
-        "upper_90_yen": 1186639,
-        "lower_10_yen": 97099
+        "median_yen": 288330,
+        "upper_90_yen": 1187718,
+        "lower_10_yen": 97886
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 289350,
-        "upper_90_yen": 1230052,
-        "lower_10_yen": 97260
+        "median_yen": 291040,
+        "upper_90_yen": 1231553,
+        "lower_10_yen": 98054
       }
     ]
   },
   "seo": {
     "seo_title": "トリプルアイズ(5026)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トリプルアイズ(5026)を1株(402円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トリプルアイズ(5026)を1株(337円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小402円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは70.77%、幾何成長率は-40.04%",
+      "最小337円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは70.42%、幾何成長率は-39.79%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "トリプルアイズは単元未満株（S株・かぶミニ等）を利用することで1株（約402円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は289,350円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-26.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トリプルアイズは単元未満株（S株・かぶミニ等）を利用することで1株（約337円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は291,040円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-28.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トリプルアイズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約402円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約337円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 402.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 337.0
   }
 }

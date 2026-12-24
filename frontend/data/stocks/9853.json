@@ -3,152 +3,152 @@
     "code": "9853",
     "name": "銀座ルノアール",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 918.0,
-    "min_s_kabu_yen": 918,
-    "unit_lot_yen": 91800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 920.0,
+    "min_s_kabu_yen": 920,
+    "unit_lot_yen": 92000,
     "dps_yen": 5.0,
     "dividend_yield_pct": 0.54,
-    "raw_annual_return_pct": 2.52,
-    "capped_annual_return_pct": 2.52,
-    "geometric_growth_pct": 2.12,
-    "annual_volatility_pct": 8.96,
+    "raw_annual_return_pct": 2.54,
+    "capped_annual_return_pct": 2.54,
+    "geometric_growth_pct": 2.14,
+    "annual_volatility_pct": 8.86,
     "max_drawdown_pct": -7.66,
     "monthly_var_95_pct": -2.78,
     "sharpe_ratio": 0.19,
-    "quant_score": 44.0,
+    "quant_score": 44.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2203200,
+        "nisa_required_capital_yen": 2208000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 2765016
+        "specific_required_capital_yen": 2771040
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 11016000,
+        "nisa_required_capital_yen": 11040000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 13825080
+        "specific_required_capital_yen": 13855200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 22032000,
+        "nisa_required_capital_yen": 22080000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 27649242
+        "specific_required_capital_yen": 27709480
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 66096000,
+        "nisa_required_capital_yen": 66240000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 82946808
+        "specific_required_capital_yen": 83127520
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 110160000,
+        "nisa_required_capital_yen": 110400000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 138244374
+        "specific_required_capital_yen": 138545560
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121746,
-        "upper_90_yen": 132052,
-        "lower_10_yen": 112313
+        "median_yen": 121764,
+        "upper_90_yen": 131956,
+        "lower_10_yen": 112426
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246776,
-        "upper_90_yen": 276172,
-        "lower_10_yen": 220801
+        "median_yen": 246845,
+        "upper_90_yen": 275915,
+        "lower_10_yen": 221125
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 375178,
-        "upper_90_yen": 430335,
-        "lower_10_yen": 327759
+        "median_yen": 375335,
+        "upper_90_yen": 429881,
+        "lower_10_yen": 328365
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 507044,
-        "upper_90_yen": 593986,
-        "lower_10_yen": 434020
+        "median_yen": 507326,
+        "upper_90_yen": 593307,
+        "lower_10_yen": 434975
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 642466,
-        "upper_90_yen": 766935,
-        "lower_10_yen": 540065
+        "median_yen": 642913,
+        "upper_90_yen": 766012,
+        "lower_10_yen": 541427
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 781541,
-        "upper_90_yen": 949157,
-        "lower_10_yen": 646214
+        "median_yen": 782194,
+        "upper_90_yen": 947976,
+        "lower_10_yen": 648044
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 924367,
-        "upper_90_yen": 1140721,
-        "lower_10_yen": 752707
+        "median_yen": 925270,
+        "upper_90_yen": 1139272,
+        "lower_10_yen": 755060
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1071045,
-        "upper_90_yen": 1341758,
-        "lower_10_yen": 859729
+        "median_yen": 1072245,
+        "upper_90_yen": 1340034,
+        "lower_10_yen": 862661
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1221680,
-        "upper_90_yen": 1552441,
-        "lower_10_yen": 967433
+        "median_yen": 1223225,
+        "upper_90_yen": 1550440,
+        "lower_10_yen": 971002
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1376377,
-        "upper_90_yen": 1772979,
-        "lower_10_yen": 1075949
+        "median_yen": 1378318,
+        "upper_90_yen": 1770702,
+        "lower_10_yen": 1080211
       }
     ]
   },
   "seo": {
     "seo_title": "銀座ルノアール(9853)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "銀座ルノアール(9853)を1株(918円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "銀座ルノアール(9853)を1株(920円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小918円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは8.96%、幾何成長率は2.12%",
-      "新NISAで月1万円の配当金を得るには24,000株（約22,032,000円）が必要"
+      "最小920円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは8.86%、幾何成長率は2.14%",
+      "新NISAで月1万円の配当金を得るには24,000株（約22,080,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "銀座ルノアールは単元未満株（S株・かぶミニ等）を利用することで1株（約918円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,376,377円となっています。",
+    "accumulation_strategy_analysis": "銀座ルノアールは単元未満株（S株・かぶミニ等）を利用することで1株（約920円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,378,318円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.54%）です。月次95%VaR（最大想定損失率）は-2.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "銀座ルノアールは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約918円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約920円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約22,032,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約22,080,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 918.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 920.0
   }
 }

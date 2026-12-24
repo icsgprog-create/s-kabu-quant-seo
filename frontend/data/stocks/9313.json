@@ -3,152 +3,152 @@
     "code": "9313",
     "name": "丸八倉庫",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 980.0,
-    "min_s_kabu_yen": 980,
-    "unit_lot_yen": 98000,
-    "dps_yen": 24.0,
-    "dividend_yield_pct": 2.45,
-    "raw_annual_return_pct": 8.59,
-    "capped_annual_return_pct": 8.59,
-    "geometric_growth_pct": 6.24,
-    "annual_volatility_pct": 21.66,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1018.0,
+    "min_s_kabu_yen": 1018,
+    "unit_lot_yen": 101800,
+    "dps_yen": 28.0,
+    "dividend_yield_pct": 2.75,
+    "raw_annual_return_pct": 10.43,
+    "capped_annual_return_pct": 10.43,
+    "geometric_growth_pct": 8.08,
+    "annual_volatility_pct": 21.71,
     "max_drawdown_pct": -23.78,
-    "monthly_var_95_pct": -6.24,
-    "sharpe_ratio": 0.35,
-    "quant_score": 56.8,
+    "monthly_var_95_pct": -6.32,
+    "sharpe_ratio": 0.45,
+    "quant_score": 61.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 490000,
-        "specific_required_shares": 628,
-        "specific_required_capital_yen": 615440
+        "nisa_required_shares": 429,
+        "nisa_required_capital_yen": 436722,
+        "specific_required_shares": 538,
+        "specific_required_capital_yen": 547684
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 2450000,
-        "specific_required_shares": 3138,
-        "specific_required_capital_yen": 3075240
+        "nisa_required_shares": 2143,
+        "nisa_required_capital_yen": 2181574,
+        "specific_required_shares": 2690,
+        "specific_required_capital_yen": 2738420
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 4900000,
-        "specific_required_shares": 6275,
-        "specific_required_capital_yen": 6149500
+        "nisa_required_shares": 4286,
+        "nisa_required_capital_yen": 4363148,
+        "specific_required_shares": 5379,
+        "specific_required_capital_yen": 5475822
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 14700000,
-        "specific_required_shares": 18825,
-        "specific_required_capital_yen": 18448500
+        "nisa_required_shares": 12858,
+        "nisa_required_capital_yen": 13089444,
+        "specific_required_shares": 16135,
+        "specific_required_capital_yen": 16425430
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 24500000,
-        "specific_required_shares": 31374,
-        "specific_required_capital_yen": 30746520
+        "nisa_required_shares": 21429,
+        "nisa_required_capital_yen": 21814722,
+        "specific_required_shares": 26892,
+        "specific_required_capital_yen": 27376056
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125822,
-        "upper_90_yen": 153462,
-        "lower_10_yen": 103529
+        "median_yen": 127311,
+        "upper_90_yen": 155398,
+        "lower_10_yen": 104674
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263066,
-        "upper_90_yen": 347153,
-        "lower_10_yen": 200878
+        "median_yen": 269183,
+        "upper_90_yen": 355805,
+        "lower_10_yen": 205213
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 412768,
-        "upper_90_yen": 580254,
-        "lower_10_yen": 297081
+        "median_yen": 427280,
+        "upper_90_yen": 602243,
+        "lower_10_yen": 306702
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 576060,
-        "upper_90_yen": 855680,
-        "lower_10_yen": 393935
+        "median_yen": 603460,
+        "upper_90_yen": 899770,
+        "lower_10_yen": 411073
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 754175,
-        "upper_90_yen": 1177636,
-        "lower_10_yen": 492508
+        "median_yen": 799788,
+        "upper_90_yen": 1255127,
+        "lower_10_yen": 519580
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 948458,
-        "upper_90_yen": 1551241,
-        "lower_10_yen": 593569
+        "median_yen": 1018571,
+        "upper_90_yen": 1676462,
+        "lower_10_yen": 633218
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1160378,
-        "upper_90_yen": 1982454,
-        "lower_10_yen": 697742
+        "median_yen": 1262377,
+        "upper_90_yen": 2173338,
+        "lower_10_yen": 752877
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1391535,
-        "upper_90_yen": 2478082,
-        "lower_10_yen": 805575
+        "median_yen": 1534066,
+        "upper_90_yen": 2756849,
+        "lower_10_yen": 879405
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1643676,
-        "upper_90_yen": 3045830,
-        "lower_10_yen": 917573
+        "median_yen": 1836828,
+        "upper_90_yen": 3439793,
+        "lower_10_yen": 1013651
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1918705,
-        "upper_90_yen": 3694378,
-        "lower_10_yen": 1034224
+        "median_yen": 2174218,
+        "upper_90_yen": 4236880,
+        "lower_10_yen": 1156484
       }
     ]
   },
   "seo": {
     "seo_title": "丸八倉庫(9313)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "丸八倉庫(9313)を1株(980円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "丸八倉庫(9313)を1株(1,018円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小980円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.66%、幾何成長率は6.24%",
-      "新NISAで月1万円の配当金を得るには5,000株（約4,900,000円）が必要"
+      "最小1,018円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.71%、幾何成長率は8.08%",
+      "新NISAで月1万円の配当金を得るには4,286株（約4,363,148円）が必要"
     ],
-    "accumulation_strategy_analysis": "丸八倉庫は単元未満株（S株・かぶミニ等）を利用することで1株（約980円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,918,705円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り2.45%）です。月次95%VaR（最大想定損失率）は-6.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "丸八倉庫は単元未満株（S株・かぶミニ等）を利用することで1株（約1,018円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,174,218円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-6.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "丸八倉庫は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約980円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,018円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約4,900,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約4,363,148円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 980.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1018.0
   }
 }

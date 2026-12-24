@@ -3,152 +3,152 @@
     "code": "6113",
     "name": "アマダ",
     "sector": "機械",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2226.0,
-    "min_s_kabu_yen": 2226,
-    "unit_lot_yen": 222600,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2526.5,
+    "min_s_kabu_yen": 2527,
+    "unit_lot_yen": 252650,
     "dps_yen": 63.0,
-    "dividend_yield_pct": 2.83,
-    "raw_annual_return_pct": 16.74,
-    "capped_annual_return_pct": 16.74,
-    "geometric_growth_pct": 11.42,
-    "annual_volatility_pct": 32.63,
-    "max_drawdown_pct": -33.9,
-    "monthly_var_95_pct": -11.28,
-    "sharpe_ratio": 0.41,
-    "quant_score": 50.2,
+    "dividend_yield_pct": 2.49,
+    "raw_annual_return_pct": 19.93,
+    "capped_annual_return_pct": 19.93,
+    "geometric_growth_pct": 14.43,
+    "annual_volatility_pct": 33.19,
+    "max_drawdown_pct": -34.19,
+    "monthly_var_95_pct": -11.32,
+    "sharpe_ratio": 0.48,
+    "quant_score": 48.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 191,
-        "nisa_required_capital_yen": 425166,
+        "nisa_required_capital_yen": 482562,
         "specific_required_shares": 240,
-        "specific_required_capital_yen": 534240
+        "specific_required_capital_yen": 606360
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 953,
-        "nisa_required_capital_yen": 2121378,
+        "nisa_required_capital_yen": 2407754,
         "specific_required_shares": 1196,
-        "specific_required_capital_yen": 2662296
+        "specific_required_capital_yen": 3021694
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1905,
-        "nisa_required_capital_yen": 4240530,
+        "nisa_required_capital_yen": 4812982,
         "specific_required_shares": 2391,
-        "specific_required_capital_yen": 5322366
+        "specific_required_capital_yen": 6040862
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5715,
-        "nisa_required_capital_yen": 12721590,
+        "nisa_required_capital_yen": 14438948,
         "specific_required_shares": 7172,
-        "specific_required_capital_yen": 15964872
+        "specific_required_capital_yen": 18120058
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9524,
-        "nisa_required_capital_yen": 21200424,
+        "nisa_required_capital_yen": 24062386,
         "specific_required_shares": 11952,
-        "specific_required_capital_yen": 26605152
+        "specific_required_capital_yen": 30196728
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129737,
-        "upper_90_yen": 175450,
-        "lower_10_yen": 96708
+        "median_yen": 131673,
+        "upper_90_yen": 179134,
+        "lower_10_yen": 97593
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279339,
-        "upper_90_yen": 427112,
-        "lower_10_yen": 185853
+        "median_yen": 287618,
+        "upper_90_yen": 443939,
+        "lower_10_yen": 189657
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 451849,
-        "upper_90_yen": 763521,
-        "lower_10_yen": 274442
+        "median_yen": 472311,
+        "upper_90_yen": 808396,
+        "lower_10_yen": 283391
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 650775,
-        "upper_90_yen": 1201023,
-        "lower_10_yen": 364983
+        "median_yen": 691051,
+        "upper_90_yen": 1296196,
+        "lower_10_yen": 381582
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 880161,
-        "upper_90_yen": 1760890,
-        "lower_10_yen": 459041
+        "median_yen": 950114,
+        "upper_90_yen": 1938461,
+        "lower_10_yen": 486163
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1144672,
-        "upper_90_yen": 2469527,
-        "lower_10_yen": 557839
+        "median_yen": 1256933,
+        "upper_90_yen": 2774727,
+        "lower_10_yen": 598808
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1449685,
-        "upper_90_yen": 3359238,
-        "lower_10_yen": 662462
+        "median_yen": 1620311,
+        "upper_90_yen": 3854671,
+        "lower_10_yen": 721148
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1801404,
-        "upper_90_yen": 4469291,
-        "lower_10_yen": 773957
+        "median_yen": 2050676,
+        "upper_90_yen": 5240412,
+        "lower_10_yen": 854871
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2206980,
-        "upper_90_yen": 5847251,
-        "lower_10_yen": 893381
+        "median_yen": 2560375,
+        "upper_90_yen": 7009398,
+        "lower_10_yen": 1001795
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2674660,
-        "upper_90_yen": 7550606,
-        "lower_10_yen": 1021838
+        "median_yen": 3164034,
+        "upper_90_yen": 9257997,
+        "lower_10_yen": 1163917
       }
     ]
   },
   "seo": {
     "seo_title": "アマダ(6113)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アマダ(6113)を1株(2,226円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アマダ(6113)を1株(2,527円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,226円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.63%、幾何成長率は11.42%",
-      "新NISAで月1万円の配当金を得るには1,905株（約4,240,530円）が必要"
+      "最小2,527円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.19%、幾何成長率は14.43%",
+      "新NISAで月1万円の配当金を得るには1,905株（約4,812,982円）が必要"
     ],
-    "accumulation_strategy_analysis": "アマダは単元未満株（S株・かぶミニ等）を利用することで1株（約2,226円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,674,660円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり63.0円（利回り2.83%）です。月次95%VaR（最大想定損失率）は-11.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アマダは単元未満株（S株・かぶミニ等）を利用することで1株（約2,527円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,164,034円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり63.0円（利回り2.49%）です。月次95%VaR（最大想定損失率）は-11.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アマダは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,226円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,527円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,905株（元本目安：約4,240,530円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,905株（元本目安：約4,812,982円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2226.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2526.5
   }
 }

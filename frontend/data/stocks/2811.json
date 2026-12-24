@@ -3,153 +3,152 @@
     "code": "2811",
     "name": "カゴメ",
     "sector": "食料品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2879.5,
-    "min_s_kabu_yen": 2880,
-    "unit_lot_yen": 287950,
-    "dps_yen": 588.0,
-    "dividend_yield_pct": 20.42,
-    "raw_annual_return_pct": 1.05,
-    "capped_annual_return_pct": 1.05,
-    "geometric_growth_pct": -1.15,
-    "annual_volatility_pct": 20.95,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2815.0,
+    "min_s_kabu_yen": 2815,
+    "unit_lot_yen": 281500,
+    "dps_yen": 48.0,
+    "dividend_yield_pct": 1.71,
+    "raw_annual_return_pct": 0.37,
+    "capped_annual_return_pct": 0.37,
+    "geometric_growth_pct": -1.82,
+    "annual_volatility_pct": 20.91,
     "max_drawdown_pct": -35.37,
     "monthly_var_95_pct": -8.02,
-    "sharpe_ratio": 0.87,
-    "quant_score": 90.9,
+    "sharpe_ratio": -0.05,
+    "quant_score": 41.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 21,
-        "nisa_required_capital_yen": 60470,
-        "specific_required_shares": 26,
-        "specific_required_capital_yen": 74867
+        "nisa_required_shares": 250,
+        "nisa_required_capital_yen": 703750,
+        "specific_required_shares": 314,
+        "specific_required_capital_yen": 883910
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 103,
-        "nisa_required_capital_yen": 296588,
-        "specific_required_shares": 129,
-        "specific_required_capital_yen": 371456
+        "nisa_required_shares": 1250,
+        "nisa_required_capital_yen": 3518750,
+        "specific_required_shares": 1569,
+        "specific_required_capital_yen": 4416735
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 205,
-        "nisa_required_capital_yen": 590298,
-        "specific_required_shares": 257,
-        "specific_required_capital_yen": 740032
+        "nisa_required_shares": 2500,
+        "nisa_required_capital_yen": 7037500,
+        "specific_required_shares": 3138,
+        "specific_required_capital_yen": 8833470
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 613,
-        "nisa_required_capital_yen": 1765134,
-        "specific_required_shares": 769,
-        "specific_required_capital_yen": 2214336
+        "nisa_required_shares": 7500,
+        "nisa_required_capital_yen": 21112500,
+        "specific_required_shares": 9413,
+        "specific_required_capital_yen": 26497595
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 1021,
-        "nisa_required_capital_yen": 2939970,
-        "specific_required_shares": 1281,
-        "specific_required_capital_yen": 3688640
+        "nisa_required_shares": 12500,
+        "nisa_required_capital_yen": 35187500,
+        "specific_required_shares": 15687,
+        "specific_required_capital_yen": 44158905
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133410,
-        "upper_90_yen": 161922,
-        "lower_10_yen": 110282
+        "median_yen": 119926,
+        "upper_90_yen": 145053,
+        "lower_10_yen": 99484
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 295176,
-        "upper_90_yen": 387852,
-        "lower_10_yen": 226220
+        "median_yen": 239717,
+        "upper_90_yen": 311975,
+        "lower_10_yen": 185535
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 491328,
-        "upper_90_yen": 689067,
-        "lower_10_yen": 354029
+        "median_yen": 359371,
+        "upper_90_yen": 495343,
+        "lower_10_yen": 263660
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 729173,
-        "upper_90_yen": 1083626,
-        "lower_10_yen": 497466
+        "median_yen": 478890,
+        "upper_90_yen": 693221,
+        "lower_10_yen": 335880
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1017573,
-        "upper_90_yen": 1595124,
-        "lower_10_yen": 660129
+        "median_yen": 598273,
+        "upper_90_yen": 904544,
+        "lower_10_yen": 403345
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1367275,
-        "upper_90_yen": 2253568,
-        "lower_10_yen": 845907
+        "median_yen": 717520,
+        "upper_90_yen": 1128635,
+        "lower_10_yen": 466819
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1791308,
-        "upper_90_yen": 3096782,
-        "lower_10_yen": 1059192
+        "median_yen": 836633,
+        "upper_90_yen": 1365032,
+        "lower_10_yen": 526849
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2305473,
-        "upper_90_yen": 4172267,
-        "lower_10_yen": 1305051
+        "median_yen": 955610,
+        "upper_90_yen": 1613404,
+        "lower_10_yen": 583854
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2928926,
-        "upper_90_yen": 5539548,
-        "lower_10_yen": 1589383
+        "median_yen": 1074453,
+        "upper_90_yen": 1873509,
+        "lower_10_yen": 638163
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3684900,
-        "upper_90_yen": 7273114,
-        "lower_10_yen": 1919099
+        "median_yen": 1193161,
+        "upper_90_yen": 2145166,
+        "lower_10_yen": 690044
       }
     ]
   },
   "seo": {
-    "code": "2811",
-    "seo_title": "カゴメ(2811)の配当データと新NISA長期積立の定量分析",
-    "meta_description": "カゴメ(2811)の最新データ（利回り指標20.42%・ボラティリティ20.95%）や10年積立試算、リスク指標を客観的に解説します。",
+    "seo_title": "カゴメ(2811)の単元未満株・NISA積立と配当金シミュレーション",
+    "meta_description": "カゴメ(2811)を1株(2,815円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最低投資金額は約2,880円、食料品セクターの代表銘柄",
-      "直近データ上の配当利回りは20.42%、年間配当588.0円（特殊要因含む指標）",
-      "幾何平均成長率は-1.15%、月次VaR(95%)は-8.02%"
+      "最小2,815円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.91%、幾何成長率は-1.82%",
+      "新NISAで月1万円の配当金を得るには2,500株（約7,037,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "1株あたり約2,880円から購入可能です。過去の幾何平均成長率は-1.15%と軟調に推移しており、月1万円枠での積立シミュレーション（元本約59万円・205株）では中央値が368万4,900円となっています。価格変動と特殊配当の動向が累積評価額に大きく影響を与える推移です。",
-    "dividend_and_risk_commentary": "指標上の配当利回りは20.42%（DPS 588.0円）と極めて高い値を示していますが、特別配当や一時的要因が含まれている可能性に留意が必要です。年率ボラティリティは20.95%、月次VaR(95%)は-8.02%と、短期的な価格変動リスクが大きくなっています。",
+    "accumulation_strategy_analysis": "カゴメは単元未満株（S株・かぶミニ等）を利用することで1株（約2,815円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,193,161円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り1.71%）です。月次95%VaR（最大想定損失率）は-8.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
-        "question": "カゴメの配当利回りが高い理由は？",
-        "answer": "指標上の利回りは20.42%（配当金588円）となっていますが、通常の一時的な記念配当や資本政策による影響が考えられるため、通常配当水準の確認が必要です。"
+        "question": "カゴメは1株いくらから買えますか？",
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,815円から購入可能です。"
       },
       {
-        "question": "1株投資の最低金額はいくらですか？",
-        "answer": "約2,880円から単元未満株として購入可能です。"
+        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
+        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約7,037,500円）が必要です。"
       }
     ],
-    "is_ai_generated": true,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2879.5
+    "is_ai_generated": false,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2815.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "5185",
     "name": "フコク",
     "sector": "ゴム製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1914.0,
-    "min_s_kabu_yen": 1914,
-    "unit_lot_yen": 191400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1987.0,
+    "min_s_kabu_yen": 1987,
+    "unit_lot_yen": 198700,
     "dps_yen": 92.5,
-    "dividend_yield_pct": 4.83,
-    "raw_annual_return_pct": 17.68,
-    "capped_annual_return_pct": 17.68,
-    "geometric_growth_pct": 14.05,
-    "annual_volatility_pct": 26.95,
+    "dividend_yield_pct": 4.66,
+    "raw_annual_return_pct": 19.05,
+    "capped_annual_return_pct": 19.05,
+    "geometric_growth_pct": 15.51,
+    "annual_volatility_pct": 26.61,
     "max_drawdown_pct": -42.45,
     "monthly_var_95_pct": -9.84,
-    "sharpe_ratio": 0.66,
-    "quant_score": 78.3,
+    "sharpe_ratio": 0.72,
+    "quant_score": 78.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 130,
-        "nisa_required_capital_yen": 248820,
+        "nisa_required_capital_yen": 258310,
         "specific_required_shares": 163,
-        "specific_required_capital_yen": 311982
+        "specific_required_capital_yen": 323881
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 649,
-        "nisa_required_capital_yen": 1242186,
+        "nisa_required_capital_yen": 1289563,
         "specific_required_shares": 815,
-        "specific_required_capital_yen": 1559910
+        "specific_required_capital_yen": 1619405
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1298,
-        "nisa_required_capital_yen": 2484372,
+        "nisa_required_capital_yen": 2579126,
         "specific_required_shares": 1629,
-        "specific_required_capital_yen": 3117906
+        "specific_required_capital_yen": 3236823
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3892,
-        "nisa_required_capital_yen": 7449288,
+        "nisa_required_capital_yen": 7733404,
         "specific_required_shares": 4885,
-        "specific_required_capital_yen": 9349890
+        "specific_required_capital_yen": 9706495
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6487,
-        "nisa_required_capital_yen": 12416118,
+        "nisa_required_capital_yen": 12889669,
         "specific_required_shares": 8141,
-        "specific_required_capital_yen": 15581874
+        "specific_required_capital_yen": 16176167
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133120,
-        "upper_90_yen": 170884,
-        "lower_10_yen": 104271
+        "median_yen": 134078,
+        "upper_90_yen": 171608,
+        "lower_10_yen": 105315
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 293909,
-        "upper_90_yen": 418051,
-        "lower_10_yen": 209038
+        "median_yen": 298117,
+        "upper_90_yen": 422435,
+        "lower_10_yen": 212765
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 488117,
-        "upper_90_yen": 755328,
-        "lower_10_yen": 320973
+        "median_yen": 498814,
+        "upper_90_yen": 768588,
+        "lower_10_yen": 329238
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 722690,
-        "upper_90_yen": 1205244,
-        "lower_10_yen": 443358
+        "median_yen": 744359,
+        "upper_90_yen": 1235718,
+        "lower_10_yen": 458395
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1006017,
-        "upper_90_yen": 1797474,
-        "lower_10_yen": 578977
+        "median_yen": 1044774,
+        "upper_90_yen": 1857873,
+        "lower_10_yen": 603531
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1348232,
-        "upper_90_yen": 2570004,
-        "lower_10_yen": 730639
+        "median_yen": 1412322,
+        "upper_90_yen": 2679126,
+        "lower_10_yen": 768096
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1761576,
-        "upper_90_yen": 3571018,
-        "lower_10_yen": 901383
+        "median_yen": 1862004,
+        "upper_90_yen": 3756069,
+        "lower_10_yen": 955932
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2260830,
-        "upper_90_yen": 4861376,
-        "lower_10_yen": 1094613
+        "median_yen": 2412173,
+        "upper_90_yen": 5161089,
+        "lower_10_yen": 1171432
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2863851,
-        "upper_90_yen": 6517766,
-        "lower_10_yen": 1314211
+        "median_yen": 3085285,
+        "upper_90_yen": 6986575,
+        "lower_10_yen": 1419699
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3592207,
-        "upper_90_yen": 8636658,
-        "lower_10_yen": 1564644
+        "median_yen": 3908814,
+        "upper_90_yen": 9350248,
+        "lower_10_yen": 1706697
       }
     ]
   },
   "seo": {
-    "seo_title": "フコク(5185)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フコク(5185)を1株(1,914円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5185",
+    "seo_title": "フコク(5185)の新NISA・1株積立戦略と配当利回り4.66%解説",
+    "meta_description": "フコク(5185)の単元未満株投資データ。配当利回り4.66%、1株1,987円。ボラティリティ26.61%、月次VaR-9.84%のリスク要因を客観分析。",
     "summary_points": [
-      "最小1,914円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.95%、幾何成長率は14.05%",
-      "新NISAで月1万円の配当金を得るには1,298株（約2,484,372円）が必要"
+      "1株1,987円から単元未満株として購入可能",
+      "配当利回り4.66%、1株あたり年間配当金92.5円",
+      "10年シミュレーション中央値は3,908,814円（幾何成長率15.51%）"
     ],
-    "accumulation_strategy_analysis": "フコクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,914円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,592,207円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり92.5円（利回り4.83%）です。月次95%VaR（最大想定損失率）は-9.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フコクは1株1,987円で取引されており、約2,000円から単元未満株積立を始められます。新NISAで月1万円の積立を想定すると約1,298株（元本約2,579,126円）の買付となり、幾何成長率15.51%による10年後の資産評価額中央値は3,908,814円と算出されます。ゴム製品セクターの優良銘柄へのコツコツ投資に適しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.66%と堅調で、1株あたり配当金は92.5円です。リスク面では月次VaR(95%)が-9.84%と約1割の下落幅を示しており、年率ボラティリティも26.61%とやや高めであるため、下落局面での価格変動耐性が求められます。",
     "faqs": [
       {
-        "question": "フコクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,914円から購入可能です。"
+        "question": "フコクの配当金はいつ入金されますか？",
+        "answer": "一般的に期末配当（3月期）は6月頃、中間配当（9月期）は12月頃に入金されます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,298株（元本目安：約2,484,372円）が必要です。"
+        "question": "月次VaRが-9.84%とは何を意味しますか？",
+        "answer": "通常の市場環境下において、統計上95%の確率で1ヶ月間の損失率が約9.84%以内に収まる目安を示します。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1914.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1987.0
   }
 }

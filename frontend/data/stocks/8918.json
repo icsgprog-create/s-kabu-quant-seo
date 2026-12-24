@@ -3,7 +3,7 @@
     "code": "8918",
     "name": "ランド",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 9.0,
     "min_s_kabu_yen": 9,
     "unit_lot_yen": 900,
@@ -11,11 +11,11 @@
     "dividend_yield_pct": 0.0,
     "raw_annual_return_pct": -3.08,
     "capped_annual_return_pct": -3.08,
-    "geometric_growth_pct": -70.2,
-    "annual_volatility_pct": 115.86,
-    "max_drawdown_pct": -47.59,
+    "geometric_growth_pct": -71.62,
+    "annual_volatility_pct": 117.08,
+    "max_drawdown_pct": -43.4,
     "monthly_var_95_pct": -13.35,
-    "sharpe_ratio": -0.61,
+    "sharpe_ratio": -0.62,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 83727,
-        "upper_90_yen": 234953,
-        "lower_10_yen": 33134
+        "median_yen": 83153,
+        "upper_90_yen": 235717,
+        "lower_10_yen": 32648
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 125223,
-        "upper_90_yen": 489899,
-        "lower_10_yen": 40092
+        "median_yen": 123783,
+        "upper_90_yen": 490023,
+        "lower_10_yen": 39339
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 145789,
-        "upper_90_yen": 704516,
-        "lower_10_yen": 42098
+        "median_yen": 143635,
+        "upper_90_yen": 702280,
+        "lower_10_yen": 41230
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 155982,
-        "upper_90_yen": 868065,
-        "lower_10_yen": 42742
+        "median_yen": 153334,
+        "upper_90_yen": 862480,
+        "lower_10_yen": 41825
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 161033,
-        "upper_90_yen": 985644,
-        "lower_10_yen": 42961
+        "median_yen": 158074,
+        "upper_90_yen": 976475,
+        "lower_10_yen": 42024
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 163537,
-        "upper_90_yen": 1066900,
-        "lower_10_yen": 43039
+        "median_yen": 160389,
+        "upper_90_yen": 1054416,
+        "lower_10_yen": 42093
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 164777,
-        "upper_90_yen": 1121444,
-        "lower_10_yen": 43067
+        "median_yen": 161521,
+        "upper_90_yen": 1106162,
+        "lower_10_yen": 42118
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 165392,
-        "upper_90_yen": 1157240,
-        "lower_10_yen": 43078
+        "median_yen": 162074,
+        "upper_90_yen": 1139743,
+        "lower_10_yen": 42127
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 165697,
-        "upper_90_yen": 1180310,
-        "lower_10_yen": 43082
+        "median_yen": 162344,
+        "upper_90_yen": 1161138,
+        "lower_10_yen": 42131
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 165848,
-        "upper_90_yen": 1194955,
-        "lower_10_yen": 43083
+        "median_yen": 162476,
+        "upper_90_yen": 1174564,
+        "lower_10_yen": 42132
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ランド(8918)を1株(9円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小9円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは115.86%、幾何成長率は-70.2%",
+      "過去5年の年率ボラティリティは117.08%、幾何成長率は-71.62%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ランドは単元未満株（S株・かぶミニ等）を利用することで1株（約9円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は165,848円となっています。",
+    "accumulation_strategy_analysis": "ランドは単元未満株（S株・かぶミニ等）を利用することで1株（約9円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は162,476円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-13.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 9.0
   }
 }

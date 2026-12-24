@@ -3,152 +3,152 @@
     "code": "3317",
     "name": "フライングガーデン",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1497.0,
-    "min_s_kabu_yen": 1497,
-    "unit_lot_yen": 149700,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1464.0,
+    "min_s_kabu_yen": 1464,
+    "unit_lot_yen": 146400,
     "dps_yen": 18.0,
-    "dividend_yield_pct": 1.2,
-    "raw_annual_return_pct": 11.94,
-    "capped_annual_return_pct": 11.94,
-    "geometric_growth_pct": 9.14,
-    "annual_volatility_pct": 23.7,
+    "dividend_yield_pct": 1.23,
+    "raw_annual_return_pct": 12.64,
+    "capped_annual_return_pct": 12.64,
+    "geometric_growth_pct": 9.83,
+    "annual_volatility_pct": 23.68,
     "max_drawdown_pct": -37.91,
     "monthly_var_95_pct": -7.82,
-    "sharpe_ratio": 0.39,
-    "quant_score": 45.8,
+    "sharpe_ratio": 0.42,
+    "quant_score": 46.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 667,
-        "nisa_required_capital_yen": 998499,
+        "nisa_required_capital_yen": 976488,
         "specific_required_shares": 837,
-        "specific_required_capital_yen": 1252989
+        "specific_required_capital_yen": 1225368
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 4990998,
+        "nisa_required_capital_yen": 4880976,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 6263448
+        "specific_required_capital_yen": 6125376
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6667,
-        "nisa_required_capital_yen": 9980499,
+        "nisa_required_capital_yen": 9760488,
         "specific_required_shares": 8367,
-        "specific_required_capital_yen": 12525399
+        "specific_required_capital_yen": 12249288
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 29940000,
+        "nisa_required_capital_yen": 29280000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 37573203
+        "specific_required_capital_yen": 36744936
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 33334,
-        "nisa_required_capital_yen": 49900998,
+        "nisa_required_capital_yen": 48800976,
         "specific_required_shares": 41832,
-        "specific_required_capital_yen": 62622504
+        "specific_required_capital_yen": 61242048
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126967,
-        "upper_90_yen": 157859,
-        "lower_10_yen": 102557
+        "median_yen": 127475,
+        "upper_90_yen": 158479,
+        "lower_10_yen": 102972
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267763,
-        "upper_90_yen": 363162,
-        "lower_10_yen": 199236
+        "median_yen": 269860,
+        "upper_90_yen": 366046,
+        "lower_10_yen": 200768
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 423893,
-        "upper_90_yen": 616668,
-        "lower_10_yen": 295466
+        "median_yen": 428901,
+        "upper_90_yen": 624182,
+        "lower_10_yen": 298829
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 597027,
-        "upper_90_yen": 923477,
-        "lower_10_yen": 393219
+        "median_yen": 606545,
+        "upper_90_yen": 938837,
+        "lower_10_yen": 399175
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 789018,
-        "upper_90_yen": 1290457,
-        "lower_10_yen": 493704
+        "median_yen": 804969,
+        "upper_90_yen": 1317911,
+        "lower_10_yen": 503083
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1001918,
-        "upper_90_yen": 1725917,
-        "lower_10_yen": 597829
+        "median_yen": 1026603,
+        "upper_90_yen": 1770961,
+        "lower_10_yen": 611544
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1238006,
-        "upper_90_yen": 2239601,
-        "lower_10_yen": 706366
+        "median_yen": 1274161,
+        "upper_90_yen": 2309249,
+        "lower_10_yen": 725429
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1499807,
-        "upper_90_yen": 2842798,
-        "lower_10_yen": 820022
+        "median_yen": 1550677,
+        "upper_90_yen": 2945896,
+        "lower_10_yen": 845559
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1790120,
-        "upper_90_yen": 3548497,
-        "lower_10_yen": 939479
+        "median_yen": 1859538,
+        "upper_90_yen": 3696109,
+        "lower_10_yen": 972745
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2112053,
-        "upper_90_yen": 4371602,
-        "lower_10_yen": 1065418
+        "median_yen": 2204527,
+        "upper_90_yen": 4577451,
+        "lower_10_yen": 1107813
       }
     ]
   },
   "seo": {
     "seo_title": "フライングガーデン(3317)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フライングガーデン(3317)を1株(1,497円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フライングガーデン(3317)を1株(1,464円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,497円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.7%、幾何成長率は9.14%",
-      "新NISAで月1万円の配当金を得るには6,667株（約9,980,499円）が必要"
+      "最小1,464円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.68%、幾何成長率は9.83%",
+      "新NISAで月1万円の配当金を得るには6,667株（約9,760,488円）が必要"
     ],
-    "accumulation_strategy_analysis": "フライングガーデンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,497円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,112,053円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.0円（利回り1.2%）です。月次95%VaR（最大想定損失率）は-7.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フライングガーデンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,464円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,204,527円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.0円（利回り1.23%）です。月次95%VaR（最大想定損失率）は-7.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フライングガーデンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,497円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,464円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,667株（元本目安：約9,980,499円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,667株（元本目安：約9,760,488円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1497.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1464.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "9107",
     "name": "川崎汽船",
     "sector": "海運業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3050.0,
-    "min_s_kabu_yen": 3050,
-    "unit_lot_yen": 305000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3241.0,
+    "min_s_kabu_yen": 3241,
+    "unit_lot_yen": 324100,
     "dps_yen": 120.0,
-    "dividend_yield_pct": 3.93,
-    "raw_annual_return_pct": 42.05,
+    "dividend_yield_pct": 3.7,
+    "raw_annual_return_pct": 36.32,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 9.45,
-    "annual_volatility_pct": 45.94,
+    "geometric_growth_pct": 9.9,
+    "annual_volatility_pct": 44.95,
     "max_drawdown_pct": -41.87,
     "monthly_var_95_pct": -16.7,
-    "sharpe_ratio": 0.27,
-    "quant_score": 43.2,
+    "sharpe_ratio": 0.28,
+    "quant_score": 41.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 100,
-        "nisa_required_capital_yen": 305000,
+        "nisa_required_capital_yen": 324100,
         "specific_required_shares": 126,
-        "specific_required_capital_yen": 384300
+        "specific_required_capital_yen": 408366
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 1525000,
+        "nisa_required_capital_yen": 1620500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 1915400
+        "specific_required_capital_yen": 2035348
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 3050000,
+        "nisa_required_capital_yen": 3241000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 3827750
+        "specific_required_capital_yen": 4067455
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 9150000,
+        "nisa_required_capital_yen": 9723000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 11483250
+        "specific_required_capital_yen": 12202365
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 15250000,
+        "nisa_required_capital_yen": 16205000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 19138750
+        "specific_required_capital_yen": 20337275
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129115,
-        "upper_90_yen": 197876,
-        "lower_10_yen": 85603
+        "median_yen": 129273,
+        "upper_90_yen": 196277,
+        "lower_10_yen": 86452
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276715,
-        "upper_90_yen": 505025,
-        "lower_10_yen": 156867
+        "median_yen": 277379,
+        "upper_90_yen": 499624,
+        "lower_10_yen": 159090
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 445446,
-        "upper_90_yen": 937256,
-        "lower_10_yen": 222922
+        "median_yen": 447061,
+        "upper_90_yen": 925528,
+        "lower_10_yen": 226876
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 638333,
-        "upper_90_yen": 1522494,
-        "lower_10_yen": 286624
+        "median_yen": 641464,
+        "upper_90_yen": 1501360,
+        "lower_10_yen": 292635
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 858834,
-        "upper_90_yen": 2297135,
-        "lower_10_yen": 349489
+        "median_yen": 864189,
+        "upper_90_yen": 2262812,
+        "lower_10_yen": 357880
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1110903,
-        "upper_90_yen": 3306777,
-        "lower_10_yen": 412502
+        "median_yen": 1119361,
+        "upper_90_yen": 3254633,
+        "lower_10_yen": 423611
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1399058,
-        "upper_90_yen": 4607819,
-        "lower_10_yen": 476393
+        "median_yen": 1411707,
+        "upper_90_yen": 4532212,
+        "lower_10_yen": 490579
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1728467,
-        "upper_90_yen": 6269597,
-        "lower_10_yen": 541753
+        "median_yen": 1746645,
+        "upper_90_yen": 6163697,
+        "lower_10_yen": 559403
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2105035,
-        "upper_90_yen": 8377043,
-        "lower_10_yen": 609096
+        "median_yen": 2130377,
+        "upper_90_yen": 8232634,
+        "lower_10_yen": 630632
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2535513,
-        "upper_90_yen": 11033926,
-        "lower_10_yen": 678896
+        "median_yen": 2570013,
+        "upper_90_yen": 10841188,
+        "lower_10_yen": 704780
       }
     ]
   },
   "seo": {
     "seo_title": "川崎汽船(9107)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "川崎汽船(9107)を1株(3,050円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "川崎汽船(9107)を1株(3,241円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,050円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.94%、幾何成長率は9.45%",
-      "新NISAで月1万円の配当金を得るには1,000株（約3,050,000円）が必要"
+      "最小3,241円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.95%、幾何成長率は9.9%",
+      "新NISAで月1万円の配当金を得るには1,000株（約3,241,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "川崎汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約3,050円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,535,513円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り3.93%）です。月次95%VaR（最大想定損失率）は-16.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "川崎汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約3,241円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,570,013円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り3.7%）です。月次95%VaR（最大想定損失率）は-16.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "川崎汽船は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,050円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,241円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,050,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,241,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3050.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3241.0
   }
 }

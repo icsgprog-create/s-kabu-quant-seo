@@ -3,152 +3,152 @@
     "code": "7827",
     "name": "オービス",
     "sector": "その他製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1640.0,
-    "min_s_kabu_yen": 1640,
-    "unit_lot_yen": 164000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1931.0,
+    "min_s_kabu_yen": 1931,
+    "unit_lot_yen": 193100,
     "dps_yen": 62.0,
-    "dividend_yield_pct": 3.78,
-    "raw_annual_return_pct": 17.05,
-    "capped_annual_return_pct": 17.05,
-    "geometric_growth_pct": 12.96,
-    "annual_volatility_pct": 28.6,
+    "dividend_yield_pct": 3.21,
+    "raw_annual_return_pct": 20.31,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 16.02,
+    "annual_volatility_pct": 28.21,
     "max_drawdown_pct": -42.48,
-    "monthly_var_95_pct": -11.4,
-    "sharpe_ratio": 0.55,
-    "quant_score": 65.4,
+    "monthly_var_95_pct": -11.12,
+    "sharpe_ratio": 0.65,
+    "quant_score": 63.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 194,
-        "nisa_required_capital_yen": 318160,
+        "nisa_required_capital_yen": 374614,
         "specific_required_shares": 243,
-        "specific_required_capital_yen": 398520
+        "specific_required_capital_yen": 469233
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 968,
-        "nisa_required_capital_yen": 1587520,
+        "nisa_required_capital_yen": 1869208,
         "specific_required_shares": 1215,
-        "specific_required_capital_yen": 1992600
+        "specific_required_capital_yen": 2346165
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1936,
-        "nisa_required_capital_yen": 3175040,
+        "nisa_required_capital_yen": 3738416,
         "specific_required_shares": 2429,
-        "specific_required_capital_yen": 3983560
+        "specific_required_capital_yen": 4690399
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5807,
-        "nisa_required_capital_yen": 9523480,
+        "nisa_required_capital_yen": 11213317,
         "specific_required_shares": 7287,
-        "specific_required_capital_yen": 11950680
+        "specific_required_capital_yen": 14071197
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9678,
-        "nisa_required_capital_yen": 15871920,
+        "nisa_required_capital_yen": 18688218,
         "specific_required_shares": 12145,
-        "specific_required_capital_yen": 19917800
+        "specific_required_capital_yen": 23451995
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131546,
-        "upper_90_yen": 171400,
-        "lower_10_yen": 101583
+        "median_yen": 133378,
+        "upper_90_yen": 173261,
+        "lower_10_yen": 103293
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287071,
-        "upper_90_yen": 416771,
-        "lower_10_yen": 200341
+        "median_yen": 295039,
+        "upper_90_yen": 426834,
+        "lower_10_yen": 206539
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 470948,
-        "upper_90_yen": 746972,
-        "lower_10_yen": 302847
+        "median_yen": 490978,
+        "upper_90_yen": 776034,
+        "lower_10_yen": 316600
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 688343,
-        "upper_90_yen": 1180755,
-        "lower_10_yen": 411882
+        "median_yen": 728466,
+        "upper_90_yen": 1245643,
+        "lower_10_yen": 436793
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 945367,
-        "upper_90_yen": 1742614,
-        "lower_10_yen": 529531
+        "median_yen": 1016312,
+        "upper_90_yen": 1868440,
+        "lower_10_yen": 569909
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1249245,
-        "upper_90_yen": 2463400,
-        "lower_10_yen": 657708
+        "median_yen": 1365194,
+        "upper_90_yen": 2686602,
+        "lower_10_yen": 718753
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1608516,
-        "upper_90_yen": 3381535,
-        "lower_10_yen": 798352
+        "median_yen": 1788055,
+        "upper_90_yen": 3753926,
+        "lower_10_yen": 886354
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2033280,
-        "upper_90_yen": 4544629,
-        "lower_10_yen": 953533
+        "median_yen": 2300581,
+        "upper_90_yen": 5138748,
+        "lower_10_yen": 1076110
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2535474,
-        "upper_90_yen": 6011508,
-        "lower_10_yen": 1125518
+        "median_yen": 2921787,
+        "upper_90_yen": 6927662,
+        "lower_10_yen": 1291893
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3129213,
-        "upper_90_yen": 7854720,
-        "lower_10_yen": 1316830
+        "median_yen": 3674715,
+        "upper_90_yen": 9230209,
+        "lower_10_yen": 1538169
       }
     ]
   },
   "seo": {
     "seo_title": "オービス(7827)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オービス(7827)を1株(1,640円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オービス(7827)を1株(1,931円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,640円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.6%、幾何成長率は12.96%",
-      "新NISAで月1万円の配当金を得るには1,936株（約3,175,040円）が必要"
+      "最小1,931円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.21%、幾何成長率は16.02%",
+      "新NISAで月1万円の配当金を得るには1,936株（約3,738,416円）が必要"
     ],
-    "accumulation_strategy_analysis": "オービスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,640円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,129,213円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり62.0円（利回り3.78%）です。月次95%VaR（最大想定損失率）は-11.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オービスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,931円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,674,715円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり62.0円（利回り3.21%）です。月次95%VaR（最大想定損失率）は-11.12%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オービスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,640円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,931円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,936株（元本目安：約3,175,040円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,936株（元本目安：約3,738,416円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1640.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1931.0
   }
 }

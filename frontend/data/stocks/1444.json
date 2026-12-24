@@ -3,20 +3,20 @@
     "code": "1444",
     "name": "ニッソウ",
     "sector": "建設業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2676.0,
-    "min_s_kabu_yen": 2676,
-    "unit_lot_yen": 267600,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2796.0,
+    "min_s_kabu_yen": 2796,
+    "unit_lot_yen": 279600,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 5.88,
-    "capped_annual_return_pct": 5.88,
-    "geometric_growth_pct": 1.59,
-    "annual_volatility_pct": 29.27,
+    "raw_annual_return_pct": 6.85,
+    "capped_annual_return_pct": 6.85,
+    "geometric_growth_pct": 2.64,
+    "annual_volatility_pct": 29.0,
     "max_drawdown_pct": -29.12,
-    "monthly_var_95_pct": -12.38,
-    "sharpe_ratio": 0.02,
-    "quant_score": 21.2,
+    "monthly_var_95_pct": -12.36,
+    "sharpe_ratio": 0.06,
+    "quant_score": 22.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121040,
-        "upper_90_yen": 158172,
-        "lower_10_yen": 93233
+        "median_yen": 121733,
+        "upper_90_yen": 158709,
+        "lower_10_yen": 93972
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244022,
-        "upper_90_yen": 353938,
-        "lower_10_yen": 170640
+        "median_yen": 246723,
+        "upper_90_yen": 356828,
+        "lower_10_yen": 172976
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 368976,
-        "upper_90_yen": 581129,
-        "lower_10_yen": 239443
+        "median_yen": 375059,
+        "upper_90_yen": 588879,
+        "lower_10_yen": 244032
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 495934,
-        "upper_90_yen": 838319,
-        "lower_10_yen": 302166
+        "median_yen": 506829,
+        "upper_90_yen": 854069,
+        "lower_10_yen": 309561
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 624929,
-        "upper_90_yen": 1125263,
-        "lower_10_yen": 360193
+        "median_yen": 642126,
+        "upper_90_yen": 1152795,
+        "lower_10_yen": 370877
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 755993,
-        "upper_90_yen": 1442254,
-        "lower_10_yen": 414411
+        "median_yen": 781044,
+        "upper_90_yen": 1486019,
+        "lower_10_yen": 428821
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 889159,
-        "upper_90_yen": 1789898,
-        "lower_10_yen": 465443
+        "median_yen": 923680,
+        "upper_90_yen": 1855057,
+        "lower_10_yen": 483975
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1024460,
-        "upper_90_yen": 2169010,
-        "lower_10_yen": 513750
+        "median_yen": 1070134,
+        "upper_90_yen": 2261473,
+        "lower_10_yen": 536770
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1161933,
-        "upper_90_yen": 2580558,
-        "lower_10_yen": 559686
+        "median_yen": 1220507,
+        "upper_90_yen": 2707038,
+        "lower_10_yen": 587536
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1301610,
-        "upper_90_yen": 3025633,
-        "lower_10_yen": 603535
+        "median_yen": 1374904,
+        "upper_90_yen": 3193699,
+        "lower_10_yen": 636534
       }
     ]
   },
   "seo": {
     "seo_title": "ニッソウ(1444)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニッソウ(1444)を1株(2,676円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ニッソウ(1444)を1株(2,796円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,676円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.27%、幾何成長率は1.59%",
+      "最小2,796円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.0%、幾何成長率は2.64%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニッソウは単元未満株（S株・かぶミニ等）を利用することで1株（約2,676円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,301,610円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-12.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニッソウは単元未満株（S株・かぶミニ等）を利用することで1株（約2,796円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,374,904円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-12.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ニッソウは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,676円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,796円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2676.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2796.0
   }
 }

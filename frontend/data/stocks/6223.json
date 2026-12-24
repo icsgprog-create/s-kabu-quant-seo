@@ -3,152 +3,152 @@
     "code": "6223",
     "name": "西部技研",
     "sector": "機械",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1708.0,
-    "min_s_kabu_yen": 1708,
-    "unit_lot_yen": 170800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1730.0,
+    "min_s_kabu_yen": 1730,
+    "unit_lot_yen": 173000,
     "dps_yen": 70.0,
-    "dividend_yield_pct": 4.1,
-    "raw_annual_return_pct": -11.03,
-    "capped_annual_return_pct": -11.03,
-    "geometric_growth_pct": -22.15,
-    "annual_volatility_pct": 47.16,
+    "dividend_yield_pct": 4.05,
+    "raw_annual_return_pct": -10.27,
+    "capped_annual_return_pct": -10.27,
+    "geometric_growth_pct": -21.14,
+    "annual_volatility_pct": 46.61,
     "max_drawdown_pct": -59.53,
-    "monthly_var_95_pct": -18.06,
-    "sharpe_ratio": -0.4,
-    "quant_score": 32.8,
+    "monthly_var_95_pct": -17.77,
+    "sharpe_ratio": -0.39,
+    "quant_score": 32.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 293776,
+        "nisa_required_capital_yen": 297560,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 368928
+        "specific_required_capital_yen": 373680
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 1465464,
+        "nisa_required_capital_yen": 1484340,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 1837808
+        "specific_required_capital_yen": 1861480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2929220,
+        "nisa_required_capital_yen": 2966950,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 3675616
+        "specific_required_capital_yen": 3722960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 8784244,
+        "nisa_required_capital_yen": 8897390,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 11023432
+        "specific_required_capital_yen": 11165420
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 14640976,
+        "nisa_required_capital_yen": 14829560,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 18372956
+        "specific_required_capital_yen": 18609610
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 108970,
-        "upper_90_yen": 167020,
-        "lower_10_yen": 72330
+        "median_yen": 109521,
+        "upper_90_yen": 167072,
+        "lower_10_yen": 73011
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 199946,
-        "upper_90_yen": 358840,
-        "lower_10_yen": 115694
+        "median_yen": 201835,
+        "upper_90_yen": 360059,
+        "lower_10_yen": 117385
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 275898,
-        "upper_90_yen": 557344,
-        "lower_10_yen": 144842
+        "median_yen": 279646,
+        "upper_90_yen": 561179,
+        "lower_10_yen": 147577
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 339308,
-        "upper_90_yen": 754663,
-        "lower_10_yen": 165263
+        "median_yen": 345231,
+        "upper_90_yen": 762605,
+        "lower_10_yen": 168977
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 392247,
-        "upper_90_yen": 946239,
-        "lower_10_yen": 179916
+        "median_yen": 400513,
+        "upper_90_yen": 959700,
+        "lower_10_yen": 184507
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 436443,
-        "upper_90_yen": 1129293,
-        "lower_10_yen": 190602
+        "median_yen": 447109,
+        "upper_90_yen": 1149534,
+        "lower_10_yen": 195960
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 473341,
-        "upper_90_yen": 1302156,
-        "lower_10_yen": 198487
+        "median_yen": 486384,
+        "upper_90_yen": 1330263,
+        "lower_10_yen": 204504
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 504146,
-        "upper_90_yen": 1463913,
-        "lower_10_yen": 204359
+        "median_yen": 519488,
+        "upper_90_yen": 1500777,
+        "lower_10_yen": 210938
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 529864,
-        "upper_90_yen": 1614166,
-        "lower_10_yen": 208765
+        "median_yen": 547392,
+        "upper_90_yen": 1660487,
+        "lower_10_yen": 215817
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 551335,
-        "upper_90_yen": 1752885,
-        "lower_10_yen": 212091
+        "median_yen": 570911,
+        "upper_90_yen": 1809179,
+        "lower_10_yen": 219540
       }
     ]
   },
   "seo": {
     "seo_title": "西部技研(6223)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "西部技研(6223)を1株(1,708円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "西部技研(6223)を1株(1,730円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,708円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.16%、幾何成長率は-22.15%",
-      "新NISAで月1万円の配当金を得るには1,715株（約2,929,220円）が必要"
+      "最小1,730円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは46.61%、幾何成長率は-21.14%",
+      "新NISAで月1万円の配当金を得るには1,715株（約2,966,950円）が必要"
     ],
-    "accumulation_strategy_analysis": "西部技研は単元未満株（S株・かぶミニ等）を利用することで1株（約1,708円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は551,335円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り4.1%）です。月次95%VaR（最大想定損失率）は-18.06%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "西部技研は単元未満株（S株・かぶミニ等）を利用することで1株（約1,730円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は570,911円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り4.05%）です。月次95%VaR（最大想定損失率）は-17.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "西部技研は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,708円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,730円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約2,929,220円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約2,966,950円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1708.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1730.0
   }
 }

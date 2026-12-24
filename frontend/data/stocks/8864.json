@@ -3,152 +3,153 @@
     "code": "8864",
     "name": "空港施設",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 962.0,
-    "min_s_kabu_yen": 962,
-    "unit_lot_yen": 96200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 957.0,
+    "min_s_kabu_yen": 957,
+    "unit_lot_yen": 95700,
     "dps_yen": 45.0,
-    "dividend_yield_pct": 4.68,
-    "raw_annual_return_pct": 13.82,
-    "capped_annual_return_pct": 13.82,
-    "geometric_growth_pct": 11.6,
-    "annual_volatility_pct": 21.08,
+    "dividend_yield_pct": 4.7,
+    "raw_annual_return_pct": 15.29,
+    "capped_annual_return_pct": 15.29,
+    "geometric_growth_pct": 13.13,
+    "annual_volatility_pct": 20.82,
     "max_drawdown_pct": -22.73,
     "monthly_var_95_pct": -5.75,
-    "sharpe_ratio": 0.72,
-    "quant_score": 84.5,
+    "sharpe_ratio": 0.81,
+    "quant_score": 87.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 267,
-        "nisa_required_capital_yen": 256854,
+        "nisa_required_capital_yen": 255519,
         "specific_required_shares": 335,
-        "specific_required_capital_yen": 322270
+        "specific_required_capital_yen": 320595
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1334,
-        "nisa_required_capital_yen": 1283308,
+        "nisa_required_capital_yen": 1276638,
         "specific_required_shares": 1674,
-        "specific_required_capital_yen": 1610388
+        "specific_required_capital_yen": 1602018
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2667,
-        "nisa_required_capital_yen": 2565654,
+        "nisa_required_capital_yen": 2552319,
         "specific_required_shares": 3347,
-        "specific_required_capital_yen": 3219814
+        "specific_required_capital_yen": 3203079
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 7696000,
+        "nisa_required_capital_yen": 7656000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 9658480
+        "specific_required_capital_yen": 9608280
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 12827308,
+        "nisa_required_capital_yen": 12760638,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 16097146
+        "specific_required_capital_yen": 16013481
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131204,
-        "upper_90_yen": 159369,
-        "lower_10_yen": 108379
+        "median_yen": 132340,
+        "upper_90_yen": 160389,
+        "lower_10_yen": 109553
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285598,
-        "upper_90_yen": 375415,
-        "lower_10_yen": 218825
+        "median_yen": 290505,
+        "upper_90_yen": 380798,
+        "lower_10_yen": 223162
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 467284,
-        "upper_90_yen": 655139,
-        "lower_10_yen": 336903
+        "median_yen": 479538,
+        "upper_90_yen": 670271,
+        "lower_10_yen": 346676
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 681083,
-        "upper_90_yen": 1010917,
-        "lower_10_yen": 465437
+        "median_yen": 705460,
+        "upper_90_yen": 1043830,
+        "lower_10_yen": 483367
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 932673,
-        "upper_90_yen": 1458728,
-        "lower_10_yen": 606832
+        "median_yen": 975471,
+        "upper_90_yen": 1520959,
+        "lower_10_yen": 636218
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1228733,
-        "upper_90_yen": 2018395,
-        "lower_10_yen": 763489
+        "median_yen": 1298175,
+        "upper_90_yen": 2126120,
+        "lower_10_yen": 808346
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1577124,
-        "upper_90_yen": 2714209,
-        "lower_10_yen": 937967
+        "median_yen": 1683855,
+        "upper_90_yen": 2889718,
+        "lower_10_yen": 1003191
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1987095,
-        "upper_90_yen": 3575779,
-        "lower_10_yen": 1133087
+        "median_yen": 2144802,
+        "upper_90_yen": 3849375,
+        "lower_10_yen": 1224638
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2469531,
-        "upper_90_yen": 4639104,
-        "lower_10_yen": 1352010
+        "median_yen": 2695703,
+        "upper_90_yen": 5051536,
+        "lower_10_yen": 1477137
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3037242,
-        "upper_90_yen": 5947871,
-        "lower_10_yen": 1598308
+        "median_yen": 3354114,
+        "upper_90_yen": 6553453,
+        "lower_10_yen": 1765815
       }
     ]
   },
   "seo": {
-    "seo_title": "空港施設(8864)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "空港施設(8864)を1株(962円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8864",
+    "seo_title": "空港施設(8864)の新NISA・1株投資シミュレーションと配当利回り解説",
+    "meta_description": "空港施設(8864)の1株投資(約957円)と新NISAでの積立シミュレーション。配当利回り4.70%、成長率13.13%の定量的分析。",
     "summary_points": [
-      "最小962円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.08%、幾何成長率は11.6%",
-      "新NISAで月1万円の配当金を得るには2,667株（約2,565,654円）が必要"
+      "1株約957円と1,000円未満から少額投資が可能",
+      "配当利回り4.70%、年間配当金は45.0円を予定",
+      "幾何平均成長率13.13%、10年後資産中央値は約335万円"
     ],
-    "accumulation_strategy_analysis": "空港施設は単元未満株（S株・かぶミニ等）を利用することで1株（約962円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,037,242円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり45.0円（利回り4.68%）です。月次95%VaR（最大想定損失率）は-5.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "空港施設(8864)は、1株約957円と3桁の株価水準であるため、1,000円以下の少額から単元未満株でコツコツ投資できます。新NISAで月1万円の積立を継続した場合、投資元本約255.2万円に対して約2,667株を保有できる計算です。幾何平均成長率は13.13%で、10年後の資産中央値は約335.4万円と試算されます。低単価による口数の積み上がりやすさが複利効果と親和性を持っています。",
+    "dividend_and_risk_commentary": "配当利回りは4.70%、年間配当金は45.0円です。空港インフラに直結した不動産賃貸事業が柱であり強固な基盤を持ちますが、航空需要の急減や賃料改定の動向がリスク変数です。年率ボラティリティは20.82%、月次VaR(95%)は-5.75%と標準的な水準に収まっています。",
     "faqs": [
       {
-        "question": "空港施設は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約962円から購入可能です。"
+        "question": "1,000円から空港施設に投資できますか？",
+        "answer": "はい。単元未満株(S株など)を取り扱う証券会社であれば、1株約957円から投資資金1,000円以内で購入することが可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,667株（元本目安：約2,565,654円）が必要です。"
+        "question": "航空業界の業績悪化時は配当にどう影響しますか？",
+        "answer": "空港施設は航空会社向けの施設賃貸などが中心のため、直接的な運航リスクからは一段緩和されますが、長期的な業績悪化時は減配等の影響を受ける可能性があります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 962.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 957.0
   }
 }

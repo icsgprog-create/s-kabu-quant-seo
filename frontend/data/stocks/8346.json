@@ -3,152 +3,152 @@
     "code": "8346",
     "name": "東邦銀行",
     "sector": "銀行業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 870.0,
-    "min_s_kabu_yen": 870,
-    "unit_lot_yen": 87000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 735.0,
+    "min_s_kabu_yen": 735,
+    "unit_lot_yen": 73500,
     "dps_yen": 23.0,
-    "dividend_yield_pct": 2.64,
-    "raw_annual_return_pct": 32.34,
+    "dividend_yield_pct": 3.13,
+    "raw_annual_return_pct": 28.08,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.28,
-    "annual_volatility_pct": 30.73,
+    "geometric_growth_pct": 15.13,
+    "annual_volatility_pct": 31.22,
     "max_drawdown_pct": -38.3,
-    "monthly_var_95_pct": -10.67,
+    "monthly_var_95_pct": -12.75,
     "sharpe_ratio": 0.55,
-    "quant_score": 54.2,
+    "quant_score": 57.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 454140,
+        "nisa_required_capital_yen": 383670,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 569850
+        "specific_required_capital_yen": 481425
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2609,
-        "nisa_required_capital_yen": 2269830,
+        "nisa_required_capital_yen": 1917615,
         "specific_required_shares": 3274,
-        "specific_required_capital_yen": 2848380
+        "specific_required_capital_yen": 2406390
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 4539660,
+        "nisa_required_capital_yen": 3835230,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 5696760
+        "specific_required_capital_yen": 4812780
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15653,
-        "nisa_required_capital_yen": 13618110,
+        "nisa_required_capital_yen": 11504955,
         "specific_required_shares": 19643,
-        "specific_required_capital_yen": 17089410
+        "specific_required_capital_yen": 14437605
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 26087,
-        "nisa_required_capital_yen": 22695690,
+        "nisa_required_capital_yen": 19173945,
         "specific_required_shares": 32738,
-        "specific_required_capital_yen": 28482060
+        "specific_required_capital_yen": 24062430
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132409,
-        "upper_90_yen": 176063,
-        "lower_10_yen": 100289
+        "median_yen": 132655,
+        "upper_90_yen": 177219,
+        "lower_10_yen": 100028
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 290806,
-        "upper_90_yen": 434687,
-        "lower_10_yen": 197506
+        "median_yen": 291876,
+        "upper_90_yen": 439251,
+        "lower_10_yen": 196988
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 480292,
-        "upper_90_yen": 790242,
-        "lower_10_yen": 298617
+        "median_yen": 482984,
+        "upper_90_yen": 801492,
+        "lower_10_yen": 297943
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 706970,
-        "upper_90_yen": 1266580,
-        "lower_10_yen": 406585
+        "median_yen": 712365,
+        "upper_90_yen": 1289287,
+        "lower_10_yen": 405908
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 978138,
-        "upper_90_yen": 1895117,
-        "lower_10_yen": 523657
+        "median_yen": 987684,
+        "upper_90_yen": 1936099,
+        "lower_10_yen": 523184
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1302530,
-        "upper_90_yen": 2715961,
-        "lower_10_yen": 651929
+        "median_yen": 1318141,
+        "upper_90_yen": 2784818,
+        "lower_10_yen": 651928
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1690592,
-        "upper_90_yen": 3779819,
-        "lower_10_yen": 793551
+        "median_yen": 1714777,
+        "upper_90_yen": 3889888,
+        "lower_10_yen": 794362
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2154820,
-        "upper_90_yen": 5150500,
-        "lower_10_yen": 950844
+        "median_yen": 2190848,
+        "upper_90_yen": 5320114,
+        "lower_10_yen": 952898
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2710164,
-        "upper_90_yen": 6908086,
-        "lower_10_yen": 1126382
+        "median_yen": 2762260,
+        "upper_90_yen": 7162217,
+        "lower_10_yen": 1130217
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3374508,
-        "upper_90_yen": 9152896,
-        "lower_10_yen": 1323058
+        "median_yen": 3448109,
+        "upper_90_yen": 9525298,
+        "lower_10_yen": 1329343
       }
     ]
   },
   "seo": {
     "seo_title": "東邦銀行(8346)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東邦銀行(8346)を1株(870円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東邦銀行(8346)を1株(735円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小870円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.73%、幾何成長率は15.28%",
-      "新NISAで月1万円の配当金を得るには5,218株（約4,539,660円）が必要"
+      "最小735円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.22%、幾何成長率は15.13%",
+      "新NISAで月1万円の配当金を得るには5,218株（約3,835,230円）が必要"
     ],
-    "accumulation_strategy_analysis": "東邦銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約870円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,374,508円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り2.64%）です。月次95%VaR（最大想定損失率）は-10.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東邦銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約735円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,448,109円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り3.13%）です。月次95%VaR（最大想定損失率）は-12.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東邦銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約870円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約735円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約4,539,660円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約3,835,230円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 870.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 735.0
   }
 }

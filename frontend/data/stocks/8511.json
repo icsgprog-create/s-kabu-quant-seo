@@ -3,152 +3,152 @@
     "code": "8511",
     "name": "日本証券金融",
     "sector": "その他金融業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2259.0,
-    "min_s_kabu_yen": 2259,
-    "unit_lot_yen": 225900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2206.0,
+    "min_s_kabu_yen": 2206,
+    "unit_lot_yen": 220600,
     "dps_yen": 102.0,
-    "dividend_yield_pct": 4.52,
-    "raw_annual_return_pct": 24.08,
+    "dividend_yield_pct": 4.62,
+    "raw_annual_return_pct": 20.29,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.97,
-    "annual_volatility_pct": 28.39,
+    "geometric_growth_pct": 16.12,
+    "annual_volatility_pct": 27.85,
     "max_drawdown_pct": -28.18,
     "monthly_var_95_pct": -9.11,
-    "sharpe_ratio": 0.69,
-    "quant_score": 74.9,
+    "sharpe_ratio": 0.71,
+    "quant_score": 76.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 118,
-        "nisa_required_capital_yen": 266562,
+        "nisa_required_capital_yen": 260308,
         "specific_required_shares": 148,
-        "specific_required_capital_yen": 334332
+        "specific_required_capital_yen": 326488
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 589,
-        "nisa_required_capital_yen": 1330551,
+        "nisa_required_capital_yen": 1299334,
         "specific_required_shares": 739,
-        "specific_required_capital_yen": 1669401
+        "specific_required_capital_yen": 1630234
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1177,
-        "nisa_required_capital_yen": 2658843,
+        "nisa_required_capital_yen": 2596462,
         "specific_required_shares": 1477,
-        "specific_required_capital_yen": 3336543
+        "specific_required_capital_yen": 3258262
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 7974270,
+        "nisa_required_capital_yen": 7787180,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 10007370
+        "specific_required_capital_yen": 9772580
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5883,
-        "nisa_required_capital_yen": 13289697,
+        "nisa_required_capital_yen": 12977898,
         "specific_required_shares": 7383,
-        "specific_required_capital_yen": 16678197
+        "specific_required_capital_yen": 16286898
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134315,
-        "upper_90_yen": 174820,
-        "lower_10_yen": 103821
+        "median_yen": 134511,
+        "upper_90_yen": 174193,
+        "lower_10_yen": 104476
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299163,
-        "upper_90_yen": 434180,
-        "lower_10_yen": 208787
+        "median_yen": 300033,
+        "upper_90_yen": 432362,
+        "lower_10_yen": 210782
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501488,
-        "upper_90_yen": 796135,
-        "lower_10_yen": 322004
+        "median_yen": 503717,
+        "upper_90_yen": 792712,
+        "lower_10_yen": 326031
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 749808,
-        "upper_90_yen": 1289357,
-        "lower_10_yen": 447121
+        "median_yen": 754359,
+        "upper_90_yen": 1284044,
+        "lower_10_yen": 453986
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1054579,
-        "upper_90_yen": 1952092,
-        "lower_10_yen": 587360
+        "median_yen": 1062787,
+        "upper_90_yen": 1944820,
+        "lower_10_yen": 598033
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1428635,
-        "upper_90_yen": 2834148,
-        "lower_10_yen": 746065
+        "median_yen": 1442322,
+        "upper_90_yen": 2825203,
+        "lower_10_yen": 761729
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1887726,
-        "upper_90_yen": 3999879,
-        "lower_10_yen": 926941
+        "median_yen": 1909359,
+        "upper_90_yen": 3990116,
+        "lower_10_yen": 949049
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2451184,
-        "upper_90_yen": 5532118,
-        "lower_10_yen": 1134220
+        "median_yen": 2484070,
+        "upper_90_yen": 5523273,
+        "lower_10_yen": 1164557
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3142736,
-        "upper_90_yen": 7537240,
-        "lower_10_yen": 1372807
+        "median_yen": 3191281,
+        "upper_90_yen": 7532378,
+        "lower_10_yen": 1413574
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3991500,
-        "upper_90_yen": 10151620,
-        "lower_10_yen": 1648439
+        "median_yen": 4061538,
+        "upper_90_yen": 10155768,
+        "lower_10_yen": 1702344
       }
     ]
   },
   "seo": {
     "seo_title": "日本証券金融(8511)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本証券金融(8511)を1株(2,259円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本証券金融(8511)を1株(2,206円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,259円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.39%、幾何成長率は15.97%",
-      "新NISAで月1万円の配当金を得るには1,177株（約2,658,843円）が必要"
+      "最小2,206円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.85%、幾何成長率は16.12%",
+      "新NISAで月1万円の配当金を得るには1,177株（約2,596,462円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本証券金融は単元未満株（S株・かぶミニ等）を利用することで1株（約2,259円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,991,500円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり102.0円（利回り4.52%）です。月次95%VaR（最大想定損失率）は-9.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本証券金融は単元未満株（S株・かぶミニ等）を利用することで1株（約2,206円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,061,538円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり102.0円（利回り4.62%）です。月次95%VaR（最大想定損失率）は-9.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本証券金融は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,259円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,206円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,177株（元本目安：約2,658,843円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,177株（元本目安：約2,596,462円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2259.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2206.0
   }
 }

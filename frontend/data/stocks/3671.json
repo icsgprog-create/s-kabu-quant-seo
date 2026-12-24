@@ -3,152 +3,152 @@
     "code": "3671",
     "name": "ソフトマックス",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 253.0,
-    "min_s_kabu_yen": 253,
-    "unit_lot_yen": 25300,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 260.0,
+    "min_s_kabu_yen": 260,
+    "unit_lot_yen": 26000,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 3.95,
-    "raw_annual_return_pct": 4.8,
-    "capped_annual_return_pct": 4.8,
-    "geometric_growth_pct": -2.08,
-    "annual_volatility_pct": 37.08,
-    "max_drawdown_pct": -37.31,
-    "monthly_var_95_pct": -14.09,
-    "sharpe_ratio": 0.02,
-    "quant_score": 45.1,
+    "dividend_yield_pct": 3.85,
+    "raw_annual_return_pct": 7.9,
+    "capped_annual_return_pct": 7.9,
+    "geometric_growth_pct": 1.08,
+    "annual_volatility_pct": 36.92,
+    "max_drawdown_pct": -42.51,
+    "monthly_var_95_pct": -14.41,
+    "sharpe_ratio": 0.11,
+    "quant_score": 46.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 303600,
+        "nisa_required_capital_yen": 312000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 381018
+        "specific_required_capital_yen": 391560
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 1518000,
+        "nisa_required_capital_yen": 1560000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 1905090
+        "specific_required_capital_yen": 1957800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3036000,
+        "nisa_required_capital_yen": 3120000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 3810180
+        "specific_required_capital_yen": 3915600
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 9108000,
+        "nisa_required_capital_yen": 9360000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 11430034
+        "specific_required_capital_yen": 11746280
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 15180000,
+        "nisa_required_capital_yen": 15600000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 19050141
+        "specific_required_capital_yen": 19577220
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121228,
-        "upper_90_yen": 170324,
-        "lower_10_yen": 87193
+        "median_yen": 123261,
+        "upper_90_yen": 173085,
+        "lower_10_yen": 88695
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244751,
-        "upper_90_yen": 392973,
-        "lower_10_yen": 155934
+        "median_yen": 252751,
+        "upper_90_yen": 406035,
+        "lower_10_yen": 160895
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 370614,
-        "upper_90_yen": 661410,
-        "lower_10_yen": 215057
+        "median_yen": 388787,
+        "upper_90_yen": 695372,
+        "lower_10_yen": 224972
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 498861,
-        "upper_90_yen": 975051,
-        "lower_10_yen": 267566
+        "median_yen": 531699,
+        "upper_90_yen": 1043700,
+        "lower_10_yen": 283683
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 629536,
-        "upper_90_yen": 1334822,
-        "lower_10_yen": 315079
+        "median_yen": 681834,
+        "upper_90_yen": 1455439,
+        "lower_10_yen": 338483
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 762687,
-        "upper_90_yen": 1742382,
-        "lower_10_yen": 358616
+        "median_yen": 839558,
+        "upper_90_yen": 1936115,
+        "lower_10_yen": 390280
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 898359,
-        "upper_90_yen": 2199842,
-        "lower_10_yen": 398882
+        "median_yen": 1005254,
+        "upper_90_yen": 2492145,
+        "lower_10_yen": 439692
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1036600,
-        "upper_90_yen": 2709650,
-        "lower_10_yen": 436392
+        "median_yen": 1179325,
+        "upper_90_yen": 3130777,
+        "lower_10_yen": 487168
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1177460,
-        "upper_90_yen": 3274527,
-        "lower_10_yen": 471536
+        "median_yen": 1362194,
+        "upper_90_yen": 3860080,
+        "lower_10_yen": 533046
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1320988,
-        "upper_90_yen": 3897437,
-        "lower_10_yen": 504623
+        "median_yen": 1554306,
+        "upper_90_yen": 4688975,
+        "lower_10_yen": 577594
       }
     ]
   },
   "seo": {
     "seo_title": "ソフトマックス(3671)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ソフトマックス(3671)を1株(253円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ソフトマックス(3671)を1株(260円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小253円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.08%、幾何成長率は-2.08%",
-      "新NISAで月1万円の配当金を得るには12,000株（約3,036,000円）が必要"
+      "最小260円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.92%、幾何成長率は1.08%",
+      "新NISAで月1万円の配当金を得るには12,000株（約3,120,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソフトマックスは単元未満株（S株・かぶミニ等）を利用することで1株（約253円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,320,988円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り3.95%）です。月次95%VaR（最大想定損失率）は-14.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ソフトマックスは単元未満株（S株・かぶミニ等）を利用することで1株（約260円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,554,306円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り3.85%）です。月次95%VaR（最大想定損失率）は-14.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ソフトマックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約253円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約260円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約3,036,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約3,120,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 253.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 260.0
   }
 }

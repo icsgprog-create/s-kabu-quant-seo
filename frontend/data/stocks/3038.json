@@ -3,152 +3,152 @@
     "code": "3038",
     "name": "神戸物産",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3187.0,
-    "min_s_kabu_yen": 3187,
-    "unit_lot_yen": 318700,
-    "dps_yen": 32.0,
-    "dividend_yield_pct": 1.0,
-    "raw_annual_return_pct": -5.8,
-    "capped_annual_return_pct": -5.8,
-    "geometric_growth_pct": -10.53,
-    "annual_volatility_pct": 30.75,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2722.0,
+    "min_s_kabu_yen": 2722,
+    "unit_lot_yen": 272200,
+    "dps_yen": 34.0,
+    "dividend_yield_pct": 1.25,
+    "raw_annual_return_pct": -7.47,
+    "capped_annual_return_pct": -7.47,
+    "geometric_growth_pct": -12.1,
+    "annual_volatility_pct": 30.41,
     "max_drawdown_pct": -46.05,
     "monthly_var_95_pct": -14.77,
-    "sharpe_ratio": -0.34,
-    "quant_score": 22.3,
+    "sharpe_ratio": -0.39,
+    "quant_score": 24.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 375,
-        "nisa_required_capital_yen": 1195125,
-        "specific_required_shares": 471,
-        "specific_required_capital_yen": 1501077
+        "nisa_required_shares": 353,
+        "nisa_required_capital_yen": 960866,
+        "specific_required_shares": 443,
+        "specific_required_capital_yen": 1205846
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 1875,
-        "nisa_required_capital_yen": 5975625,
-        "specific_required_shares": 2354,
-        "specific_required_capital_yen": 7502198
+        "nisa_required_shares": 1765,
+        "nisa_required_capital_yen": 4804330,
+        "specific_required_shares": 2215,
+        "specific_required_capital_yen": 6029230
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 11951250,
-        "specific_required_shares": 4707,
-        "specific_required_capital_yen": 15001209
+        "nisa_required_shares": 3530,
+        "nisa_required_capital_yen": 9608660,
+        "specific_required_shares": 4430,
+        "specific_required_capital_yen": 12058460
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 11250,
-        "nisa_required_capital_yen": 35853750,
-        "specific_required_shares": 14119,
-        "specific_required_capital_yen": 44997253
+        "nisa_required_shares": 10589,
+        "nisa_required_capital_yen": 28823258,
+        "specific_required_shares": 13288,
+        "specific_required_capital_yen": 36169936
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 18750,
-        "nisa_required_capital_yen": 59756250,
-        "specific_required_shares": 23531,
-        "specific_required_capital_yen": 74993297
+        "nisa_required_shares": 17648,
+        "nisa_required_capital_yen": 48037856,
+        "specific_required_shares": 22147,
+        "specific_required_capital_yen": 60284134
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114006,
-        "upper_90_yen": 150630,
-        "lower_10_yen": 86918
+        "median_yen": 113206,
+        "upper_90_yen": 149066,
+        "lower_10_yen": 86588
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 217651,
-        "upper_90_yen": 319292,
-        "lower_10_yen": 150744
+        "median_yen": 214773,
+        "upper_90_yen": 313439,
+        "lower_10_yen": 149478
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 311877,
-        "upper_90_yen": 495663,
-        "lower_10_yen": 201148
+        "median_yen": 305898,
+        "upper_90_yen": 482817,
+        "lower_10_yen": 198563
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 397538,
-        "upper_90_yen": 675319,
-        "lower_10_yen": 242029
+        "median_yen": 387654,
+        "upper_90_yen": 652878,
+        "lower_10_yen": 237902
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 475414,
-        "upper_90_yen": 855532,
-        "lower_10_yen": 275706
+        "median_yen": 461004,
+        "upper_90_yen": 821051,
+        "lower_10_yen": 269916
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 546212,
-        "upper_90_yen": 1034433,
-        "lower_10_yen": 303740
+        "median_yen": 526812,
+        "upper_90_yen": 985651,
+        "lower_10_yen": 296242
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 610576,
-        "upper_90_yen": 1210675,
-        "lower_10_yen": 327257
+        "median_yen": 585855,
+        "upper_90_yen": 1145538,
+        "lower_10_yen": 318056
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 669090,
-        "upper_90_yen": 1383267,
-        "lower_10_yen": 347103
+        "median_yen": 638827,
+        "upper_90_yen": 1299935,
+        "lower_10_yen": 336238
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 722286,
-        "upper_90_yen": 1551475,
-        "lower_10_yen": 363933
+        "median_yen": 686353,
+        "upper_90_yen": 1448323,
+        "lower_10_yen": 351465
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 770647,
-        "upper_90_yen": 1714762,
-        "lower_10_yen": 378261
+        "median_yen": 728992,
+        "upper_90_yen": 1590379,
+        "lower_10_yen": 364268
       }
     ]
   },
   "seo": {
     "seo_title": "神戸物産(3038)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "神戸物産(3038)を1株(3,187円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "神戸物産(3038)を1株(2,722円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,187円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.75%、幾何成長率は-10.53%",
-      "新NISAで月1万円の配当金を得るには3,750株（約11,951,250円）が必要"
+      "最小2,722円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.41%、幾何成長率は-12.1%",
+      "新NISAで月1万円の配当金を得るには3,530株（約9,608,660円）が必要"
     ],
-    "accumulation_strategy_analysis": "神戸物産は単元未満株（S株・かぶミニ等）を利用することで1株（約3,187円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は770,647円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.0円（利回り1.0%）です。月次95%VaR（最大想定損失率）は-14.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "神戸物産は単元未満株（S株・かぶミニ等）を利用することで1株（約2,722円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は728,992円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り1.25%）です。月次95%VaR（最大想定損失率）は-14.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "神戸物産は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,187円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,722円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,750株（元本目安：約11,951,250円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約9,608,660円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3187.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2722.0
   }
 }

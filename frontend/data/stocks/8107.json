@@ -3,19 +3,19 @@
     "code": "8107",
     "name": "キムラタン",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 26.0,
-    "min_s_kabu_yen": 26,
-    "unit_lot_yen": 2600,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 20.0,
+    "min_s_kabu_yen": 20,
+    "unit_lot_yen": 2000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 3.35,
-    "capped_annual_return_pct": 3.35,
-    "geometric_growth_pct": -14.76,
-    "annual_volatility_pct": 60.2,
-    "max_drawdown_pct": -60.0,
-    "monthly_var_95_pct": -13.61,
-    "sharpe_ratio": -0.26,
+    "raw_annual_return_pct": 0.0,
+    "capped_annual_return_pct": 0.0,
+    "geometric_growth_pct": -18.24,
+    "annual_volatility_pct": 60.4,
+    "max_drawdown_pct": -69.23,
+    "monthly_var_95_pct": -17.44,
+    "sharpe_ratio": -0.32,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110877,
-        "upper_90_yen": 192083,
-        "lower_10_yen": 65816
+        "median_yen": 108860,
+        "upper_90_yen": 188640,
+        "lower_10_yen": 64617
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 206535,
-        "upper_90_yen": 440384,
-        "lower_10_yen": 102969
+        "median_yen": 199568,
+        "upper_90_yen": 424642,
+        "lower_10_yen": 99768
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 289063,
-        "upper_90_yen": 722000,
-        "lower_10_yen": 127273
+        "median_yen": 275151,
+        "upper_90_yen": 683451,
+        "lower_10_yen": 121950
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 360263,
-        "upper_90_yen": 1025499,
-        "lower_10_yen": 144034
+        "median_yen": 338131,
+        "upper_90_yen": 953069,
+        "lower_10_yen": 136713
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 421690,
-        "upper_90_yen": 1342930,
-        "lower_10_yen": 155954
+        "median_yen": 390610,
+        "upper_90_yen": 1225621,
+        "lower_10_yen": 146845
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 474686,
-        "upper_90_yen": 1668246,
-        "lower_10_yen": 164606
+        "median_yen": 434338,
+        "upper_90_yen": 1495569,
+        "lower_10_yen": 153944
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 520407,
-        "upper_90_yen": 1996684,
-        "lower_10_yen": 170983
+        "median_yen": 470774,
+        "upper_90_yen": 1758942,
+        "lower_10_yen": 158995
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 559853,
-        "upper_90_yen": 2324434,
-        "lower_10_yen": 175738
+        "median_yen": 501135,
+        "upper_90_yen": 2012915,
+        "lower_10_yen": 162630
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 593885,
-        "upper_90_yen": 2648443,
-        "lower_10_yen": 179318
+        "median_yen": 526434,
+        "upper_90_yen": 2255526,
+        "lower_10_yen": 165272
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 623245,
-        "upper_90_yen": 2966275,
-        "lower_10_yen": 182033
+        "median_yen": 547514,
+        "upper_90_yen": 2485482,
+        "lower_10_yen": 167207
       }
     ]
   },
   "seo": {
     "seo_title": "キムラタン(8107)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "キムラタン(8107)を1株(26円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "キムラタン(8107)を1株(20円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小26円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.2%、幾何成長率は-14.76%",
+      "最小20円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.4%、幾何成長率は-18.24%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "キムラタンは単元未満株（S株・かぶミニ等）を利用することで1株（約26円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は623,245円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-13.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "キムラタンは単元未満株（S株・かぶミニ等）を利用することで1株（約20円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は547,514円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-17.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "キムラタンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約26円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約20円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 26.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 20.0
   }
 }

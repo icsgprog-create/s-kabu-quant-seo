@@ -3,152 +3,152 @@
     "code": "5162",
     "name": "朝日ラバー",
     "sector": "ゴム製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 760.0,
-    "min_s_kabu_yen": 760,
-    "unit_lot_yen": 76000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 799.0,
+    "min_s_kabu_yen": 799,
+    "unit_lot_yen": 79900,
     "dps_yen": 22.0,
-    "dividend_yield_pct": 2.89,
-    "raw_annual_return_pct": 8.05,
-    "capped_annual_return_pct": 8.05,
-    "geometric_growth_pct": 4.93,
-    "annual_volatility_pct": 24.96,
+    "dividend_yield_pct": 2.75,
+    "raw_annual_return_pct": 10.39,
+    "capped_annual_return_pct": 10.39,
+    "geometric_growth_pct": 7.18,
+    "annual_volatility_pct": 25.36,
     "max_drawdown_pct": -34.44,
-    "monthly_var_95_pct": -5.94,
-    "sharpe_ratio": 0.27,
-    "quant_score": 55.0,
+    "monthly_var_95_pct": -5.65,
+    "sharpe_ratio": 0.35,
+    "quant_score": 55.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 414960,
+        "nisa_required_capital_yen": 436254,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 520600
+        "specific_required_capital_yen": 547315
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 2073280,
+        "nisa_required_capital_yen": 2179672,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 2601480
+        "specific_required_capital_yen": 2734977
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 4145800,
+        "nisa_required_capital_yen": 4358545,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 5202960
+        "specific_required_capital_yen": 5469954
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 16364,
-        "nisa_required_capital_yen": 12436640,
+        "nisa_required_capital_yen": 13074836,
         "specific_required_shares": 20536,
-        "specific_required_capital_yen": 15607360
+        "specific_required_capital_yen": 16408264
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 27273,
-        "nisa_required_capital_yen": 20727480,
+        "nisa_required_capital_yen": 21791127,
         "specific_required_shares": 34226,
-        "specific_required_capital_yen": 26011760
+        "specific_required_capital_yen": 27346574
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125227,
-        "upper_90_yen": 157449,
-        "lower_10_yen": 100072
+        "median_yen": 126682,
+        "upper_90_yen": 159929,
+        "lower_10_yen": 100838
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 260645,
-        "upper_90_yen": 358861,
-        "lower_10_yen": 191247
+        "median_yen": 266588,
+        "upper_90_yen": 369377,
+        "lower_10_yen": 194426
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 407084,
-        "upper_90_yen": 602790,
-        "lower_10_yen": 279233
+        "median_yen": 421098,
+        "upper_90_yen": 628884,
+        "lower_10_yen": 286500
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 565441,
-        "upper_90_yen": 892029,
-        "lower_10_yen": 365985
+        "median_yen": 591737,
+        "upper_90_yen": 943590,
+        "lower_10_yen": 379081
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 736686,
-        "upper_90_yen": 1230770,
-        "lower_10_yen": 452595
+        "median_yen": 780188,
+        "upper_90_yen": 1320464,
+        "lower_10_yen": 473359
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 921868,
-        "upper_90_yen": 1624162,
-        "lower_10_yen": 539799
+        "median_yen": 988311,
+        "upper_90_yen": 1767948,
+        "lower_10_yen": 570194
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1122120,
-        "upper_90_yen": 2078195,
-        "lower_10_yen": 628149
+        "median_yen": 1218158,
+        "upper_90_yen": 2295936,
+        "lower_10_yen": 670286
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1338670,
-        "upper_90_yen": 2599699,
-        "lower_10_yen": 718095
+        "median_yen": 1471999,
+        "upper_90_yen": 2915871,
+        "lower_10_yen": 774254
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1572843,
-        "upper_90_yen": 3196379,
-        "lower_10_yen": 810021
+        "median_yen": 1752336,
+        "upper_90_yen": 3640900,
+        "lower_10_yen": 882677
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1826075,
-        "upper_90_yen": 3876879,
-        "lower_10_yen": 904276
+        "median_yen": 2061937,
+        "upper_90_yen": 4486073,
+        "lower_10_yen": 996114
       }
     ]
   },
   "seo": {
     "seo_title": "朝日ラバー(5162)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "朝日ラバー(5162)を1株(760円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "朝日ラバー(5162)を1株(799円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小760円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.96%、幾何成長率は4.93%",
-      "新NISAで月1万円の配当金を得るには5,455株（約4,145,800円）が必要"
+      "最小799円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.36%、幾何成長率は7.18%",
+      "新NISAで月1万円の配当金を得るには5,455株（約4,358,545円）が必要"
     ],
-    "accumulation_strategy_analysis": "朝日ラバーは単元未満株（S株・かぶミニ等）を利用することで1株（約760円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,826,075円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り2.89%）です。月次95%VaR（最大想定損失率）は-5.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "朝日ラバーは単元未満株（S株・かぶミニ等）を利用することで1株（約799円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,061,937円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-5.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "朝日ラバーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約760円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約799円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約4,145,800円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約4,358,545円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 760.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 799.0
   }
 }

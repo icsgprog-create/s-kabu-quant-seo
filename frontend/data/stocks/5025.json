@@ -3,18 +3,18 @@
     "code": "5025",
     "name": "マーキュリー",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 580.0,
-    "min_s_kabu_yen": 580,
-    "unit_lot_yen": 58000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 530.0,
+    "min_s_kabu_yen": 530,
+    "unit_lot_yen": 53000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -15.02,
+    "raw_annual_return_pct": -16.58,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -36.82,
-    "annual_volatility_pct": 66.07,
+    "geometric_growth_pct": -36.47,
+    "annual_volatility_pct": 65.53,
     "max_drawdown_pct": -75.43,
-    "monthly_var_95_pct": -25.18,
+    "monthly_var_95_pct": -24.86,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 98853,
-        "upper_90_yen": 178905,
-        "lower_10_yen": 56512
+        "median_yen": 99032,
+        "upper_90_yen": 178376,
+        "lower_10_yen": 56853
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 167256,
-        "upper_90_yen": 372625,
-        "lower_10_yen": 80902
+        "median_yen": 167800,
+        "upper_90_yen": 371505,
+        "lower_10_yen": 81576
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 214587,
-        "upper_90_yen": 553829,
-        "lower_10_yen": 93338
+        "median_yen": 215553,
+        "upper_90_yen": 552349,
+        "lower_10_yen": 94258
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 247338,
-        "upper_90_yen": 713996,
-        "lower_10_yen": 100063
+        "median_yen": 248712,
+        "upper_90_yen": 712446,
+        "lower_10_yen": 101155
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 270001,
-        "upper_90_yen": 850961,
-        "lower_10_yen": 103825
+        "median_yen": 271738,
+        "upper_90_yen": 849596,
+        "lower_10_yen": 105033
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 285683,
-        "upper_90_yen": 965483,
-        "lower_10_yen": 105978
+        "median_yen": 287728,
+        "upper_90_yen": 964503,
+        "lower_10_yen": 107264
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 296534,
-        "upper_90_yen": 1059671,
-        "lower_10_yen": 107231
+        "median_yen": 298831,
+        "upper_90_yen": 1059208,
+        "lower_10_yen": 108568
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 304042,
-        "upper_90_yen": 1136149,
-        "lower_10_yen": 107970
+        "median_yen": 306541,
+        "upper_90_yen": 1136276,
+        "lower_10_yen": 109341
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 309237,
-        "upper_90_yen": 1197607,
-        "lower_10_yen": 108410
+        "median_yen": 311895,
+        "upper_90_yen": 1198353,
+        "lower_10_yen": 109804
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 312832,
-        "upper_90_yen": 1246574,
-        "lower_10_yen": 108674
+        "median_yen": 315612,
+        "upper_90_yen": 1247931,
+        "lower_10_yen": 110083
       }
     ]
   },
   "seo": {
     "seo_title": "マーキュリー(5025)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マーキュリー(5025)を1株(580円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マーキュリー(5025)を1株(530円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小580円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは66.07%、幾何成長率は-36.82%",
+      "最小530円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは65.53%、幾何成長率は-36.47%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "マーキュリーは単元未満株（S株・かぶミニ等）を利用することで1株（約580円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は312,832円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "マーキュリーは単元未満株（S株・かぶミニ等）を利用することで1株（約530円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は315,612円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マーキュリーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約580円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約530円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 580.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 530.0
   }
 }

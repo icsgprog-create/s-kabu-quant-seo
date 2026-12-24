@@ -3,152 +3,152 @@
     "code": "8077",
     "name": "トルク",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 201.0,
-    "min_s_kabu_yen": 201,
-    "unit_lot_yen": 20100,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 193.0,
+    "min_s_kabu_yen": 193,
+    "unit_lot_yen": 19300,
     "dps_yen": 6.0,
-    "dividend_yield_pct": 2.99,
-    "raw_annual_return_pct": 0.81,
-    "capped_annual_return_pct": 0.81,
-    "geometric_growth_pct": -3.93,
-    "annual_volatility_pct": 30.8,
+    "dividend_yield_pct": 3.11,
+    "raw_annual_return_pct": 1.61,
+    "capped_annual_return_pct": 1.61,
+    "geometric_growth_pct": -3.12,
+    "annual_volatility_pct": 30.78,
     "max_drawdown_pct": -40.15,
     "monthly_var_95_pct": -9.84,
-    "sharpe_ratio": -0.06,
-    "quant_score": 41.5,
+    "sharpe_ratio": -0.03,
+    "quant_score": 43.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 402000,
+        "nisa_required_capital_yen": 386000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 504510
+        "specific_required_capital_yen": 484430
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 2010000,
+        "nisa_required_capital_yen": 1930000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 2522550
+        "specific_required_capital_yen": 2422150
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 4020000,
+        "nisa_required_capital_yen": 3860000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 5044899
+        "specific_required_capital_yen": 4844107
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 12060000,
+        "nisa_required_capital_yen": 11580000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 15134697
+        "specific_required_capital_yen": 14532321
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 20100000,
+        "nisa_required_capital_yen": 19300000,
         "specific_required_shares": 125495,
-        "specific_required_capital_yen": 25224495
+        "specific_required_capital_yen": 24220535
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119387,
-        "upper_90_yen": 158142,
-        "lower_10_yen": 90786
+        "median_yen": 119990,
+        "upper_90_yen": 158937,
+        "lower_10_yen": 91246
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237650,
-        "upper_90_yen": 350976,
-        "lower_10_yen": 163470
+        "median_yen": 239963,
+        "upper_90_yen": 354498,
+        "lower_10_yen": 165004
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354799,
-        "upper_90_yen": 570692,
-        "lower_10_yen": 226012
+        "median_yen": 359919,
+        "upper_90_yen": 579373,
+        "lower_10_yen": 229073
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 470845,
-        "upper_90_yen": 814570,
-        "lower_10_yen": 281281
+        "median_yen": 479857,
+        "upper_90_yen": 831285,
+        "lower_10_yen": 286229
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 585798,
-        "upper_90_yen": 1081152,
-        "lower_10_yen": 330885
+        "median_yen": 599777,
+        "upper_90_yen": 1109198,
+        "lower_10_yen": 338012
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 699668,
-        "upper_90_yen": 1369534,
-        "lower_10_yen": 375874
+        "median_yen": 719680,
+        "upper_90_yen": 1412627,
+        "lower_10_yen": 385420
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 812466,
-        "upper_90_yen": 1679117,
-        "lower_10_yen": 416993
+        "median_yen": 839565,
+        "upper_90_yen": 1741385,
+        "lower_10_yen": 429159
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 924202,
-        "upper_90_yen": 2009487,
-        "lower_10_yen": 454800
+        "median_yen": 959433,
+        "upper_90_yen": 2095477,
+        "lower_10_yen": 469754
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1034886,
-        "upper_90_yen": 2360352,
-        "lower_10_yen": 489729
+        "median_yen": 1079283,
+        "upper_90_yen": 2475031,
+        "lower_10_yen": 507613
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1144527,
-        "upper_90_yen": 2731505,
-        "lower_10_yen": 522129
+        "median_yen": 1199116,
+        "upper_90_yen": 2880264,
+        "lower_10_yen": 543061
       }
     ]
   },
   "seo": {
     "seo_title": "トルク(8077)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トルク(8077)を1株(201円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トルク(8077)を1株(193円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小201円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.8%、幾何成長率は-3.93%",
-      "新NISAで月1万円の配当金を得るには20,000株（約4,020,000円）が必要"
+      "最小193円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.78%、幾何成長率は-3.12%",
+      "新NISAで月1万円の配当金を得るには20,000株（約3,860,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "トルクは単元未満株（S株・かぶミニ等）を利用することで1株（約201円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,144,527円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り2.99%）です。月次95%VaR（最大想定損失率）は-9.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トルクは単元未満株（S株・かぶミニ等）を利用することで1株（約193円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,199,116円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り3.11%）です。月次95%VaR（最大想定損失率）は-9.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トルクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約201円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約193円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約4,020,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約3,860,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 201.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 193.0
   }
 }

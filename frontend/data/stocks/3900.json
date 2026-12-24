@@ -3,18 +3,18 @@
     "code": "3900",
     "name": "クラウドワークス",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 568.0,
-    "min_s_kabu_yen": 568,
-    "unit_lot_yen": 56800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 300.0,
+    "min_s_kabu_yen": 300,
+    "unit_lot_yen": 30000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -19.38,
+    "raw_annual_return_pct": -26.86,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -26.73,
-    "annual_volatility_pct": 48.43,
-    "max_drawdown_pct": -72.57,
-    "monthly_var_95_pct": -21.62,
+    "geometric_growth_pct": -27.23,
+    "annual_volatility_pct": 49.47,
+    "max_drawdown_pct": -86.69,
+    "monthly_var_95_pct": -24.39,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104132,
-        "upper_90_yen": 160962,
-        "lower_10_yen": 68606
+        "median_yen": 103860,
+        "upper_90_yen": 162036,
+        "lower_10_yen": 67849
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 183840,
-        "upper_90_yen": 332140,
-        "lower_10_yen": 105918
+        "median_yen": 182958,
+        "upper_90_yen": 334684,
+        "lower_10_yen": 104288
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 244852,
-        "upper_90_yen": 495559,
-        "lower_10_yen": 128768
+        "median_yen": 243200,
+        "upper_90_yen": 499450,
+        "lower_10_yen": 126385
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 291553,
-        "upper_90_yen": 645228,
-        "lower_10_yen": 143374
+        "median_yen": 289079,
+        "upper_90_yen": 650168,
+        "lower_10_yen": 140384
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 327301,
-        "upper_90_yen": 779019,
-        "lower_10_yen": 152942
+        "median_yen": 324020,
+        "upper_90_yen": 784663,
+        "lower_10_yen": 149478
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 354664,
-        "upper_90_yen": 896668,
-        "lower_10_yen": 159315
+        "median_yen": 350631,
+        "upper_90_yen": 902682,
+        "lower_10_yen": 155488
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 375609,
-        "upper_90_yen": 998876,
-        "lower_10_yen": 163612
+        "median_yen": 370898,
+        "upper_90_yen": 1004972,
+        "lower_10_yen": 159508
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 391641,
-        "upper_90_yen": 1086839,
-        "lower_10_yen": 166537
+        "median_yen": 386333,
+        "upper_90_yen": 1092782,
+        "lower_10_yen": 162224
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 403913,
-        "upper_90_yen": 1161972,
-        "lower_10_yen": 168544
+        "median_yen": 398088,
+        "upper_90_yen": 1167581,
+        "lower_10_yen": 164074
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 413306,
-        "upper_90_yen": 1225746,
-        "lower_10_yen": 169928
+        "median_yen": 407041,
+        "upper_90_yen": 1230890,
+        "lower_10_yen": 165341
       }
     ]
   },
   "seo": {
     "seo_title": "クラウドワークス(3900)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クラウドワークス(3900)を1株(568円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クラウドワークス(3900)を1株(300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小568円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは48.43%、幾何成長率は-26.73%",
+      "最小300円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは49.47%、幾何成長率は-27.23%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "クラウドワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約568円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は413,306円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-21.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クラウドワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は407,041円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クラウドワークスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約568円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約300円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 568.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 300.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "9557",
     "name": "エアークローゼット",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 174.0,
-    "min_s_kabu_yen": 174,
-    "unit_lot_yen": 17400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 167.0,
+    "min_s_kabu_yen": 167,
+    "unit_lot_yen": 16700,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -42.16,
+    "raw_annual_return_pct": -42.12,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -26.49,
-    "annual_volatility_pct": 47.93,
+    "annual_volatility_pct": 47.94,
     "max_drawdown_pct": -86.27,
-    "monthly_var_95_pct": -22.55,
+    "monthly_var_95_pct": -23.73,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104264,
-        "upper_90_yen": 160436,
-        "lower_10_yen": 68979
+        "median_yen": 104262,
+        "upper_90_yen": 160442,
+        "lower_10_yen": 68975
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 184267,
-        "upper_90_yen": 330888,
-        "lower_10_yen": 106724
+        "median_yen": 184262,
+        "upper_90_yen": 330904,
+        "lower_10_yen": 106714
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 245654,
-        "upper_90_yen": 493635,
-        "lower_10_yen": 129950
+        "median_yen": 245644,
+        "upper_90_yen": 493659,
+        "lower_10_yen": 129935
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 292757,
-        "upper_90_yen": 642772,
-        "lower_10_yen": 144860
+        "median_yen": 292742,
+        "upper_90_yen": 642803,
+        "lower_10_yen": 144841
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 328900,
-        "upper_90_yen": 776197,
-        "lower_10_yen": 154667
+        "median_yen": 328880,
+        "upper_90_yen": 776233,
+        "lower_10_yen": 154646
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 356633,
-        "upper_90_yen": 893639,
-        "lower_10_yen": 161225
+        "median_yen": 356608,
+        "upper_90_yen": 893677,
+        "lower_10_yen": 161202
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 377913,
-        "upper_90_yen": 995781,
-        "lower_10_yen": 165664
+        "median_yen": 377884,
+        "upper_90_yen": 995820,
+        "lower_10_yen": 165638
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 394241,
-        "upper_90_yen": 1083794,
-        "lower_10_yen": 168696
+        "median_yen": 394208,
+        "upper_90_yen": 1083833,
+        "lower_10_yen": 168669
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 406770,
-        "upper_90_yen": 1159067,
-        "lower_10_yen": 170784
+        "median_yen": 406734,
+        "upper_90_yen": 1159104,
+        "lower_10_yen": 170756
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 416383,
-        "upper_90_yen": 1223045,
-        "lower_10_yen": 172229
+        "median_yen": 416345,
+        "upper_90_yen": 1223080,
+        "lower_10_yen": 172200
       }
     ]
   },
   "seo": {
     "seo_title": "エアークローゼット(9557)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エアークローゼット(9557)を1株(174円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エアークローゼット(9557)を1株(167円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小174円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.93%、幾何成長率は-26.49%",
+      "最小167円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは47.94%、幾何成長率は-26.49%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "エアークローゼットは単元未満株（S株・かぶミニ等）を利用することで1株（約174円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は416,383円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-22.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エアークローゼットは単元未満株（S株・かぶミニ等）を利用することで1株（約167円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は416,345円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エアークローゼットは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約174円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約167円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 174.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 167.0
   }
 }

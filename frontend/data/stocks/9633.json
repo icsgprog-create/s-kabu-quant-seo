@@ -3,152 +3,152 @@
     "code": "9633",
     "name": "東京テアトル",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1800.0,
-    "min_s_kabu_yen": 1800,
-    "unit_lot_yen": 180000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1806.0,
+    "min_s_kabu_yen": 1806,
+    "unit_lot_yen": 180600,
     "dps_yen": 20.0,
     "dividend_yield_pct": 1.11,
-    "raw_annual_return_pct": 8.39,
-    "capped_annual_return_pct": 8.39,
-    "geometric_growth_pct": 7.56,
-    "annual_volatility_pct": 12.93,
+    "raw_annual_return_pct": 8.83,
+    "capped_annual_return_pct": 8.83,
+    "geometric_growth_pct": 8.01,
+    "annual_volatility_pct": 12.87,
     "max_drawdown_pct": -18.11,
     "monthly_var_95_pct": -4.99,
-    "sharpe_ratio": 0.59,
-    "quant_score": 58.7,
+    "sharpe_ratio": 0.63,
+    "quant_score": 59.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1080000,
+        "nisa_required_capital_yen": 1083600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1355400
+        "specific_required_capital_yen": 1359918
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 5400000,
+        "nisa_required_capital_yen": 5418000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 6777000
+        "specific_required_capital_yen": 6799590
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 10800000,
+        "nisa_required_capital_yen": 10836000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 13554000
+        "specific_required_capital_yen": 13599180
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 32400000,
+        "nisa_required_capital_yen": 32508000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 40660200
+        "specific_required_capital_yen": 40795734
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 54000000,
+        "nisa_required_capital_yen": 54180000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 67768200
+        "specific_required_capital_yen": 67994094
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125807,
-        "upper_90_yen": 141579,
-        "lower_10_yen": 111935
+        "median_yen": 126116,
+        "upper_90_yen": 141855,
+        "lower_10_yen": 112265
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263006,
-        "upper_90_yen": 310078,
-        "lower_10_yen": 223689
+        "median_yen": 264267,
+        "upper_90_yen": 311367,
+        "lower_10_yen": 224898
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 412627,
-        "upper_90_yen": 504949,
-        "lower_10_yen": 338593
+        "median_yen": 415600,
+        "upper_90_yen": 508233,
+        "lower_10_yen": 341256
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 575795,
-        "upper_90_yen": 727859,
-        "lower_10_yen": 458050
+        "median_yen": 581375,
+        "upper_90_yen": 734381,
+        "lower_10_yen": 462794
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 753737,
-        "upper_90_yen": 981205,
-        "lower_10_yen": 583046
+        "median_yen": 762968,
+        "upper_90_yen": 992509,
+        "lower_10_yen": 590561
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 947791,
-        "upper_90_yen": 1267891,
-        "lower_10_yen": 714412
+        "median_yen": 961890,
+        "upper_90_yen": 1285862,
+        "lower_10_yen": 725462
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1159414,
-        "upper_90_yen": 1591262,
-        "lower_10_yen": 852917
+        "median_yen": 1179793,
+        "upper_90_yen": 1618182,
+        "lower_10_yen": 868355
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1390199,
-        "upper_90_yen": 1955103,
-        "lower_10_yen": 999315
+        "median_yen": 1418490,
+        "upper_90_yen": 1993712,
+        "lower_10_yen": 1020088
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1641881,
-        "upper_90_yen": 2363656,
-        "lower_10_yen": 1154369
+        "median_yen": 1679964,
+        "upper_90_yen": 2417219,
+        "lower_10_yen": 1181533
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1916350,
-        "upper_90_yen": 2821651,
-        "lower_10_yen": 1318864
+        "median_yen": 1966389,
+        "upper_90_yen": 2894042,
+        "lower_10_yen": 1353597
       }
     ]
   },
   "seo": {
     "seo_title": "東京テアトル(9633)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東京テアトル(9633)を1株(1,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東京テアトル(9633)を1株(1,806円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,800円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは12.93%、幾何成長率は7.56%",
-      "新NISAで月1万円の配当金を得るには6,000株（約10,800,000円）が必要"
+      "最小1,806円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは12.87%、幾何成長率は8.01%",
+      "新NISAで月1万円の配当金を得るには6,000株（約10,836,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "東京テアトルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,916,350円となっています。",
+    "accumulation_strategy_analysis": "東京テアトルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,806円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,966,389円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.11%）です。月次95%VaR（最大想定損失率）は-4.99%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東京テアトルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,800円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,806円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約10,800,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約10,836,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1800.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1806.0
   }
 }

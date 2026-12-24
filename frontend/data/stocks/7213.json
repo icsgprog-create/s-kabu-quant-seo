@@ -3,152 +3,152 @@
     "code": "7213",
     "name": "レシップホールディングス",
     "sector": "輸送用機器",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 579.0,
-    "min_s_kabu_yen": 579,
-    "unit_lot_yen": 57900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 595.0,
+    "min_s_kabu_yen": 595,
+    "unit_lot_yen": 59500,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 4.15,
-    "raw_annual_return_pct": 2.78,
-    "capped_annual_return_pct": 2.78,
-    "geometric_growth_pct": -1.01,
-    "annual_volatility_pct": 27.53,
+    "dividend_yield_pct": 4.03,
+    "raw_annual_return_pct": 3.12,
+    "capped_annual_return_pct": 3.12,
+    "geometric_growth_pct": -0.66,
+    "annual_volatility_pct": 27.46,
     "max_drawdown_pct": -43.4,
-    "monthly_var_95_pct": -10.35,
-    "sharpe_ratio": 0.08,
-    "quant_score": 57.6,
+    "monthly_var_95_pct": -10.5,
+    "sharpe_ratio": 0.09,
+    "quant_score": 57.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 289500,
+        "nisa_required_capital_yen": 297500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 363612
+        "specific_required_capital_yen": 373660
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 1447500,
+        "nisa_required_capital_yen": 1487500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 1816902
+        "specific_required_capital_yen": 1867110
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 2895000,
+        "nisa_required_capital_yen": 2975000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 3633225
+        "specific_required_capital_yen": 3733625
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 8685000,
+        "nisa_required_capital_yen": 8925000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 10899675
+        "specific_required_capital_yen": 11200875
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 14475000,
+        "nisa_required_capital_yen": 14875000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 18165546
+        "specific_required_capital_yen": 18667530
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122058,
-        "upper_90_yen": 157012,
-        "lower_10_yen": 95436
+        "median_yen": 122222,
+        "upper_90_yen": 157123,
+        "lower_10_yen": 95621
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248000,
-        "upper_90_yen": 352056,
-        "lower_10_yen": 176896
+        "median_yen": 248644,
+        "upper_90_yen": 352687,
+        "lower_10_yen": 177485
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 377948,
-        "upper_90_yen": 580112,
-        "lower_10_yen": 251017
+        "median_yen": 379409,
+        "upper_90_yen": 581835,
+        "lower_10_yen": 252183
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 512031,
-        "upper_90_yen": 840609,
-        "lower_10_yen": 320083
+        "median_yen": 514668,
+        "upper_90_yen": 844153,
+        "lower_10_yen": 321977
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 650380,
-        "upper_90_yen": 1134116,
-        "lower_10_yen": 385332
+        "median_yen": 654574,
+        "upper_90_yen": 1140371,
+        "lower_10_yen": 388093
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 793130,
-        "upper_90_yen": 1461759,
-        "lower_10_yen": 447556
+        "median_yen": 799288,
+        "upper_90_yen": 1471785,
+        "lower_10_yen": 451313
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 940423,
-        "upper_90_yen": 1825010,
-        "lower_10_yen": 507304
+        "median_yen": 948974,
+        "upper_90_yen": 1840052,
+        "lower_10_yen": 512178
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1092401,
-        "upper_90_yen": 2225605,
-        "lower_10_yen": 564982
+        "median_yen": 1103804,
+        "upper_90_yen": 2247106,
+        "lower_10_yen": 571090
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1249215,
-        "upper_90_yen": 2665491,
-        "lower_10_yen": 620901
+        "median_yen": 1263953,
+        "upper_90_yen": 2695114,
+        "lower_10_yen": 628356
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1411018,
-        "upper_90_yen": 3146812,
-        "lower_10_yen": 675308
+        "median_yen": 1429606,
+        "upper_90_yen": 3186451,
+        "lower_10_yen": 684220
       }
     ]
   },
   "seo": {
     "seo_title": "レシップホールディングス(7213)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "レシップホールディングス(7213)を1株(579円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "レシップホールディングス(7213)を1株(595円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小579円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.53%、幾何成長率は-1.01%",
-      "新NISAで月1万円の配当金を得るには5,000株（約2,895,000円）が必要"
+      "最小595円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.46%、幾何成長率は-0.66%",
+      "新NISAで月1万円の配当金を得るには5,000株（約2,975,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "レシップホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約579円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,411,018円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り4.15%）です。月次95%VaR（最大想定損失率）は-10.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "レシップホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約595円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,429,606円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り4.03%）です。月次95%VaR（最大想定損失率）は-10.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "レシップホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約579円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約595円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約2,895,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約2,975,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 579.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 595.0
   }
 }

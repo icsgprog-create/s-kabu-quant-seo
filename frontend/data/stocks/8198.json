@@ -3,20 +3,20 @@
     "code": "8198",
     "name": "マックスバリュ東海",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 3190.0,
     "min_s_kabu_yen": 3190,
     "unit_lot_yen": 319000,
     "dps_yen": 85.0,
     "dividend_yield_pct": 2.66,
-    "raw_annual_return_pct": 6.2,
-    "capped_annual_return_pct": 6.2,
-    "geometric_growth_pct": 5.06,
-    "annual_volatility_pct": 15.06,
+    "raw_annual_return_pct": 5.66,
+    "capped_annual_return_pct": 5.66,
+    "geometric_growth_pct": 4.5,
+    "annual_volatility_pct": 15.21,
     "max_drawdown_pct": -20.65,
     "monthly_var_95_pct": -6.01,
-    "sharpe_ratio": 0.45,
-    "quant_score": 67.4,
+    "sharpe_ratio": 0.41,
+    "quant_score": 66.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125161,
-        "upper_90_yen": 143624,
-        "lower_10_yen": 109260
+        "median_yen": 124777,
+        "upper_90_yen": 143372,
+        "lower_10_yen": 108785
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 260379,
-        "upper_90_yen": 315412,
-        "lower_10_yen": 215746
+        "median_yen": 258824,
+        "upper_90_yen": 314075,
+        "lower_10_yen": 214102
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 406461,
-        "upper_90_yen": 514146,
-        "lower_10_yen": 323158
+        "median_yen": 402831,
+        "upper_90_yen": 510584,
+        "lower_10_yen": 319666
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 564280,
-        "upper_90_yen": 741129,
-        "lower_10_yen": 432913
+        "median_yen": 557537,
+        "upper_90_yen": 733894,
+        "lower_10_yen": 426869
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 734780,
-        "upper_90_yen": 998443,
-        "lower_10_yen": 545908
+        "median_yen": 723738,
+        "upper_90_yen": 985748,
+        "lower_10_yen": 536565
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 918980,
-        "upper_90_yen": 1288659,
-        "lower_10_yen": 662836
+        "median_yen": 902287,
+        "upper_90_yen": 1268338,
+        "lower_10_yen": 649394
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1117980,
-        "upper_90_yen": 1614763,
-        "lower_10_yen": 784287
+        "median_yen": 1094102,
+        "upper_90_yen": 1584219,
+        "lower_10_yen": 765886
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1332969,
-        "upper_90_yen": 1980127,
-        "lower_10_yen": 910805
+        "median_yen": 1300169,
+        "upper_90_yen": 1936276,
+        "lower_10_yen": 886514
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1565233,
-        "upper_90_yen": 2388520,
-        "lower_10_yen": 1042911
+        "median_yen": 1521547,
+        "upper_90_yen": 2327723,
+        "lower_10_yen": 1011723
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1816158,
-        "upper_90_yen": 2844121,
-        "lower_10_yen": 1181121
+        "median_yen": 1759372,
+        "upper_90_yen": 2762115,
+        "lower_10_yen": 1141940
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "マックスバリュ東海(8198)を1株(3,190円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,190円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.06%、幾何成長率は5.06%",
+      "過去5年の年率ボラティリティは15.21%、幾何成長率は4.5%",
       "新NISAで月1万円の配当金を得るには1,412株（約4,504,280円）が必要"
     ],
-    "accumulation_strategy_analysis": "マックスバリュ東海は単元未満株（S株・かぶミニ等）を利用することで1株（約3,190円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,816,158円となっています。",
+    "accumulation_strategy_analysis": "マックスバリュ東海は単元未満株（S株・かぶミニ等）を利用することで1株（約3,190円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,759,372円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり85.0円（利回り2.66%）です。月次95%VaR（最大想定損失率）は-6.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 3190.0
   }
 }

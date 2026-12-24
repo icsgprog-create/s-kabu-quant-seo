@@ -3,20 +3,20 @@
     "code": "8934",
     "name": "サンフロンティア不動産",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 2340.0,
     "min_s_kabu_yen": 2340,
     "unit_lot_yen": 234000,
     "dps_yen": 78.0,
     "dividend_yield_pct": 3.33,
-    "raw_annual_return_pct": 20.41,
+    "raw_annual_return_pct": 21.33,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 16.51,
-    "annual_volatility_pct": 26.44,
+    "geometric_growth_pct": 16.55,
+    "annual_volatility_pct": 26.27,
     "max_drawdown_pct": -30.68,
     "monthly_var_95_pct": -7.28,
-    "sharpe_ratio": 0.71,
-    "quant_score": 68.0,
+    "sharpe_ratio": 0.72,
+    "quant_score": 68.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133831,
-        "upper_90_yen": 171002,
-        "lower_10_yen": 105292
+        "median_yen": 133864,
+        "upper_90_yen": 170781,
+        "lower_10_yen": 105473
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 297029,
-        "upper_90_yen": 419841,
-        "lower_10_yen": 212491
+        "median_yen": 297172,
+        "upper_90_yen": 419134,
+        "lower_10_yen": 213024
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 496039,
-        "upper_90_yen": 761852,
-        "lower_10_yen": 328399
+        "median_yen": 496403,
+        "upper_90_yen": 760372,
+        "lower_10_yen": 329452
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 738718,
-        "upper_90_yen": 1221581,
-        "lower_10_yen": 456589
+        "median_yen": 739457,
+        "upper_90_yen": 1218983,
+        "lower_10_yen": 458351
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1034649,
-        "upper_90_yen": 1831526,
-        "lower_10_yen": 600242
+        "median_yen": 1035975,
+        "upper_90_yen": 1827388,
+        "lower_10_yen": 602939
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1395517,
-        "upper_90_yen": 2633613,
-        "lower_10_yen": 762671
+        "median_yen": 1397715,
+        "upper_90_yen": 2627421,
+        "lower_10_yen": 766571
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1835572,
-        "upper_90_yen": 3681483,
-        "lower_10_yen": 947539
+        "median_yen": 1839025,
+        "upper_90_yen": 3672614,
+        "lower_10_yen": 952972
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2372189,
-        "upper_90_yen": 5043501,
-        "lower_10_yen": 1159026
+        "median_yen": 2377407,
+        "upper_90_yen": 5031200,
+        "lower_10_yen": 1166388
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3026559,
-        "upper_90_yen": 6806595,
-        "lower_10_yen": 1401962
+        "median_yen": 3034214,
+        "upper_90_yen": 6789962,
+        "lower_10_yen": 1411739
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3824520,
-        "upper_90_yen": 9081122,
-        "lower_10_yen": 1681976
+        "median_yen": 3835494,
+        "upper_90_yen": 9059089,
+        "lower_10_yen": 1694759
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "サンフロンティア不動産(8934)を1株(2,340円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小2,340円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.44%、幾何成長率は16.51%",
+      "過去5年の年率ボラティリティは26.27%、幾何成長率は16.55%",
       "新NISAで月1万円の配当金を得るには1,539株（約3,601,260円）が必要"
     ],
-    "accumulation_strategy_analysis": "サンフロンティア不動産は単元未満株（S株・かぶミニ等）を利用することで1株（約2,340円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,824,520円となっています。",
+    "accumulation_strategy_analysis": "サンフロンティア不動産は単元未満株（S株・かぶミニ等）を利用することで1株（約2,340円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,835,494円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり78.0円（利回り3.33%）です。月次95%VaR（最大想定損失率）は-7.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 2340.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4182",
     "name": "三菱瓦斯化学",
     "sector": "化学",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3130.0,
-    "min_s_kabu_yen": 3130,
-    "unit_lot_yen": 313000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3138.0,
+    "min_s_kabu_yen": 3138,
+    "unit_lot_yen": 313800,
     "dps_yen": 105.0,
     "dividend_yield_pct": 3.35,
-    "raw_annual_return_pct": 12.08,
-    "capped_annual_return_pct": 12.08,
-    "geometric_growth_pct": 5.1,
-    "annual_volatility_pct": 37.37,
-    "max_drawdown_pct": -45.28,
-    "monthly_var_95_pct": -13.67,
-    "sharpe_ratio": 0.2,
+    "raw_annual_return_pct": 13.01,
+    "capped_annual_return_pct": 13.01,
+    "geometric_growth_pct": 5.88,
+    "annual_volatility_pct": 37.76,
+    "max_drawdown_pct": -48.71,
+    "monthly_var_95_pct": -14.46,
+    "sharpe_ratio": 0.22,
     "quant_score": 44.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 115,
-        "nisa_required_capital_yen": 359950,
+        "nisa_required_capital_yen": 360870,
         "specific_required_shares": 144,
-        "specific_required_capital_yen": 450720
+        "specific_required_capital_yen": 451872
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 572,
-        "nisa_required_capital_yen": 1790360,
+        "nisa_required_capital_yen": 1794936,
         "specific_required_shares": 718,
-        "specific_required_capital_yen": 2247340
+        "specific_required_capital_yen": 2253084
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1143,
-        "nisa_required_capital_yen": 3577590,
+        "nisa_required_capital_yen": 3586734,
         "specific_required_shares": 1435,
-        "specific_required_capital_yen": 4491550
+        "specific_required_capital_yen": 4503030
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 10732770,
+        "nisa_required_capital_yen": 10760202,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 13468390
+        "specific_required_capital_yen": 13502814
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5715,
-        "nisa_required_capital_yen": 17887950,
+        "nisa_required_capital_yen": 17933670,
         "specific_required_shares": 7172,
-        "specific_required_capital_yen": 22448360
+        "specific_required_capital_yen": 22505736
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125661,
-        "upper_90_yen": 177368,
-        "lower_10_yen": 89977
+        "median_yen": 126193,
+        "upper_90_yen": 178821,
+        "lower_10_yen": 90023
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262411,
-        "upper_90_yen": 425262,
-        "lower_10_yen": 165650
+        "median_yen": 264582,
+        "upper_90_yen": 431308,
+        "lower_10_yen": 166116
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 411227,
-        "upper_90_yen": 744807,
-        "lower_10_yen": 235086
+        "median_yen": 416344,
+        "upper_90_yen": 759867,
+        "lower_10_yen": 236350
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 573175,
-        "upper_90_yen": 1143931,
-        "lower_10_yen": 300886
+        "median_yen": 582773,
+        "upper_90_yen": 1174014,
+        "lower_10_yen": 303322
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 749412,
-        "upper_90_yen": 1633310,
-        "lower_10_yen": 364420
+        "median_yen": 765285,
+        "upper_90_yen": 1686376,
+        "lower_10_yen": 368406
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 941200,
-        "upper_90_yen": 2225855,
-        "lower_10_yen": 426549
+        "median_yen": 965436,
+        "upper_90_yen": 2312242,
+        "lower_10_yen": 432470
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1149912,
-        "upper_90_yen": 2936690,
-        "lower_10_yen": 487874
+        "median_yen": 1184929,
+        "upper_90_yen": 3069625,
+        "lower_10_yen": 496127
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1377040,
-        "upper_90_yen": 3783309,
-        "lower_10_yen": 548845
+        "median_yen": 1425634,
+        "upper_90_yen": 3979513,
+        "lower_10_yen": 559845
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1624209,
-        "upper_90_yen": 4785807,
-        "lower_10_yen": 609819
+        "median_yen": 1689601,
+        "upper_90_yen": 5066217,
+        "lower_10_yen": 624000
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1893188,
-        "upper_90_yen": 5967186,
-        "lower_10_yen": 671092
+        "median_yen": 1979077,
+        "upper_90_yen": 6357801,
+        "lower_10_yen": 688912
       }
     ]
   },
   "seo": {
     "seo_title": "三菱瓦斯化学(4182)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三菱瓦斯化学(4182)を1株(3,130円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三菱瓦斯化学(4182)を1株(3,138円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,130円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.37%、幾何成長率は5.1%",
-      "新NISAで月1万円の配当金を得るには1,143株（約3,577,590円）が必要"
+      "最小3,138円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.76%、幾何成長率は5.88%",
+      "新NISAで月1万円の配当金を得るには1,143株（約3,586,734円）が必要"
     ],
-    "accumulation_strategy_analysis": "三菱瓦斯化学は単元未満株（S株・かぶミニ等）を利用することで1株（約3,130円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,893,188円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり105.0円（利回り3.35%）です。月次95%VaR（最大想定損失率）は-13.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三菱瓦斯化学は単元未満株（S株・かぶミニ等）を利用することで1株（約3,138円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,979,077円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり105.0円（利回り3.35%）です。月次95%VaR（最大想定損失率）は-14.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三菱瓦斯化学は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,130円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,138円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,143株（元本目安：約3,577,590円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,143株（元本目安：約3,586,734円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3130.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3138.0
   }
 }

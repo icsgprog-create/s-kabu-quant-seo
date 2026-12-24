@@ -3,16 +3,16 @@
     "code": "8160",
     "name": "木曽路",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2603.0,
-    "min_s_kabu_yen": 2603,
-    "unit_lot_yen": 260300,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2588.0,
+    "min_s_kabu_yen": 2588,
+    "unit_lot_yen": 258800,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 1.15,
-    "raw_annual_return_pct": 4.61,
-    "capped_annual_return_pct": 4.61,
-    "geometric_growth_pct": 3.29,
-    "annual_volatility_pct": 16.26,
+    "dividend_yield_pct": 1.16,
+    "raw_annual_return_pct": 4.69,
+    "capped_annual_return_pct": 4.69,
+    "geometric_growth_pct": 3.35,
+    "annual_volatility_pct": 16.35,
     "max_drawdown_pct": -24.38,
     "monthly_var_95_pct": -7.34,
     "sharpe_ratio": 0.21,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 1041200,
+        "nisa_required_capital_yen": 1035200,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 1306706
+        "specific_required_capital_yen": 1299176
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 5206000,
+        "nisa_required_capital_yen": 5176000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 6533530
+        "specific_required_capital_yen": 6495880
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 10412000,
+        "nisa_required_capital_yen": 10352000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 13067060
+        "specific_required_capital_yen": 12991760
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 31236000,
+        "nisa_required_capital_yen": 31056000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 39201180
+        "specific_required_capital_yen": 38975280
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 52060000,
+        "nisa_required_capital_yen": 51760000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 65332697
+        "specific_required_capital_yen": 64956212
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122932,
-        "upper_90_yen": 142567,
-        "lower_10_yen": 106216
+        "median_yen": 122979,
+        "upper_90_yen": 142741,
+        "lower_10_yen": 106169
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251448,
-        "upper_90_yen": 308938,
-        "lower_10_yen": 205549
+        "median_yen": 251633,
+        "upper_90_yen": 309532,
+        "lower_10_yen": 205465
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 385801,
-        "upper_90_yen": 496205,
-        "lower_10_yen": 301973
+        "median_yen": 386223,
+        "upper_90_yen": 497480,
+        "lower_10_yen": 301881
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 526256,
-        "upper_90_yen": 704096,
-        "lower_10_yen": 396891
+        "median_yen": 527025,
+        "upper_90_yen": 706342,
+        "lower_10_yen": 396825
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 673091,
-        "upper_90_yen": 933024,
-        "lower_10_yen": 491090
+        "median_yen": 674324,
+        "upper_90_yen": 936565,
+        "lower_10_yen": 491087
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 826594,
-        "upper_90_yen": 1183735,
-        "lower_10_yen": 585091
+        "median_yen": 828420,
+        "upper_90_yen": 1188936,
+        "lower_10_yen": 585193
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 987070,
-        "upper_90_yen": 1457194,
-        "lower_10_yen": 679277
+        "median_yen": 989628,
+        "upper_90_yen": 1464461,
+        "lower_10_yen": 679527
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1154834,
-        "upper_90_yen": 1754530,
-        "lower_10_yen": 773945
+        "median_yen": 1158274,
+        "upper_90_yen": 1764318,
+        "lower_10_yen": 774389
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1330219,
-        "upper_90_yen": 2077008,
-        "lower_10_yen": 869340
+        "median_yen": 1334703,
+        "upper_90_yen": 2089824,
+        "lower_10_yen": 870026
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1513569,
-        "upper_90_yen": 2426024,
-        "lower_10_yen": 965669
+        "median_yen": 1519273,
+        "upper_90_yen": 2442428,
+        "lower_10_yen": 966648
       }
     ]
   },
   "seo": {
     "seo_title": "木曽路(8160)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "木曽路(8160)を1株(2,603円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "木曽路(8160)を1株(2,588円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,603円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.26%、幾何成長率は3.29%",
-      "新NISAで月1万円の配当金を得るには4,000株（約10,412,000円）が必要"
+      "最小2,588円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.35%、幾何成長率は3.35%",
+      "新NISAで月1万円の配当金を得るには4,000株（約10,352,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "木曽路は単元未満株（S株・かぶミニ等）を利用することで1株（約2,603円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,513,569円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り1.15%）です。月次95%VaR（最大想定損失率）は-7.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "木曽路は単元未満株（S株・かぶミニ等）を利用することで1株（約2,588円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,519,273円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り1.16%）です。月次95%VaR（最大想定損失率）は-7.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "木曽路は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,603円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,588円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約10,412,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約10,352,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2603.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2588.0
   }
 }

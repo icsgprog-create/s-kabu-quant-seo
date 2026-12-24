@@ -3,152 +3,152 @@
     "code": "2877",
     "name": "日東ベスト",
     "sector": "食料品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 737.0,
-    "min_s_kabu_yen": 737,
-    "unit_lot_yen": 73700,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 747.0,
+    "min_s_kabu_yen": 747,
+    "unit_lot_yen": 74700,
     "dps_yen": 12.0,
-    "dividend_yield_pct": 1.63,
-    "raw_annual_return_pct": 0.04,
-    "capped_annual_return_pct": 0.04,
-    "geometric_growth_pct": -1.05,
-    "annual_volatility_pct": 14.79,
+    "dividend_yield_pct": 1.61,
+    "raw_annual_return_pct": 1.24,
+    "capped_annual_return_pct": 1.24,
+    "geometric_growth_pct": 0.16,
+    "annual_volatility_pct": 14.7,
     "max_drawdown_pct": -17.61,
-    "monthly_var_95_pct": -3.66,
-    "sharpe_ratio": -0.03,
-    "quant_score": 47.3,
+    "monthly_var_95_pct": -3.36,
+    "sharpe_ratio": 0.05,
+    "quant_score": 49.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 737000,
+        "nisa_required_capital_yen": 747000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 924935
+        "specific_required_capital_yen": 937485
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 3685000,
+        "nisa_required_capital_yen": 3735000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 4624675
+        "specific_required_capital_yen": 4687425
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 7370000,
+        "nisa_required_capital_yen": 7470000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 9249350
+        "specific_required_capital_yen": 9374850
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 22110000,
+        "nisa_required_capital_yen": 22410000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 27747313
+        "specific_required_capital_yen": 28123803
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 50000,
-        "nisa_required_capital_yen": 36850000,
+        "nisa_required_capital_yen": 37350000,
         "specific_required_shares": 62748,
-        "specific_required_capital_yen": 46245276
+        "specific_required_capital_yen": 46872756
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120375,
-        "upper_90_yen": 137678,
-        "lower_10_yen": 105423
+        "median_yen": 121158,
+        "upper_90_yen": 138473,
+        "lower_10_yen": 106183
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 241446,
-        "upper_90_yen": 290767,
-        "lower_10_yen": 201219
+        "median_yen": 244480,
+        "upper_90_yen": 294188,
+        "lower_10_yen": 203898
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 363216,
-        "upper_90_yen": 455460,
-        "lower_10_yen": 291279
+        "median_yen": 370006,
+        "upper_90_yen": 463645,
+        "lower_10_yen": 296909
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 485690,
-        "upper_90_yen": 630416,
-        "lower_10_yen": 377032
+        "median_yen": 497773,
+        "upper_90_yen": 645760,
+        "lower_10_yen": 386566
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 608871,
-        "upper_90_yen": 814908,
-        "lower_10_yen": 459291
+        "median_yen": 627823,
+        "upper_90_yen": 840048,
+        "lower_10_yen": 473631
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 732764,
-        "upper_90_yen": 1008485,
-        "lower_10_yen": 538596
+        "median_yen": 760197,
+        "upper_90_yen": 1046297,
+        "lower_10_yen": 558601
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 857372,
-        "upper_90_yen": 1210847,
-        "lower_10_yen": 615335
+        "median_yen": 894934,
+        "upper_90_yen": 1264443,
+        "lower_10_yen": 641832
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 982701,
-        "upper_90_yen": 1421788,
-        "lower_10_yen": 689805
+        "median_yen": 1032079,
+        "upper_90_yen": 1494517,
+        "lower_10_yen": 723590
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1108754,
-        "upper_90_yen": 1641165,
-        "lower_10_yen": 762240
+        "median_yen": 1171674,
+        "upper_90_yen": 1736616,
+        "lower_10_yen": 804088
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1235534,
-        "upper_90_yen": 1868881,
-        "lower_10_yen": 832831
+        "median_yen": 1313762,
+        "upper_90_yen": 1990886,
+        "lower_10_yen": 883494
       }
     ]
   },
   "seo": {
     "seo_title": "日東ベスト(2877)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日東ベスト(2877)を1株(737円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日東ベスト(2877)を1株(747円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小737円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは14.79%、幾何成長率は-1.05%",
-      "新NISAで月1万円の配当金を得るには10,000株（約7,370,000円）が必要"
+      "最小747円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは14.7%、幾何成長率は0.16%",
+      "新NISAで月1万円の配当金を得るには10,000株（約7,470,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "日東ベストは単元未満株（S株・かぶミニ等）を利用することで1株（約737円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,235,534円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.0円（利回り1.63%）です。月次95%VaR（最大想定損失率）は-3.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日東ベストは単元未満株（S株・かぶミニ等）を利用することで1株（約747円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,313,762円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.0円（利回り1.61%）です。月次95%VaR（最大想定損失率）は-3.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日東ベストは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約737円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約747円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、10,000株（元本目安：約7,370,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、10,000株（元本目安：約7,470,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 737.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 747.0
   }
 }

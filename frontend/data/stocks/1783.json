@@ -3,19 +3,19 @@
     "code": "1783",
     "name": "ｆａｎｔａｓｉｓｔａ",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 60.0,
     "min_s_kabu_yen": 60,
     "unit_lot_yen": 6000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -7.46,
-    "capped_annual_return_pct": -7.46,
-    "geometric_growth_pct": -21.66,
-    "annual_volatility_pct": 53.29,
+    "raw_annual_return_pct": -2.81,
+    "capped_annual_return_pct": -2.81,
+    "geometric_growth_pct": -16.5,
+    "annual_volatility_pct": 52.34,
     "max_drawdown_pct": -68.27,
-    "monthly_var_95_pct": -18.54,
-    "sharpe_ratio": -0.43,
+    "monthly_var_95_pct": -18.23,
+    "sharpe_ratio": -0.33,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106922,
-        "upper_90_yen": 173184,
-        "lower_10_yen": 67481
+        "median_yen": 109863,
+        "upper_90_yen": 176752,
+        "lower_10_yen": 69747
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 193019,
-        "upper_90_yen": 373105,
-        "lower_10_yen": 104797
+        "median_yen": 203012,
+        "upper_90_yen": 390043,
+        "lower_10_yen": 110679
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 262348,
-        "upper_90_yen": 578305,
-        "lower_10_yen": 128310
+        "median_yen": 281991,
+        "upper_90_yen": 619502,
+        "lower_10_yen": 137964
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 318174,
-        "upper_90_yen": 779560,
-        "lower_10_yen": 143838
+        "median_yen": 348956,
+        "upper_90_yen": 855600,
+        "lower_10_yen": 157007
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 363127,
-        "upper_90_yen": 971764,
-        "lower_10_yen": 154374
+        "median_yen": 405733,
+        "upper_90_yen": 1092274,
+        "lower_10_yen": 170655
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 399325,
-        "upper_90_yen": 1152038,
-        "lower_10_yen": 161655
+        "median_yen": 453873,
+        "upper_90_yen": 1325358,
+        "lower_10_yen": 180615
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 428473,
-        "upper_90_yen": 1318889,
-        "lower_10_yen": 166754
+        "median_yen": 494690,
+        "upper_90_yen": 1551934,
+        "lower_10_yen": 187978
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 451944,
-        "upper_90_yen": 1471729,
-        "lower_10_yen": 170363
+        "median_yen": 529297,
+        "upper_90_yen": 1769961,
+        "lower_10_yen": 193478
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 470844,
-        "upper_90_yen": 1610576,
-        "lower_10_yen": 172939
+        "median_yen": 558640,
+        "upper_90_yen": 1978057,
+        "lower_10_yen": 197620
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 486063,
-        "upper_90_yen": 1735844,
-        "lower_10_yen": 174790
+        "median_yen": 583519,
+        "upper_90_yen": 2175336,
+        "lower_10_yen": 200761
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ｆａｎｔａｓｉｓｔａ(1783)を1株(60円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小60円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.29%、幾何成長率は-21.66%",
+      "過去5年の年率ボラティリティは52.34%、幾何成長率は-16.5%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ｆａｎｔａｓｉｓｔａは単元未満株（S株・かぶミニ等）を利用することで1株（約60円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は486,063円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ｆａｎｔａｓｉｓｔａは単元未満株（S株・かぶミニ等）を利用することで1株（約60円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は583,519円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ｆａｎｔａｓｉｓｔａは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 60.0
   }
 }

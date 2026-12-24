@@ -3,152 +3,152 @@
     "code": "3659",
     "name": "ネクソン",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3124.0,
-    "min_s_kabu_yen": 3124,
-    "unit_lot_yen": 312400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3417.0,
+    "min_s_kabu_yen": 3417,
+    "unit_lot_yen": 341700,
     "dps_yen": 475.0,
-    "dividend_yield_pct": 15.2,
-    "raw_annual_return_pct": 8.32,
-    "capped_annual_return_pct": 8.32,
-    "geometric_growth_pct": 0.06,
-    "annual_volatility_pct": 40.64,
+    "dividend_yield_pct": 13.9,
+    "raw_annual_return_pct": 11.98,
+    "capped_annual_return_pct": 11.98,
+    "geometric_growth_pct": 3.69,
+    "annual_volatility_pct": 40.73,
     "max_drawdown_pct": -52.16,
     "monthly_var_95_pct": -16.19,
-    "sharpe_ratio": 0.35,
-    "quant_score": 58.1,
+    "sharpe_ratio": 0.41,
+    "quant_score": 59.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 26,
-        "nisa_required_capital_yen": 81224,
+        "nisa_required_capital_yen": 88842,
         "specific_required_shares": 32,
-        "specific_required_capital_yen": 99968
+        "specific_required_capital_yen": 109344
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 127,
-        "nisa_required_capital_yen": 396748,
+        "nisa_required_capital_yen": 433959,
         "specific_required_shares": 159,
-        "specific_required_capital_yen": 496716
+        "specific_required_capital_yen": 543303
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 253,
-        "nisa_required_capital_yen": 790372,
+        "nisa_required_capital_yen": 864501,
         "specific_required_shares": 318,
-        "specific_required_capital_yen": 993432
+        "specific_required_capital_yen": 1086606
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 758,
-        "nisa_required_capital_yen": 2367992,
+        "nisa_required_capital_yen": 2590086,
         "specific_required_shares": 952,
-        "specific_required_capital_yen": 2974048
+        "specific_required_capital_yen": 3252984
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 1264,
-        "nisa_required_capital_yen": 3948736,
+        "nisa_required_capital_yen": 4319088,
         "specific_required_shares": 1586,
-        "specific_required_capital_yen": 4954664
+        "specific_required_capital_yen": 5419362
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130473,
-        "upper_90_yen": 190300,
-        "lower_10_yen": 90576
+        "median_yen": 132164,
+        "upper_90_yen": 193073,
+        "lower_10_yen": 91607
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282469,
-        "upper_90_yen": 480959,
-        "lower_10_yen": 170354
+        "median_yen": 289743,
+        "upper_90_yen": 494972,
+        "lower_10_yen": 174163
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 459539,
-        "upper_90_yen": 887909,
-        "lower_10_yen": 247570
+        "median_yen": 477626,
+        "upper_90_yen": 927717,
+        "lower_10_yen": 255916
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 665819,
-        "upper_90_yen": 1438559,
-        "lower_10_yen": 324968
+        "median_yen": 701639,
+        "upper_90_yen": 1527185,
+        "lower_10_yen": 339760
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 906129,
-        "upper_90_yen": 2168851,
-        "lower_10_yen": 404142
+        "median_yen": 968730,
+        "upper_90_yen": 2341088,
+        "lower_10_yen": 427517
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1186081,
-        "upper_90_yen": 3124259,
-        "lower_10_yen": 486256
+        "median_yen": 1287183,
+        "upper_90_yen": 3431130,
+        "lower_10_yen": 520647
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1512216,
-        "upper_90_yen": 4361657,
-        "lower_10_yen": 572288
+        "median_yen": 1666876,
+        "upper_90_yen": 4876349,
+        "lower_10_yen": 620488
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1892151,
-        "upper_90_yen": 5951784,
-        "lower_10_yen": 663135
+        "median_yen": 2119585,
+        "upper_90_yen": 6777512,
+        "lower_10_yen": 728368
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2334762,
-        "upper_90_yen": 7982333,
-        "lower_10_yen": 759677
+        "median_yen": 2659352,
+        "upper_90_yen": 9262703,
+        "lower_10_yen": 845679
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2850389,
-        "upper_90_yen": 10561767,
-        "lower_10_yen": 862810
+        "median_yen": 3302917,
+        "upper_90_yen": 12494359,
+        "lower_10_yen": 973917
       }
     ]
   },
   "seo": {
     "seo_title": "ネクソン(3659)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ネクソン(3659)を1株(3,124円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ネクソン(3659)を1株(3,417円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,124円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.64%、幾何成長率は0.06%",
-      "新NISAで月1万円の配当金を得るには253株（約790,372円）が必要"
+      "最小3,417円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.73%、幾何成長率は3.69%",
+      "新NISAで月1万円の配当金を得るには253株（約864,501円）が必要"
     ],
-    "accumulation_strategy_analysis": "ネクソンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,124円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,850,389円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり475.0円（利回り15.2%）です。月次95%VaR（最大想定損失率）は-16.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ネクソンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,417円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,302,917円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり475.0円（利回り13.9%）です。月次95%VaR（最大想定損失率）は-16.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ネクソンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,124円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,417円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、253株（元本目安：約790,372円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、253株（元本目安：約864,501円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3124.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3417.0
   }
 }

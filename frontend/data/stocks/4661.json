@@ -3,152 +3,152 @@
     "code": "4661",
     "name": "オリエンタルランド",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3872.0,
-    "min_s_kabu_yen": 3872,
-    "unit_lot_yen": 387200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3504.0,
+    "min_s_kabu_yen": 3504,
+    "unit_lot_yen": 350400,
     "dps_yen": 17.0,
-    "dividend_yield_pct": 0.44,
-    "raw_annual_return_pct": 0.05,
-    "capped_annual_return_pct": 0.05,
-    "geometric_growth_pct": -4.29,
-    "annual_volatility_pct": 29.47,
+    "dividend_yield_pct": 0.49,
+    "raw_annual_return_pct": -1.97,
+    "capped_annual_return_pct": -1.97,
+    "geometric_growth_pct": -6.23,
+    "annual_volatility_pct": 29.2,
     "max_drawdown_pct": -62.23,
-    "monthly_var_95_pct": -13.58,
-    "sharpe_ratio": -0.16,
-    "quant_score": 19.9,
+    "monthly_var_95_pct": -13.57,
+    "sharpe_ratio": -0.23,
+    "quant_score": 19.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 2733632,
+        "nisa_required_capital_yen": 2473824,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 3430592
+        "specific_required_capital_yen": 3104544
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 13668160,
+        "nisa_required_capital_yen": 12369120,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 17152960
+        "specific_required_capital_yen": 15522720
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 27332448,
+        "nisa_required_capital_yen": 24734736,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 34302048
+        "specific_required_capital_yen": 31041936
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 21177,
-        "nisa_required_capital_yen": 81997344,
+        "nisa_required_capital_yen": 74204208,
         "specific_required_shares": 26576,
-        "specific_required_capital_yen": 102902272
+        "specific_required_capital_yen": 93122304
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 35295,
-        "nisa_required_capital_yen": 136662240,
+        "nisa_required_capital_yen": 123673680,
         "specific_required_shares": 44293,
-        "specific_required_capital_yen": 171502496
+        "specific_required_capital_yen": 155202672
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117528,
-        "upper_90_yen": 153668,
-        "lower_10_yen": 90488
+        "median_yen": 116340,
+        "upper_90_yen": 151670,
+        "lower_10_yen": 89825
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 230613,
-        "upper_90_yen": 334116,
-        "lower_10_yen": 161496
+        "median_yen": 226185,
+        "upper_90_yen": 326154,
+        "lower_10_yen": 159111
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 339423,
-        "upper_90_yen": 532638,
-        "lower_10_yen": 221204
+        "median_yen": 329899,
+        "upper_90_yen": 514299,
+        "lower_10_yen": 216348
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 444119,
-        "upper_90_yen": 745633,
-        "lower_10_yen": 272709
+        "median_yen": 427823,
+        "upper_90_yen": 712189,
+        "lower_10_yen": 264845
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 544856,
-        "upper_90_yen": 970828,
-        "lower_10_yen": 317802
+        "median_yen": 520281,
+        "upper_90_yen": 917322,
+        "lower_10_yen": 306544
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 641786,
-        "upper_90_yen": 1206561,
-        "lower_10_yen": 357679
+        "median_yen": 607578,
+        "upper_90_yen": 1127873,
+        "lower_10_yen": 342758
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 735051,
-        "upper_90_yen": 1451520,
-        "lower_10_yen": 393204
+        "median_yen": 690002,
+        "upper_90_yen": 1342418,
+        "lower_10_yen": 374437
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 824789,
-        "upper_90_yen": 1704620,
-        "lower_10_yen": 425035
+        "median_yen": 767825,
+        "upper_90_yen": 1559803,
+        "lower_10_yen": 402308
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 911136,
-        "upper_90_yen": 1964934,
-        "lower_10_yen": 453686
+        "median_yen": 841304,
+        "upper_90_yen": 1779063,
+        "lower_10_yen": 426941
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 994217,
-        "upper_90_yen": 2231649,
-        "lower_10_yen": 479574
+        "median_yen": 910681,
+        "upper_90_yen": 1999384,
+        "lower_10_yen": 448794
       }
     ]
   },
   "seo": {
     "seo_title": "オリエンタルランド(4661)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オリエンタルランド(4661)を1株(3,872円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オリエンタルランド(4661)を1株(3,504円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,872円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.47%、幾何成長率は-4.29%",
-      "新NISAで月1万円の配当金を得るには7,059株（約27,332,448円）が必要"
+      "最小3,504円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.2%、幾何成長率は-6.23%",
+      "新NISAで月1万円の配当金を得るには7,059株（約24,734,736円）が必要"
     ],
-    "accumulation_strategy_analysis": "オリエンタルランドは単元未満株（S株・かぶミニ等）を利用することで1株（約3,872円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は994,217円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り0.44%）です。月次95%VaR（最大想定損失率）は-13.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オリエンタルランドは単元未満株（S株・かぶミニ等）を利用することで1株（約3,504円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は910,681円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り0.49%）です。月次95%VaR（最大想定損失率）は-13.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オリエンタルランドは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,872円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,504円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約27,332,448円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約24,734,736円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3872.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3504.0
   }
 }

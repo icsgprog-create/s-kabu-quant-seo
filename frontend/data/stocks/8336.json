@@ -3,152 +3,152 @@
     "code": "8336",
     "name": "武蔵野銀行",
     "sector": "銀行業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2417.0,
-    "min_s_kabu_yen": 2417,
-    "unit_lot_yen": 241700,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2167.0,
+    "min_s_kabu_yen": 2167,
+    "unit_lot_yen": 216700,
     "dps_yen": 73.0,
-    "dividend_yield_pct": 3.02,
-    "raw_annual_return_pct": 33.58,
+    "dividend_yield_pct": 3.37,
+    "raw_annual_return_pct": 30.88,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.51,
-    "annual_volatility_pct": 29.98,
-    "max_drawdown_pct": -26.33,
-    "monthly_var_95_pct": -9.15,
-    "sharpe_ratio": 0.58,
-    "quant_score": 58.8,
+    "geometric_growth_pct": 15.45,
+    "annual_volatility_pct": 30.17,
+    "max_drawdown_pct": -28.13,
+    "monthly_var_95_pct": -9.56,
+    "sharpe_ratio": 0.59,
+    "quant_score": 61.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 165,
-        "nisa_required_capital_yen": 398805,
+        "nisa_required_capital_yen": 357555,
         "specific_required_shares": 207,
-        "specific_required_capital_yen": 500319
+        "specific_required_capital_yen": 448569
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 822,
-        "nisa_required_capital_yen": 1986774,
+        "nisa_required_capital_yen": 1781274,
         "specific_required_shares": 1032,
-        "specific_required_capital_yen": 2494344
+        "specific_required_capital_yen": 2236344
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 3973548,
+        "nisa_required_capital_yen": 3562548,
         "specific_required_shares": 2063,
-        "specific_required_capital_yen": 4986271
+        "specific_required_capital_yen": 4470521
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4932,
-        "nisa_required_capital_yen": 11920644,
+        "nisa_required_capital_yen": 10687644,
         "specific_required_shares": 6189,
-        "specific_required_capital_yen": 14958813
+        "specific_required_capital_yen": 13411563
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8220,
-        "nisa_required_capital_yen": 19867740,
+        "nisa_required_capital_yen": 17812740,
         "specific_required_shares": 10315,
-        "specific_required_capital_yen": 24931355
+        "specific_required_capital_yen": 22352605
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132855,
-        "upper_90_yen": 175440,
-        "lower_10_yen": 101290
+        "median_yen": 133071,
+        "upper_90_yen": 176048,
+        "lower_10_yen": 101278
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292751,
-        "upper_90_yen": 433413,
-        "lower_10_yen": 200595
+        "median_yen": 293695,
+        "upper_90_yen": 435986,
+        "lower_10_yen": 200733
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485190,
-        "upper_90_yen": 789008,
-        "lower_10_yen": 304863
+        "median_yen": 487576,
+        "upper_90_yen": 795640,
+        "lower_10_yen": 305377
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 716796,
-        "upper_90_yen": 1266964,
-        "lower_10_yen": 417191
+        "median_yen": 721599,
+        "upper_90_yen": 1280798,
+        "lower_10_yen": 418360
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 995541,
-        "upper_90_yen": 1899937,
-        "lower_10_yen": 540025
+        "median_yen": 1004076,
+        "upper_90_yen": 1925571,
+        "lower_10_yen": 542199
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1331019,
-        "upper_90_yen": 2729806,
-        "lower_10_yen": 675718
+        "median_yen": 1345040,
+        "upper_90_yen": 2773835,
+        "lower_10_yen": 679327
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1734777,
-        "upper_90_yen": 3809764,
-        "lower_10_yen": 826740
+        "median_yen": 1756599,
+        "upper_90_yen": 3881499,
+        "lower_10_yen": 832317
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2220713,
-        "upper_90_yen": 5207089,
-        "lower_10_yen": 995798
+        "median_yen": 2253371,
+        "upper_90_yen": 5319511,
+        "lower_10_yen": 1004001
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2805551,
-        "upper_90_yen": 7006648,
-        "lower_10_yen": 1185932
+        "median_yen": 2852999,
+        "upper_90_yen": 7177670,
+        "lower_10_yen": 1197570
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3509421,
-        "upper_90_yen": 9315305,
-        "lower_10_yen": 1400599
+        "median_yen": 3576779,
+        "upper_90_yen": 9569429,
+        "lower_10_yen": 1416667
       }
     ]
   },
   "seo": {
     "seo_title": "武蔵野銀行(8336)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "武蔵野銀行(8336)を1株(2,417円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "武蔵野銀行(8336)を1株(2,167円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,417円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.98%、幾何成長率は15.51%",
-      "新NISAで月1万円の配当金を得るには1,644株（約3,973,548円）が必要"
+      "最小2,167円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.17%、幾何成長率は15.45%",
+      "新NISAで月1万円の配当金を得るには1,644株（約3,562,548円）が必要"
     ],
-    "accumulation_strategy_analysis": "武蔵野銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,417円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,509,421円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.02%）です。月次95%VaR（最大想定損失率）は-9.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "武蔵野銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,167円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,576,779円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.37%）です。月次95%VaR（最大想定損失率）は-9.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "武蔵野銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,417円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,167円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,973,548円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,562,548円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2417.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2167.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7682",
     "name": "浜木綿",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3725.0,
-    "min_s_kabu_yen": 3725,
-    "unit_lot_yen": 372500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3720.0,
+    "min_s_kabu_yen": 3720,
+    "unit_lot_yen": 372000,
     "dps_yen": 17.0,
     "dividend_yield_pct": 0.46,
-    "raw_annual_return_pct": 17.1,
-    "capped_annual_return_pct": 17.1,
-    "geometric_growth_pct": 15.1,
-    "annual_volatility_pct": 19.99,
+    "raw_annual_return_pct": 17.41,
+    "capped_annual_return_pct": 17.41,
+    "geometric_growth_pct": 15.45,
+    "annual_volatility_pct": 19.79,
     "max_drawdown_pct": -31.45,
     "monthly_var_95_pct": -7.47,
-    "sharpe_ratio": 0.73,
-    "quant_score": 51.9,
+    "sharpe_ratio": 0.75,
+    "quant_score": 52.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 2629850,
+        "nisa_required_capital_yen": 2626320,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 3300350
+        "specific_required_capital_yen": 3295920
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 13149250,
+        "nisa_required_capital_yen": 13131600,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 16501750
+        "specific_required_capital_yen": 16479600
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 26294775,
+        "nisa_required_capital_yen": 26259480,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 32999775
+        "specific_required_capital_yen": 32955480
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 21177,
-        "nisa_required_capital_yen": 78884325,
+        "nisa_required_capital_yen": 78778440,
         "specific_required_shares": 26576,
-        "specific_required_capital_yen": 98995600
+        "specific_required_capital_yen": 98862720
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 35295,
-        "nisa_required_capital_yen": 131473875,
+        "nisa_required_capital_yen": 131297400,
         "specific_required_shares": 44293,
-        "specific_required_capital_yen": 164991425
+        "specific_required_capital_yen": 164769960
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130679,
-        "upper_90_yen": 157106,
-        "lower_10_yen": 109026
+        "median_yen": 130939,
+        "upper_90_yen": 157137,
+        "lower_10_yen": 109431
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283351,
-        "upper_90_yen": 367024,
-        "lower_10_yen": 220162
+        "median_yen": 284461,
+        "upper_90_yen": 367566,
+        "lower_10_yen": 221534
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 461716,
-        "upper_90_yen": 635528,
-        "lower_10_yen": 338712
+        "median_yen": 464462,
+        "upper_90_yen": 637443,
+        "lower_10_yen": 341653
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 670099,
-        "upper_90_yen": 973217,
-        "lower_10_yen": 467351
+        "median_yen": 675509,
+        "upper_90_yen": 977824,
+        "lower_10_yen": 472558
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 913551,
-        "upper_90_yen": 1393732,
-        "lower_10_yen": 608337
+        "median_yen": 922956,
+        "upper_90_yen": 1402939,
+        "lower_10_yen": 616632
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1197975,
-        "upper_90_yen": 1913877,
-        "lower_10_yen": 763903
+        "median_yen": 1213082,
+        "upper_90_yen": 1930358,
+        "lower_10_yen": 776265
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1530265,
-        "upper_90_yen": 2554074,
-        "lower_10_yen": 936412
+        "median_yen": 1553248,
+        "upper_90_yen": 2581493,
+        "lower_10_yen": 954010
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1918477,
-        "upper_90_yen": 3338998,
-        "lower_10_yen": 1128450
+        "median_yen": 1952084,
+        "upper_90_yen": 3382305,
+        "lower_10_yen": 1152682
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2372023,
-        "upper_90_yen": 4298386,
-        "lower_10_yen": 1342896
+        "median_yen": 2419710,
+        "upper_90_yen": 4364175,
+        "lower_10_yen": 1375428
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2901897,
-        "upper_90_yen": 5467998,
-        "lower_10_yen": 1582981
+        "median_yen": 2967990,
+        "upper_90_yen": 5564975,
+        "lower_10_yen": 1625805
       }
     ]
   },
   "seo": {
     "seo_title": "浜木綿(7682)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "浜木綿(7682)を1株(3,725円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "浜木綿(7682)を1株(3,720円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,725円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.99%、幾何成長率は15.1%",
-      "新NISAで月1万円の配当金を得るには7,059株（約26,294,775円）が必要"
+      "最小3,720円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは19.79%、幾何成長率は15.45%",
+      "新NISAで月1万円の配当金を得るには7,059株（約26,259,480円）が必要"
     ],
-    "accumulation_strategy_analysis": "浜木綿は単元未満株（S株・かぶミニ等）を利用することで1株（約3,725円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,901,897円となっています。",
+    "accumulation_strategy_analysis": "浜木綿は単元未満株（S株・かぶミニ等）を利用することで1株（約3,720円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,967,990円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り0.46%）です。月次95%VaR（最大想定損失率）は-7.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "浜木綿は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,725円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,720円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約26,294,775円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約26,259,480円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3725.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3720.0
   }
 }

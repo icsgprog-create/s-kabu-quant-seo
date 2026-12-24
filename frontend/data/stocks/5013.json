@@ -3,152 +3,152 @@
     "code": "5013",
     "name": "ユシロ",
     "sector": "石油・石炭製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3105.0,
-    "min_s_kabu_yen": 3105,
-    "unit_lot_yen": 310500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3170.0,
+    "min_s_kabu_yen": 3170,
+    "unit_lot_yen": 317000,
     "dps_yen": 122.0,
-    "dividend_yield_pct": 3.93,
-    "raw_annual_return_pct": 24.48,
+    "dividend_yield_pct": 3.85,
+    "raw_annual_return_pct": 25.5,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 13.86,
-    "annual_volatility_pct": 35.06,
+    "geometric_growth_pct": 13.84,
+    "annual_volatility_pct": 35.11,
     "max_drawdown_pct": -40.76,
     "monthly_var_95_pct": -10.59,
     "sharpe_ratio": 0.48,
-    "quant_score": 58.3,
+    "quant_score": 57.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 99,
-        "nisa_required_capital_yen": 307395,
+        "nisa_required_capital_yen": 313830,
         "specific_required_shares": 124,
-        "specific_required_capital_yen": 385020
+        "specific_required_capital_yen": 393080
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 492,
-        "nisa_required_capital_yen": 1527660,
+        "nisa_required_capital_yen": 1559640,
         "specific_required_shares": 618,
-        "specific_required_capital_yen": 1918890
+        "specific_required_capital_yen": 1959060
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 984,
-        "nisa_required_capital_yen": 3055320,
+        "nisa_required_capital_yen": 3119280,
         "specific_required_shares": 1235,
-        "specific_required_capital_yen": 3834675
+        "specific_required_capital_yen": 3914950
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2951,
-        "nisa_required_capital_yen": 9162855,
+        "nisa_required_capital_yen": 9354670,
         "specific_required_shares": 3704,
-        "specific_required_capital_yen": 11500920
+        "specific_required_capital_yen": 11741680
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4919,
-        "nisa_required_capital_yen": 15273495,
+        "nisa_required_capital_yen": 15593230,
         "specific_required_shares": 6172,
-        "specific_required_capital_yen": 19164060
+        "specific_required_capital_yen": 19565240
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132308,
-        "upper_90_yen": 183218,
-        "lower_10_yen": 96432
+        "median_yen": 132234,
+        "upper_90_yen": 183208,
+        "lower_10_yen": 96333
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 290369,
-        "upper_90_yen": 459760,
-        "lower_10_yen": 187022
+        "median_yen": 290049,
+        "upper_90_yen": 459562,
+        "lower_10_yen": 186703
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 479195,
-        "upper_90_yen": 846906,
-        "lower_10_yen": 279272
+        "median_yen": 478392,
+        "upper_90_yen": 846156,
+        "lower_10_yen": 278613
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 704775,
-        "upper_90_yen": 1373162,
-        "lower_10_yen": 376081
+        "median_yen": 703170,
+        "upper_90_yen": 1371245,
+        "lower_10_yen": 374948
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 974262,
-        "upper_90_yen": 2076238,
-        "lower_10_yen": 479469
+        "median_yen": 971429,
+        "upper_90_yen": 2072186,
+        "lower_10_yen": 477710
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1296203,
-        "upper_90_yen": 3004553,
-        "lower_10_yen": 591203
+        "median_yen": 1291582,
+        "upper_90_yen": 2996902,
+        "lower_10_yen": 588636
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1680807,
-        "upper_90_yen": 4219665,
-        "lower_10_yen": 713014
+        "median_yen": 1673668,
+        "upper_90_yen": 4206269,
+        "lower_10_yen": 709429
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2140271,
-        "upper_90_yen": 5799482,
-        "lower_10_yen": 846716
+        "median_yen": 2129666,
+        "upper_90_yen": 5777254,
+        "lower_10_yen": 841861
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2689166,
-        "upper_90_yen": 7842318,
-        "lower_10_yen": 994272
+        "median_yen": 2673875,
+        "upper_90_yen": 7806892,
+        "lower_10_yen": 987852
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3344899,
-        "upper_90_yen": 10471991,
-        "lower_10_yen": 1157856
+        "median_yen": 3323359,
+        "upper_90_yen": 10417272,
+        "lower_10_yen": 1149520
       }
     ]
   },
   "seo": {
     "seo_title": "ユシロ(5013)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ユシロ(5013)を1株(3,105円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ユシロ(5013)を1株(3,170円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,105円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.06%、幾何成長率は13.86%",
-      "新NISAで月1万円の配当金を得るには984株（約3,055,320円）が必要"
+      "最小3,170円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.11%、幾何成長率は13.84%",
+      "新NISAで月1万円の配当金を得るには984株（約3,119,280円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユシロは単元未満株（S株・かぶミニ等）を利用することで1株（約3,105円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,344,899円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり122.0円（利回り3.93%）です。月次95%VaR（最大想定損失率）は-10.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ユシロは単元未満株（S株・かぶミニ等）を利用することで1株（約3,170円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,323,359円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり122.0円（利回り3.85%）です。月次95%VaR（最大想定損失率）は-10.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ユシロは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,105円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,170円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、984株（元本目安：約3,055,320円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、984株（元本目安：約3,119,280円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3105.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3170.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "2993",
     "name": "長栄",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2120.0,
-    "min_s_kabu_yen": 2120,
-    "unit_lot_yen": 212000,
-    "dps_yen": 100.0,
-    "dividend_yield_pct": 4.72,
-    "raw_annual_return_pct": 10.59,
-    "capped_annual_return_pct": 10.59,
-    "geometric_growth_pct": 8.87,
-    "annual_volatility_pct": 18.53,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2631.0,
+    "min_s_kabu_yen": 2631,
+    "unit_lot_yen": 263100,
+    "dps_yen": 125.0,
+    "dividend_yield_pct": 4.75,
+    "raw_annual_return_pct": 14.71,
+    "capped_annual_return_pct": 14.71,
+    "geometric_growth_pct": 12.57,
+    "annual_volatility_pct": 20.72,
     "max_drawdown_pct": -19.28,
-    "monthly_var_95_pct": -4.83,
-    "sharpe_ratio": 0.68,
-    "quant_score": 86.2,
+    "monthly_var_95_pct": -4.9,
+    "sharpe_ratio": 0.79,
+    "quant_score": 87.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 254400,
-        "specific_required_shares": 151,
-        "specific_required_capital_yen": 320120
+        "nisa_required_shares": 96,
+        "nisa_required_capital_yen": 252576,
+        "specific_required_shares": 121,
+        "specific_required_capital_yen": 318351
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1272000,
-        "specific_required_shares": 753,
-        "specific_required_capital_yen": 1596360
+        "nisa_required_shares": 480,
+        "nisa_required_capital_yen": 1262880,
+        "specific_required_shares": 603,
+        "specific_required_capital_yen": 1586493
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2544000,
-        "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3192720
+        "nisa_required_shares": 960,
+        "nisa_required_capital_yen": 2525760,
+        "specific_required_shares": 1205,
+        "specific_required_capital_yen": 3170355
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 7632000,
-        "specific_required_shares": 4518,
-        "specific_required_capital_yen": 9578160
+        "nisa_required_shares": 2880,
+        "nisa_required_capital_yen": 7577280,
+        "specific_required_shares": 3615,
+        "specific_required_capital_yen": 9511065
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 12720000,
-        "specific_required_shares": 7530,
-        "specific_required_capital_yen": 15963600
+        "nisa_required_shares": 4800,
+        "nisa_required_capital_yen": 12628800,
+        "specific_required_shares": 6024,
+        "specific_required_capital_yen": 15849144
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129266,
-        "upper_90_yen": 153279,
-        "lower_10_yen": 109299
+        "median_yen": 131967,
+        "upper_90_yen": 159777,
+        "lower_10_yen": 109350
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277352,
-        "upper_90_yen": 352191,
-        "lower_10_yen": 219630
+        "median_yen": 288888,
+        "upper_90_yen": 378097,
+        "lower_10_yen": 222248
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 446996,
-        "upper_90_yen": 600042,
-        "lower_10_yen": 335798
+        "median_yen": 475484,
+        "upper_90_yen": 663251,
+        "lower_10_yen": 344421
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 641337,
-        "upper_90_yen": 904068,
-        "lower_10_yen": 460067
+        "median_yen": 697365,
+        "upper_90_yen": 1029243,
+        "lower_10_yen": 478991
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 863972,
-        "upper_90_yen": 1273590,
-        "lower_10_yen": 594237
+        "median_yen": 961205,
+        "upper_90_yen": 1494194,
+        "lower_10_yen": 628757
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1119018,
-        "upper_90_yen": 1719922,
-        "lower_10_yen": 740008
+        "median_yen": 1274937,
+        "upper_90_yen": 2080761,
+        "lower_10_yen": 796604
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1411194,
-        "upper_90_yen": 2256555,
-        "lower_10_yen": 899115
+        "median_yen": 1647996,
+        "upper_90_yen": 2816961,
+        "lower_10_yen": 985689
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1745906,
-        "upper_90_yen": 2899455,
-        "lower_10_yen": 1073403
+        "median_yen": 2091602,
+        "upper_90_yen": 3737284,
+        "lower_10_yen": 1199553
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2129346,
-        "upper_90_yen": 3667452,
-        "lower_10_yen": 1264871
+        "median_yen": 2619094,
+        "upper_90_yen": 4884082,
+        "lower_10_yen": 1442225
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2568609,
-        "upper_90_yen": 4582696,
-        "lower_10_yen": 1475716
+        "median_yen": 3246336,
+        "upper_90_yen": 6309279,
+        "lower_10_yen": 1718322
       }
     ]
   },
   "seo": {
-    "seo_title": "長栄(2993)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "長栄(2993)を1株(2,120円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2993",
+    "seo_title": "長栄(2993)の新NISA・1株投資シミュレーションと配当利回り解説",
+    "meta_description": "不動産業の長栄(2993)を1株(約2,631円)から新NISAで積み立てる戦略。配当利回り4.75%と10年後資産中央値324万円の試算を解説。",
     "summary_points": [
-      "最小2,120円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.53%、幾何成長率は8.87%",
-      "新NISAで月1万円の配当金を得るには1,200株（約2,544,000円）が必要"
+      "1株約2,631円から単元未満株取引が可能",
+      "配当利回り4.75%、年間配当金は1株あたり125.0円",
+      "幾何平均成長率12.57%、月次VaR-4.9%と下値抵抗力を持つ"
     ],
-    "accumulation_strategy_analysis": "長栄は単元未満株（S株・かぶミニ等）を利用することで1株（約2,120円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,568,609円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り4.72%）です。月次95%VaR（最大想定損失率）は-4.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "長栄(2993)は1株約2,631円から投資でき、単元株(100株)では26万円超となる初期資金を大幅に抑えて運用をスタートできます。新NISAで月1万円積立を実施した場合、元本約252.5万円に対し約960株を形成する試算です。幾何平均成長率12.57%をもとにした10年後の資産中央値は約324.6万円に達します。賃貸管理を中心とした事業構造が積立シミュレーションの安定性に寄与しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.75%と魅力的な水準にあり、年間配当は125.0円となっています。年率ボラティリティは20.72%ですが、月次VaR(95%)は-4.9%にとどまり、月次レベルでの急激な下振れリスクは比較的抑制されています。ただし、金利環境の変化や不動産市況の軟化が業績に及ぼす影響には注意が必要です。",
     "faqs": [
       {
-        "question": "長栄は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,120円から購入可能です。"
+        "question": "長栄のような中小型不動産株を1株で買う意義は何ですか？",
+        "answer": "単元株で購入するとまとまった資金が必要ですが、1株単位なら数千円から手軽に不動産セクターの高配当銘柄をポートフォリオに組み込める利点があります。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約2,544,000円）が必要です。"
+        "question": "1株保有でも配当金は振り込まれますか？",
+        "answer": "はい。単元未満株であっても保有株数に応じて1株あたり125.0円(年間)の配当金が按分されて証券口座等に入金されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2120.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2631.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "7360",
     "name": "オンデック",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1294.0,
-    "min_s_kabu_yen": 1294,
-    "unit_lot_yen": 129400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 875.0,
+    "min_s_kabu_yen": 875,
+    "unit_lot_yen": 87500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -12.3,
-    "capped_annual_return_pct": -12.3,
-    "geometric_growth_pct": -26.35,
-    "annual_volatility_pct": 53.0,
-    "max_drawdown_pct": -77.84,
-    "monthly_var_95_pct": -21.29,
+    "raw_annual_return_pct": -12.74,
+    "capped_annual_return_pct": -12.74,
+    "geometric_growth_pct": -28.0,
+    "annual_volatility_pct": 55.24,
+    "max_drawdown_pct": -69.54,
+    "monthly_var_95_pct": -21.53,
     "sharpe_ratio": -0.52,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104337,
-        "upper_90_yen": 168223,
-        "lower_10_yen": 66140
+        "median_yen": 103450,
+        "upper_90_yen": 170147,
+        "lower_10_yen": 64407
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 184503,
-        "upper_90_yen": 353326,
-        "lower_10_yen": 101080
+        "median_yen": 181639,
+        "upper_90_yen": 357126,
+        "lower_10_yen": 97329
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 246099,
-        "upper_90_yen": 534420,
-        "lower_10_yen": 122109
+        "median_yen": 240736,
+        "upper_90_yen": 538923,
+        "lower_10_yen": 116618
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 293425,
-        "upper_90_yen": 703738,
-        "lower_10_yen": 135374
+        "median_yen": 285402,
+        "upper_90_yen": 707519,
+        "lower_10_yen": 128486
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 329788,
-        "upper_90_yen": 857902,
-        "lower_10_yen": 143969
+        "median_yen": 319161,
+        "upper_90_yen": 859612,
+        "lower_10_yen": 135997
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 357727,
-        "upper_90_yen": 995767,
-        "lower_10_yen": 149640
+        "median_yen": 344677,
+        "upper_90_yen": 994268,
+        "lower_10_yen": 140841
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 379194,
-        "upper_90_yen": 1117434,
-        "lower_10_yen": 153434
+        "median_yen": 363962,
+        "upper_90_yen": 1111853,
+        "lower_10_yen": 144009
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 395688,
-        "upper_90_yen": 1223709,
-        "lower_10_yen": 155997
+        "median_yen": 378538,
+        "upper_90_yen": 1213436,
+        "lower_10_yen": 146103
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 408361,
-        "upper_90_yen": 1315772,
-        "lower_10_yen": 157743
+        "median_yen": 389554,
+        "upper_90_yen": 1300440,
+        "lower_10_yen": 147500
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 418099,
-        "upper_90_yen": 1394981,
-        "lower_10_yen": 158941
+        "median_yen": 397881,
+        "upper_90_yen": 1374427,
+        "lower_10_yen": 148438
       }
     ]
   },
   "seo": {
     "seo_title": "オンデック(7360)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オンデック(7360)を1株(1,294円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オンデック(7360)を1株(875円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,294円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.0%、幾何成長率は-26.35%",
+      "最小875円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは55.24%、幾何成長率は-28.0%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "オンデックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,294円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は418,099円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-21.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オンデックは単元未満株（S株・かぶミニ等）を利用することで1株（約875円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は397,881円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-21.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オンデックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,294円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約875円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1294.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 875.0
   }
 }

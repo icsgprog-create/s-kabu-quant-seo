@@ -3,152 +3,152 @@
     "code": "8275",
     "name": "フォーバル",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1008.0,
-    "min_s_kabu_yen": 1008,
-    "unit_lot_yen": 100800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1071.0,
+    "min_s_kabu_yen": 1071,
+    "unit_lot_yen": 107100,
     "dps_yen": 31.0,
-    "dividend_yield_pct": 3.08,
-    "raw_annual_return_pct": 0.27,
-    "capped_annual_return_pct": 0.27,
-    "geometric_growth_pct": -6.08,
-    "annual_volatility_pct": 35.64,
+    "dividend_yield_pct": 2.89,
+    "raw_annual_return_pct": 4.79,
+    "capped_annual_return_pct": 4.79,
+    "geometric_growth_pct": -1.44,
+    "annual_volatility_pct": 35.3,
     "max_drawdown_pct": -40.62,
-    "monthly_var_95_pct": -11.99,
-    "sharpe_ratio": -0.11,
-    "quant_score": 36.2,
+    "monthly_var_95_pct": -11.26,
+    "sharpe_ratio": 0.01,
+    "quant_score": 38.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 388,
-        "nisa_required_capital_yen": 391104,
+        "nisa_required_capital_yen": 415548,
         "specific_required_shares": 486,
-        "specific_required_capital_yen": 489888
+        "specific_required_capital_yen": 520506
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1936,
-        "nisa_required_capital_yen": 1951488,
+        "nisa_required_capital_yen": 2073456,
         "specific_required_shares": 2429,
-        "specific_required_capital_yen": 2448432
+        "specific_required_capital_yen": 2601459
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 3901968,
+        "nisa_required_capital_yen": 4145841,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 4896864
+        "specific_required_capital_yen": 5202918
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11613,
-        "nisa_required_capital_yen": 11705904,
+        "nisa_required_capital_yen": 12437523,
         "specific_required_shares": 14574,
-        "specific_required_capital_yen": 14690592
+        "specific_required_capital_yen": 15608754
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 19355,
-        "nisa_required_capital_yen": 19509840,
+        "nisa_required_capital_yen": 20729205,
         "specific_required_shares": 24290,
-        "specific_required_capital_yen": 24484320
+        "specific_required_capital_yen": 26014590
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118067,
-        "upper_90_yen": 163460,
-        "lower_10_yen": 86114
+        "median_yen": 120948,
+        "upper_90_yen": 167129,
+        "lower_10_yen": 88365
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232639,
-        "upper_90_yen": 365150,
-        "lower_10_yen": 151384
+        "median_yen": 243664,
+        "upper_90_yen": 382142,
+        "lower_10_yen": 158599
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 343820,
-        "upper_90_yen": 595273,
-        "lower_10_yen": 205191
+        "median_yen": 368174,
+        "upper_90_yen": 638213,
+        "lower_10_yen": 219242
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 451710,
-        "upper_90_yen": 850008,
-        "lower_10_yen": 250942
+        "median_yen": 494504,
+        "upper_90_yen": 934196,
+        "lower_10_yen": 273226
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 556406,
-        "upper_90_yen": 1127034,
-        "lower_10_yen": 290548
+        "median_yen": 622681,
+        "upper_90_yen": 1270366,
+        "lower_10_yen": 322144
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 658004,
-        "upper_90_yen": 1424695,
-        "lower_10_yen": 325252
+        "median_yen": 752732,
+        "upper_90_yen": 1647657,
+        "lower_10_yen": 367006
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 756593,
-        "upper_90_yen": 1741706,
-        "lower_10_yen": 355933
+        "median_yen": 884683,
+        "upper_90_yen": 2067402,
+        "lower_10_yen": 408513
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 852265,
-        "upper_90_yen": 2077005,
-        "lower_10_yen": 383247
+        "median_yen": 1018564,
+        "upper_90_yen": 2531203,
+        "lower_10_yen": 447181
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 945104,
-        "upper_90_yen": 2429685,
-        "lower_10_yen": 407699
+        "median_yen": 1154401,
+        "upper_90_yen": 3040876,
+        "lower_10_yen": 483402
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1035196,
-        "upper_90_yen": 2798944,
-        "lower_10_yen": 429689
+        "median_yen": 1292224,
+        "upper_90_yen": 3598416,
+        "lower_10_yen": 517487
       }
     ]
   },
   "seo": {
     "seo_title": "フォーバル(8275)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フォーバル(8275)を1株(1,008円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フォーバル(8275)を1株(1,071円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,008円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.64%、幾何成長率は-6.08%",
-      "新NISAで月1万円の配当金を得るには3,871株（約3,901,968円）が必要"
+      "最小1,071円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.3%、幾何成長率は-1.44%",
+      "新NISAで月1万円の配当金を得るには3,871株（約4,145,841円）が必要"
     ],
-    "accumulation_strategy_analysis": "フォーバルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,008円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,035,196円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り3.08%）です。月次95%VaR（最大想定損失率）は-11.99%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フォーバルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,071円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,292,224円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り2.89%）です。月次95%VaR（最大想定損失率）は-11.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フォーバルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,008円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,071円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約3,901,968円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約4,145,841円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1008.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1071.0
   }
 }

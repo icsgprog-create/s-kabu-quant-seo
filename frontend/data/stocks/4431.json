@@ -3,152 +3,152 @@
     "code": "4431",
     "name": "スマレジ",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3215.0,
-    "min_s_kabu_yen": 3215,
-    "unit_lot_yen": 321500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3060.0,
+    "min_s_kabu_yen": 3060,
+    "unit_lot_yen": 306000,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 0.75,
-    "raw_annual_return_pct": -1.28,
-    "capped_annual_return_pct": -1.28,
-    "geometric_growth_pct": -16.55,
-    "annual_volatility_pct": 55.27,
-    "max_drawdown_pct": -73.88,
-    "monthly_var_95_pct": -23.1,
-    "sharpe_ratio": -0.3,
-    "quant_score": 6.0,
+    "dividend_yield_pct": 0.78,
+    "raw_annual_return_pct": 6.53,
+    "capped_annual_return_pct": 6.53,
+    "geometric_growth_pct": -8.71,
+    "annual_volatility_pct": 55.21,
+    "max_drawdown_pct": -59.51,
+    "monthly_var_95_pct": -20.19,
+    "sharpe_ratio": -0.16,
+    "quant_score": 7.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 1607500,
+        "nisa_required_capital_yen": 1530000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 2019020
+        "specific_required_capital_yen": 1921680
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 8037500,
+        "nisa_required_capital_yen": 7650000,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 10088670
+        "specific_required_capital_yen": 9602280
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 16075000,
+        "nisa_required_capital_yen": 15300000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 20174125
+        "specific_required_capital_yen": 19201500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 48225000,
+        "nisa_required_capital_yen": 45900000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 60522375
+        "specific_required_capital_yen": 57604500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 80375000,
+        "nisa_required_capital_yen": 76500000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 100867410
+        "specific_required_capital_yen": 96004440
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110266,
-        "upper_90_yen": 182357,
-        "lower_10_yen": 68266
+        "median_yen": 114986,
+        "upper_90_yen": 190700,
+        "lower_10_yen": 70975
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 204410,
-        "upper_90_yen": 408248,
-        "lower_10_yen": 107772
+        "median_yen": 221208,
+        "upper_90_yen": 445813,
+        "lower_10_yen": 115507
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 284789,
-        "upper_90_yen": 656215,
-        "lower_10_yen": 133934
+        "median_yen": 319334,
+        "upper_90_yen": 748614,
+        "lower_10_yen": 147436
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 353414,
-        "upper_90_yen": 915924,
-        "lower_10_yen": 152121
+        "median_yen": 409981,
+        "upper_90_yen": 1091604,
+        "lower_10_yen": 171463
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 412006,
-        "upper_90_yen": 1180545,
-        "lower_10_yen": 165124
+        "median_yen": 493719,
+        "upper_90_yen": 1469609,
+        "lower_10_yen": 190056
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 462030,
-        "upper_90_yen": 1445176,
-        "lower_10_yen": 174598
+        "median_yen": 571075,
+        "upper_90_yen": 1878513,
+        "lower_10_yen": 204718
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 504740,
-        "upper_90_yen": 1706198,
-        "lower_10_yen": 181598
+        "median_yen": 642535,
+        "upper_90_yen": 2314807,
+        "lower_10_yen": 216440
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 541205,
-        "upper_90_yen": 1960921,
-        "lower_10_yen": 186825
+        "median_yen": 708548,
+        "upper_90_yen": 2775387,
+        "lower_10_yen": 225915
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 572339,
-        "upper_90_yen": 2207364,
-        "lower_10_yen": 190763
+        "median_yen": 769530,
+        "upper_90_yen": 3257441,
+        "lower_10_yen": 233639
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 598920,
-        "upper_90_yen": 2444100,
-        "lower_10_yen": 193751
+        "median_yen": 825864,
+        "upper_90_yen": 3758389,
+        "lower_10_yen": 239981
       }
     ]
   },
   "seo": {
     "seo_title": "スマレジ(4431)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スマレジ(4431)を1株(3,215円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スマレジ(4431)を1株(3,060円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,215円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは55.27%、幾何成長率は-16.55%",
-      "新NISAで月1万円の配当金を得るには5,000株（約16,075,000円）が必要"
+      "最小3,060円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは55.21%、幾何成長率は-8.71%",
+      "新NISAで月1万円の配当金を得るには5,000株（約15,300,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "スマレジは単元未満株（S株・かぶミニ等）を利用することで1株（約3,215円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は598,920円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り0.75%）です。月次95%VaR（最大想定損失率）は-23.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スマレジは単元未満株（S株・かぶミニ等）を利用することで1株（約3,060円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は825,864円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り0.78%）です。月次95%VaR（最大想定損失率）は-20.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スマレジは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,215円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,060円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約16,075,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約15,300,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3215.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3060.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6743",
     "name": "大同信号",
     "sector": "電気機器",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1027.0,
-    "min_s_kabu_yen": 1027,
-    "unit_lot_yen": 102700,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1050.0,
+    "min_s_kabu_yen": 1050,
+    "unit_lot_yen": 105000,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 3.41,
-    "raw_annual_return_pct": 12.9,
-    "capped_annual_return_pct": 12.9,
-    "geometric_growth_pct": 8.88,
-    "annual_volatility_pct": 28.34,
+    "dividend_yield_pct": 3.33,
+    "raw_annual_return_pct": 13.54,
+    "capped_annual_return_pct": 13.54,
+    "geometric_growth_pct": 9.45,
+    "annual_volatility_pct": 28.6,
     "max_drawdown_pct": -37.97,
-    "monthly_var_95_pct": -8.34,
-    "sharpe_ratio": 0.4,
-    "quant_score": 58.9,
+    "monthly_var_95_pct": -8.54,
+    "sharpe_ratio": 0.41,
+    "quant_score": 58.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 352261,
+        "nisa_required_capital_yen": 360150,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 442637
+        "specific_required_capital_yen": 452550
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1761305,
+        "nisa_required_capital_yen": 1800750,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2210104
+        "specific_required_capital_yen": 2259600
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 3521583,
+        "nisa_required_capital_yen": 3600450,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 4419181
+        "specific_required_capital_yen": 4518150
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 10563722,
+        "nisa_required_capital_yen": 10800300,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 13256516
+        "specific_required_capital_yen": 13553400
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 17605861,
+        "nisa_required_capital_yen": 18000150,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 22094878
+        "specific_required_capital_yen": 22589700
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128342,
-        "upper_90_yen": 166666,
-        "lower_10_yen": 99433
+        "median_yen": 128691,
+        "upper_90_yen": 167540,
+        "lower_10_yen": 99464
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 273469,
-        "upper_90_yen": 394582,
-        "lower_10_yen": 192011
+        "median_yen": 274931,
+        "upper_90_yen": 398163,
+        "lower_10_yen": 192366
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 437578,
-        "upper_90_yen": 687631,
-        "lower_10_yen": 284012
+        "median_yen": 441114,
+        "upper_90_yen": 696499,
+        "lower_10_yen": 285036
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 623151,
-        "upper_90_yen": 1055518,
-        "lower_10_yen": 377692
+        "median_yen": 629959,
+        "upper_90_yen": 1073226,
+        "lower_10_yen": 379774
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 832996,
-        "upper_90_yen": 1510918,
-        "lower_10_yen": 474444
+        "median_yen": 844556,
+        "upper_90_yen": 1542252,
+        "lower_10_yen": 478021
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1070285,
-        "upper_90_yen": 2069296,
-        "lower_10_yen": 575333
+        "median_yen": 1088417,
+        "upper_90_yen": 2120598,
+        "lower_10_yen": 580898
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1338610,
-        "upper_90_yen": 2749140,
-        "lower_10_yen": 681282
+        "median_yen": 1365534,
+        "upper_90_yen": 2828699,
+        "lower_10_yen": 689393
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1642030,
-        "upper_90_yen": 3572361,
-        "lower_10_yen": 793155
+        "median_yen": 1680440,
+        "upper_90_yen": 3690901,
+        "lower_10_yen": 804451
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1985134,
-        "upper_90_yen": 4564817,
-        "lower_10_yen": 911808
+        "median_yen": 2038289,
+        "upper_90_yen": 4736084,
+        "lower_10_yen": 927011
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2373113,
-        "upper_90_yen": 5756937,
-        "lower_10_yen": 1038113
+        "median_yen": 2444938,
+        "upper_90_yen": 5998425,
+        "lower_10_yen": 1058046
       }
     ]
   },
   "seo": {
     "seo_title": "大同信号(6743)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大同信号(6743)を1株(1,027円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大同信号(6743)を1株(1,050円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,027円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.34%、幾何成長率は8.88%",
-      "新NISAで月1万円の配当金を得るには3,429株（約3,521,583円）が必要"
+      "最小1,050円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.6%、幾何成長率は9.45%",
+      "新NISAで月1万円の配当金を得るには3,429株（約3,600,450円）が必要"
     ],
-    "accumulation_strategy_analysis": "大同信号は単元未満株（S株・かぶミニ等）を利用することで1株（約1,027円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,373,113円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り3.41%）です。月次95%VaR（最大想定損失率）は-8.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大同信号は単元未満株（S株・かぶミニ等）を利用することで1株（約1,050円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,444,938円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り3.33%）です。月次95%VaR（最大想定損失率）は-8.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大同信号は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,027円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,050円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約3,521,583円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約3,600,450円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1027.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1050.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "246A",
     "name": "アスア",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1015.0,
-    "min_s_kabu_yen": 1015,
-    "unit_lot_yen": 101500,
-    "dps_yen": 14.0,
-    "dividend_yield_pct": 1.38,
-    "raw_annual_return_pct": -1.45,
-    "capped_annual_return_pct": -1.45,
-    "geometric_growth_pct": -16.74,
-    "annual_volatility_pct": 55.3,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1019.0,
+    "min_s_kabu_yen": 1019,
+    "unit_lot_yen": 101900,
+    "dps_yen": 7.0,
+    "dividend_yield_pct": 0.69,
+    "raw_annual_return_pct": -1.21,
+    "capped_annual_return_pct": -1.21,
+    "geometric_growth_pct": -15.92,
+    "annual_volatility_pct": 54.25,
     "max_drawdown_pct": -61.97,
-    "monthly_var_95_pct": -22.62,
+    "monthly_var_95_pct": -22.43,
     "sharpe_ratio": -0.3,
-    "quant_score": 11.0,
+    "quant_score": 5.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 870870,
-        "specific_required_shares": 1076,
-        "specific_required_capital_yen": 1092140
+        "nisa_required_shares": 1715,
+        "nisa_required_capital_yen": 1747585,
+        "specific_required_shares": 2152,
+        "specific_required_capital_yen": 2192888
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 4350290,
-        "specific_required_shares": 5379,
-        "specific_required_capital_yen": 5459685
+        "nisa_required_shares": 8572,
+        "nisa_required_capital_yen": 8734868,
+        "specific_required_shares": 10757,
+        "specific_required_capital_yen": 10961383
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 8700580,
-        "specific_required_shares": 10757,
-        "specific_required_capital_yen": 10918355
+        "nisa_required_shares": 17143,
+        "nisa_required_capital_yen": 17468717,
+        "specific_required_shares": 21514,
+        "specific_required_capital_yen": 21922766
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 25715,
-        "nisa_required_capital_yen": 26100725,
-        "specific_required_shares": 32270,
-        "specific_required_capital_yen": 32754050
+        "nisa_required_shares": 51429,
+        "nisa_required_capital_yen": 52406151,
+        "specific_required_shares": 64540,
+        "specific_required_capital_yen": 65766260
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 42858,
-        "nisa_required_capital_yen": 43500870,
-        "specific_required_shares": 53784,
-        "specific_required_capital_yen": 54590760
+        "nisa_required_shares": 85715,
+        "nisa_required_capital_yen": 87343585,
+        "specific_required_shares": 107567,
+        "specific_required_capital_yen": 109610773
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110528,
-        "upper_90_yen": 182872,
-        "lower_10_yen": 68398
+        "median_yen": 110601,
+        "upper_90_yen": 181224,
+        "lower_10_yen": 69051
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 205317,
-        "upper_90_yen": 410437,
-        "lower_10_yen": 108154
+        "median_yen": 205574,
+        "upper_90_yen": 405460,
+        "lower_10_yen": 109543
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 286610,
-        "upper_90_yen": 661389,
-        "lower_10_yen": 134596
+        "median_yen": 287127,
+        "upper_90_yen": 651878,
+        "lower_10_yen": 136640
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 356327,
-        "upper_90_yen": 925426,
-        "lower_10_yen": 153059
+        "median_yen": 357155,
+        "upper_90_yen": 910469,
+        "lower_10_yen": 155658
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 416118,
-        "upper_90_yen": 1195684,
-        "lower_10_yen": 166317
+        "median_yen": 417289,
+        "upper_90_yen": 1174598,
+        "lower_10_yen": 169378
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 467395,
-        "upper_90_yen": 1467185,
-        "lower_10_yen": 176020
+        "median_yen": 468925,
+        "upper_90_yen": 1439481,
+        "lower_10_yen": 179462
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 511370,
-        "upper_90_yen": 1736201,
-        "lower_10_yen": 183220
+        "median_yen": 513264,
+        "upper_90_yen": 1701552,
+        "lower_10_yen": 186976
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 549084,
-        "upper_90_yen": 1999920,
-        "lower_10_yen": 188620
+        "median_yen": 551338,
+        "upper_90_yen": 1958134,
+        "lower_10_yen": 192633
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 581428,
-        "upper_90_yen": 2256225,
-        "lower_10_yen": 192707
+        "median_yen": 584032,
+        "upper_90_yen": 2207226,
+        "lower_10_yen": 196929
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 609167,
-        "upper_90_yen": 2503552,
-        "lower_10_yen": 195821
+        "median_yen": 612106,
+        "upper_90_yen": 2447357,
+        "lower_10_yen": 200215
       }
     ]
   },
   "seo": {
     "seo_title": "アスア(246A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アスア(246A)を1株(1,015円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アスア(246A)を1株(1,019円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,015円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは55.3%、幾何成長率は-16.74%",
-      "新NISAで月1万円の配当金を得るには8,572株（約8,700,580円）が必要"
+      "最小1,019円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.25%、幾何成長率は-15.92%",
+      "新NISAで月1万円の配当金を得るには17,143株（約17,468,717円）が必要"
     ],
-    "accumulation_strategy_analysis": "アスアは単元未満株（S株・かぶミニ等）を利用することで1株（約1,015円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は609,167円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり14.0円（利回り1.38%）です。月次95%VaR（最大想定損失率）は-22.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アスアは単元未満株（S株・かぶミニ等）を利用することで1株（約1,019円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は612,106円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り0.69%）です。月次95%VaR（最大想定損失率）は-22.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アスアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,015円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,019円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,572株（元本目安：約8,700,580円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約17,468,717円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1015.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1019.0
   }
 }

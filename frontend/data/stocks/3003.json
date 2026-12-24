@@ -3,152 +3,152 @@
     "code": "3003",
     "name": "ヒューリック",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1983.0,
-    "min_s_kabu_yen": 1983,
-    "unit_lot_yen": 198300,
-    "dps_yen": 73.0,
-    "dividend_yield_pct": 3.68,
-    "raw_annual_return_pct": 15.62,
-    "capped_annual_return_pct": 15.62,
-    "geometric_growth_pct": 13.2,
-    "annual_volatility_pct": 22.0,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1957.0,
+    "min_s_kabu_yen": 1957,
+    "unit_lot_yen": 195700,
+    "dps_yen": 67.0,
+    "dividend_yield_pct": 3.42,
+    "raw_annual_return_pct": 15.24,
+    "capped_annual_return_pct": 15.24,
+    "geometric_growth_pct": 12.85,
+    "annual_volatility_pct": 21.88,
     "max_drawdown_pct": -21.2,
     "monthly_var_95_pct": -6.73,
-    "sharpe_ratio": 0.72,
-    "quant_score": 75.5,
+    "sharpe_ratio": 0.7,
+    "quant_score": 73.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 165,
-        "nisa_required_capital_yen": 327195,
-        "specific_required_shares": 207,
-        "specific_required_capital_yen": 410481
+        "nisa_required_shares": 180,
+        "nisa_required_capital_yen": 352260,
+        "specific_required_shares": 225,
+        "specific_required_capital_yen": 440325
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 822,
-        "nisa_required_capital_yen": 1630026,
-        "specific_required_shares": 1032,
-        "specific_required_capital_yen": 2046456
+        "nisa_required_shares": 896,
+        "nisa_required_capital_yen": 1753472,
+        "specific_required_shares": 1124,
+        "specific_required_capital_yen": 2199668
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 3260052,
-        "specific_required_shares": 2063,
-        "specific_required_capital_yen": 4090929
+        "nisa_required_shares": 1792,
+        "nisa_required_capital_yen": 3506944,
+        "specific_required_shares": 2248,
+        "specific_required_capital_yen": 4399336
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 4932,
-        "nisa_required_capital_yen": 9780156,
-        "specific_required_shares": 6189,
-        "specific_required_capital_yen": 12272787
+        "nisa_required_shares": 5374,
+        "nisa_required_capital_yen": 10516918,
+        "specific_required_shares": 6743,
+        "specific_required_capital_yen": 13196051
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 8220,
-        "nisa_required_capital_yen": 16300260,
-        "specific_required_shares": 10315,
-        "specific_required_capital_yen": 20454645
+        "nisa_required_shares": 8956,
+        "nisa_required_capital_yen": 17526892,
+        "specific_required_shares": 11239,
+        "specific_required_capital_yen": 21994723
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131643,
-        "upper_90_yen": 161286,
-        "lower_10_yen": 107841
+        "median_yen": 131202,
+        "upper_90_yen": 160548,
+        "lower_10_yen": 107608
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287492,
-        "upper_90_yen": 382585,
-        "lower_10_yen": 217715
+        "median_yen": 285591,
+        "upper_90_yen": 379339,
+        "lower_10_yen": 216668
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 471996,
-        "upper_90_yen": 672032,
-        "lower_10_yen": 335401
+        "median_yen": 467264,
+        "upper_90_yen": 663627,
+        "lower_10_yen": 332840
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 690425,
-        "upper_90_yen": 1043649,
-        "lower_10_yen": 463849
+        "median_yen": 681044,
+        "upper_90_yen": 1026260,
+        "lower_10_yen": 458926
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 949015,
-        "upper_90_yen": 1515596,
-        "lower_10_yen": 605588
+        "median_yen": 932605,
+        "upper_90_yen": 1483845,
+        "lower_10_yen": 597274
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1255153,
-        "upper_90_yen": 2110541,
-        "lower_10_yen": 763162
+        "median_yen": 1228624,
+        "upper_90_yen": 2057009,
+        "lower_10_yen": 750201
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1617579,
-        "upper_90_yen": 2856458,
-        "lower_10_yen": 939302
+        "median_yen": 1576957,
+        "upper_90_yen": 2771060,
+        "lower_10_yen": 920170
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2046645,
-        "upper_90_yen": 3787701,
-        "lower_10_yen": 1137035
+        "median_yen": 1986851,
+        "upper_90_yen": 3656886,
+        "lower_10_yen": 1109879
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2554602,
-        "upper_90_yen": 4946349,
-        "lower_10_yen": 1359769
+        "median_yen": 2469184,
+        "upper_90_yen": 4752080,
+        "lower_10_yen": 1322343
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3155956,
-        "upper_90_yen": 6383855,
-        "lower_10_yen": 1611377
+        "median_yen": 3036758,
+        "upper_90_yen": 6102318,
+        "lower_10_yen": 1560964
       }
     ]
   },
   "seo": {
     "seo_title": "ヒューリック(3003)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヒューリック(3003)を1株(1,983円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ヒューリック(3003)を1株(1,957円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,983円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.0%、幾何成長率は13.2%",
-      "新NISAで月1万円の配当金を得るには1,644株（約3,260,052円）が必要"
+      "最小1,957円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.88%、幾何成長率は12.85%",
+      "新NISAで月1万円の配当金を得るには1,792株（約3,506,944円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヒューリックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,983円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,155,956円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.68%）です。月次95%VaR（最大想定損失率）は-6.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ヒューリックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,957円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,036,758円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.0円（利回り3.42%）です。月次95%VaR（最大想定損失率）は-6.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ヒューリックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,983円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,957円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,260,052円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,792株（元本目安：約3,506,944円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1983.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1957.0
   }
 }

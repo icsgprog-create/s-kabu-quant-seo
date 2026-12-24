@@ -3,20 +3,20 @@
     "code": "5262",
     "name": "日本ヒューム",
     "sector": "ガラス・土石製品",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 921.0,
     "min_s_kabu_yen": 921,
     "unit_lot_yen": 92100,
     "dps_yen": 26.0,
     "dividend_yield_pct": 2.82,
-    "raw_annual_return_pct": 21.74,
+    "raw_annual_return_pct": 22.95,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 11.76,
-    "annual_volatility_pct": 40.59,
-    "max_drawdown_pct": -61.25,
-    "monthly_var_95_pct": -13.74,
+    "geometric_growth_pct": 11.75,
+    "annual_volatility_pct": 40.61,
+    "max_drawdown_pct": -63.19,
+    "monthly_var_95_pct": -14.25,
     "sharpe_ratio": 0.33,
-    "quant_score": 40.4,
+    "quant_score": 40.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129979,
-        "upper_90_yen": 189455,
-        "lower_10_yen": 90291
+        "median_yen": 129973,
+        "upper_90_yen": 189480,
+        "lower_10_yen": 90272
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280367,
-        "upper_90_yen": 476785,
-        "lower_10_yen": 169293
+        "median_yen": 280343,
+        "upper_90_yen": 476862,
+        "lower_10_yen": 169242
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 454368,
-        "upper_90_yen": 876256,
-        "lower_10_yen": 245252
+        "median_yen": 454311,
+        "upper_90_yen": 876408,
+        "lower_10_yen": 245158
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 655691,
-        "upper_90_yen": 1413013,
-        "lower_10_yen": 320883
+        "median_yen": 655580,
+        "upper_90_yen": 1413262,
+        "lower_10_yen": 320734
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 888625,
-        "upper_90_yen": 2119921,
-        "lower_10_yen": 397732
+        "median_yen": 888433,
+        "upper_90_yen": 2120287,
+        "lower_10_yen": 397517
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1158134,
-        "upper_90_yen": 3038311,
-        "lower_10_yen": 476901
+        "median_yen": 1157828,
+        "upper_90_yen": 3038808,
+        "lower_10_yen": 476608
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1469960,
-        "upper_90_yen": 4219510,
-        "lower_10_yen": 559291
+        "median_yen": 1469500,
+        "upper_90_yen": 4220144,
+        "lower_10_yen": 558907
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1830749,
-        "upper_90_yen": 5726897,
-        "lower_10_yen": 645709
+        "median_yen": 1830082,
+        "upper_90_yen": 5727658,
+        "lower_10_yen": 645219
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2248188,
-        "upper_90_yen": 7638458,
-        "lower_10_yen": 736927
+        "median_yen": 2247250,
+        "upper_90_yen": 7639317,
+        "lower_10_yen": 736314
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2731173,
-        "upper_90_yen": 10049939,
-        "lower_10_yen": 833719
+        "median_yen": 2729885,
+        "upper_90_yen": 10050834,
+        "lower_10_yen": 832964
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "日本ヒューム(5262)を1株(921円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小921円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.59%、幾何成長率は11.76%",
+      "過去5年の年率ボラティリティは40.61%、幾何成長率は11.75%",
       "新NISAで月1万円の配当金を得るには4,616株（約4,251,336円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本ヒュームは単元未満株（S株・かぶミニ等）を利用することで1株（約921円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,731,173円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り2.82%）です。月次95%VaR（最大想定損失率）は-13.74%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本ヒュームは単元未満株（S株・かぶミニ等）を利用することで1株（約921円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,729,885円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り2.82%）です。月次95%VaR（最大想定損失率）は-14.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本ヒュームは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 921.0
   }
 }

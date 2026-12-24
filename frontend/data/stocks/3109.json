@@ -3,153 +3,153 @@
     "code": "3109",
     "name": "シキボウ",
     "sector": "繊維製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1005.0,
-    "min_s_kabu_yen": 1005,
-    "unit_lot_yen": 100500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1010.0,
+    "min_s_kabu_yen": 1010,
+    "unit_lot_yen": 101000,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 4.98,
-    "raw_annual_return_pct": 6.89,
-    "capped_annual_return_pct": 6.89,
-    "geometric_growth_pct": 5.59,
-    "annual_volatility_pct": 16.13,
+    "dividend_yield_pct": 4.95,
+    "raw_annual_return_pct": 7.68,
+    "capped_annual_return_pct": 7.68,
+    "geometric_growth_pct": 6.38,
+    "annual_volatility_pct": 16.07,
     "max_drawdown_pct": -21.62,
     "monthly_var_95_pct": -5.8,
-    "sharpe_ratio": 0.59,
-    "quant_score": 88.5,
+    "sharpe_ratio": 0.64,
+    "quant_score": 89.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 241200,
+        "nisa_required_capital_yen": 242400,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 303510
+        "specific_required_capital_yen": 305020
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1206000,
+        "nisa_required_capital_yen": 1212000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1513530
+        "specific_required_capital_yen": 1521060
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2412000,
+        "nisa_required_capital_yen": 2424000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3027060
+        "specific_required_capital_yen": 3042120
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 7236000,
+        "nisa_required_capital_yen": 7272000,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 9081180
+        "specific_required_capital_yen": 9126360
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 12060000,
+        "nisa_required_capital_yen": 12120000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 15135300
+        "specific_required_capital_yen": 15210600
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127125,
-        "upper_90_yen": 147365,
-        "lower_10_yen": 109881
+        "median_yen": 127666,
+        "upper_90_yen": 147931,
+        "lower_10_yen": 110393
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 268412,
-        "upper_90_yen": 329966,
-        "lower_10_yen": 219265
+        "median_yen": 270654,
+        "upper_90_yen": 332576,
+        "lower_10_yen": 221185
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 425439,
-        "upper_90_yen": 548325,
-        "lower_10_yen": 332226
+        "median_yen": 430802,
+        "upper_90_yen": 555031,
+        "lower_10_yen": 336518
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 599960,
-        "upper_90_yen": 805896,
-        "lower_10_yen": 450505
+        "median_yen": 610170,
+        "upper_90_yen": 819411,
+        "lower_10_yen": 458241
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 793924,
-        "upper_90_yen": 1107297,
-        "lower_10_yen": 575353
+        "median_yen": 811065,
+        "upper_90_yen": 1131118,
+        "lower_10_yen": 587742
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1009496,
-        "upper_90_yen": 1458074,
-        "lower_10_yen": 707856
+        "median_yen": 1036071,
+        "upper_90_yen": 1496640,
+        "lower_10_yen": 726272
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1249085,
-        "upper_90_yen": 1864681,
-        "lower_10_yen": 849050
+        "median_yen": 1288080,
+        "upper_90_yen": 1923559,
+        "lower_10_yen": 875053
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1515365,
-        "upper_90_yen": 2334541,
-        "lower_10_yen": 999975
+        "median_yen": 1570335,
+        "upper_90_yen": 2420643,
+        "lower_10_yen": 1035341
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1811311,
-        "upper_90_yen": 2876131,
-        "lower_10_yen": 1161708
+        "median_yen": 1886463,
+        "upper_90_yen": 2997979,
+        "lower_10_yen": 1208460
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2140227,
-        "upper_90_yen": 3499108,
-        "lower_10_yen": 1335383
+        "median_yen": 2240532,
+        "upper_90_yen": 3667136,
+        "lower_10_yen": 1395824
       }
     ]
   },
   "seo": {
     "code": "3109",
-    "seo_title": "シキボウ(3109)の配当利回り4.98%と1株投資・新NISAシミュレーション",
-    "meta_description": "シキボウ(3109)の単元未満株(S株)分析。1株1005円、配当利回り4.98%、年間配当50円。年率ボラティリティ16.13%のリスクと10年積立試算。",
+    "seo_title": "シキボウ(3109)の新NISA・1株投資分析｜配当利回り4.95%と低ボラティリティ",
+    "meta_description": "シキボウ(3109)の1株投資および新NISA積立データ解説。配当利回り4.95%、年率ボラティリティ16.07%、月次VaR-5.80%の安定性指標を分析。",
     "summary_points": [
-      "1株約1,005円と手頃な価格で端株積立が始めやすい",
-      "配当利回り4.98%、年間配当金は1株あたり50円",
-      "年率ボラティリティ16.13%、月次VaR-5.80%と中位のリスク特性"
+      "1株あたり1,010円から手軽に積立投資が可能",
+      "配当利回り4.95%（年間配当50.0円）",
+      "年率ボラティリティ16.07%と比較的低い価格変動率"
     ],
-    "accumulation_strategy_analysis": "1株約1,005円と非常に買いやすい価格で、月1万円積立では10年間で2,400株(元本約241万円)の保有に達します。幾何平均成長率は5.59%、10年保有時の中央値試算額は214万227円となっており、少額からの定期買付によるドルコスト平均法を活用しやすい水準です。",
-    "dividend_and_risk_commentary": "配当利回りは4.98%と約5%前後の良好な水準です。年率ボラティリティは16.13%、月次VaR(95%)は-5.80%となっています。繊維事業から産業材・不動産などへの多角化が進む一方、原材料費や市況の影響に伴う利益変動リスクには配慮が必要です。",
+    "accumulation_strategy_analysis": "1株あたり1,010円とほぼ1,000円前後の端数が出にくい価格水準で、定期定額投資の枠組みに組み入れやすい銘柄です。月1万円の積立を実施した場合、10年間で2,400株、投資元本2,424,000円となり、10年後中央値資産は2,240,532円と試算されます。幾何平均成長率は6.38%と穏やかな伸びを示しており、急激な値上がり益よりも安定的な配当回収を狙う設計です。",
+    "dividend_and_risk_commentary": "配当利回りは4.95%と堅調な水準です。年率ボラティリティは16.07%、月次VaR(95%)は-5.80%と、今回分析対象の銘柄群の中でもリスク指標が低めに抑えられています。繊維セクター特有の原材料価格の変動や産業資材の市況影響を受けるものの、株価の値動き自体は比較的落ち着いた推移を見せています。",
     "faqs": [
       {
-        "question": "シキボウの1株投資に必要な資金はいくらですか？",
-        "answer": "約1,005円から投資可能で、約1万円あれば10株前後をまとめて買い付けることができます。"
+        "question": "シキボウの価格変動リスクはどの程度ですか？",
+        "answer": "年率ボラティリティ16.07%、月次VaR-5.80%となっており、中小型株の中では変動幅が比較的穏やかな傾向です。"
       },
       {
-        "question": "シキボウの配当金はいつ受け取れますか？",
-        "answer": "期末配当や中間配当の権利確定日(通常3月末・9月末)から約2〜3ヶ月後に支払われるのが一般的です。"
+        "question": "1株投資で受け取れる年間配当は？",
+        "answer": "1株あたり年間50.0円の配当金が予定されています。"
       }
     ],
     "is_ai_generated": true,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1005.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1010.0
   }
 }

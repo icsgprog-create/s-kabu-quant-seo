@@ -3,18 +3,18 @@
     "code": "2484",
     "name": "出前館",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 159.0,
-    "min_s_kabu_yen": 159,
-    "unit_lot_yen": 15900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 170.0,
+    "min_s_kabu_yen": 170,
+    "unit_lot_yen": 17000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -38.42,
+    "raw_annual_return_pct": -30.07,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -28.74,
-    "annual_volatility_pct": 52.41,
-    "max_drawdown_pct": -89.44,
-    "monthly_var_95_pct": -23.66,
+    "annual_volatility_pct": 52.43,
+    "max_drawdown_pct": -88.06,
+    "monthly_var_95_pct": -22.9,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103054,
-        "upper_90_yen": 165092,
-        "lower_10_yen": 65718
+        "median_yen": 103050,
+        "upper_90_yen": 165109,
+        "lower_10_yen": 65706
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 180370,
-        "upper_90_yen": 341854,
-        "lower_10_yen": 99745
+        "median_yen": 180355,
+        "upper_90_yen": 341893,
+        "lower_10_yen": 99720
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 238375,
-        "upper_90_yen": 510282,
-        "lower_10_yen": 119795
+        "median_yen": 238349,
+        "upper_90_yen": 510340,
+        "lower_10_yen": 119760
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 281893,
-        "upper_90_yen": 663722,
-        "lower_10_yen": 132171
+        "median_yen": 281854,
+        "upper_90_yen": 663793,
+        "lower_10_yen": 132127
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 314543,
-        "upper_90_yen": 799886,
-        "lower_10_yen": 140015
+        "median_yen": 314491,
+        "upper_90_yen": 799965,
+        "lower_10_yen": 139965
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 339038,
-        "upper_90_yen": 918589,
-        "lower_10_yen": 145078
+        "median_yen": 338974,
+        "upper_90_yen": 918670,
+        "lower_10_yen": 145024
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 357415,
-        "upper_90_yen": 1020722,
-        "lower_10_yen": 148390
+        "median_yen": 357341,
+        "upper_90_yen": 1020801,
+        "lower_10_yen": 148332
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 371202,
-        "upper_90_yen": 1107709,
-        "lower_10_yen": 150578
+        "median_yen": 371120,
+        "upper_90_yen": 1107782,
+        "lower_10_yen": 150517
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 381546,
-        "upper_90_yen": 1181192,
-        "lower_10_yen": 152035
+        "median_yen": 381456,
+        "upper_90_yen": 1181256,
+        "lower_10_yen": 151973
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 389306,
-        "upper_90_yen": 1242848,
-        "lower_10_yen": 153013
+        "median_yen": 389210,
+        "upper_90_yen": 1242902,
+        "lower_10_yen": 152949
       }
     ]
   },
   "seo": {
     "seo_title": "出前館(2484)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "出前館(2484)を1株(159円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "出前館(2484)を1株(170円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小159円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.41%、幾何成長率は-28.74%",
+      "最小170円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.43%、幾何成長率は-28.74%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "出前館は単元未満株（S株・かぶミニ等）を利用することで1株（約159円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は389,306円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "出前館は単元未満株（S株・かぶミニ等）を利用することで1株（約170円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は389,210円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-22.9%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "出前館は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約159円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約170円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 159.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 170.0
   }
 }

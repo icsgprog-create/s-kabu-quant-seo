@@ -3,152 +3,152 @@
     "code": "3359",
     "name": "ｃｏｔｔａ",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 438.0,
-    "min_s_kabu_yen": 438,
-    "unit_lot_yen": 43800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 432.0,
+    "min_s_kabu_yen": 432,
+    "unit_lot_yen": 43200,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 2.28,
-    "raw_annual_return_pct": -5.18,
-    "capped_annual_return_pct": -5.18,
-    "geometric_growth_pct": -12.68,
-    "annual_volatility_pct": 38.71,
+    "dividend_yield_pct": 2.31,
+    "raw_annual_return_pct": -4.63,
+    "capped_annual_return_pct": -4.63,
+    "geometric_growth_pct": -11.96,
+    "annual_volatility_pct": 38.27,
     "max_drawdown_pct": -53.21,
     "monthly_var_95_pct": -15.76,
-    "sharpe_ratio": -0.29,
-    "quant_score": 24.6,
+    "sharpe_ratio": -0.28,
+    "quant_score": 25.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 525600,
+        "nisa_required_capital_yen": 518400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 659628
+        "specific_required_capital_yen": 650592
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 2628000,
+        "nisa_required_capital_yen": 2592000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 3298140
+        "specific_required_capital_yen": 3252960
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 5256000,
+        "nisa_required_capital_yen": 5184000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 6596280
+        "specific_required_capital_yen": 6505920
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 15768000,
+        "nisa_required_capital_yen": 15552000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 19787964
+        "specific_required_capital_yen": 19516896
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 26280000,
+        "nisa_required_capital_yen": 25920000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 32980086
+        "specific_required_capital_yen": 32528304
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113482,
-        "upper_90_yen": 161292,
-        "lower_10_yen": 80770
+        "median_yen": 113938,
+        "upper_90_yen": 161326,
+        "lower_10_yen": 81382
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 215761,
-        "upper_90_yen": 350127,
-        "lower_10_yen": 136355
+        "median_yen": 217402,
+        "upper_90_yen": 351056,
+        "lower_10_yen": 137990
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 307943,
-        "upper_90_yen": 553093,
-        "lower_10_yen": 178306
+        "median_yen": 311357,
+        "upper_90_yen": 556112,
+        "lower_10_yen": 181124
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 391026,
-        "upper_90_yen": 764174,
-        "lower_10_yen": 211055
+        "median_yen": 396676,
+        "upper_90_yen": 770626,
+        "lower_10_yen": 215106
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 465907,
-        "upper_90_yen": 979496,
-        "lower_10_yen": 237125
+        "median_yen": 474153,
+        "upper_90_yen": 990793,
+        "lower_10_yen": 242400
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 533396,
-        "upper_90_yen": 1196288,
-        "lower_10_yen": 258154
+        "median_yen": 544509,
+        "upper_90_yen": 1213856,
+        "lower_10_yen": 264611
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 594223,
-        "upper_90_yen": 1412463,
-        "lower_10_yen": 275283
+        "median_yen": 608398,
+        "upper_90_yen": 1437707,
+        "lower_10_yen": 282859
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 649045,
-        "upper_90_yen": 1626415,
-        "lower_10_yen": 289340
+        "median_yen": 666415,
+        "upper_90_yen": 1660691,
+        "lower_10_yen": 297964
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 698455,
-        "upper_90_yen": 1836891,
-        "lower_10_yen": 300946
+        "median_yen": 719098,
+        "upper_90_yen": 1881491,
+        "lower_10_yen": 310542
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 742988,
-        "upper_90_yen": 2042917,
-        "lower_10_yen": 310577
+        "median_yen": 766940,
+        "upper_90_yen": 2099049,
+        "lower_10_yen": 321068
       }
     ]
   },
   "seo": {
     "seo_title": "ｃｏｔｔａ(3359)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ｃｏｔｔａ(3359)を1株(438円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ｃｏｔｔａ(3359)を1株(432円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小438円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.71%、幾何成長率は-12.68%",
-      "新NISAで月1万円の配当金を得るには12,000株（約5,256,000円）が必要"
+      "最小432円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは38.27%、幾何成長率は-11.96%",
+      "新NISAで月1万円の配当金を得るには12,000株（約5,184,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ｃｏｔｔａは単元未満株（S株・かぶミニ等）を利用することで1株（約438円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は742,988円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.28%）です。月次95%VaR（最大想定損失率）は-15.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ｃｏｔｔａは単元未満株（S株・かぶミニ等）を利用することで1株（約432円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は766,940円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.31%）です。月次95%VaR（最大想定損失率）は-15.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ｃｏｔｔａは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約438円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約432円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約5,256,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約5,184,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 438.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 432.0
   }
 }

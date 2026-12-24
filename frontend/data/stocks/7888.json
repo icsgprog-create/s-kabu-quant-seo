@@ -3,152 +3,152 @@
     "code": "7888",
     "name": "三光合成",
     "sector": "化学",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 803.0,
-    "min_s_kabu_yen": 803,
-    "unit_lot_yen": 80300,
-    "dps_yen": 28.0,
-    "dividend_yield_pct": 3.49,
-    "raw_annual_return_pct": 17.0,
-    "capped_annual_return_pct": 17.0,
-    "geometric_growth_pct": 9.71,
-    "annual_volatility_pct": 38.16,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 832.0,
+    "min_s_kabu_yen": 832,
+    "unit_lot_yen": 83200,
+    "dps_yen": 30.0,
+    "dividend_yield_pct": 3.61,
+    "raw_annual_return_pct": 19.84,
+    "capped_annual_return_pct": 19.84,
+    "geometric_growth_pct": 12.63,
+    "annual_volatility_pct": 37.99,
     "max_drawdown_pct": -36.27,
     "monthly_var_95_pct": -15.32,
-    "sharpe_ratio": 0.32,
-    "quant_score": 47.7,
+    "sharpe_ratio": 0.4,
+    "quant_score": 50.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 429,
-        "nisa_required_capital_yen": 344487,
-        "specific_required_shares": 538,
-        "specific_required_capital_yen": 432014
+        "nisa_required_shares": 400,
+        "nisa_required_capital_yen": 332800,
+        "specific_required_shares": 502,
+        "specific_required_capital_yen": 417664
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 2143,
-        "nisa_required_capital_yen": 1720829,
-        "specific_required_shares": 2690,
-        "specific_required_capital_yen": 2160070
+        "nisa_required_shares": 2000,
+        "nisa_required_capital_yen": 1664000,
+        "specific_required_shares": 2510,
+        "specific_required_capital_yen": 2088320
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 3441658,
-        "specific_required_shares": 5379,
-        "specific_required_capital_yen": 4319337
+        "nisa_required_shares": 4000,
+        "nisa_required_capital_yen": 3328000,
+        "specific_required_shares": 5020,
+        "specific_required_capital_yen": 4176640
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 12858,
-        "nisa_required_capital_yen": 10324974,
-        "specific_required_shares": 16135,
-        "specific_required_capital_yen": 12956405
+        "nisa_required_shares": 12000,
+        "nisa_required_capital_yen": 9984000,
+        "specific_required_shares": 15060,
+        "specific_required_capital_yen": 12529920
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 21429,
-        "nisa_required_capital_yen": 17207487,
-        "specific_required_shares": 26892,
-        "specific_required_capital_yen": 21594276
+        "nisa_required_shares": 20000,
+        "nisa_required_capital_yen": 16640000,
+        "specific_required_shares": 25099,
+        "specific_required_capital_yen": 20882368
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128987,
-        "upper_90_yen": 183682,
-        "lower_10_yen": 91581
+        "median_yen": 131171,
+        "upper_90_yen": 186660,
+        "lower_10_yen": 93187
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276175,
-        "upper_90_yen": 454126,
-        "lower_10_yen": 171949
+        "median_yen": 285460,
+        "upper_90_yen": 469522,
+        "lower_10_yen": 177616
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 444132,
-        "upper_90_yen": 820930,
-        "lower_10_yen": 249006
+        "median_yen": 466941,
+        "upper_90_yen": 864634,
+        "lower_10_yen": 261134
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 635789,
-        "upper_90_yen": 1302707,
-        "lower_10_yen": 325356
+        "median_yen": 680405,
+        "upper_90_yen": 1399204,
+        "lower_10_yen": 346493
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 854491,
-        "upper_90_yen": 1923669,
-        "lower_10_yen": 402467
+        "median_yen": 931489,
+        "upper_90_yen": 2109012,
+        "lower_10_yen": 435406
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1104052,
-        "upper_90_yen": 2713824,
-        "lower_10_yen": 481358
+        "median_yen": 1226824,
+        "upper_90_yen": 3039552,
+        "lower_10_yen": 529223
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1388829,
-        "upper_90_yen": 3709806,
-        "lower_10_yen": 562844
+        "median_yen": 1574208,
+        "upper_90_yen": 4248038,
+        "lower_10_yen": 629154
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1713789,
-        "upper_90_yen": 4956033,
-        "lower_10_yen": 647635
+        "median_yen": 1982815,
+        "upper_90_yen": 5806052,
+        "lower_10_yen": 736385
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2084603,
-        "upper_90_yen": 6506165,
-        "lower_10_yen": 736391
+        "median_yen": 2463433,
+        "upper_90_yen": 7802872,
+        "lower_10_yen": 852133
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2507742,
-        "upper_90_yen": 8424862,
-        "lower_10_yen": 829756
+        "median_yen": 3028754,
+        "upper_90_yen": 10349607,
+        "lower_10_yen": 977686
       }
     ]
   },
   "seo": {
     "seo_title": "三光合成(7888)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三光合成(7888)を1株(803円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三光合成(7888)を1株(832円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小803円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.16%、幾何成長率は9.71%",
-      "新NISAで月1万円の配当金を得るには4,286株（約3,441,658円）が必要"
+      "最小832円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.99%、幾何成長率は12.63%",
+      "新NISAで月1万円の配当金を得るには4,000株（約3,328,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "三光合成は単元未満株（S株・かぶミニ等）を利用することで1株（約803円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,507,742円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り3.49%）です。月次95%VaR（最大想定損失率）は-15.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三光合成は単元未満株（S株・かぶミニ等）を利用することで1株（約832円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,028,754円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り3.61%）です。月次95%VaR（最大想定損失率）は-15.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三光合成は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約803円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約832円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約3,441,658円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約3,328,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 803.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 832.0
   }
 }

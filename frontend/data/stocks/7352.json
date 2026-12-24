@@ -3,152 +3,152 @@
     "code": "7352",
     "name": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 298.0,
-    "min_s_kabu_yen": 298,
-    "unit_lot_yen": 29800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 345.0,
+    "min_s_kabu_yen": 345,
+    "unit_lot_yen": 34500,
     "dps_yen": 1.0,
-    "dividend_yield_pct": 0.34,
-    "raw_annual_return_pct": 6.05,
-    "capped_annual_return_pct": 6.05,
-    "geometric_growth_pct": -16.91,
-    "annual_volatility_pct": 67.77,
-    "max_drawdown_pct": -84.92,
-    "monthly_var_95_pct": -25.97,
-    "sharpe_ratio": -0.26,
-    "quant_score": 2.7,
+    "dividend_yield_pct": 0.29,
+    "raw_annual_return_pct": 9.85,
+    "capped_annual_return_pct": 9.85,
+    "geometric_growth_pct": -12.99,
+    "annual_volatility_pct": 67.59,
+    "max_drawdown_pct": -85.02,
+    "monthly_var_95_pct": -26.66,
+    "sharpe_ratio": -0.2,
+    "quant_score": 2.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3576000,
+        "nisa_required_capital_yen": 4140000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 4487880
+        "specific_required_capital_yen": 5195700
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 17880000,
+        "nisa_required_capital_yen": 20700000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 22438506
+        "specific_required_capital_yen": 25977465
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 35760000,
+        "nisa_required_capital_yen": 41400000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 44876714
+        "specific_required_capital_yen": 51954585
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 360000,
-        "nisa_required_capital_yen": 107280000,
+        "nisa_required_capital_yen": 124200000,
         "specific_required_shares": 451779,
-        "specific_required_capital_yen": 134630142
+        "specific_required_capital_yen": 155863755
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 600000,
-        "nisa_required_capital_yen": 178800000,
+        "nisa_required_capital_yen": 207000000,
         "specific_required_shares": 752965,
-        "specific_required_capital_yen": 224383570
+        "specific_required_capital_yen": 259772925
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109819,
-        "upper_90_yen": 204048,
-        "lower_10_yen": 61236
+        "median_yen": 112098,
+        "upper_90_yen": 208360,
+        "lower_10_yen": 62467
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 202861,
-        "upper_90_yen": 476343,
-        "lower_10_yen": 93358
+        "median_yen": 210827,
+        "upper_90_yen": 496818,
+        "lower_10_yen": 96607
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 281689,
-        "upper_90_yen": 790196,
-        "lower_10_yen": 113279
+        "median_yen": 297782,
+        "upper_90_yen": 842092,
+        "lower_10_yen": 118641
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 348474,
-        "upper_90_yen": 1131767,
-        "lower_10_yen": 126395
+        "median_yen": 374366,
+        "upper_90_yen": 1232415,
+        "lower_10_yen": 133734
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 405057,
-        "upper_90_yen": 1491186,
-        "lower_10_yen": 135334
+        "median_yen": 441817,
+        "upper_90_yen": 1659103,
+        "lower_10_yen": 144433
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 452996,
-        "upper_90_yen": 1860826,
-        "lower_10_yen": 141569
+        "median_yen": 501224,
+        "upper_90_yen": 2115025,
+        "lower_10_yen": 152196
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 493612,
-        "upper_90_yen": 2234619,
-        "lower_10_yen": 145992
+        "median_yen": 553547,
+        "upper_90_yen": 2594061,
+        "lower_10_yen": 157924
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 528023,
-        "upper_90_yen": 2607689,
-        "lower_10_yen": 149173
+        "median_yen": 599629,
+        "upper_90_yen": 3090852,
+        "lower_10_yen": 162208
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 557176,
-        "upper_90_yen": 2976125,
-        "lower_10_yen": 151484
+        "median_yen": 640215,
+        "upper_90_yen": 3600660,
+        "lower_10_yen": 165445
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 581876,
-        "upper_90_yen": 3336816,
-        "lower_10_yen": 153178
+        "median_yen": 675961,
+        "upper_90_yen": 4119282,
+        "lower_10_yen": 167912
       }
     ]
   },
   "seo": {
     "seo_title": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ(7352)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ(7352)を1株(298円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ(7352)を1株(345円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小298円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは67.77%、幾何成長率は-16.91%",
-      "新NISAで月1万円の配当金を得るには120,000株（約35,760,000円）が必要"
+      "最小345円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは67.59%、幾何成長率は-12.99%",
+      "新NISAで月1万円の配当金を得るには120,000株（約41,400,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓは単元未満株（S株・かぶミニ等）を利用することで1株（約298円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は581,876円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.34%）です。月次95%VaR（最大想定損失率）は-25.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓは単元未満株（S株・かぶミニ等）を利用することで1株（約345円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は675,961円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.29%）です。月次95%VaR（最大想定損失率）は-26.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約298円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約345円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、120,000株（元本目安：約35,760,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、120,000株（元本目安：約41,400,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 298.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 345.0
   }
 }

@@ -3,20 +3,20 @@
     "code": "3204",
     "name": "トーア紡コーポレーション",
     "sector": "繊維製品",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 488.0,
     "min_s_kabu_yen": 488,
     "unit_lot_yen": 48800,
     "dps_yen": 14.0,
     "dividend_yield_pct": 2.87,
-    "raw_annual_return_pct": 5.37,
-    "capped_annual_return_pct": 5.37,
-    "geometric_growth_pct": 3.29,
-    "annual_volatility_pct": 20.4,
-    "max_drawdown_pct": -22.45,
+    "raw_annual_return_pct": 5.93,
+    "capped_annual_return_pct": 5.93,
+    "geometric_growth_pct": 3.86,
+    "annual_volatility_pct": 20.36,
+    "max_drawdown_pct": -22.35,
     "monthly_var_95_pct": -6.2,
-    "sharpe_ratio": 0.25,
-    "quant_score": 58.9,
+    "sharpe_ratio": 0.28,
+    "quant_score": 59.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124093,
-        "upper_90_yen": 149536,
-        "lower_10_yen": 103306
+        "median_yen": 124479,
+        "upper_90_yen": 149965,
+        "lower_10_yen": 103650
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 256073,
-        "upper_90_yen": 332048,
-        "lower_10_yen": 198834
+        "median_yen": 257624,
+        "upper_90_yen": 333992,
+        "lower_10_yen": 200071
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 396443,
-        "upper_90_yen": 545006,
-        "lower_10_yen": 291410
+        "median_yen": 400038,
+        "upper_90_yen": 549902,
+        "lower_10_yen": 294060
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 545735,
-        "upper_90_yen": 789219,
-        "lower_10_yen": 382711
+        "median_yen": 552367,
+        "upper_90_yen": 798877,
+        "lower_10_yen": 387295
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 704517,
-        "upper_90_yen": 1066451,
-        "lower_10_yen": 473680
+        "median_yen": 715301,
+        "upper_90_yen": 1083091,
+        "lower_10_yen": 480731
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 873391,
-        "upper_90_yen": 1379007,
-        "lower_10_yen": 564946
+        "median_yen": 889578,
+        "upper_90_yen": 1405307,
+        "lower_10_yen": 575016
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1053000,
-        "upper_90_yen": 1729603,
-        "lower_10_yen": 656979
+        "median_yen": 1075988,
+        "upper_90_yen": 1768764,
+        "lower_10_yen": 670643
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1244025,
-        "upper_90_yen": 2121324,
-        "lower_10_yen": 750151
+        "median_yen": 1275376,
+        "upper_90_yen": 2177130,
+        "lower_10_yen": 768014
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1447193,
-        "upper_90_yen": 2557606,
-        "lower_10_yen": 844778
+        "median_yen": 1488645,
+        "upper_90_yen": 2634502,
+        "lower_10_yen": 867476
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1663274,
-        "upper_90_yen": 3042242,
-        "lower_10_yen": 941135
+        "median_yen": 1716762,
+        "upper_90_yen": 3145419,
+        "lower_10_yen": 969342
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "トーア紡コーポレーション(3204)を1株(488円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小488円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.4%、幾何成長率は3.29%",
+      "過去5年の年率ボラティリティは20.36%、幾何成長率は3.86%",
       "新NISAで月1万円の配当金を得るには8,572株（約4,183,136円）が必要"
     ],
-    "accumulation_strategy_analysis": "トーア紡コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約488円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,663,274円となっています。",
+    "accumulation_strategy_analysis": "トーア紡コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約488円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,716,762円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり14.0円（利回り2.87%）です。月次95%VaR（最大想定損失率）は-6.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 488.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "1436",
     "name": "グリーンエナジー＆カンパニー",
     "sector": "建設業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1289.0,
-    "min_s_kabu_yen": 1289,
-    "unit_lot_yen": 128900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1090.0,
+    "min_s_kabu_yen": 1090,
+    "unit_lot_yen": 109000,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 0.39,
-    "raw_annual_return_pct": 28.27,
+    "dividend_yield_pct": 0.46,
+    "raw_annual_return_pct": 25.07,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 5.63,
-    "annual_volatility_pct": 53.61,
-    "max_drawdown_pct": -42.65,
-    "monthly_var_95_pct": -19.53,
+    "geometric_growth_pct": 5.49,
+    "annual_volatility_pct": 53.88,
+    "max_drawdown_pct": -53.05,
+    "monthly_var_95_pct": -22.72,
     "sharpe_ratio": 0.09,
-    "quant_score": 10.4,
+    "quant_score": 11.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 3093600,
+        "nisa_required_capital_yen": 2616000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3882468
+        "specific_required_capital_yen": 3283080
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 15468000,
+        "nisa_required_capital_yen": 13080000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 19412340
+        "specific_required_capital_yen": 16415400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 30936000,
+        "nisa_required_capital_yen": 26160000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 38823391
+        "specific_required_capital_yen": 32829710
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 92808000,
+        "nisa_required_capital_yen": 78480000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 116468884
+        "specific_required_capital_yen": 98488040
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 154680000,
+        "nisa_required_capital_yen": 130800000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 194114377
+        "specific_required_capital_yen": 164146370
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123994,
-        "upper_90_yen": 203749,
-        "lower_10_yen": 77125
+        "median_yen": 123945,
+        "upper_90_yen": 204174,
+        "lower_10_yen": 76921
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 255677,
-        "upper_90_yen": 513042,
-        "lower_10_yen": 133551
+        "median_yen": 255483,
+        "upper_90_yen": 514431,
+        "lower_10_yen": 133051
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 395526,
-        "upper_90_yen": 931745,
-        "lower_10_yen": 180442
+        "median_yen": 395078,
+        "upper_90_yen": 934641,
+        "lower_10_yen": 179607
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 544048,
-        "upper_90_yen": 1473580,
-        "lower_10_yen": 221266
+        "median_yen": 543224,
+        "upper_90_yen": 1478566,
+        "lower_10_yen": 220069
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 701780,
-        "upper_90_yen": 2156418,
-        "lower_10_yen": 257780
+        "median_yen": 700444,
+        "upper_90_yen": 2164129,
+        "lower_10_yen": 256203
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 869293,
-        "upper_90_yen": 3001580,
-        "lower_10_yen": 291040
+        "median_yen": 867295,
+        "upper_90_yen": 3012699,
+        "lower_10_yen": 289069
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1047194,
-        "upper_90_yen": 4033839,
-        "lower_10_yen": 321746
+        "median_yen": 1044366,
+        "upper_90_yen": 4049095,
+        "lower_10_yen": 319367
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1236128,
-        "upper_90_yen": 5281652,
-        "lower_10_yen": 350390
+        "median_yen": 1232284,
+        "upper_90_yen": 5301815,
+        "lower_10_yen": 347593
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1436778,
-        "upper_90_yen": 6777518,
-        "lower_10_yen": 377335
+        "median_yen": 1431713,
+        "upper_90_yen": 6803389,
+        "lower_10_yen": 374111
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1649871,
-        "upper_90_yen": 8558409,
-        "lower_10_yen": 402859
+        "median_yen": 1643357,
+        "upper_90_yen": 8590807,
+        "lower_10_yen": 399197
       }
     ]
   },
   "seo": {
     "seo_title": "グリーンエナジー＆カンパニー(1436)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "グリーンエナジー＆カンパニー(1436)を1株(1,289円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "グリーンエナジー＆カンパニー(1436)を1株(1,090円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,289円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.61%、幾何成長率は5.63%",
-      "新NISAで月1万円の配当金を得るには24,000株（約30,936,000円）が必要"
+      "最小1,090円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.88%、幾何成長率は5.49%",
+      "新NISAで月1万円の配当金を得るには24,000株（約26,160,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "グリーンエナジー＆カンパニーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,289円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,649,871円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.39%）です。月次95%VaR（最大想定損失率）は-19.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "グリーンエナジー＆カンパニーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,090円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,643,357円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.46%）です。月次95%VaR（最大想定損失率）は-22.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "グリーンエナジー＆カンパニーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,289円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,090円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約30,936,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約26,160,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1289.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1090.0
   }
 }

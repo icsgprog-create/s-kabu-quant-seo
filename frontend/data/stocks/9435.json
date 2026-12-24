@@ -3,152 +3,152 @@
     "code": "9435",
     "name": "光通信",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 40680.0,
-    "min_s_kabu_yen": 40680,
-    "unit_lot_yen": 4068000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 43000.0,
+    "min_s_kabu_yen": 43000,
+    "unit_lot_yen": 4300000,
     "dps_yen": 790.0,
-    "dividend_yield_pct": 1.94,
-    "raw_annual_return_pct": 18.2,
-    "capped_annual_return_pct": 18.2,
-    "geometric_growth_pct": 14.28,
-    "annual_volatility_pct": 28.0,
-    "max_drawdown_pct": -29.19,
-    "monthly_var_95_pct": -10.13,
-    "sharpe_ratio": 0.54,
-    "quant_score": 51.1,
+    "dividend_yield_pct": 1.84,
+    "raw_annual_return_pct": 20.13,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 16.15,
+    "annual_volatility_pct": 27.75,
+    "max_drawdown_pct": -27.69,
+    "monthly_var_95_pct": -9.68,
+    "sharpe_ratio": 0.61,
+    "quant_score": 52.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 16,
-        "nisa_required_capital_yen": 650880,
+        "nisa_required_capital_yen": 688000,
         "specific_required_shares": 20,
-        "specific_required_capital_yen": 813600
+        "specific_required_capital_yen": 860000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 76,
-        "nisa_required_capital_yen": 3091680,
+        "nisa_required_capital_yen": 3268000,
         "specific_required_shares": 96,
-        "specific_required_capital_yen": 3905280
+        "specific_required_capital_yen": 4128000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 152,
-        "nisa_required_capital_yen": 6183360,
+        "nisa_required_capital_yen": 6536000,
         "specific_required_shares": 191,
-        "specific_required_capital_yen": 7769880
+        "specific_required_capital_yen": 8213000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 456,
-        "nisa_required_capital_yen": 18550080,
+        "nisa_required_capital_yen": 19608000,
         "specific_required_shares": 572,
-        "specific_required_capital_yen": 23268960
+        "specific_required_capital_yen": 24596000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 760,
-        "nisa_required_capital_yen": 30916800,
+        "nisa_required_capital_yen": 32680000,
         "specific_required_shares": 954,
-        "specific_required_capital_yen": 38808720
+        "specific_required_capital_yen": 41022000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131165,
-        "upper_90_yen": 169929,
-        "lower_10_yen": 101844
+        "median_yen": 132457,
+        "upper_90_yen": 171276,
+        "lower_10_yen": 103031
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285433,
-        "upper_90_yen": 410981,
-        "lower_10_yen": 200745
+        "median_yen": 291015,
+        "upper_90_yen": 418120,
+        "lower_10_yen": 205055
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 466873,
-        "upper_90_yen": 732813,
-        "lower_10_yen": 303144
+        "median_yen": 480817,
+        "upper_90_yen": 753162,
+        "lower_10_yen": 312689
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 680271,
-        "upper_90_yen": 1152476,
-        "lower_10_yen": 411738
+        "median_yen": 708020,
+        "upper_90_yen": 1197412,
+        "lower_10_yen": 428974
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 931256,
-        "upper_90_yen": 1692187,
-        "lower_10_yen": 528523
+        "median_yen": 979995,
+        "upper_90_yen": 1778443,
+        "lower_10_yen": 556356
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1226447,
-        "upper_90_yen": 2379780,
-        "lower_10_yen": 655313
+        "median_yen": 1305564,
+        "upper_90_yen": 2531311,
+        "lower_10_yen": 697211
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1573633,
-        "upper_90_yen": 3249717,
-        "lower_10_yen": 793929
+        "median_yen": 1695287,
+        "upper_90_yen": 3500151,
+        "lower_10_yen": 854043
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1981970,
-        "upper_90_yen": 4344433,
-        "lower_10_yen": 946295
+        "median_yen": 2161807,
+        "upper_90_yen": 4740272,
+        "lower_10_yen": 1029603
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2462230,
-        "upper_90_yen": 5716029,
-        "lower_10_yen": 1114509
+        "median_yen": 2720256,
+        "upper_90_yen": 6320806,
+        "lower_10_yen": 1226980
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3027080,
-        "upper_90_yen": 7428356,
-        "lower_10_yen": 1300889
+        "median_yen": 3388749,
+        "upper_90_yen": 8328016,
+        "lower_10_yen": 1449680
       }
     ]
   },
   "seo": {
     "seo_title": "光通信(9435)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "光通信(9435)を1株(40,680円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "光通信(9435)を1株(43,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小40,680円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.0%、幾何成長率は14.28%",
-      "新NISAで月1万円の配当金を得るには152株（約6,183,360円）が必要"
+      "最小43,000円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.75%、幾何成長率は16.15%",
+      "新NISAで月1万円の配当金を得るには152株（約6,536,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "光通信は単元未満株（S株・かぶミニ等）を利用することで1株（約40,680円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,027,080円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり790.0円（利回り1.94%）です。月次95%VaR（最大想定損失率）は-10.13%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "光通信は単元未満株（S株・かぶミニ等）を利用することで1株（約43,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,388,749円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり790.0円（利回り1.84%）です。月次95%VaR（最大想定損失率）は-9.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "光通信は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約40,680円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約43,000円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、152株（元本目安：約6,183,360円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、152株（元本目安：約6,536,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 40680.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 43000.0
   }
 }

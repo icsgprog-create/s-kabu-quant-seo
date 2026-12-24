@@ -3,152 +3,152 @@
     "code": "2301",
     "name": "学情",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1630.0,
-    "min_s_kabu_yen": 1630,
-    "unit_lot_yen": 163000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1592.0,
+    "min_s_kabu_yen": 1592,
+    "unit_lot_yen": 159200,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 4.6,
-    "raw_annual_return_pct": 8.44,
-    "capped_annual_return_pct": 8.44,
-    "geometric_growth_pct": 3.67,
-    "annual_volatility_pct": 30.89,
-    "max_drawdown_pct": -34.91,
-    "monthly_var_95_pct": -12.3,
-    "sharpe_ratio": 0.24,
-    "quant_score": 61.8,
+    "dividend_yield_pct": 4.71,
+    "raw_annual_return_pct": 12.06,
+    "capped_annual_return_pct": 12.06,
+    "geometric_growth_pct": 7.46,
+    "annual_volatility_pct": 30.32,
+    "max_drawdown_pct": -32.8,
+    "monthly_var_95_pct": -11.92,
+    "sharpe_ratio": 0.37,
+    "quant_score": 66.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 260800,
+        "nisa_required_capital_yen": 254720,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 327630
+        "specific_required_capital_yen": 319992
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 1304000,
+        "nisa_required_capital_yen": 1273600,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 1636520
+        "specific_required_capital_yen": 1598368
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 2608000,
+        "nisa_required_capital_yen": 2547200,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 3273040
+        "specific_required_capital_yen": 3196736
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 7824000,
+        "nisa_required_capital_yen": 7641600,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 9819120
+        "specific_required_capital_yen": 9590208
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 13040000,
+        "nisa_required_capital_yen": 12736000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 16365200
+        "specific_required_capital_yen": 15983680
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125533,
-        "upper_90_yen": 166782,
-        "lower_10_yen": 95172
+        "median_yen": 128258,
+        "upper_90_yen": 169655,
+        "lower_10_yen": 97639
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261887,
-        "upper_90_yen": 389690,
-        "lower_10_yen": 178759
+        "median_yen": 273120,
+        "upper_90_yen": 404445,
+        "lower_10_yen": 187200
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 409995,
-        "upper_90_yen": 668223,
-        "lower_10_yen": 257616
+        "median_yen": 436734,
+        "upper_90_yen": 708685,
+        "lower_10_yen": 275298
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 570872,
-        "upper_90_yen": 1007288,
-        "lower_10_yen": 334018
+        "median_yen": 621529,
+        "upper_90_yen": 1092959,
+        "lower_10_yen": 364243
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 745616,
-        "upper_90_yen": 1413767,
-        "lower_10_yen": 409194
+        "median_yen": 830247,
+        "upper_90_yen": 1571088,
+        "lower_10_yen": 455417
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 935425,
-        "upper_90_yen": 1896020,
-        "lower_10_yen": 483944
+        "median_yen": 1065984,
+        "upper_90_yen": 2159958,
+        "lower_10_yen": 549841
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1141596,
-        "upper_90_yen": 2463800,
-        "lower_10_yen": 558845
+        "median_yen": 1332238,
+        "upper_90_yen": 2879781,
+        "lower_10_yen": 648372
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1365540,
-        "upper_90_yen": 3128303,
-        "lower_10_yen": 634349
+        "median_yen": 1632960,
+        "upper_90_yen": 3754550,
+        "lower_10_yen": 751795
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1608790,
-        "upper_90_yen": 3902278,
-        "lower_10_yen": 710828
+        "median_yen": 1972612,
+        "upper_90_yen": 4812620,
+        "lower_10_yen": 860867
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1873008,
-        "upper_90_yen": 4800180,
-        "lower_10_yen": 788604
+        "median_yen": 2356233,
+        "upper_90_yen": 6087415,
+        "lower_10_yen": 976347
       }
     ]
   },
   "seo": {
     "seo_title": "学情(2301)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "学情(2301)を1株(1,630円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "学情(2301)を1株(1,592円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,630円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.89%、幾何成長率は3.67%",
-      "新NISAで月1万円の配当金を得るには1,600株（約2,608,000円）が必要"
+      "最小1,592円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.32%、幾何成長率は7.46%",
+      "新NISAで月1万円の配当金を得るには1,600株（約2,547,200円）が必要"
     ],
-    "accumulation_strategy_analysis": "学情は単元未満株（S株・かぶミニ等）を利用することで1株（約1,630円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,873,008円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り4.6%）です。月次95%VaR（最大想定損失率）は-12.3%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "学情は単元未満株（S株・かぶミニ等）を利用することで1株（約1,592円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,356,233円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り4.71%）です。月次95%VaR（最大想定損失率）は-11.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "学情は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,630円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,592円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約2,608,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約2,547,200円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1630.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1592.0
   }
 }

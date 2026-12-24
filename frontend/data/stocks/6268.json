@@ -3,152 +3,152 @@
     "code": "6268",
     "name": "ナブテスコ",
     "sector": "機械",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3436.0,
-    "min_s_kabu_yen": 3436,
-    "unit_lot_yen": 343600,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 4330.0,
+    "min_s_kabu_yen": 4330,
+    "unit_lot_yen": 433000,
     "dps_yen": 81.0,
-    "dividend_yield_pct": 2.36,
-    "raw_annual_return_pct": 1.87,
-    "capped_annual_return_pct": 1.87,
-    "geometric_growth_pct": -5.57,
-    "annual_volatility_pct": 38.59,
-    "max_drawdown_pct": -45.96,
-    "monthly_var_95_pct": -15.44,
-    "sharpe_ratio": -0.11,
-    "quant_score": 27.5,
+    "dividend_yield_pct": 1.87,
+    "raw_annual_return_pct": 7.69,
+    "capped_annual_return_pct": 7.69,
+    "geometric_growth_pct": 0.0,
+    "annual_volatility_pct": 39.2,
+    "max_drawdown_pct": -46.65,
+    "monthly_var_95_pct": -16.52,
+    "sharpe_ratio": 0.02,
+    "quant_score": 26.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 149,
-        "nisa_required_capital_yen": 511964,
+        "nisa_required_capital_yen": 645170,
         "specific_required_shares": 186,
-        "specific_required_capital_yen": 639096
+        "specific_required_capital_yen": 805380
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 741,
-        "nisa_required_capital_yen": 2546076,
+        "nisa_required_capital_yen": 3208530,
         "specific_required_shares": 930,
-        "specific_required_capital_yen": 3195480
+        "specific_required_capital_yen": 4026900
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1482,
-        "nisa_required_capital_yen": 5092152,
+        "nisa_required_capital_yen": 6417060,
         "specific_required_shares": 1860,
-        "specific_required_capital_yen": 6390960
+        "specific_required_capital_yen": 8053800
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 15273020,
+        "nisa_required_capital_yen": 19246850,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 19166008
+        "specific_required_capital_yen": 24152740
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7408,
-        "nisa_required_capital_yen": 25453888,
+        "nisa_required_capital_yen": 32076640,
         "specific_required_shares": 9296,
-        "specific_required_capital_yen": 31941056
+        "specific_required_capital_yen": 40251680
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117934,
-        "upper_90_yen": 167797,
-        "lower_10_yen": 83839
+        "median_yen": 121226,
+        "upper_90_yen": 173720,
+        "lower_10_yen": 85593
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232137,
-        "upper_90_yen": 378502,
-        "lower_10_yen": 145946
+        "median_yen": 244746,
+        "upper_90_yen": 404013,
+        "lower_10_yen": 152072
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 342728,
-        "upper_90_yen": 621638,
-        "lower_10_yen": 196349
+        "median_yen": 370603,
+        "upper_90_yen": 684336,
+        "lower_10_yen": 208695
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 449821,
-        "upper_90_yen": 893156,
-        "lower_10_yen": 238650
+        "median_yen": 498842,
+        "upper_90_yen": 1014425,
+        "lower_10_yen": 258589
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 553527,
-        "upper_90_yen": 1190607,
-        "lower_10_yen": 274847
+        "median_yen": 629506,
+        "upper_90_yen": 1395628,
+        "lower_10_yen": 303428
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 653952,
-        "upper_90_yen": 1512249,
-        "lower_10_yen": 306231
+        "median_yen": 762643,
+        "upper_90_yen": 1830081,
+        "lower_10_yen": 344266
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 751201,
-        "upper_90_yen": 1856725,
-        "lower_10_yen": 333706
+        "median_yen": 898299,
+        "upper_90_yen": 2320421,
+        "lower_10_yen": 381826
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 845373,
-        "upper_90_yen": 2222916,
-        "lower_10_yen": 357941
+        "median_yen": 1036521,
+        "upper_90_yen": 2869666,
+        "lower_10_yen": 416635
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 936567,
-        "upper_90_yen": 2609857,
-        "lower_10_yen": 379446
+        "median_yen": 1177359,
+        "upper_90_yen": 3481151,
+        "lower_10_yen": 449093
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1024876,
-        "upper_90_yen": 3016693,
-        "lower_10_yen": 398625
+        "median_yen": 1320861,
+        "upper_90_yen": 4158499,
+        "lower_10_yen": 479512
       }
     ]
   },
   "seo": {
     "seo_title": "ナブテスコ(6268)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ナブテスコ(6268)を1株(3,436円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ナブテスコ(6268)を1株(4,330円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,436円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.59%、幾何成長率は-5.57%",
-      "新NISAで月1万円の配当金を得るには1,482株（約5,092,152円）が必要"
+      "最小4,330円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.2%、幾何成長率は0.0%",
+      "新NISAで月1万円の配当金を得るには1,482株（約6,417,060円）が必要"
     ],
-    "accumulation_strategy_analysis": "ナブテスコは単元未満株（S株・かぶミニ等）を利用することで1株（約3,436円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,024,876円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり81.0円（利回り2.36%）です。月次95%VaR（最大想定損失率）は-15.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ナブテスコは単元未満株（S株・かぶミニ等）を利用することで1株（約4,330円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,320,861円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり81.0円（利回り1.87%）です。月次95%VaR（最大想定損失率）は-16.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ナブテスコは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,436円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,330円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,482株（元本目安：約5,092,152円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,482株（元本目安：約6,417,060円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3436.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 4330.0
   }
 }

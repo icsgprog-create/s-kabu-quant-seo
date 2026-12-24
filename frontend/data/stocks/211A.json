@@ -3,152 +3,152 @@
     "code": "211A",
     "name": "カドス・コーポレーション",
     "sector": "建設業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3010.0,
-    "min_s_kabu_yen": 3010,
-    "unit_lot_yen": 301000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3120.0,
+    "min_s_kabu_yen": 3120,
+    "unit_lot_yen": 312000,
     "dps_yen": 180.0,
-    "dividend_yield_pct": 5.98,
-    "raw_annual_return_pct": 5.29,
-    "capped_annual_return_pct": 5.29,
-    "geometric_growth_pct": -3.26,
-    "annual_volatility_pct": 41.35,
+    "dividend_yield_pct": 5.77,
+    "raw_annual_return_pct": 6.55,
+    "capped_annual_return_pct": 6.55,
+    "geometric_growth_pct": -1.81,
+    "annual_volatility_pct": 40.89,
     "max_drawdown_pct": -41.57,
-    "monthly_var_95_pct": -11.7,
-    "sharpe_ratio": 0.04,
-    "quant_score": 49.7,
+    "monthly_var_95_pct": -11.61,
+    "sharpe_ratio": 0.07,
+    "quant_score": 50.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 67,
-        "nisa_required_capital_yen": 201670,
+        "nisa_required_capital_yen": 209040,
         "specific_required_shares": 84,
-        "specific_required_capital_yen": 252840
+        "specific_required_capital_yen": 262080
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 334,
-        "nisa_required_capital_yen": 1005340,
+        "nisa_required_capital_yen": 1042080,
         "specific_required_shares": 419,
-        "specific_required_capital_yen": 1261190
+        "specific_required_capital_yen": 1307280
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 667,
-        "nisa_required_capital_yen": 2007670,
+        "nisa_required_capital_yen": 2081040,
         "specific_required_shares": 837,
-        "specific_required_capital_yen": 2519370
+        "specific_required_capital_yen": 2611440
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 6020000,
+        "nisa_required_capital_yen": 6240000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 7555100
+        "specific_required_capital_yen": 7831200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 10035340,
+        "nisa_required_capital_yen": 10402080,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 12593840
+        "specific_required_capital_yen": 13054080
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121786,
-        "upper_90_yen": 178112,
-        "lower_10_yen": 84365
+        "median_yen": 122610,
+        "upper_90_yen": 178623,
+        "lower_10_yen": 85241
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246932,
-        "upper_90_yen": 419620,
-        "lower_10_yen": 149463
+        "median_yen": 250175,
+        "upper_90_yen": 423062,
+        "lower_10_yen": 152063
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 375531,
-        "upper_90_yen": 718984,
-        "lower_10_yen": 204833
+        "median_yen": 382893,
+        "upper_90_yen": 729189,
+        "lower_10_yen": 209731
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 507678,
-        "upper_90_yen": 1077319,
-        "lower_10_yen": 253646
+        "median_yen": 520974,
+        "upper_90_yen": 1099555,
+        "lower_10_yen": 261294
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 643470,
-        "upper_90_yen": 1497534,
-        "lower_10_yen": 297584
+        "median_yen": 664634,
+        "upper_90_yen": 1538646,
+        "lower_10_yen": 308355
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 783010,
-        "upper_90_yen": 1983497,
-        "lower_10_yen": 337693
+        "median_yen": 814099,
+        "upper_90_yen": 2052094,
+        "lower_10_yen": 351908
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 926399,
-        "upper_90_yen": 2539752,
-        "lower_10_yen": 374689
+        "median_yen": 969602,
+        "upper_90_yen": 2646424,
+        "lower_10_yen": 392631
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1073744,
-        "upper_90_yen": 3171404,
-        "lower_10_yen": 409086
+        "median_yen": 1131389,
+        "upper_90_yen": 3328968,
+        "lower_10_yen": 431008
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1225155,
-        "upper_90_yen": 3884074,
-        "lower_10_yen": 441276
+        "median_yen": 1299712,
+        "upper_90_yen": 4107851,
+        "lower_10_yen": 467409
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1380743,
-        "upper_90_yen": 4683880,
-        "lower_10_yen": 471562
+        "median_yen": 1474836,
+        "upper_90_yen": 4992000,
+        "lower_10_yen": 502117
       }
     ]
   },
   "seo": {
     "seo_title": "カドス・コーポレーション(211A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "カドス・コーポレーション(211A)を1株(3,010円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "カドス・コーポレーション(211A)を1株(3,120円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,010円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.35%、幾何成長率は-3.26%",
-      "新NISAで月1万円の配当金を得るには667株（約2,007,670円）が必要"
+      "最小3,120円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.89%、幾何成長率は-1.81%",
+      "新NISAで月1万円の配当金を得るには667株（約2,081,040円）が必要"
     ],
-    "accumulation_strategy_analysis": "カドス・コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約3,010円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,380,743円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり180.0円（利回り5.98%）です。月次95%VaR（最大想定損失率）は-11.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "カドス・コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約3,120円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,474,836円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり180.0円（利回り5.77%）です。月次95%VaR（最大想定損失率）は-11.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "カドス・コーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,010円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,120円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、667株（元本目安：約2,007,670円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、667株（元本目安：約2,081,040円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3010.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3120.0
   }
 }

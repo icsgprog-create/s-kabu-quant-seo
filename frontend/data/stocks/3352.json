@@ -3,152 +3,152 @@
     "code": "3352",
     "name": "バッファロー",
     "sector": "小売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1694.0,
-    "min_s_kabu_yen": 1694,
-    "unit_lot_yen": 169400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1700.0,
+    "min_s_kabu_yen": 1700,
+    "unit_lot_yen": 170000,
     "dps_yen": 70.0,
-    "dividend_yield_pct": 4.13,
-    "raw_annual_return_pct": 13.36,
-    "capped_annual_return_pct": 13.36,
-    "geometric_growth_pct": 10.78,
-    "annual_volatility_pct": 22.72,
+    "dividend_yield_pct": 4.12,
+    "raw_annual_return_pct": 13.95,
+    "capped_annual_return_pct": 13.95,
+    "geometric_growth_pct": 11.41,
+    "annual_volatility_pct": 22.54,
     "max_drawdown_pct": -18.4,
-    "monthly_var_95_pct": -5.18,
-    "sharpe_ratio": 0.61,
-    "quant_score": 75.6,
+    "monthly_var_95_pct": -5.32,
+    "sharpe_ratio": 0.64,
+    "quant_score": 76.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 291368,
+        "nisa_required_capital_yen": 292400,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 365904
+        "specific_required_capital_yen": 367200
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 1453452,
+        "nisa_required_capital_yen": 1458600,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 1822744
+        "specific_required_capital_yen": 1829200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2905210,
+        "nisa_required_capital_yen": 2915500,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 3645488
+        "specific_required_capital_yen": 3658400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 8712242,
+        "nisa_required_capital_yen": 8743100,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 10933076
+        "specific_required_capital_yen": 10971800
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 14520968,
+        "nisa_required_capital_yen": 14572400,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 18222358
+        "specific_required_capital_yen": 18286900
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130217,
-        "upper_90_yen": 160563,
-        "lower_10_yen": 106019
+        "median_yen": 130658,
+        "upper_90_yen": 160853,
+        "lower_10_yen": 106540
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281378,
-        "upper_90_yen": 377660,
-        "lower_10_yen": 211392
+        "median_yen": 283262,
+        "upper_90_yen": 379400,
+        "lower_10_yen": 213218
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 456854,
-        "upper_90_yen": 657013,
-        "lower_10_yen": 321693
+        "median_yen": 461496,
+        "upper_90_yen": 662106,
+        "lower_10_yen": 325664
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 660554,
-        "upper_90_yen": 1009643,
-        "lower_10_yen": 439420
+        "median_yen": 669665,
+        "upper_90_yen": 1020912,
+        "lower_10_yen": 446497
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 897018,
-        "upper_90_yen": 1449788,
-        "lower_10_yen": 566507
+        "median_yen": 912798,
+        "upper_90_yen": 1471247,
+        "lower_10_yen": 577813
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1171516,
-        "upper_90_yen": 1994985,
-        "lower_10_yen": 704757
+        "median_yen": 1196767,
+        "upper_90_yen": 2032190,
+        "lower_10_yen": 721613
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1490166,
-        "upper_90_yen": 2666507,
-        "lower_10_yen": 856003
+        "median_yen": 1528431,
+        "upper_90_yen": 2727009,
+        "lower_10_yen": 879970
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1860069,
-        "upper_90_yen": 3490011,
-        "lower_10_yen": 1022196
+        "median_yen": 1915800,
+        "upper_90_yen": 3583926,
+        "lower_10_yen": 1055120
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2289470,
-        "upper_90_yen": 4496333,
-        "lower_10_yen": 1205460
+        "median_yen": 2368229,
+        "upper_90_yen": 4637060,
+        "lower_10_yen": 1249524
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2787939,
-        "upper_90_yen": 5722467,
-        "lower_10_yen": 1408143
+        "median_yen": 2896648,
+        "upper_90_yen": 5927590,
+        "lower_10_yen": 1465929
       }
     ]
   },
   "seo": {
     "seo_title": "バッファロー(3352)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "バッファロー(3352)を1株(1,694円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "バッファロー(3352)を1株(1,700円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,694円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.72%、幾何成長率は10.78%",
-      "新NISAで月1万円の配当金を得るには1,715株（約2,905,210円）が必要"
+      "最小1,700円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.54%、幾何成長率は11.41%",
+      "新NISAで月1万円の配当金を得るには1,715株（約2,915,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "バッファローは単元未満株（S株・かぶミニ等）を利用することで1株（約1,694円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,787,939円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り4.13%）です。月次95%VaR（最大想定損失率）は-5.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "バッファローは単元未満株（S株・かぶミニ等）を利用することで1株（約1,700円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,896,648円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り4.12%）です。月次95%VaR（最大想定損失率）は-5.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "バッファローは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,694円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,700円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約2,905,210円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約2,915,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1694.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1700.0
   }
 }

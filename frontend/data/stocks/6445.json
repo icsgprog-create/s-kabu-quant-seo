@@ -3,152 +3,152 @@
     "code": "6445",
     "name": "ジャノメ",
     "sector": "機械",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1515.0,
-    "min_s_kabu_yen": 1515,
-    "unit_lot_yen": 151500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1516.0,
+    "min_s_kabu_yen": 1516,
+    "unit_lot_yen": 151600,
     "dps_yen": 55.0,
     "dividend_yield_pct": 3.63,
-    "raw_annual_return_pct": 20.54,
+    "raw_annual_return_pct": 20.76,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 16.04,
-    "annual_volatility_pct": 28.16,
+    "geometric_growth_pct": 16.07,
+    "annual_volatility_pct": 28.04,
     "max_drawdown_pct": -25.33,
     "monthly_var_95_pct": -8.14,
-    "sharpe_ratio": 0.66,
-    "quant_score": 67.5,
+    "sharpe_ratio": 0.67,
+    "quant_score": 67.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 331785,
+        "nisa_required_capital_yen": 332004,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 415110
+        "specific_required_capital_yen": 415384
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 1652865,
+        "nisa_required_capital_yen": 1653956,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 2075550
+        "specific_required_capital_yen": 2076920
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 3305730,
+        "nisa_required_capital_yen": 3307912,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 4149585
+        "specific_required_capital_yen": 4152324
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 9917190,
+        "nisa_required_capital_yen": 9923736,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 12445725
+        "specific_required_capital_yen": 12453940
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 16528650,
+        "nisa_required_capital_yen": 16539560,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 20741865
+        "specific_required_capital_yen": 20755556
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133702,
-        "upper_90_yen": 173609,
-        "lower_10_yen": 103584
+        "median_yen": 133725,
+        "upper_90_yen": 173449,
+        "lower_10_yen": 103710
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 296462,
-        "upper_90_yen": 428698,
-        "lower_10_yen": 207617
+        "median_yen": 296562,
+        "upper_90_yen": 428182,
+        "lower_10_yen": 207985
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 494593,
-        "upper_90_yen": 781424,
-        "lower_10_yen": 319028
+        "median_yen": 494848,
+        "upper_90_yen": 780338,
+        "lower_10_yen": 319751
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 735784,
-        "upper_90_yen": 1257746,
-        "lower_10_yen": 441251
+        "median_yen": 736302,
+        "upper_90_yen": 1255829,
+        "lower_10_yen": 442453
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1029393,
-        "upper_90_yen": 1892085,
-        "lower_10_yen": 577231
+        "median_yen": 1030320,
+        "upper_90_yen": 1889019,
+        "lower_10_yen": 579059
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1386812,
-        "upper_90_yen": 2728910,
-        "lower_10_yen": 729963
+        "median_yen": 1388345,
+        "upper_90_yen": 2724303,
+        "lower_10_yen": 732592
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1821907,
-        "upper_90_yen": 3825181,
-        "lower_10_yen": 902718
+        "median_yen": 1824313,
+        "upper_90_yen": 3818556,
+        "lower_10_yen": 906360
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2351561,
-        "upper_90_yen": 5253572,
-        "lower_10_yen": 1099186
+        "median_yen": 2355191,
+        "upper_90_yen": 5244348,
+        "lower_10_yen": 1104096
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2996324,
-        "upper_90_yen": 7106580,
-        "lower_10_yen": 1323605
+        "median_yen": 3001642,
+        "upper_90_yen": 7094061,
+        "lower_10_yen": 1330093
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3781212,
-        "upper_90_yen": 9501738,
-        "lower_10_yen": 1580883
+        "median_yen": 3788824,
+        "upper_90_yen": 9485094,
+        "lower_10_yen": 1589324
       }
     ]
   },
   "seo": {
     "seo_title": "ジャノメ(6445)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジャノメ(6445)を1株(1,515円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ジャノメ(6445)を1株(1,516円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,515円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.16%、幾何成長率は16.04%",
-      "新NISAで月1万円の配当金を得るには2,182株（約3,305,730円）が必要"
+      "最小1,516円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.04%、幾何成長率は16.07%",
+      "新NISAで月1万円の配当金を得るには2,182株（約3,307,912円）が必要"
     ],
-    "accumulation_strategy_analysis": "ジャノメは単元未満株（S株・かぶミニ等）を利用することで1株（約1,515円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,781,212円となっています。",
+    "accumulation_strategy_analysis": "ジャノメは単元未満株（S株・かぶミニ等）を利用することで1株（約1,516円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,788,824円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り3.63%）です。月次95%VaR（最大想定損失率）は-8.14%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ジャノメは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,515円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,516円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約3,305,730円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約3,307,912円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1515.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1516.0
   }
 }

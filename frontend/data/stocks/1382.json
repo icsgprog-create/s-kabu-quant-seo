@@ -3,152 +3,152 @@
     "code": "1382",
     "name": "ホーブ",
     "sector": "水産・農林業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1135.0,
-    "min_s_kabu_yen": 1135,
-    "unit_lot_yen": 113500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1121.0,
+    "min_s_kabu_yen": 1121,
+    "unit_lot_yen": 112100,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 4.41,
-    "raw_annual_return_pct": 6.52,
-    "capped_annual_return_pct": 6.52,
-    "geometric_growth_pct": -14.64,
-    "annual_volatility_pct": 65.06,
+    "dividend_yield_pct": 4.46,
+    "raw_annual_return_pct": 6.82,
+    "capped_annual_return_pct": 6.82,
+    "geometric_growth_pct": -14.32,
+    "annual_volatility_pct": 65.03,
     "max_drawdown_pct": -82.65,
     "monthly_var_95_pct": -23.47,
     "sharpe_ratio": -0.17,
-    "quant_score": 35.9,
+    "quant_score": 36.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 272400,
+        "nisa_required_capital_yen": 269040,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 342770
+        "specific_required_capital_yen": 338542
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1362000,
+        "nisa_required_capital_yen": 1345200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1709310
+        "specific_required_capital_yen": 1688226
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2724000,
+        "nisa_required_capital_yen": 2690400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3418620
+        "specific_required_capital_yen": 3376452
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 8172000,
+        "nisa_required_capital_yen": 8071200,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 10255860
+        "specific_required_capital_yen": 10129356
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 13620000,
+        "nisa_required_capital_yen": 13452000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 17093100
+        "specific_required_capital_yen": 16882260
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113577,
-        "upper_90_yen": 206400,
-        "lower_10_yen": 64566
+        "median_yen": 113803,
+        "upper_90_yen": 206784,
+        "lower_10_yen": 64701
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 216104,
-        "upper_90_yen": 494319,
-        "lower_10_yen": 101424
+        "median_yen": 216919,
+        "upper_90_yen": 496230,
+        "lower_10_yen": 101786
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 308655,
-        "upper_90_yen": 843484,
-        "lower_10_yen": 126096
+        "median_yen": 310350,
+        "upper_90_yen": 848498,
+        "lower_10_yen": 126708
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 392202,
-        "upper_90_yen": 1244269,
-        "lower_10_yen": 143584
+        "median_yen": 395007,
+        "upper_90_yen": 1254302,
+        "lower_10_yen": 144441
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 467621,
-        "upper_90_yen": 1689688,
-        "lower_10_yen": 156394
+        "median_yen": 471713,
+        "upper_90_yen": 1706934,
+        "lower_10_yen": 157481
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 535701,
-        "upper_90_yen": 2173967,
-        "lower_10_yen": 165990
+        "median_yen": 541215,
+        "upper_90_yen": 2200846,
+        "lower_10_yen": 167287
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 597158,
-        "upper_90_yen": 2692045,
-        "lower_10_yen": 173296
+        "median_yen": 604190,
+        "upper_90_yen": 2731157,
+        "lower_10_yen": 174781
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 652636,
-        "upper_90_yen": 3239359,
-        "lower_10_yen": 178930
+        "median_yen": 661250,
+        "upper_90_yen": 3293443,
+        "lower_10_yen": 180583
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 702715,
-        "upper_90_yen": 3811731,
-        "lower_10_yen": 183319
+        "median_yen": 712952,
+        "upper_90_yen": 3883624,
+        "lower_10_yen": 185120
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 747923,
-        "upper_90_yen": 4405303,
-        "lower_10_yen": 186768
+        "median_yen": 759797,
+        "upper_90_yen": 4497910,
+        "lower_10_yen": 188698
       }
     ]
   },
   "seo": {
     "seo_title": "ホーブ(1382)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ホーブ(1382)を1株(1,135円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ホーブ(1382)を1株(1,121円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,135円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは65.06%、幾何成長率は-14.64%",
-      "新NISAで月1万円の配当金を得るには2,400株（約2,724,000円）が必要"
+      "最小1,121円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは65.03%、幾何成長率は-14.32%",
+      "新NISAで月1万円の配当金を得るには2,400株（約2,690,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "ホーブは単元未満株（S株・かぶミニ等）を利用することで1株（約1,135円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は747,923円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り4.41%）です。月次95%VaR（最大想定損失率）は-23.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ホーブは単元未満株（S株・かぶミニ等）を利用することで1株（約1,121円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は759,797円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り4.46%）です。月次95%VaR（最大想定損失率）は-23.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ホーブは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,135円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,121円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約2,724,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約2,690,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1135.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1121.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4512",
     "name": "わかもと製薬",
     "sector": "医薬品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 292.0,
-    "min_s_kabu_yen": 292,
-    "unit_lot_yen": 29200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 290.0,
+    "min_s_kabu_yen": 290,
+    "unit_lot_yen": 29000,
     "dps_yen": 3.5,
-    "dividend_yield_pct": 1.2,
-    "raw_annual_return_pct": -0.5,
-    "capped_annual_return_pct": -0.5,
-    "geometric_growth_pct": -6.56,
-    "annual_volatility_pct": 34.83,
-    "max_drawdown_pct": -39.31,
+    "dividend_yield_pct": 1.21,
+    "raw_annual_return_pct": 0.29,
+    "capped_annual_return_pct": 0.29,
+    "geometric_growth_pct": -5.66,
+    "annual_volatility_pct": 34.48,
+    "max_drawdown_pct": -38.92,
     "monthly_var_95_pct": -9.7,
-    "sharpe_ratio": -0.18,
-    "quant_score": 20.2,
+    "sharpe_ratio": -0.16,
+    "quant_score": 21.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 1001268,
+        "nisa_required_capital_yen": 994410,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 1256476
+        "specific_required_capital_yen": 1247870
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 5005756,
+        "nisa_required_capital_yen": 4971470,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 6282088
+        "specific_required_capital_yen": 6239060
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 34286,
-        "nisa_required_capital_yen": 10011512,
+        "nisa_required_capital_yen": 9942940,
         "specific_required_shares": 43027,
-        "specific_required_capital_yen": 12563884
+        "specific_required_capital_yen": 12477830
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 102858,
-        "nisa_required_capital_yen": 30034536,
+        "nisa_required_capital_yen": 29828820,
         "specific_required_shares": 129080,
-        "specific_required_capital_yen": 37691360
+        "specific_required_capital_yen": 37433200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 171429,
-        "nisa_required_capital_yen": 50057268,
+        "nisa_required_capital_yen": 49714410,
         "specific_required_shares": 215133,
-        "specific_required_capital_yen": 62818836
+        "specific_required_capital_yen": 62388570
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116579,
-        "upper_90_yen": 160094,
-        "lower_10_yen": 85685
+        "median_yen": 117152,
+        "upper_90_yen": 160394,
+        "lower_10_yen": 86351
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 227070,
-        "upper_90_yen": 352049,
-        "lower_10_yen": 149459
+        "median_yen": 229204,
+        "upper_90_yen": 353992,
+        "lower_10_yen": 151379
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 331794,
-        "upper_90_yen": 565196,
-        "lower_10_yen": 200996
+        "median_yen": 336379,
+        "upper_90_yen": 570578,
+        "lower_10_yen": 204498
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 431049,
-        "upper_90_yen": 794967,
-        "lower_10_yen": 243922
+        "median_yen": 438890,
+        "upper_90_yen": 805884,
+        "lower_10_yen": 249208
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 525123,
-        "upper_90_yen": 1038400,
-        "lower_10_yen": 280309
+        "median_yen": 536938,
+        "upper_90_yen": 1057177,
+        "lower_10_yen": 287498
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 614284,
-        "upper_90_yen": 1293287,
-        "lower_10_yen": 311522
+        "median_yen": 630719,
+        "upper_90_yen": 1322434,
+        "lower_10_yen": 320678
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 698791,
-        "upper_90_yen": 1557864,
-        "lower_10_yen": 338531
+        "median_yen": 720418,
+        "upper_90_yen": 1600039,
+        "lower_10_yen": 349679
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 778886,
-        "upper_90_yen": 1830654,
-        "lower_10_yen": 362060
+        "median_yen": 806213,
+        "upper_90_yen": 1888637,
+        "lower_10_yen": 375198
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 854798,
-        "upper_90_yen": 2110391,
-        "lower_10_yen": 382671
+        "median_yen": 888273,
+        "upper_90_yen": 2187055,
+        "lower_10_yen": 397774
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 926748,
-        "upper_90_yen": 2395964,
-        "lower_10_yen": 400806
+        "median_yen": 966762,
+        "upper_90_yen": 2494256,
+        "lower_10_yen": 417836
       }
     ]
   },
   "seo": {
     "seo_title": "わかもと製薬(4512)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "わかもと製薬(4512)を1株(292円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "わかもと製薬(4512)を1株(290円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小292円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.83%、幾何成長率は-6.56%",
-      "新NISAで月1万円の配当金を得るには34,286株（約10,011,512円）が必要"
+      "最小290円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.48%、幾何成長率は-5.66%",
+      "新NISAで月1万円の配当金を得るには34,286株（約9,942,940円）が必要"
     ],
-    "accumulation_strategy_analysis": "わかもと製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約292円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は926,748円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.5円（利回り1.2%）です。月次95%VaR（最大想定損失率）は-9.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "わかもと製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約290円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は966,762円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.5円（利回り1.21%）です。月次95%VaR（最大想定損失率）は-9.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "わかもと製薬は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約292円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約290円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、34,286株（元本目安：約10,011,512円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、34,286株（元本目安：約9,942,940円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 292.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 290.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "9434",
     "name": "ソフトバンク",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 244.8,
-    "min_s_kabu_yen": 245,
-    "unit_lot_yen": 24480,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 250.9,
+    "min_s_kabu_yen": 251,
+    "unit_lot_yen": 25090,
     "dps_yen": 8.7,
-    "dividend_yield_pct": 3.55,
-    "raw_annual_return_pct": 13.52,
-    "capped_annual_return_pct": 13.52,
-    "geometric_growth_pct": 12.34,
-    "annual_volatility_pct": 15.41,
+    "dividend_yield_pct": 3.47,
+    "raw_annual_return_pct": 15.73,
+    "capped_annual_return_pct": 15.73,
+    "geometric_growth_pct": 14.54,
+    "annual_volatility_pct": 15.47,
     "max_drawdown_pct": -14.48,
-    "monthly_var_95_pct": -4.44,
-    "sharpe_ratio": 0.97,
-    "quant_score": 87.2,
+    "monthly_var_95_pct": -4.04,
+    "sharpe_ratio": 1.1,
+    "quant_score": 87.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1380,
-        "nisa_required_capital_yen": 337824,
+        "nisa_required_capital_yen": 346242,
         "specific_required_shares": 1731,
-        "specific_required_capital_yen": 423749
+        "specific_required_capital_yen": 434308
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6897,
-        "nisa_required_capital_yen": 1688386,
+        "nisa_required_capital_yen": 1730457,
         "specific_required_shares": 8655,
-        "specific_required_capital_yen": 2118744
+        "specific_required_capital_yen": 2171539
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 13794,
-        "nisa_required_capital_yen": 3376771,
+        "nisa_required_capital_yen": 3460915,
         "specific_required_shares": 17310,
-        "specific_required_capital_yen": 4237488
+        "specific_required_capital_yen": 4343079
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 41380,
-        "nisa_required_capital_yen": 10129824,
+        "nisa_required_capital_yen": 10382242,
         "specific_required_shares": 51929,
-        "specific_required_capital_yen": 12712219
+        "specific_required_capital_yen": 13028986
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 68966,
-        "nisa_required_capital_yen": 16882877,
+        "nisa_required_capital_yen": 17303569,
         "specific_required_shares": 86548,
-        "specific_required_capital_yen": 21186951
+        "specific_required_capital_yen": 21714893
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130922,
-        "upper_90_yen": 150862,
-        "lower_10_yen": 113822
+        "median_yen": 132471,
+        "upper_90_yen": 152766,
+        "lower_10_yen": 115080
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 284391,
-        "upper_90_yen": 347020,
-        "lower_10_yen": 233955
+        "median_yen": 291078,
+        "upper_90_yen": 355705,
+        "lower_10_yen": 239106
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 464289,
-        "upper_90_yen": 593601,
-        "lower_10_yen": 365246
+        "median_yen": 480977,
+        "upper_90_yen": 616325,
+        "lower_10_yen": 377518
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 675168,
-        "upper_90_yen": 899551,
-        "lower_10_yen": 510629
+        "median_yen": 708342,
+        "upper_90_yen": 946678,
+        "lower_10_yen": 534037
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 922363,
-        "upper_90_yen": 1276276,
-        "lower_10_yen": 672860
+        "median_yen": 980563,
+        "upper_90_yen": 1362224,
+        "lower_10_yen": 712399
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1212129,
-        "upper_90_yen": 1737747,
-        "lower_10_yen": 854835
+        "median_yen": 1306492,
+        "upper_90_yen": 1882220,
+        "lower_10_yen": 916718
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1551796,
-        "upper_90_yen": 2300869,
-        "lower_10_yen": 1059742
+        "median_yen": 1696724,
+        "upper_90_yen": 2530427,
+        "lower_10_yen": 1151674
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1949958,
-        "upper_90_yen": 2985996,
-        "lower_10_yen": 1291159
+        "median_yen": 2163945,
+        "upper_90_yen": 3336052,
+        "lower_10_yen": 1422667
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2416689,
-        "upper_90_yen": 3817567,
-        "lower_10_yen": 1553144
+        "median_yen": 2723345,
+        "upper_90_yen": 4334922,
+        "lower_10_yen": 1735980
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2963797,
-        "upper_90_yen": 4824881,
-        "lower_10_yen": 1850323
+        "median_yen": 3393111,
+        "upper_90_yen": 5570925,
+        "lower_10_yen": 2098944
       }
     ]
   },
   "seo": {
-    "seo_title": "ソフトバンク(9434)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ソフトバンク(9434)を1株(245円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9434",
+    "seo_title": "ソフトバンク(9434)の新NISA・1株投資シミュレーションと配当利回り解説",
+    "meta_description": "ソフトバンク(9434)の単元未満株投資と配当利回り3.47%の検証。1株約251円の低単価から始める新NISA積立の期待値とリスク。",
     "summary_points": [
-      "最小245円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.41%、幾何成長率は12.34%",
-      "新NISAで月1万円の配当金を得るには13,794株（約3,376,771円）が必要"
+      "株式分割等により1株約251円という極めて少額から投資可能",
+      "配当利回り3.47%、年間配当金は8.7円を予定",
+      "年率ボラティリティ15.47%、月次VaR-4.04%と低い価格変動率"
     ],
-    "accumulation_strategy_analysis": "ソフトバンクは単元未満株（S株・かぶミニ等）を利用することで1株（約245円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,963,797円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.7円（利回り3.55%）です。月次95%VaR（最大想定損失率）は-4.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ソフトバンク(9434)は1株約251円と購入単価が非常に低く、お小遣い感覚で単元未満株投資を開始できるのが大きな特徴です。新NISAで月1万円の積立を続けた場合、約346万円の元本で13,794株を積み上げることが試算されます。幾何平均成長率14.54%に基づくと、10年後の想定資産中央値は約339.3万円です。少額からこまめに口数を積み増す積立手法と相性が良い銘柄です。",
+    "dividend_and_risk_commentary": "配当利回りは3.47%で、1株あたりの年間配当は8.7円です。通信事業基盤による安定したキャッシュフローが下支えとなり、年率ボラティリティは15.47%、月次VaR(95%)は-4.04%と、今回分析対象の銘柄群の中でも低水準のリスク特性を示しています。通信料金政策や設備投資の負担が主な注視点となります。",
     "faqs": [
       {
-        "question": "ソフトバンクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約245円から購入可能です。"
+        "question": "ソフトバンク株はワンコイン以下で買えますか？",
+        "answer": "はい。現在の株価水準であれば1株約251円前後から購入可能で、単元未満株サービスを利用すれば500円未満の資金でも投資できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、13,794株（元本目安：約3,376,771円）が必要です。"
+        "question": "積立投資で単元株(100株)に到達したらどうなりますか？",
+        "answer": "1株積立を続けて保有株数が100株に達すると、自動的に単元株として認識され、株主優待等の要件を満たせば優待の対象となる場合があります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 244.8
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 250.9
   }
 }

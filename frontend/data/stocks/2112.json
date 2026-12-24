@@ -3,152 +3,153 @@
     "code": "2112",
     "name": "塩水港精糖",
     "sector": "食料品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 437.0,
-    "min_s_kabu_yen": 437,
-    "unit_lot_yen": 43700,
-    "dps_yen": 8.0,
-    "dividend_yield_pct": 1.83,
-    "raw_annual_return_pct": 17.69,
-    "capped_annual_return_pct": 17.69,
-    "geometric_growth_pct": 13.65,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 457.0,
+    "min_s_kabu_yen": 457,
+    "unit_lot_yen": 45700,
+    "dps_yen": 28.0,
+    "dividend_yield_pct": 6.13,
+    "raw_annual_return_pct": 19.25,
+    "capped_annual_return_pct": 19.25,
+    "geometric_growth_pct": 15.21,
     "annual_volatility_pct": 28.42,
     "max_drawdown_pct": -30.05,
     "monthly_var_95_pct": -8.39,
-    "sharpe_ratio": 0.51,
-    "quant_score": 49.0,
+    "sharpe_ratio": 0.72,
+    "quant_score": 79.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 655500,
-        "specific_required_shares": 1883,
-        "specific_required_capital_yen": 822871
+        "nisa_required_shares": 429,
+        "nisa_required_capital_yen": 196053,
+        "specific_required_shares": 538,
+        "specific_required_capital_yen": 245866
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 3277500,
-        "specific_required_shares": 9413,
-        "specific_required_capital_yen": 4113481
+        "nisa_required_shares": 2143,
+        "nisa_required_capital_yen": 979351,
+        "specific_required_shares": 2690,
+        "specific_required_capital_yen": 1229330
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 6555000,
-        "specific_required_shares": 18825,
-        "specific_required_capital_yen": 8226525
+        "nisa_required_shares": 4286,
+        "nisa_required_capital_yen": 1958702,
+        "specific_required_shares": 5379,
+        "specific_required_capital_yen": 2458203
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 45000,
-        "nisa_required_capital_yen": 19665000,
-        "specific_required_shares": 56473,
-        "specific_required_capital_yen": 24678701
+        "nisa_required_shares": 12858,
+        "nisa_required_capital_yen": 5876106,
+        "specific_required_shares": 16135,
+        "specific_required_capital_yen": 7373695
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 75000,
-        "nisa_required_capital_yen": 32775000,
-        "specific_required_shares": 94121,
-        "specific_required_capital_yen": 41130877
+        "nisa_required_shares": 21429,
+        "nisa_required_capital_yen": 9793053,
+        "specific_required_shares": 26892,
+        "specific_required_capital_yen": 12289644
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130626,
-        "upper_90_yen": 169871,
-        "lower_10_yen": 101062
+        "median_yen": 134957,
+        "upper_90_yen": 175726,
+        "lower_10_yen": 104277
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283125,
-        "upper_90_yen": 409745,
-        "lower_10_yen": 198187
+        "median_yen": 302015,
+        "upper_90_yen": 438682,
+        "lower_10_yen": 210601
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 461158,
-        "upper_90_yen": 728247,
-        "lower_10_yen": 297810
+        "median_yen": 508809,
+        "upper_90_yen": 808832,
+        "lower_10_yen": 326257
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 669001,
-        "upper_90_yen": 1141144,
-        "lower_10_yen": 402515
+        "median_yen": 764792,
+        "upper_90_yen": 1317581,
+        "lower_10_yen": 455157
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 911646,
-        "upper_90_yen": 1668938,
-        "lower_10_yen": 514135
+        "median_yen": 1081661,
+        "upper_90_yen": 2007086,
+        "lower_10_yen": 600866
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1194919,
-        "upper_90_yen": 2337184,
-        "lower_10_yen": 634275
+        "median_yen": 1473902,
+        "upper_90_yen": 2932694,
+        "lower_10_yen": 767166
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1525624,
-        "upper_90_yen": 3177319,
-        "lower_10_yen": 764506
+        "median_yen": 1959440,
+        "upper_90_yen": 4166540,
+        "lower_10_yen": 958313
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1911703,
-        "upper_90_yen": 4227788,
-        "lower_10_yen": 906453
+        "median_yen": 2560467,
+        "upper_90_yen": 5802300,
+        "lower_10_yen": 1179229
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2362427,
-        "upper_90_yen": 5535463,
-        "lower_10_yen": 1061857
+        "median_yen": 3304455,
+        "upper_90_yen": 7961351,
+        "lower_10_yen": 1435681
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2888621,
-        "upper_90_yen": 7157378,
-        "lower_10_yen": 1232618
+        "median_yen": 4225406,
+        "upper_90_yen": 10800701,
+        "lower_10_yen": 1734481
       }
     ]
   },
   "seo": {
-    "seo_title": "塩水港精糖(2112)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "塩水港精糖(2112)を1株(437円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2112",
+    "seo_title": "塩水港精糖(2112)の配当利回り6%超と単元未満株投資のリスク検証",
+    "meta_description": "塩水港精糖(2112)の配当利回り6.13%、最低投資金額457円の定量データ検証。新NISA積立やボラティリティ28.42%のリスク指標を整理。",
     "summary_points": [
-      "最小437円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.42%、幾何成長率は13.65%",
-      "新NISAで月1万円の配当金を得るには15,000株（約6,555,000円）が必要"
+      "1株あたり約457円という少額から投資可能",
+      "配当利回りは6.13%、年間配当金28円の高水準インカム",
+      "年率ボラティリティ28.42%、月次VaR-8.39%と価格変動には留意が必要"
     ],
-    "accumulation_strategy_analysis": "塩水港精糖は単元未満株（S株・かぶミニ等）を利用することで1株（約437円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,888,621円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り1.83%）です。月次95%VaR（最大想定損失率）は-8.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "株価水準が457円と非常に低位であるため、単元未満株取引だけでなく単元株（100株）単位でも参入しやすい点が特徴です。月1万円積立では毎月約21株ずつ積み上がります。10年シミュレーション中央値は4,225,406円（元本約196万円相当で4,286株）に達し、幾何平均成長率15.21%の恩恵を強く受けるシミュレーション結果が得られています。",
+    "dividend_and_risk_commentary": "配当利回りは6.13%と対象群の中でも極めて高く、配当重視の積立ポートフォリオにおいて強力なキャッシュフロー要因となります。ただし、年率ボラティリティは28.42%、月次VaR（95%）は-8.39%と高めの水準にあります。原材料価格や為替の動向に業績が左右される食料品セクター特有の変動リスクを勘案する必要があります。",
     "faqs": [
       {
-        "question": "塩水港精糖は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約437円から購入可能です。"
+        "question": "1株から配当金は受け取れますか？",
+        "answer": "単元未満株（1株）であっても保有株数に応じて1株あたり28円の配当金を受領できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、15,000株（元本目安：約6,555,000円）が必要です。"
+        "question": "月次VaR-8.39%とは何を意味しますか？",
+        "answer": "過去のデータに基づき、95%の確率で月間の下落幅が8.39%以内に収まることを示しますが、極端な市場ショック時にはそれを超える下落があり得ることを示唆しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 437.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 457.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3778",
     "name": "さくらインターネット",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2888.0,
-    "min_s_kabu_yen": 2888,
-    "unit_lot_yen": 288800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3000.0,
+    "min_s_kabu_yen": 3000,
+    "unit_lot_yen": 300000,
     "dps_yen": 7.5,
-    "dividend_yield_pct": 0.26,
-    "raw_annual_return_pct": 32.54,
+    "dividend_yield_pct": 0.25,
+    "raw_annual_return_pct": 34.41,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": -4.19,
-    "annual_volatility_pct": 69.56,
+    "geometric_growth_pct": -4.5,
+    "annual_volatility_pct": 70.0,
     "max_drawdown_pct": -77.31,
     "monthly_var_95_pct": -23.46,
     "sharpe_ratio": -0.07,
-    "quant_score": 5.3,
+    "quant_score": 5.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 4620800,
+        "nisa_required_capital_yen": 4800000,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 5799104
+        "specific_required_capital_yen": 6024000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 23104000,
+        "nisa_required_capital_yen": 24000000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 28995520
+        "specific_required_capital_yen": 30120000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 16000,
-        "nisa_required_capital_yen": 46208000,
+        "nisa_required_capital_yen": 48000000,
         "specific_required_shares": 20080,
-        "specific_required_capital_yen": 57991040
+        "specific_required_capital_yen": 60240000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 48000,
-        "nisa_required_capital_yen": 138624000,
+        "nisa_required_capital_yen": 144000000,
         "specific_required_shares": 60238,
-        "specific_required_capital_yen": 173967344
+        "specific_required_capital_yen": 180714000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 80000,
-        "nisa_required_capital_yen": 231040000,
+        "nisa_required_capital_yen": 240000000,
         "specific_required_shares": 100396,
-        "specific_required_capital_yen": 289943648
+        "specific_required_capital_yen": 301188000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117480,
-        "upper_90_yen": 223485,
-        "lower_10_yen": 64085
+        "median_yen": 117279,
+        "upper_90_yen": 224004,
+        "lower_10_yen": 63748
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 230433,
-        "upper_90_yen": 564888,
-        "lower_10_yen": 101863
+        "median_yen": 229680,
+        "upper_90_yen": 566116,
+        "lower_10_yen": 101086
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 339032,
-        "upper_90_yen": 1014693,
-        "lower_10_yen": 128254
+        "median_yen": 337406,
+        "upper_90_yen": 1016328,
+        "lower_10_yen": 127033
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 443447,
-        "upper_90_yen": 1573644,
-        "lower_10_yen": 147850
+        "median_yen": 440651,
+        "upper_90_yen": 1574920,
+        "lower_10_yen": 146206
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 543837,
-        "upper_90_yen": 2244728,
-        "lower_10_yen": 162922
+        "median_yen": 539602,
+        "upper_90_yen": 2244389,
+        "lower_10_yen": 160885
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 640359,
-        "upper_90_yen": 3031798,
-        "lower_10_yen": 174794
+        "median_yen": 634438,
+        "upper_90_yen": 3028063,
+        "lower_10_yen": 172396
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 733161,
-        "upper_90_yen": 3939100,
-        "lower_10_yen": 184310
+        "median_yen": 725329,
+        "upper_90_yen": 3929622,
+        "lower_10_yen": 181583
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 822386,
-        "upper_90_yen": 4971062,
-        "lower_10_yen": 192042
+        "median_yen": 812439,
+        "upper_90_yen": 4952888,
+        "lower_10_yen": 189015
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 908173,
-        "upper_90_yen": 6132183,
-        "lower_10_yen": 198392
+        "median_yen": 895927,
+        "upper_90_yen": 6101715,
+        "lower_10_yen": 195094
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 990654,
-        "upper_90_yen": 7426970,
-        "lower_10_yen": 203655
+        "median_yen": 975942,
+        "upper_90_yen": 7379930,
+        "lower_10_yen": 200111
       }
     ]
   },
   "seo": {
     "seo_title": "さくらインターネット(3778)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "さくらインターネット(3778)を1株(2,888円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "さくらインターネット(3778)を1株(3,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,888円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは69.56%、幾何成長率は-4.19%",
-      "新NISAで月1万円の配当金を得るには16,000株（約46,208,000円）が必要"
+      "最小3,000円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは70.0%、幾何成長率は-4.5%",
+      "新NISAで月1万円の配当金を得るには16,000株（約48,000,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "さくらインターネットは単元未満株（S株・かぶミニ等）を利用することで1株（約2,888円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は990,654円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.5円（利回り0.26%）です。月次95%VaR（最大想定損失率）は-23.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "さくらインターネットは単元未満株（S株・かぶミニ等）を利用することで1株（約3,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は975,942円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.5円（利回り0.25%）です。月次95%VaR（最大想定損失率）は-23.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "さくらインターネットは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,888円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,000円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、16,000株（元本目安：約46,208,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、16,000株（元本目安：約48,000,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2888.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3000.0
   }
 }

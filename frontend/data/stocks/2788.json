@@ -3,152 +3,152 @@
     "code": "2788",
     "name": "アップルインターナショナル",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 361.0,
-    "min_s_kabu_yen": 361,
-    "unit_lot_yen": 36100,
-    "dps_yen": 30.0,
-    "dividend_yield_pct": 8.31,
-    "raw_annual_return_pct": 9.19,
-    "capped_annual_return_pct": 9.19,
-    "geometric_growth_pct": 0.35,
-    "annual_volatility_pct": 42.05,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 360.0,
+    "min_s_kabu_yen": 360,
+    "unit_lot_yen": 36000,
+    "dps_yen": 10.0,
+    "dividend_yield_pct": 2.78,
+    "raw_annual_return_pct": 11.4,
+    "capped_annual_return_pct": 11.4,
+    "geometric_growth_pct": 2.62,
+    "annual_volatility_pct": 41.91,
     "max_drawdown_pct": -45.22,
     "monthly_var_95_pct": -14.83,
-    "sharpe_ratio": 0.18,
-    "quant_score": 52.5,
+    "sharpe_ratio": 0.1,
+    "quant_score": 32.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 144400,
-        "specific_required_shares": 502,
-        "specific_required_capital_yen": 181222
+        "nisa_required_shares": 1200,
+        "nisa_required_capital_yen": 432000,
+        "specific_required_shares": 1506,
+        "specific_required_capital_yen": 542160
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 722000,
-        "specific_required_shares": 2510,
-        "specific_required_capital_yen": 906110
+        "nisa_required_shares": 6000,
+        "nisa_required_capital_yen": 2160000,
+        "specific_required_shares": 7530,
+        "specific_required_capital_yen": 2710800
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 1444000,
-        "specific_required_shares": 5020,
-        "specific_required_capital_yen": 1812220
+        "nisa_required_shares": 12000,
+        "nisa_required_capital_yen": 4320000,
+        "specific_required_shares": 15060,
+        "specific_required_capital_yen": 5421600
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 4332000,
-        "specific_required_shares": 15060,
-        "specific_required_capital_yen": 5436660
+        "nisa_required_shares": 36000,
+        "nisa_required_capital_yen": 12960000,
+        "specific_required_shares": 45178,
+        "specific_required_capital_yen": 16264080
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 7220000,
-        "specific_required_shares": 25099,
-        "specific_required_capital_yen": 9060739
+        "nisa_required_shares": 60000,
+        "nisa_required_capital_yen": 21600000,
+        "specific_required_shares": 75297,
+        "specific_required_capital_yen": 27106920
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125802,
-        "upper_90_yen": 185548,
-        "lower_10_yen": 86446
+        "median_yen": 123576,
+        "upper_90_yen": 181839,
+        "lower_10_yen": 85110
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262982,
-        "upper_90_yen": 453535,
-        "lower_10_yen": 156946
+        "median_yen": 254005,
+        "upper_90_yen": 435933,
+        "lower_10_yen": 152326
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 412571,
-        "upper_90_yen": 807073,
-        "lower_10_yen": 220390
+        "median_yen": 391669,
+        "upper_90_yen": 760231,
+        "lower_10_yen": 210902
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 575691,
-        "upper_90_yen": 1257241,
-        "lower_10_yen": 279598
+        "median_yen": 536969,
+        "upper_90_yen": 1159744,
+        "lower_10_yen": 263836
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 753564,
-        "upper_90_yen": 1818648,
-        "lower_10_yen": 336029
+        "median_yen": 690328,
+        "upper_90_yen": 1641804,
+        "lower_10_yen": 312689
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 947527,
-        "upper_90_yen": 2508946,
-        "lower_10_yen": 390589
+        "median_yen": 852193,
+        "upper_90_yen": 2215317,
+        "lower_10_yen": 358422
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1159035,
-        "upper_90_yen": 3348920,
-        "lower_10_yen": 443896
+        "median_yen": 1023036,
+        "upper_90_yen": 2890568,
+        "lower_10_yen": 401686
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1389673,
-        "upper_90_yen": 4362773,
-        "lower_10_yen": 496405
+        "median_yen": 1203355,
+        "upper_90_yen": 3679205,
+        "lower_10_yen": 442948
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1641173,
-        "upper_90_yen": 5578525,
-        "lower_10_yen": 548469
+        "median_yen": 1393676,
+        "upper_90_yen": 4594282,
+        "lower_10_yen": 482559
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1915422,
-        "upper_90_yen": 7028513,
-        "lower_10_yen": 600372
+        "median_yen": 1594553,
+        "upper_90_yen": 5650355,
+        "lower_10_yen": 520792
       }
     ]
   },
   "seo": {
     "seo_title": "アップルインターナショナル(2788)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アップルインターナショナル(2788)を1株(361円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アップルインターナショナル(2788)を1株(360円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小361円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.05%、幾何成長率は0.35%",
-      "新NISAで月1万円の配当金を得るには4,000株（約1,444,000円）が必要"
+      "最小360円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.91%、幾何成長率は2.62%",
+      "新NISAで月1万円の配当金を得るには12,000株（約4,320,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アップルインターナショナルは単元未満株（S株・かぶミニ等）を利用することで1株（約361円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,915,422円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り8.31%）です。月次95%VaR（最大想定損失率）は-14.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アップルインターナショナルは単元未満株（S株・かぶミニ等）を利用することで1株（約360円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,594,553円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.78%）です。月次95%VaR（最大想定損失率）は-14.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アップルインターナショナルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約361円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約360円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約1,444,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約4,320,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 361.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 360.0
   }
 }

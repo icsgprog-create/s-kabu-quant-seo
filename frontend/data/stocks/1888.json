@@ -3,152 +3,152 @@
     "code": "1888",
     "name": "若築建設",
     "sector": "建設業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3600.0,
-    "min_s_kabu_yen": 3600,
-    "unit_lot_yen": 360000,
-    "dps_yen": 145.0,
-    "dividend_yield_pct": 4.03,
-    "raw_annual_return_pct": 15.1,
-    "capped_annual_return_pct": 15.1,
-    "geometric_growth_pct": 10.08,
-    "annual_volatility_pct": 31.67,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3750.0,
+    "min_s_kabu_yen": 3750,
+    "unit_lot_yen": 375000,
+    "dps_yen": 135.0,
+    "dividend_yield_pct": 3.6,
+    "raw_annual_return_pct": 17.48,
+    "capped_annual_return_pct": 17.48,
+    "geometric_growth_pct": 12.5,
+    "annual_volatility_pct": 31.57,
     "max_drawdown_pct": -45.84,
-    "monthly_var_95_pct": -12.58,
-    "sharpe_ratio": 0.41,
-    "quant_score": 60.9,
+    "monthly_var_95_pct": -12.51,
+    "sharpe_ratio": 0.48,
+    "quant_score": 59.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 83,
-        "nisa_required_capital_yen": 298800,
-        "specific_required_shares": 104,
-        "specific_required_capital_yen": 374400
+        "nisa_required_shares": 89,
+        "nisa_required_capital_yen": 333750,
+        "specific_required_shares": 112,
+        "specific_required_capital_yen": 420000
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 414,
-        "nisa_required_capital_yen": 1490400,
-        "specific_required_shares": 520,
-        "specific_required_capital_yen": 1872000
+        "nisa_required_shares": 445,
+        "nisa_required_capital_yen": 1668750,
+        "specific_required_shares": 558,
+        "specific_required_capital_yen": 2092500
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 828,
-        "nisa_required_capital_yen": 2980800,
-        "specific_required_shares": 1039,
-        "specific_required_capital_yen": 3740400
+        "nisa_required_shares": 889,
+        "nisa_required_capital_yen": 3333750,
+        "specific_required_shares": 1116,
+        "specific_required_capital_yen": 4185000
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 2483,
-        "nisa_required_capital_yen": 8938800,
-        "specific_required_shares": 3116,
-        "specific_required_capital_yen": 11217600
+        "nisa_required_shares": 2667,
+        "nisa_required_capital_yen": 10001250,
+        "specific_required_shares": 3347,
+        "specific_required_capital_yen": 12551250
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 4138,
-        "nisa_required_capital_yen": 14896800,
-        "specific_required_shares": 5193,
-        "specific_required_capital_yen": 18694800
+        "nisa_required_shares": 4445,
+        "nisa_required_capital_yen": 16668750,
+        "specific_required_shares": 5578,
+        "specific_required_capital_yen": 20917500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129636,
-        "upper_90_yen": 173744,
-        "lower_10_yen": 97462
+        "median_yen": 131073,
+        "upper_90_yen": 175588,
+        "lower_10_yen": 98582
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 278913,
-        "upper_90_yen": 421045,
-        "lower_10_yen": 187771
+        "median_yen": 285039,
+        "upper_90_yen": 430310,
+        "lower_10_yen": 191854
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 450807,
-        "upper_90_yen": 749740,
-        "lower_10_yen": 277786
+        "median_yen": 465895,
+        "upper_90_yen": 775494,
+        "lower_10_yen": 286739
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 648745,
-        "upper_90_yen": 1175113,
-        "lower_10_yen": 369981
+        "median_yen": 678339,
+        "upper_90_yen": 1230997,
+        "lower_10_yen": 385915
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 876673,
-        "upper_90_yen": 1717041,
-        "lower_10_yen": 465916
+        "median_yen": 927886,
+        "upper_90_yen": 1822770,
+        "lower_10_yen": 491227
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1139134,
-        "upper_90_yen": 2400146,
-        "lower_10_yen": 566820
+        "median_yen": 1221017,
+        "upper_90_yen": 2583464,
+        "lower_10_yen": 604253
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1441360,
-        "upper_90_yen": 3254468,
-        "lower_10_yen": 673792
+        "median_yen": 1565345,
+        "upper_90_yen": 3553674,
+        "lower_10_yen": 726518
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1789377,
-        "upper_90_yen": 4316420,
-        "lower_10_yen": 787894
+        "median_yen": 1969811,
+        "upper_90_yen": 4783604,
+        "lower_10_yen": 859587
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2190122,
-        "upper_90_yen": 5629984,
-        "lower_10_yen": 910203
+        "median_yen": 2444917,
+        "upper_90_yen": 6335153,
+        "lower_10_yen": 1005129
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2651584,
-        "upper_90_yen": 7248163,
-        "lower_10_yen": 1041846
+        "median_yen": 3003003,
+        "upper_90_yen": 8284484,
+        "lower_10_yen": 1164963
       }
     ]
   },
   "seo": {
     "seo_title": "若築建設(1888)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "若築建設(1888)を1株(3,600円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "若築建設(1888)を1株(3,750円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,600円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.67%、幾何成長率は10.08%",
-      "新NISAで月1万円の配当金を得るには828株（約2,980,800円）が必要"
+      "最小3,750円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.57%、幾何成長率は12.5%",
+      "新NISAで月1万円の配当金を得るには889株（約3,333,750円）が必要"
     ],
-    "accumulation_strategy_analysis": "若築建設は単元未満株（S株・かぶミニ等）を利用することで1株（約3,600円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,651,584円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり145.0円（利回り4.03%）です。月次95%VaR（最大想定損失率）は-12.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "若築建設は単元未満株（S株・かぶミニ等）を利用することで1株（約3,750円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,003,003円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり135.0円（利回り3.6%）です。月次95%VaR（最大想定損失率）は-12.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "若築建設は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,600円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,750円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、828株（元本目安：約2,980,800円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、889株（元本目安：約3,333,750円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3600.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3750.0
   }
 }

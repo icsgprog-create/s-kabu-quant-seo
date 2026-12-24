@@ -3,152 +3,153 @@
     "code": "5391",
     "name": "エーアンドエーマテリアル",
     "sector": "ガラス・土石製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1391.0,
-    "min_s_kabu_yen": 1391,
-    "unit_lot_yen": 139100,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1455.0,
+    "min_s_kabu_yen": 1455,
+    "unit_lot_yen": 145500,
     "dps_yen": 65.0,
-    "dividend_yield_pct": 4.67,
-    "raw_annual_return_pct": 12.71,
-    "capped_annual_return_pct": 12.71,
-    "geometric_growth_pct": 10.0,
-    "annual_volatility_pct": 23.29,
+    "dividend_yield_pct": 4.47,
+    "raw_annual_return_pct": 14.63,
+    "capped_annual_return_pct": 14.63,
+    "geometric_growth_pct": 11.91,
+    "annual_volatility_pct": 23.33,
     "max_drawdown_pct": -30.47,
-    "monthly_var_95_pct": -6.46,
-    "sharpe_ratio": 0.59,
-    "quant_score": 78.8,
+    "monthly_var_95_pct": -6.72,
+    "sharpe_ratio": 0.66,
+    "quant_score": 78.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 185,
-        "nisa_required_capital_yen": 257335,
+        "nisa_required_capital_yen": 269175,
         "specific_required_shares": 232,
-        "specific_required_capital_yen": 322712
+        "specific_required_capital_yen": 337560
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 1285284,
+        "nisa_required_capital_yen": 1344420,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 1612169
+        "specific_required_capital_yen": 1686345
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1847,
-        "nisa_required_capital_yen": 2569177,
+        "nisa_required_capital_yen": 2687385,
         "specific_required_shares": 2317,
-        "specific_required_capital_yen": 3222947
+        "specific_required_capital_yen": 3371235
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5539,
-        "nisa_required_capital_yen": 7704749,
+        "nisa_required_capital_yen": 8059245,
         "specific_required_shares": 6951,
-        "specific_required_capital_yen": 9668841
+        "specific_required_capital_yen": 10113705
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 12840321,
+        "nisa_required_capital_yen": 13431105,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 16114735
+        "specific_required_capital_yen": 16856175
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130044,
-        "upper_90_yen": 161186,
-        "lower_10_yen": 105349
+        "median_yen": 131276,
+        "upper_90_yen": 162831,
+        "lower_10_yen": 106271
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280642,
-        "upper_90_yen": 379424,
-        "lower_10_yen": 209397
+        "median_yen": 285908,
+        "upper_90_yen": 387113,
+        "lower_10_yen": 213013
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 455044,
-        "upper_90_yen": 660288,
-        "lower_10_yen": 317770
+        "median_yen": 468053,
+        "upper_90_yen": 680755,
+        "lower_10_yen": 326079
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 657012,
-        "upper_90_yen": 1014712,
-        "lower_10_yen": 432922
+        "median_yen": 682605,
+        "upper_90_yen": 1057711,
+        "lower_10_yen": 448259
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 890902,
-        "upper_90_yen": 1456830,
-        "lower_10_yen": 556705
+        "median_yen": 935330,
+        "upper_90_yen": 1536065,
+        "lower_10_yen": 581834
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1161762,
-        "upper_90_yen": 2004036,
-        "lower_10_yen": 690822
+        "median_yen": 1233020,
+        "upper_90_yen": 2138344,
+        "lower_10_yen": 729023
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1475433,
-        "upper_90_yen": 2677406,
-        "lower_10_yen": 836978
+        "median_yen": 1583676,
+        "upper_90_yen": 2892279,
+        "lower_10_yen": 892159
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1838683,
-        "upper_90_yen": 3502318,
-        "lower_10_yen": 996975
+        "median_yen": 1996720,
+        "upper_90_yen": 3831823,
+        "lower_10_yen": 1073787
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2259349,
-        "upper_90_yen": 4509224,
-        "lower_10_yen": 1172758
+        "median_yen": 2483254,
+        "upper_90_yen": 4998432,
+        "lower_10_yen": 1276739
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2746505,
-        "upper_90_yen": 5734596,
-        "lower_10_yen": 1366468
+        "median_yen": 3056352,
+        "upper_90_yen": 6442640,
+        "lower_10_yen": 1504203
       }
     ]
   },
   "seo": {
-    "seo_title": "エーアンドエーマテリアル(5391)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エーアンドエーマテリアル(5391)を1株(1,391円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5391",
+    "seo_title": "エーアンドエーマテリアル(5391)の新NISA・配当分析と1株投資",
+    "meta_description": "エーアンドエーマテリアル(5391)の配当利回り4.47%、年間配当65円の定量指標。1株1,455円の積立戦略とVaR-6.72%のリスク検証。",
     "summary_points": [
-      "最小1,391円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.29%、幾何成長率は10.0%",
-      "新NISAで月1万円の配当金を得るには1,847株（約2,569,177円）が必要"
+      "不燃・建材大手のガラス・土石製品セクター銘柄",
+      "配当利回り4.47%、1株あたり配当金65円",
+      "最低投資金額は約1,455円、月次VaR-6.72%の安定感"
     ],
-    "accumulation_strategy_analysis": "エーアンドエーマテリアルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,391円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,746,505円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り4.67%）です。月次95%VaR（最大想定損失率）は-6.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株1,455円と参入しやすい株価帯であり、新NISAでの単元未満株積立に適しています。月1万円積立では毎月6〜7株のペースで着実に買い増すことができます。10年シミュレーション中央値は3,056,352円（元本2,687,385円・1,847株）であり、幾何平均成長率11.91%の堅実なパフォーマンスが算出されています。",
+    "dividend_and_risk_commentary": "配当利回りは4.47%、年間配当は65円です。年率ボラティリティは23.33%、月次VaR（95%）は-6.72%と、素材セクターの中ではダウンサイドリスクが比較的抑えられています。建材需要や原材料コストの動向には注意が必要ですが、配当利回りとリスクのバランスが取れた銘柄です。",
     "faqs": [
       {
-        "question": "エーアンドエーマテリアルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,391円から購入可能です。"
+        "question": "素材・建材関連銘柄をポートフォリオに組み入れる意義は？",
+        "answer": "インフラ整備や都市再開発など実物資産需要に支えられており、適度な成長性と配当インカムを両立させる分散先として機能します。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約2,569,177円）が必要です。"
+        "question": "単元未満株で受け取った配当金は自動再投資されますか？",
+        "answer": "自動再投資機能の有無は証券会社により異なります。手動再投資の場合は、ある程度貯まった段階で再度1株ずつ買い増す運用が一般的です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1391.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1455.0
   }
 }

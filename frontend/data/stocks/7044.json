@@ -3,19 +3,19 @@
     "code": "7044",
     "name": "ピアラ",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
+    "updated_at": "2026-12-23",
     "current_price_yen": 581.0,
     "min_s_kabu_yen": 581,
     "unit_lot_yen": 58100,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -4.59,
-    "capped_annual_return_pct": -4.59,
-    "geometric_growth_pct": -21.62,
-    "annual_volatility_pct": 58.35,
+    "raw_annual_return_pct": -1.53,
+    "capped_annual_return_pct": -1.53,
+    "geometric_growth_pct": -18.39,
+    "annual_volatility_pct": 58.07,
     "max_drawdown_pct": -85.03,
     "monthly_var_95_pct": -19.88,
-    "sharpe_ratio": -0.39,
+    "sharpe_ratio": -0.33,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106947,
-        "upper_90_yen": 181550,
-        "lower_10_yen": 64684
+        "median_yen": 108776,
+        "upper_90_yen": 184425,
+        "lower_10_yen": 65851
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 193105,
-        "upper_90_yen": 398354,
-        "lower_10_yen": 99186
+        "median_yen": 199280,
+        "upper_90_yen": 411308,
+        "lower_10_yen": 102228
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 262513,
-        "upper_90_yen": 626147,
-        "lower_10_yen": 120432
+        "median_yen": 274583,
+        "upper_90_yen": 657144,
+        "lower_10_yen": 125399
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 318429,
-        "upper_90_yen": 853878,
-        "lower_10_yen": 134206
+        "median_yen": 337237,
+        "upper_90_yen": 910679,
+        "lower_10_yen": 140933
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 363475,
-        "upper_90_yen": 1075013,
-        "lower_10_yen": 143406
+        "median_yen": 389367,
+        "upper_90_yen": 1164697,
+        "lower_10_yen": 151658
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 399765,
-        "upper_90_yen": 1285543,
-        "lower_10_yen": 149674
+        "median_yen": 432742,
+        "upper_90_yen": 1414247,
+        "lower_10_yen": 159213
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 429000,
-        "upper_90_yen": 1483078,
-        "lower_10_yen": 154008
+        "median_yen": 468830,
+        "upper_90_yen": 1655885,
+        "lower_10_yen": 164612
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 452552,
-        "upper_90_yen": 1666338,
-        "lower_10_yen": 157040
+        "median_yen": 498857,
+        "upper_90_yen": 1887247,
+        "lower_10_yen": 168515
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 471525,
-        "upper_90_yen": 1834813,
-        "lower_10_yen": 159179
+        "median_yen": 523840,
+        "upper_90_yen": 2106771,
+        "lower_10_yen": 171362
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 486810,
-        "upper_90_yen": 1988532,
-        "lower_10_yen": 160701
+        "median_yen": 544627,
+        "upper_90_yen": 2313508,
+        "lower_10_yen": 173454
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ピアラ(7044)を1株(581円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小581円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは58.35%、幾何成長率は-21.62%",
+      "過去5年の年率ボラティリティは58.07%、幾何成長率は-18.39%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ピアラは単元未満株（S株・かぶミニ等）を利用することで1株（約581円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は486,810円となっています。",
+    "accumulation_strategy_analysis": "ピアラは単元未満株（S株・かぶミニ等）を利用することで1株（約581円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は544,627円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
+    "generated_at": "2026-12-23",
     "snapshot_price_yen": 581.0
   }
 }

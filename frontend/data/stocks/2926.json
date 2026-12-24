@@ -3,152 +3,152 @@
     "code": "2926",
     "name": "篠崎屋",
     "sector": "食料品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 102.0,
-    "min_s_kabu_yen": 102,
-    "unit_lot_yen": 10200,
-    "dps_yen": 6.0,
-    "dividend_yield_pct": 5.88,
-    "raw_annual_return_pct": -1.21,
-    "capped_annual_return_pct": -1.21,
-    "geometric_growth_pct": -6.98,
-    "annual_volatility_pct": 33.97,
-    "max_drawdown_pct": -38.39,
-    "monthly_var_95_pct": -8.86,
-    "sharpe_ratio": -0.06,
-    "quant_score": 54.5,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 104.0,
+    "min_s_kabu_yen": 104,
+    "unit_lot_yen": 10400,
+    "dps_yen": 4.0,
+    "dividend_yield_pct": 3.85,
+    "raw_annual_return_pct": 1.66,
+    "capped_annual_return_pct": 1.66,
+    "geometric_growth_pct": -4.08,
+    "annual_volatility_pct": 33.88,
+    "max_drawdown_pct": -36.62,
+    "monthly_var_95_pct": -8.81,
+    "sharpe_ratio": -0.04,
+    "quant_score": 46.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 204000,
-        "specific_required_shares": 2510,
-        "specific_required_capital_yen": 256020
+        "nisa_required_shares": 3000,
+        "nisa_required_capital_yen": 312000,
+        "specific_required_shares": 3765,
+        "specific_required_capital_yen": 391560
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 1020000,
-        "specific_required_shares": 12550,
-        "specific_required_capital_yen": 1280100
+        "nisa_required_shares": 15000,
+        "nisa_required_capital_yen": 1560000,
+        "specific_required_shares": 18825,
+        "specific_required_capital_yen": 1957800
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 2040000,
-        "specific_required_shares": 25099,
-        "specific_required_capital_yen": 2560098
+        "nisa_required_shares": 30000,
+        "nisa_required_capital_yen": 3120000,
+        "specific_required_shares": 37649,
+        "specific_required_capital_yen": 3915496
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 6120000,
-        "specific_required_shares": 75297,
-        "specific_required_capital_yen": 7680294
+        "nisa_required_shares": 90000,
+        "nisa_required_capital_yen": 9360000,
+        "specific_required_shares": 112945,
+        "specific_required_capital_yen": 11746280
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 10200000,
-        "specific_required_shares": 125495,
-        "specific_required_capital_yen": 12800490
+        "nisa_required_shares": 150000,
+        "nisa_required_capital_yen": 15600000,
+        "specific_required_shares": 188242,
+        "specific_required_capital_yen": 19577168
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119289,
-        "upper_90_yen": 162710,
-        "lower_10_yen": 88232
+        "median_yen": 119849,
+        "upper_90_yen": 163362,
+        "lower_10_yen": 88700
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237277,
-        "upper_90_yen": 365042,
-        "lower_10_yen": 157213
+        "median_yen": 239419,
+        "upper_90_yen": 368116,
+        "lower_10_yen": 158706
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 353976,
-        "upper_90_yen": 598561,
-        "lower_10_yen": 215623
+        "median_yen": 358710,
+        "upper_90_yen": 606369,
+        "lower_10_yen": 218526
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 469401,
-        "upper_90_yen": 860413,
-        "lower_10_yen": 266560
+        "median_yen": 477724,
+        "upper_90_yen": 875749,
+        "lower_10_yen": 271166
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 583567,
-        "upper_90_yen": 1149117,
-        "lower_10_yen": 311745
+        "median_yen": 596461,
+        "upper_90_yen": 1175234,
+        "lower_10_yen": 318282
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 696486,
-        "upper_90_yen": 1463794,
-        "lower_10_yen": 352293
+        "median_yen": 714922,
+        "upper_90_yen": 1504405,
+        "lower_10_yen": 360943
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 808173,
-        "upper_90_yen": 1803896,
-        "lower_10_yen": 388992
+        "median_yen": 833107,
+        "upper_90_yen": 1863166,
+        "lower_10_yen": 399900
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 918641,
-        "upper_90_yen": 2169072,
-        "lower_10_yen": 422427
+        "median_yen": 951017,
+        "upper_90_yen": 2251628,
+        "lower_10_yen": 435707
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1027903,
-        "upper_90_yen": 2559100,
-        "lower_10_yen": 453050
+        "median_yen": 1068653,
+        "upper_90_yen": 2670036,
+        "lower_10_yen": 468796
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1135972,
-        "upper_90_yen": 2973850,
-        "lower_10_yen": 481220
+        "median_yen": 1186015,
+        "upper_90_yen": 3118734,
+        "lower_10_yen": 499506
       }
     ]
   },
   "seo": {
     "seo_title": "篠崎屋(2926)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "篠崎屋(2926)を1株(102円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "篠崎屋(2926)を1株(104円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小102円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.97%、幾何成長率は-6.98%",
-      "新NISAで月1万円の配当金を得るには20,000株（約2,040,000円）が必要"
+      "最小104円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.88%、幾何成長率は-4.08%",
+      "新NISAで月1万円の配当金を得るには30,000株（約3,120,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "篠崎屋は単元未満株（S株・かぶミニ等）を利用することで1株（約102円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,135,972円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り5.88%）です。月次95%VaR（最大想定損失率）は-8.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "篠崎屋は単元未満株（S株・かぶミニ等）を利用することで1株（約104円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,186,015円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり4.0円（利回り3.85%）です。月次95%VaR（最大想定損失率）は-8.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "篠崎屋は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約102円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約104円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約2,040,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、30,000株（元本目安：約3,120,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 102.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 104.0
   }
 }

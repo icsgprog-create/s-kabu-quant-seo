@@ -3,152 +3,152 @@
     "code": "4623",
     "name": "アサヒペン",
     "sector": "化学",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1768.0,
-    "min_s_kabu_yen": 1768,
-    "unit_lot_yen": 176800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1775.0,
+    "min_s_kabu_yen": 1775,
+    "unit_lot_yen": 177500,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 3.39,
-    "raw_annual_return_pct": 1.8,
-    "capped_annual_return_pct": 1.8,
-    "geometric_growth_pct": 1.14,
-    "annual_volatility_pct": 11.46,
+    "dividend_yield_pct": 3.38,
+    "raw_annual_return_pct": 0.85,
+    "capped_annual_return_pct": 0.85,
+    "geometric_growth_pct": 0.19,
+    "annual_volatility_pct": 11.47,
     "max_drawdown_pct": -15.7,
-    "monthly_var_95_pct": -4.3,
-    "sharpe_ratio": 0.31,
-    "quant_score": 69.9,
+    "monthly_var_95_pct": -4.73,
+    "sharpe_ratio": 0.22,
+    "quant_score": 67.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 353600,
+        "nisa_required_capital_yen": 355000,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 443768
+        "specific_required_capital_yen": 445525
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 1768000,
+        "nisa_required_capital_yen": 1775000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 2218840
+        "specific_required_capital_yen": 2227625
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 3536000,
+        "nisa_required_capital_yen": 3550000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 4437680
+        "specific_required_capital_yen": 4455250
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 10608000,
+        "nisa_required_capital_yen": 10650000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 13313040
+        "specific_required_capital_yen": 13365750
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 17680000,
+        "nisa_required_capital_yen": 17750000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 22188400
+        "specific_required_capital_yen": 22276250
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122994,
-        "upper_90_yen": 136502,
-        "lower_10_yen": 110933
+        "median_yen": 122349,
+        "upper_90_yen": 135797,
+        "lower_10_yen": 110343
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251691,
-        "upper_90_yen": 290866,
-        "lower_10_yen": 218263
+        "median_yen": 249142,
+        "upper_90_yen": 287914,
+        "lower_10_yen": 216060
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386357,
-        "upper_90_yen": 461026,
-        "lower_10_yen": 324858
+        "median_yen": 380543,
+        "upper_90_yen": 454003,
+        "lower_10_yen": 320035
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 527268,
-        "upper_90_yen": 646776,
-        "lower_10_yen": 431767
+        "median_yen": 516717,
+        "upper_90_yen": 633582,
+        "lower_10_yen": 423309
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 674714,
-        "upper_90_yen": 848391,
-        "lower_10_yen": 539609
+        "median_yen": 657838,
+        "upper_90_yen": 826639,
+        "lower_10_yen": 526476
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 828999,
-        "upper_90_yen": 1066380,
-        "lower_10_yen": 648814
+        "median_yen": 804087,
+        "upper_90_yen": 1033383,
+        "lower_10_yen": 629940
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 990438,
-        "upper_90_yen": 1301402,
-        "lower_10_yen": 759716
+        "median_yen": 955649,
+        "upper_90_yen": 1254152,
+        "lower_10_yen": 733997
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1159364,
-        "upper_90_yen": 1554227,
-        "lower_10_yen": 872592
+        "median_yen": 1112718,
+        "upper_90_yen": 1489375,
+        "lower_10_yen": 838885
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1336124,
-        "upper_90_yen": 1825718,
-        "lower_10_yen": 987681
+        "median_yen": 1275493,
+        "upper_90_yen": 1739550,
+        "lower_10_yen": 944798
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1521082,
-        "upper_90_yen": 2116824,
-        "lower_10_yen": 1105202
+        "median_yen": 1444181,
+        "upper_90_yen": 2005236,
+        "lower_10_yen": 1051907
       }
     ]
   },
   "seo": {
     "seo_title": "アサヒペン(4623)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アサヒペン(4623)を1株(1,768円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アサヒペン(4623)を1株(1,775円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,768円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは11.46%、幾何成長率は1.14%",
-      "新NISAで月1万円の配当金を得るには2,000株（約3,536,000円）が必要"
+      "最小1,775円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは11.47%、幾何成長率は0.19%",
+      "新NISAで月1万円の配当金を得るには2,000株（約3,550,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アサヒペンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,768円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,521,082円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り3.39%）です。月次95%VaR（最大想定損失率）は-4.3%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アサヒペンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,775円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,444,181円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り3.38%）です。月次95%VaR（最大想定損失率）は-4.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アサヒペンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,768円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,775円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約3,536,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約3,550,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1768.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1775.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "8130",
     "name": "サンゲツ",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3290.0,
-    "min_s_kabu_yen": 3290,
-    "unit_lot_yen": 329000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3325.0,
+    "min_s_kabu_yen": 3325,
+    "unit_lot_yen": 332500,
     "dps_yen": 155.0,
-    "dividend_yield_pct": 4.71,
-    "raw_annual_return_pct": 19.69,
-    "capped_annual_return_pct": 19.69,
-    "geometric_growth_pct": 17.63,
-    "annual_volatility_pct": 20.3,
+    "dividend_yield_pct": 4.66,
+    "raw_annual_return_pct": 19.95,
+    "capped_annual_return_pct": 19.95,
+    "geometric_growth_pct": 17.91,
+    "annual_volatility_pct": 20.21,
     "max_drawdown_pct": -27.12,
     "monthly_var_95_pct": -5.59,
-    "sharpe_ratio": 1.05,
-    "quant_score": 92.4,
+    "sharpe_ratio": 1.07,
+    "quant_score": 92.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 78,
-        "nisa_required_capital_yen": 256620,
+        "nisa_required_capital_yen": 259350,
         "specific_required_shares": 98,
-        "specific_required_capital_yen": 322420
+        "specific_required_capital_yen": 325850
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 388,
-        "nisa_required_capital_yen": 1276520,
+        "nisa_required_capital_yen": 1290100,
         "specific_required_shares": 486,
-        "specific_required_capital_yen": 1598940
+        "specific_required_capital_yen": 1615950
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 775,
-        "nisa_required_capital_yen": 2549750,
+        "nisa_required_capital_yen": 2576875,
         "specific_required_shares": 972,
-        "specific_required_capital_yen": 3197880
+        "specific_required_capital_yen": 3231900
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2323,
-        "nisa_required_capital_yen": 7642670,
+        "nisa_required_capital_yen": 7723975,
         "specific_required_shares": 2915,
-        "specific_required_capital_yen": 9590350
+        "specific_required_capital_yen": 9692375
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 12735590,
+        "nisa_required_capital_yen": 12871075,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 15982820
+        "specific_required_capital_yen": 16152850
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135714,
-        "upper_90_yen": 163808,
-        "lower_10_yen": 112786
+        "median_yen": 135890,
+        "upper_90_yen": 163888,
+        "lower_10_yen": 113021
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 305394,
-        "upper_90_yen": 398421,
-        "lower_10_yen": 235618
+        "median_yen": 306187,
+        "upper_90_yen": 399018,
+        "lower_10_yen": 236474
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 517543,
-        "upper_90_yen": 719986,
-        "lower_10_yen": 375658
+        "median_yen": 519601,
+        "upper_90_yen": 721905,
+        "lower_10_yen": 377608
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 782789,
-        "upper_90_yen": 1153259,
-        "lower_10_yen": 538104
+        "median_yen": 787049,
+        "upper_90_yen": 1157826,
+        "lower_10_yen": 541758
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1114423,
-        "upper_90_yen": 1731219,
-        "lower_10_yen": 728453
+        "median_yen": 1122213,
+        "upper_90_yen": 1740500,
+        "lower_10_yen": 734608
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1529058,
-        "upper_90_yen": 2496942,
-        "lower_10_yen": 953033
+        "median_yen": 1542236,
+        "upper_90_yen": 2514064,
+        "lower_10_yen": 962727
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2047470,
-        "upper_90_yen": 3506337,
-        "lower_10_yen": 1219339
+        "median_yen": 2068606,
+        "upper_90_yen": 3535924,
+        "lower_10_yen": 1233922
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2695631,
-        "upper_90_yen": 4831756,
-        "lower_10_yen": 1536364
+        "median_yen": 2728247,
+        "upper_90_yen": 4880534,
+        "lower_10_yen": 1557589
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3506017,
-        "upper_90_yen": 6566663,
-        "lower_10_yen": 1914962
+        "median_yen": 3554903,
+        "upper_90_yen": 6644292,
+        "lower_10_yen": 1945098
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4519229,
-        "upper_90_yen": 8831647,
-        "lower_10_yen": 2368276
+        "median_yen": 4590861,
+        "upper_90_yen": 8951850,
+        "lower_10_yen": 2410249
       }
     ]
   },
   "seo": {
-    "seo_title": "サンゲツ(8130)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サンゲツ(8130)を1株(3,290円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8130",
+    "seo_title": "サンゲツ(8130)の配当利回り4.66%と新NISA1株積立シミュレーション",
+    "meta_description": "インテリア大手のサンゲツ(8130)の配当利回り4.66%、1株3,325円から始める積立投資。10年中央値459万円の試算とリスク指標を解説。",
     "summary_points": [
-      "最小3,290円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.3%、幾何成長率は17.63%",
-      "新NISAで月1万円の配当金を得るには775株（約2,549,750円）が必要"
+      "配当利回り4.66%、年間1株配当は155.0円。",
+      "過去の幾何平均成長率は17.91%と高い伸びを記録。",
+      "単元未満株なら約3,325円から新NISA成長投資枠で買付可能。"
     ],
-    "accumulation_strategy_analysis": "サンゲツは単元未満株（S株・かぶミニ等）を利用することで1株（約3,290円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,519,229円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり155.0円（利回り4.71%）です。月次95%VaR（最大想定損失率）は-5.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サンゲツは1株約3,325円で単元未満株取引が可能です。月1万円の10年積立試算では、約775株を保有し、元本約257.7万円に対して評価額中央値は約459.1万円まで拡大する結果となっています。成長率17.91%の高さが資産拡大に寄与するシミュレーションとなっており、定期的な買い増しによるドルコスト平均法の恩恵を受けやすい銘柄です。",
+    "dividend_and_risk_commentary": "株主還元方針の強化により利回りは4.66%と魅力的な水準にあります。年率ボラティリティは20.21%、月次VaR(95%)は-5.59%となっており、リフォーム需要の底堅さがある一方、新設住宅着工戸数の減少や物流費・原材料費の変動が利益率に影響を与えるリスク要因として挙げられます。",
     "faqs": [
       {
-        "question": "サンゲツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,290円から購入可能です。"
+        "question": "サンゲツの配当方針の特徴は何ですか？",
+        "answer": "配当性向やDOEなどを指標に掲げ、機動的な自己株式取得を含めた積極的な株主還元方針を開示しています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、775株（元本目安：約2,549,750円）が必要です。"
+        "question": "1株からでも新NISAで買えますか？",
+        "answer": "はい、単元未満株を取り扱う証券会社を通じて、新NISA成長投資枠で1株単位から購入可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3290.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3325.0
   }
 }

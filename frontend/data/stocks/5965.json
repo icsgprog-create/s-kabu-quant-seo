@@ -3,152 +3,152 @@
     "code": "5965",
     "name": "フジマック",
     "sector": "金属製品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1130.0,
-    "min_s_kabu_yen": 1130,
-    "unit_lot_yen": 113000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1170.0,
+    "min_s_kabu_yen": 1170,
+    "unit_lot_yen": 117000,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 4.42,
-    "raw_annual_return_pct": 11.36,
-    "capped_annual_return_pct": 11.36,
-    "geometric_growth_pct": 7.32,
-    "annual_volatility_pct": 28.42,
+    "dividend_yield_pct": 4.27,
+    "raw_annual_return_pct": 11.7,
+    "capped_annual_return_pct": 11.7,
+    "geometric_growth_pct": 7.65,
+    "annual_volatility_pct": 28.47,
     "max_drawdown_pct": -40.12,
-    "monthly_var_95_pct": -8.89,
+    "monthly_var_95_pct": -8.83,
     "sharpe_ratio": 0.38,
-    "quant_score": 66.4,
+    "quant_score": 65.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 271200,
+        "nisa_required_capital_yen": 280800,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 341260
+        "specific_required_capital_yen": 353340
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1356000,
+        "nisa_required_capital_yen": 1404000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1701780
+        "specific_required_capital_yen": 1762020
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2712000,
+        "nisa_required_capital_yen": 2808000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3403560
+        "specific_required_capital_yen": 3524040
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 8136000,
+        "nisa_required_capital_yen": 8424000,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 10210680
+        "specific_required_capital_yen": 10572120
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 13560000,
+        "nisa_required_capital_yen": 14040000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 17017800
+        "specific_required_capital_yen": 17620200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127958,
-        "upper_90_yen": 166274,
-        "lower_10_yen": 99075
+        "median_yen": 128081,
+        "upper_90_yen": 166515,
+        "lower_10_yen": 99125
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 271867,
-        "upper_90_yen": 392557,
-        "lower_10_yen": 190762
+        "median_yen": 272382,
+        "upper_90_yen": 393589,
+        "lower_10_yen": 190992
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 433715,
-        "upper_90_yen": 682041,
-        "lower_10_yen": 281349
+        "median_yen": 434957,
+        "upper_90_yen": 684656,
+        "lower_10_yen": 281896
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 615741,
-        "upper_90_yen": 1043596,
-        "lower_10_yen": 373061
+        "median_yen": 618119,
+        "upper_90_yen": 1048887,
+        "lower_10_yen": 374075
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 820458,
-        "upper_90_yen": 1488850,
-        "lower_10_yen": 467242
+        "median_yen": 824475,
+        "upper_90_yen": 1498291,
+        "lower_10_yen": 468887
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1050695,
-        "upper_90_yen": 2031957,
-        "lower_10_yen": 564894
+        "median_yen": 1056964,
+        "upper_90_yen": 2047496,
+        "lower_10_yen": 567353
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1309633,
-        "upper_90_yen": 2689766,
-        "lower_10_yen": 666865
+        "median_yen": 1318894,
+        "upper_90_yen": 2713938,
+        "lower_10_yen": 670342
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1600852,
-        "upper_90_yen": 3482148,
-        "lower_10_yen": 773933
+        "median_yen": 1613993,
+        "upper_90_yen": 3518218,
+        "lower_10_yen": 778656
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1928374,
-        "upper_90_yen": 4432423,
-        "lower_10_yen": 886853
+        "median_yen": 1946462,
+        "upper_90_yen": 4484557,
+        "lower_10_yen": 893079
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2296726,
-        "upper_90_yen": 5567891,
-        "lower_10_yen": 1006383
+        "median_yen": 2321033,
+        "upper_90_yen": 5641361,
+        "lower_10_yen": 1014400
       }
     ]
   },
   "seo": {
     "seo_title": "フジマック(5965)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フジマック(5965)を1株(1,130円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フジマック(5965)を1株(1,170円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,130円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.42%、幾何成長率は7.32%",
-      "新NISAで月1万円の配当金を得るには2,400株（約2,712,000円）が必要"
+      "最小1,170円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.47%、幾何成長率は7.65%",
+      "新NISAで月1万円の配当金を得るには2,400株（約2,808,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "フジマックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,130円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,296,726円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り4.42%）です。月次95%VaR（最大想定損失率）は-8.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フジマックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,170円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,321,033円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り4.27%）です。月次95%VaR（最大想定損失率）は-8.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フジマックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,130円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,170円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約2,712,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約2,808,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1130.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1170.0
   }
 }

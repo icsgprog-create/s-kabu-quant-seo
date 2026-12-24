@@ -3,152 +3,152 @@
     "code": "9474",
     "name": "ゼンリン",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 822.0,
-    "min_s_kabu_yen": 822,
-    "unit_lot_yen": 82200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 816.0,
+    "min_s_kabu_yen": 816,
+    "unit_lot_yen": 81600,
     "dps_yen": 42.0,
-    "dividend_yield_pct": 5.11,
+    "dividend_yield_pct": 5.15,
     "raw_annual_return_pct": -0.52,
     "capped_annual_return_pct": -0.52,
-    "geometric_growth_pct": -2.67,
-    "annual_volatility_pct": 20.76,
-    "max_drawdown_pct": -28.48,
-    "monthly_var_95_pct": -8.17,
+    "geometric_growth_pct": -2.63,
+    "annual_volatility_pct": 20.54,
+    "max_drawdown_pct": -29.96,
+    "monthly_var_95_pct": -8.52,
     "sharpe_ratio": 0.07,
-    "quant_score": 71.0,
+    "quant_score": 71.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 286,
-        "nisa_required_capital_yen": 235092,
+        "nisa_required_capital_yen": 233376,
         "specific_required_shares": 359,
-        "specific_required_capital_yen": 295098
+        "specific_required_capital_yen": 292944
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1429,
-        "nisa_required_capital_yen": 1174638,
+        "nisa_required_capital_yen": 1166064,
         "specific_required_shares": 1793,
-        "specific_required_capital_yen": 1473846
+        "specific_required_capital_yen": 1463088
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 2349276,
+        "nisa_required_capital_yen": 2332128,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 2947692
+        "specific_required_capital_yen": 2926176
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 7046184,
+        "nisa_required_capital_yen": 6994752,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 8842254
+        "specific_required_capital_yen": 8777712
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14286,
-        "nisa_required_capital_yen": 11743092,
+        "nisa_required_capital_yen": 11657376,
         "specific_required_shares": 17928,
-        "specific_required_capital_yen": 14736816
+        "specific_required_capital_yen": 14629248
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121599,
-        "upper_90_yen": 146927,
-        "lower_10_yen": 100968
+        "median_yen": 121648,
+        "upper_90_yen": 146696,
+        "lower_10_yen": 101203
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246199,
-        "upper_90_yen": 320161,
-        "lower_10_yen": 190674
+        "median_yen": 246394,
+        "upper_90_yen": 319536,
+        "lower_10_yen": 191322
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 373875,
-        "upper_90_yen": 515235,
-        "lower_10_yen": 274287
+        "median_yen": 374315,
+        "upper_90_yen": 514121,
+        "lower_10_yen": 275466
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 504702,
-        "upper_90_yen": 731057,
-        "lower_10_yen": 353625
+        "median_yen": 505493,
+        "upper_90_yen": 729391,
+        "lower_10_yen": 355434
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 638759,
-        "upper_90_yen": 967379,
-        "lower_10_yen": 429695
+        "median_yen": 640011,
+        "upper_90_yen": 965123,
+        "lower_10_yen": 432219
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 776125,
-        "upper_90_yen": 1224339,
-        "lower_10_yen": 503148
+        "median_yen": 777953,
+        "upper_90_yen": 1221477,
+        "lower_10_yen": 506464
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 916882,
-        "upper_90_yen": 1502301,
-        "lower_10_yen": 574442
+        "median_yen": 919408,
+        "upper_90_yen": 1498835,
+        "lower_10_yen": 578623
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1061114,
-        "upper_90_yen": 1801778,
-        "lower_10_yen": 643919
+        "median_yen": 1064463,
+        "upper_90_yen": 1797729,
+        "lower_10_yen": 649032
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1208905,
-        "upper_90_yen": 2123392,
-        "lower_10_yen": 711845
+        "median_yen": 1213211,
+        "upper_90_yen": 2118804,
+        "lower_10_yen": 717957
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1360345,
-        "upper_90_yen": 2467857,
-        "lower_10_yen": 778434
+        "median_yen": 1365747,
+        "upper_90_yen": 2462791,
+        "lower_10_yen": 785606
       }
     ]
   },
   "seo": {
     "seo_title": "ゼンリン(9474)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ゼンリン(9474)を1株(822円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ゼンリン(9474)を1株(816円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小822円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.76%、幾何成長率は-2.67%",
-      "新NISAで月1万円の配当金を得るには2,858株（約2,349,276円）が必要"
+      "最小816円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.54%、幾何成長率は-2.63%",
+      "新NISAで月1万円の配当金を得るには2,858株（約2,332,128円）が必要"
     ],
-    "accumulation_strategy_analysis": "ゼンリンは単元未満株（S株・かぶミニ等）を利用することで1株（約822円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,360,345円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り5.11%）です。月次95%VaR（最大想定損失率）は-8.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ゼンリンは単元未満株（S株・かぶミニ等）を利用することで1株（約816円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,365,747円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り5.15%）です。月次95%VaR（最大想定損失率）は-8.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ゼンリンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約822円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約816円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約2,349,276円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約2,332,128円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 822.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 816.0
   }
 }

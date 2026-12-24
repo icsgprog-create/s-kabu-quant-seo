@@ -3,152 +3,152 @@
     "code": "2818",
     "name": "ピエトロ",
     "sector": "食料品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1741.0,
-    "min_s_kabu_yen": 1741,
-    "unit_lot_yen": 174100,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1750.0,
+    "min_s_kabu_yen": 1750,
+    "unit_lot_yen": 175000,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 1.38,
-    "raw_annual_return_pct": 0.8,
-    "capped_annual_return_pct": 0.8,
-    "geometric_growth_pct": 0.61,
-    "annual_volatility_pct": 6.23,
+    "dividend_yield_pct": 1.37,
+    "raw_annual_return_pct": 1.21,
+    "capped_annual_return_pct": 1.21,
+    "geometric_growth_pct": 1.03,
+    "annual_volatility_pct": 6.13,
     "max_drawdown_pct": -7.36,
-    "monthly_var_95_pct": -1.97,
-    "sharpe_ratio": 0.16,
-    "quant_score": 50.0,
+    "monthly_var_95_pct": -1.94,
+    "sharpe_ratio": 0.23,
+    "quant_score": 51.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 870500,
+        "nisa_required_capital_yen": 875000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 1093348
+        "specific_required_capital_yen": 1099000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 4352500,
+        "nisa_required_capital_yen": 4375000,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 5463258
+        "specific_required_capital_yen": 5491500
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 8705000,
+        "nisa_required_capital_yen": 8750000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 10924775
+        "specific_required_capital_yen": 10981250
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 26115000,
+        "nisa_required_capital_yen": 26250000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 32774325
+        "specific_required_capital_yen": 32943750
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 43525000,
+        "nisa_required_capital_yen": 43750000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 54622134
+        "specific_required_capital_yen": 54904500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121302,
-        "upper_90_yen": 128343,
-        "lower_10_yen": 114681
+        "median_yen": 121572,
+        "upper_90_yen": 128508,
+        "lower_10_yen": 115042
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245041,
-        "upper_90_yen": 264929,
-        "lower_10_yen": 226790
+        "median_yen": 246093,
+        "upper_90_yen": 265733,
+        "lower_10_yen": 228046
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371265,
-        "upper_90_yen": 408268,
-        "lower_10_yen": 337950
+        "median_yen": 373637,
+        "upper_90_yen": 410261,
+        "lower_10_yen": 340607
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 500026,
-        "upper_90_yen": 557893,
-        "lower_10_yen": 448760
+        "median_yen": 504275,
+        "upper_90_yen": 561688,
+        "lower_10_yen": 453315
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 631373,
-        "upper_90_yen": 713595,
-        "lower_10_yen": 559565
+        "median_yen": 638084,
+        "upper_90_yen": 719857,
+        "lower_10_yen": 566518
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 765359,
-        "upper_90_yen": 875281,
-        "lower_10_yen": 670599
+        "median_yen": 775140,
+        "upper_90_yen": 884727,
+        "lower_10_yen": 680455
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 902036,
-        "upper_90_yen": 1042920,
-        "lower_10_yen": 782036
+        "median_yen": 915521,
+        "upper_90_yen": 1056321,
+        "lower_10_yen": 795304
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1041460,
-        "upper_90_yen": 1216521,
-        "lower_10_yen": 894012
+        "median_yen": 1059310,
+        "upper_90_yen": 1234700,
+        "lower_10_yen": 911211
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1183684,
-        "upper_90_yen": 1396122,
-        "lower_10_yen": 1006640
+        "median_yen": 1206587,
+        "upper_90_yen": 1419956,
+        "lower_10_yen": 1028298
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1328766,
-        "upper_90_yen": 1581782,
-        "lower_10_yen": 1120014
+        "median_yen": 1357439,
+        "upper_90_yen": 1612202,
+        "lower_10_yen": 1146669
       }
     ]
   },
   "seo": {
     "seo_title": "ピエトロ(2818)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ピエトロ(2818)を1株(1,741円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ピエトロ(2818)を1株(1,750円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,741円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは6.23%、幾何成長率は0.61%",
-      "新NISAで月1万円の配当金を得るには5,000株（約8,705,000円）が必要"
+      "最小1,750円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは6.13%、幾何成長率は1.03%",
+      "新NISAで月1万円の配当金を得るには5,000株（約8,750,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ピエトロは単元未満株（S株・かぶミニ等）を利用することで1株（約1,741円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,328,766円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り1.38%）です。月次95%VaR（最大想定損失率）は-1.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ピエトロは単元未満株（S株・かぶミニ等）を利用することで1株（約1,750円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,357,439円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り1.37%）です。月次95%VaR（最大想定損失率）は-1.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ピエトロは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,741円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,750円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約8,705,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約8,750,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1741.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1750.0
   }
 }

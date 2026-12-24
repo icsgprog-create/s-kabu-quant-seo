@@ -3,18 +3,18 @@
     "code": "2936",
     "name": "ベースフード",
     "sector": "食料品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 233.0,
-    "min_s_kabu_yen": 233,
-    "unit_lot_yen": 23300,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 208.0,
+    "min_s_kabu_yen": 208,
+    "unit_lot_yen": 20800,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -27.63,
+    "raw_annual_return_pct": -29.71,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -35.39,
-    "annual_volatility_pct": 63.86,
+    "geometric_growth_pct": -34.97,
+    "annual_volatility_pct": 63.2,
     "max_drawdown_pct": -77.39,
-    "monthly_var_95_pct": -32.4,
+    "monthly_var_95_pct": -31.57,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 99582,
-        "upper_90_yen": 176719,
-        "lower_10_yen": 57926
+        "median_yen": 99795,
+        "upper_90_yen": 176063,
+        "lower_10_yen": 58353
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 169483,
-        "upper_90_yen": 367962,
-        "lower_10_yen": 83711
+        "median_yen": 170140,
+        "upper_90_yen": 366547,
+        "lower_10_yen": 84565
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 218550,
-        "upper_90_yen": 547609,
-        "lower_10_yen": 97186
+        "median_yen": 219725,
+        "upper_90_yen": 545691,
+        "lower_10_yen": 98364
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 252993,
-        "upper_90_yen": 707379,
-        "lower_10_yen": 104641
+        "median_yen": 254677,
+        "upper_90_yen": 705289,
+        "lower_10_yen": 106047
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 277170,
-        "upper_90_yen": 844998,
-        "lower_10_yen": 108901
+        "median_yen": 279314,
+        "upper_90_yen": 843045,
+        "lower_10_yen": 110467
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 294142,
-        "upper_90_yen": 960992,
-        "lower_10_yen": 111390
+        "median_yen": 296681,
+        "upper_90_yen": 959420,
+        "lower_10_yen": 113065
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 306055,
-        "upper_90_yen": 1057210,
-        "lower_10_yen": 112869
+        "median_yen": 308922,
+        "upper_90_yen": 1056192,
+        "lower_10_yen": 114617
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 314417,
-        "upper_90_yen": 1136041,
-        "lower_10_yen": 113757
+        "median_yen": 317551,
+        "upper_90_yen": 1135682,
+        "lower_10_yen": 115555
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 320287,
-        "upper_90_yen": 1199984,
-        "lower_10_yen": 114297
+        "median_yen": 323634,
+        "upper_90_yen": 1200333,
+        "lower_10_yen": 116128
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 324407,
-        "upper_90_yen": 1251425,
-        "lower_10_yen": 114627
+        "median_yen": 327921,
+        "upper_90_yen": 1252488,
+        "lower_10_yen": 116481
       }
     ]
   },
   "seo": {
     "seo_title": "ベースフード(2936)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ベースフード(2936)を1株(233円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ベースフード(2936)を1株(208円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小233円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは63.86%、幾何成長率は-35.39%",
+      "最小208円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは63.2%、幾何成長率は-34.97%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベースフードは単元未満株（S株・かぶミニ等）を利用することで1株（約233円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は324,407円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-32.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ベースフードは単元未満株（S株・かぶミニ等）を利用することで1株（約208円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は327,921円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-31.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ベースフードは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約233円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約208円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 233.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 208.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "1381",
     "name": "アクシーズ",
     "sector": "水産・農林業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3000.0,
-    "min_s_kabu_yen": 3000,
-    "unit_lot_yen": 300000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3255.0,
+    "min_s_kabu_yen": 3255,
+    "unit_lot_yen": 325500,
     "dps_yen": 120.0,
-    "dividend_yield_pct": 4.0,
-    "raw_annual_return_pct": 1.73,
-    "capped_annual_return_pct": 1.73,
-    "geometric_growth_pct": -0.47,
-    "annual_volatility_pct": 20.99,
+    "dividend_yield_pct": 3.69,
+    "raw_annual_return_pct": 3.81,
+    "capped_annual_return_pct": 3.81,
+    "geometric_growth_pct": 1.61,
+    "annual_volatility_pct": 20.97,
     "max_drawdown_pct": -33.6,
-    "monthly_var_95_pct": -7.16,
-    "sharpe_ratio": 0.12,
-    "quant_score": 64.0,
+    "monthly_var_95_pct": -7.65,
+    "sharpe_ratio": 0.21,
+    "quant_score": 63.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 100,
-        "nisa_required_capital_yen": 300000,
+        "nisa_required_capital_yen": 325500,
         "specific_required_shares": 126,
-        "specific_required_capital_yen": 378000
+        "specific_required_capital_yen": 410130
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 1500000,
+        "nisa_required_capital_yen": 1627500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 1884000
+        "specific_required_capital_yen": 2044140
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 3000000,
+        "nisa_required_capital_yen": 3255000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 3765000
+        "specific_required_capital_yen": 4085025
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 9000000,
+        "nisa_required_capital_yen": 9765000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 11295000
+        "specific_required_capital_yen": 12255075
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 15000000,
+        "nisa_required_capital_yen": 16275000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 18825000
+        "specific_required_capital_yen": 20425125
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122324,
-        "upper_90_yen": 148141,
-        "lower_10_yen": 101345
+        "median_yen": 123509,
+        "upper_90_yen": 149594,
+        "lower_10_yen": 102314
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249044,
-        "upper_90_yen": 324985,
-        "lower_10_yen": 192238
+        "median_yen": 253739,
+        "upper_90_yen": 331310,
+        "lower_10_yen": 195738
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 380318,
-        "upper_90_yen": 526516,
-        "lower_10_yen": 277799
+        "median_yen": 391057,
+        "upper_90_yen": 542062,
+        "lower_10_yen": 285262
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 516311,
-        "upper_90_yen": 752119,
-        "lower_10_yen": 359810
+        "median_yen": 535848,
+        "upper_90_yen": 782175,
+        "lower_10_yen": 372610
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 657191,
-        "upper_90_yen": 1002046,
-        "lower_10_yen": 439248
+        "median_yen": 688518,
+        "upper_90_yen": 1052902,
+        "lower_10_yen": 458733
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 803135,
-        "upper_90_yen": 1276964,
-        "lower_10_yen": 516745
+        "median_yen": 849498,
+        "upper_90_yen": 1355994,
+        "lower_10_yen": 544256
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 954324,
-        "upper_90_yen": 1577797,
-        "lower_10_yen": 592745
+        "median_yen": 1019238,
+        "upper_90_yen": 1693554,
+        "lower_10_yen": 629628
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1110946,
-        "upper_90_yen": 1905656,
-        "lower_10_yen": 667581
+        "median_yen": 1198215,
+        "upper_90_yen": 2067983,
+        "lower_10_yen": 715197
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1273199,
-        "upper_90_yen": 2261803,
-        "lower_10_yen": 741512
+        "median_yen": 1386933,
+        "upper_90_yen": 2481954,
+        "lower_10_yen": 801243
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1441282,
-        "upper_90_yen": 2647632,
-        "lower_10_yen": 814748
+        "median_yen": 1585921,
+        "upper_90_yen": 2938407,
+        "lower_10_yen": 888005
       }
     ]
   },
   "seo": {
     "seo_title": "アクシーズ(1381)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アクシーズ(1381)を1株(3,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アクシーズ(1381)を1株(3,255円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,000円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.99%、幾何成長率は-0.47%",
-      "新NISAで月1万円の配当金を得るには1,000株（約3,000,000円）が必要"
+      "最小3,255円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.97%、幾何成長率は1.61%",
+      "新NISAで月1万円の配当金を得るには1,000株（約3,255,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アクシーズは単元未満株（S株・かぶミニ等）を利用することで1株（約3,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,441,282円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り4.0%）です。月次95%VaR（最大想定損失率）は-7.16%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アクシーズは単元未満株（S株・かぶミニ等）を利用することで1株（約3,255円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,585,921円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り3.69%）です。月次95%VaR（最大想定損失率）は-7.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アクシーズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,000円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,255円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,000,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,255,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3000.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3255.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8705",
     "name": "日産証券グループ",
     "sector": "証券、商品先物取引業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 198.0,
-    "min_s_kabu_yen": 198,
-    "unit_lot_yen": 19800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 197.0,
+    "min_s_kabu_yen": 197,
+    "unit_lot_yen": 19700,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 7.58,
-    "raw_annual_return_pct": 11.64,
-    "capped_annual_return_pct": 11.64,
-    "geometric_growth_pct": 6.01,
-    "annual_volatility_pct": 33.55,
+    "dividend_yield_pct": 7.61,
+    "raw_annual_return_pct": 14.2,
+    "capped_annual_return_pct": 14.2,
+    "geometric_growth_pct": 8.64,
+    "annual_volatility_pct": 33.33,
     "max_drawdown_pct": -47.58,
-    "monthly_var_95_pct": -10.42,
-    "sharpe_ratio": 0.38,
-    "quant_score": 65.8,
+    "monthly_var_95_pct": -10.11,
+    "sharpe_ratio": 0.46,
+    "quant_score": 68.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 158400,
+        "nisa_required_capital_yen": 157600,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 198792
+        "specific_required_capital_yen": 197788
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 792000,
+        "nisa_required_capital_yen": 788000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 993960
+        "specific_required_capital_yen": 988940
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 1584000,
+        "nisa_required_capital_yen": 1576000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 1987920
+        "specific_required_capital_yen": 1977880
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 4752000,
+        "nisa_required_capital_yen": 4728000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 5963562
+        "specific_required_capital_yen": 5933443
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 7920000,
+        "nisa_required_capital_yen": 7880000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 9939204
+        "specific_required_capital_yen": 9889006
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129263,
-        "upper_90_yen": 176294,
-        "lower_10_yen": 95588
+        "median_yen": 131190,
+        "upper_90_yen": 178673,
+        "lower_10_yen": 97137
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277336,
-        "upper_90_yen": 429049,
-        "lower_10_yen": 182553
+        "median_yen": 285541,
+        "upper_90_yen": 441309,
+        "lower_10_yen": 188073
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 446957,
-        "upper_90_yen": 766097,
-        "lower_10_yen": 268045
+        "median_yen": 467140,
+        "upper_90_yen": 800625,
+        "lower_10_yen": 279991
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 641261,
-        "upper_90_yen": 1203023,
-        "lower_10_yen": 354547
+        "median_yen": 680799,
+        "upper_90_yen": 1278617,
+        "lower_10_yen": 375597
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 863841,
-        "upper_90_yen": 1760101,
-        "lower_10_yen": 443554
+        "median_yen": 932178,
+        "upper_90_yen": 1904096,
+        "lower_10_yen": 476709
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1118812,
-        "upper_90_yen": 2462406,
-        "lower_10_yen": 536184
+        "median_yen": 1227935,
+        "upper_90_yen": 2713453,
+        "lower_10_yen": 584859
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1410885,
-        "upper_90_yen": 3340459,
-        "lower_10_yen": 633396
+        "median_yen": 1575904,
+        "upper_90_yen": 3752131,
+        "lower_10_yen": 701500
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1745462,
-        "upper_90_yen": 4431168,
-        "lower_10_yen": 736080
+        "median_yen": 1985304,
+        "upper_90_yen": 5076574,
+        "lower_10_yen": 828113
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2128728,
-        "upper_90_yen": 5778991,
-        "lower_10_yen": 845113
+        "median_yen": 2466980,
+        "upper_90_yen": 6756686,
+        "lower_10_yen": 966267
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2567766,
-        "upper_90_yen": 7437359,
-        "lower_10_yen": 961391
+        "median_yen": 3033691,
+        "upper_90_yen": 8878856,
+        "lower_10_yen": 1117663
       }
     ]
   },
   "seo": {
     "seo_title": "日産証券グループ(8705)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日産証券グループ(8705)を1株(198円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日産証券グループ(8705)を1株(197円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小198円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.55%、幾何成長率は6.01%",
-      "新NISAで月1万円の配当金を得るには8,000株（約1,584,000円）が必要"
+      "最小197円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.33%、幾何成長率は8.64%",
+      "新NISAで月1万円の配当金を得るには8,000株（約1,576,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "日産証券グループは単元未満株（S株・かぶミニ等）を利用することで1株（約198円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,567,766円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り7.58%）です。月次95%VaR（最大想定損失率）は-10.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日産証券グループは単元未満株（S株・かぶミニ等）を利用することで1株（約197円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,033,691円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り7.61%）です。月次95%VaR（最大想定損失率）は-10.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日産証券グループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約198円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約197円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約1,584,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約1,576,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 198.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 197.0
   }
 }

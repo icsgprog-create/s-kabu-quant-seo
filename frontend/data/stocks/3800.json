@@ -3,152 +3,152 @@
     "code": "3800",
     "name": "ユニリタ",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1964.0,
-    "min_s_kabu_yen": 1964,
-    "unit_lot_yen": 196400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1983.0,
+    "min_s_kabu_yen": 1983,
+    "unit_lot_yen": 198300,
     "dps_yen": 73.0,
-    "dividend_yield_pct": 3.72,
-    "raw_annual_return_pct": 4.99,
-    "capped_annual_return_pct": 4.99,
-    "geometric_growth_pct": 4.58,
-    "annual_volatility_pct": 9.05,
-    "max_drawdown_pct": -7.94,
+    "dividend_yield_pct": 3.68,
+    "raw_annual_return_pct": 5.2,
+    "capped_annual_return_pct": 5.2,
+    "geometric_growth_pct": 4.8,
+    "annual_volatility_pct": 8.94,
+    "max_drawdown_pct": -6.95,
     "monthly_var_95_pct": -2.37,
-    "sharpe_ratio": 0.81,
-    "quant_score": 84.9,
+    "sharpe_ratio": 0.84,
+    "quant_score": 85.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 165,
-        "nisa_required_capital_yen": 324060,
+        "nisa_required_capital_yen": 327195,
         "specific_required_shares": 207,
-        "specific_required_capital_yen": 406548
+        "specific_required_capital_yen": 410481
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 822,
-        "nisa_required_capital_yen": 1614408,
+        "nisa_required_capital_yen": 1630026,
         "specific_required_shares": 1032,
-        "specific_required_capital_yen": 2026848
+        "specific_required_capital_yen": 2046456
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 3228816,
+        "nisa_required_capital_yen": 3260052,
         "specific_required_shares": 2063,
-        "specific_required_capital_yen": 4051732
+        "specific_required_capital_yen": 4090929
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4932,
-        "nisa_required_capital_yen": 9686448,
+        "nisa_required_capital_yen": 9780156,
         "specific_required_shares": 6189,
-        "specific_required_capital_yen": 12155196
+        "specific_required_capital_yen": 12272787
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8220,
-        "nisa_required_capital_yen": 16144080,
+        "nisa_required_capital_yen": 16300260,
         "specific_required_shares": 10315,
-        "specific_required_capital_yen": 20258660
+        "specific_required_capital_yen": 20454645
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125555,
-        "upper_90_yen": 136357,
-        "lower_10_yen": 115680
+        "median_yen": 125678,
+        "upper_90_yen": 136347,
+        "lower_10_yen": 115915
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261978,
-        "upper_90_yen": 293883,
-        "lower_10_yen": 233849
+        "median_yen": 262480,
+        "upper_90_yen": 294019,
+        "lower_10_yen": 234630
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 410209,
-        "upper_90_yen": 472234,
-        "lower_10_yen": 357061
+        "median_yen": 411390,
+        "upper_90_yen": 472760,
+        "lower_10_yen": 358701
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 571271,
-        "upper_90_yen": 672611,
-        "lower_10_yen": 486532
+        "median_yen": 573479,
+        "upper_90_yen": 673849,
+        "lower_10_yen": 489364
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 746275,
-        "upper_90_yen": 896725,
-        "lower_10_yen": 623196
+        "median_yen": 749915,
+        "upper_90_yen": 899078,
+        "lower_10_yen": 627585
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 936427,
-        "upper_90_yen": 1146621,
-        "lower_10_yen": 767894
+        "median_yen": 941966,
+        "upper_90_yen": 1150584,
+        "lower_10_yen": 774243
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1143038,
-        "upper_90_yen": 1424639,
-        "lower_10_yen": 921444
+        "median_yen": 1151015,
+        "upper_90_yen": 1430809,
+        "lower_10_yen": 930201
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1367532,
-        "upper_90_yen": 1733402,
-        "lower_10_yen": 1084676
+        "median_yen": 1378566,
+        "upper_90_yen": 1742494,
+        "lower_10_yen": 1096335
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1611459,
-        "upper_90_yen": 2075829,
-        "lower_10_yen": 1258442
+        "median_yen": 1626258,
+        "upper_90_yen": 2088689,
+        "lower_10_yen": 1273556
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1876500,
-        "upper_90_yen": 2455145,
-        "lower_10_yen": 1443641
+        "median_yen": 1895871,
+        "upper_90_yen": 2472771,
+        "lower_10_yen": 1462821
       }
     ]
   },
   "seo": {
     "seo_title": "ユニリタ(3800)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ユニリタ(3800)を1株(1,964円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ユニリタ(3800)を1株(1,983円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,964円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは9.05%、幾何成長率は4.58%",
-      "新NISAで月1万円の配当金を得るには1,644株（約3,228,816円）が必要"
+      "最小1,983円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは8.94%、幾何成長率は4.8%",
+      "新NISAで月1万円の配当金を得るには1,644株（約3,260,052円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユニリタは単元未満株（S株・かぶミニ等）を利用することで1株（約1,964円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,876,500円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.72%）です。月次95%VaR（最大想定損失率）は-2.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ユニリタは単元未満株（S株・かぶミニ等）を利用することで1株（約1,983円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,895,871円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.68%）です。月次95%VaR（最大想定損失率）は-2.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ユニリタは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,964円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,983円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,228,816円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,260,052円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1964.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1983.0
   }
 }

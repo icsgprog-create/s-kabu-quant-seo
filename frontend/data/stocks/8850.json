@@ -3,152 +3,152 @@
     "code": "8850",
     "name": "スターツコーポレーション",
     "sector": "不動産業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 4555.0,
-    "min_s_kabu_yen": 4555,
-    "unit_lot_yen": 455500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 4520.0,
+    "min_s_kabu_yen": 4520,
+    "unit_lot_yen": 452000,
     "dps_yen": 150.0,
-    "dividend_yield_pct": 3.29,
-    "raw_annual_return_pct": 14.23,
-    "capped_annual_return_pct": 14.23,
-    "geometric_growth_pct": 11.72,
-    "annual_volatility_pct": 22.41,
+    "dividend_yield_pct": 3.32,
+    "raw_annual_return_pct": 15.34,
+    "capped_annual_return_pct": 15.34,
+    "geometric_growth_pct": 12.84,
+    "annual_volatility_pct": 22.35,
     "max_drawdown_pct": -21.98,
-    "monthly_var_95_pct": -6.79,
-    "sharpe_ratio": 0.63,
-    "quant_score": 69.6,
+    "monthly_var_95_pct": -6.78,
+    "sharpe_ratio": 0.68,
+    "quant_score": 71.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 80,
-        "nisa_required_capital_yen": 364400,
+        "nisa_required_capital_yen": 361600,
         "specific_required_shares": 101,
-        "specific_required_capital_yen": 460055
+        "specific_required_capital_yen": 456520
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 1822000,
+        "nisa_required_capital_yen": 1808000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 2286610
+        "specific_required_capital_yen": 2269040
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 3644000,
+        "nisa_required_capital_yen": 3616000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 4573220
+        "specific_required_capital_yen": 4538080
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 10932000,
+        "nisa_required_capital_yen": 10848000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 13719660
+        "specific_required_capital_yen": 13614240
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 18220000,
+        "nisa_required_capital_yen": 18080000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 22866100
+        "specific_required_capital_yen": 22690400
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130287,
-        "upper_90_yen": 160191,
-        "lower_10_yen": 106369
+        "median_yen": 131121,
+        "upper_90_yen": 161148,
+        "lower_10_yen": 107092
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281679,
-        "upper_90_yen": 376549,
-        "lower_10_yen": 212420
+        "median_yen": 285245,
+        "upper_90_yen": 381201,
+        "lower_10_yen": 215160
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 457593,
-        "upper_90_yen": 654833,
-        "lower_10_yen": 323697
+        "median_yen": 466407,
+        "upper_90_yen": 667420,
+        "lower_10_yen": 329903
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 662001,
-        "upper_90_yen": 1006056,
-        "lower_10_yen": 442718
+        "median_yen": 679349,
+        "upper_90_yen": 1032743,
+        "lower_10_yen": 454083
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 899520,
-        "upper_90_yen": 1444442,
-        "lower_10_yen": 571455
+        "median_yen": 929647,
+        "upper_90_yen": 1493903,
+        "lower_10_yen": 589986
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1175512,
-        "upper_90_yen": 1987509,
-        "lower_10_yen": 711761
+        "median_yen": 1223855,
+        "upper_90_yen": 2071679,
+        "lower_10_yen": 739844
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1496210,
-        "upper_90_yen": 2656522,
-        "lower_10_yen": 865530
+        "median_yen": 1569675,
+        "upper_90_yen": 2791561,
+        "lower_10_yen": 906014
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1868855,
-        "upper_90_yen": 3477138,
-        "lower_10_yen": 1034788
+        "median_yen": 1976162,
+        "upper_90_yen": 3684645,
+        "lower_10_yen": 1091067
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2301860,
-        "upper_90_yen": 4480210,
-        "lower_10_yen": 1221745
+        "median_yen": 2453957,
+        "upper_90_yen": 4788761,
+        "lower_10_yen": 1297870
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2805005,
-        "upper_90_yen": 5702772,
-        "lower_10_yen": 1428850
+        "median_yen": 3015572,
+        "upper_90_yen": 6149854,
+        "lower_10_yen": 1529645
       }
     ]
   },
   "seo": {
     "seo_title": "スターツコーポレーション(8850)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スターツコーポレーション(8850)を1株(4,555円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スターツコーポレーション(8850)を1株(4,520円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,555円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.41%、幾何成長率は11.72%",
-      "新NISAで月1万円の配当金を得るには800株（約3,644,000円）が必要"
+      "最小4,520円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.35%、幾何成長率は12.84%",
+      "新NISAで月1万円の配当金を得るには800株（約3,616,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "スターツコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約4,555円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,805,005円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり150.0円（利回り3.29%）です。月次95%VaR（最大想定損失率）は-6.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スターツコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約4,520円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,015,572円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり150.0円（利回り3.32%）です。月次95%VaR（最大想定損失率）は-6.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スターツコーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,555円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,520円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、800株（元本目安：約3,644,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、800株（元本目安：約3,616,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 4555.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 4520.0
   }
 }

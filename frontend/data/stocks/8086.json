@@ -3,152 +3,152 @@
     "code": "8086",
     "name": "ニプロ",
     "sector": "精密機器",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1468.5,
-    "min_s_kabu_yen": 1469,
-    "unit_lot_yen": 146850,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1482.0,
+    "min_s_kabu_yen": 1482,
+    "unit_lot_yen": 148200,
     "dps_yen": 31.0,
-    "dividend_yield_pct": 2.11,
-    "raw_annual_return_pct": 7.11,
-    "capped_annual_return_pct": 7.11,
-    "geometric_growth_pct": 4.86,
-    "annual_volatility_pct": 21.21,
+    "dividend_yield_pct": 2.09,
+    "raw_annual_return_pct": 8.22,
+    "capped_annual_return_pct": 8.22,
+    "geometric_growth_pct": 5.95,
+    "annual_volatility_pct": 21.3,
     "max_drawdown_pct": -24.66,
     "monthly_var_95_pct": -8.33,
-    "sharpe_ratio": 0.28,
-    "quant_score": 52.7,
+    "sharpe_ratio": 0.33,
+    "quant_score": 53.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 388,
-        "nisa_required_capital_yen": 569778,
+        "nisa_required_capital_yen": 575016,
         "specific_required_shares": 486,
-        "specific_required_capital_yen": 713691
+        "specific_required_capital_yen": 720252
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1936,
-        "nisa_required_capital_yen": 2843016,
+        "nisa_required_capital_yen": 2869152,
         "specific_required_shares": 2429,
-        "specific_required_capital_yen": 3566986
+        "specific_required_capital_yen": 3599778
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 5684564,
+        "nisa_required_capital_yen": 5736822,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 7133973
+        "specific_required_capital_yen": 7199556
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11613,
-        "nisa_required_capital_yen": 17053690,
+        "nisa_required_capital_yen": 17210466,
         "specific_required_shares": 14574,
-        "specific_required_capital_yen": 21401919
+        "specific_required_capital_yen": 21598668
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 19355,
-        "nisa_required_capital_yen": 28422818,
+        "nisa_required_capital_yen": 28684110,
         "specific_required_shares": 24290,
-        "specific_required_capital_yen": 35669865
+        "specific_required_capital_yen": 35997780
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124645,
-        "upper_90_yen": 151346,
-        "lower_10_yen": 103006
+        "median_yen": 125376,
+        "upper_90_yen": 152382,
+        "lower_10_yen": 103512
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 258292,
-        "upper_90_yen": 338574,
-        "lower_10_yen": 198502
+        "median_yen": 261250,
+        "upper_90_yen": 343010,
+        "lower_10_yen": 200458
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 401591,
-        "upper_90_yen": 559617,
-        "lower_10_yen": 291458
+        "median_yen": 408502,
+        "upper_90_yen": 570567,
+        "lower_10_yen": 295803
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 555241,
-        "upper_90_yen": 815930,
-        "lower_10_yen": 383604
+        "median_yen": 568084,
+        "upper_90_yen": 837348,
+        "lower_10_yen": 391303
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 719987,
-        "upper_90_yen": 1110023,
-        "lower_10_yen": 475924
+        "median_yen": 741029,
+        "upper_90_yen": 1146822,
+        "lower_10_yen": 487983
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 896633,
-        "upper_90_yen": 1445061,
-        "lower_10_yen": 569084
+        "median_yen": 928456,
+        "upper_90_yen": 1503252,
+        "lower_10_yen": 586568
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1086037,
-        "upper_90_yen": 1824737,
-        "lower_10_yen": 663592
+        "median_yen": 1131577,
+        "upper_90_yen": 1911596,
+        "lower_10_yen": 687629
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1289120,
-        "upper_90_yen": 2253239,
-        "lower_10_yen": 759860
+        "median_yen": 1351706,
+        "upper_90_yen": 2377496,
+        "lower_10_yen": 791658
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1506871,
-        "upper_90_yen": 2735252,
-        "lower_10_yen": 858247
+        "median_yen": 1590268,
+        "upper_90_yen": 2907306,
+        "lower_10_yen": 899096
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1740349,
-        "upper_90_yen": 3275979,
-        "lower_10_yen": 959076
+        "median_yen": 1848806,
+        "upper_90_yen": 3508140,
+        "lower_10_yen": 1010363
       }
     ]
   },
   "seo": {
     "seo_title": "ニプロ(8086)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニプロ(8086)を1株(1,469円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ニプロ(8086)を1株(1,482円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,469円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.21%、幾何成長率は4.86%",
-      "新NISAで月1万円の配当金を得るには3,871株（約5,684,564円）が必要"
+      "最小1,482円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.3%、幾何成長率は5.95%",
+      "新NISAで月1万円の配当金を得るには3,871株（約5,736,822円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニプロは単元未満株（S株・かぶミニ等）を利用することで1株（約1,469円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,740,349円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り2.11%）です。月次95%VaR（最大想定損失率）は-8.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニプロは単元未満株（S株・かぶミニ等）を利用することで1株（約1,482円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,848,806円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り2.09%）です。月次95%VaR（最大想定損失率）は-8.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ニプロは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,469円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,482円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約5,684,564円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約5,736,822円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1468.5
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1482.0
   }
 }

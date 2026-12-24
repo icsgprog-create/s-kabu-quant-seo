@@ -3,152 +3,152 @@
     "code": "4401",
     "name": "ＡＤＥＫＡ",
     "sector": "化学",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 4208.0,
-    "min_s_kabu_yen": 4208,
-    "unit_lot_yen": 420800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 4321.0,
+    "min_s_kabu_yen": 4321,
+    "unit_lot_yen": 432100,
     "dps_yen": 126.0,
-    "dividend_yield_pct": 2.99,
-    "raw_annual_return_pct": 13.55,
-    "capped_annual_return_pct": 13.55,
-    "geometric_growth_pct": 8.85,
-    "annual_volatility_pct": 30.67,
+    "dividend_yield_pct": 2.92,
+    "raw_annual_return_pct": 13.92,
+    "capped_annual_return_pct": 13.92,
+    "geometric_growth_pct": 9.2,
+    "annual_volatility_pct": 30.72,
     "max_drawdown_pct": -34.3,
-    "monthly_var_95_pct": -10.38,
-    "sharpe_ratio": 0.35,
-    "quant_score": 52.1,
+    "monthly_var_95_pct": -10.97,
+    "sharpe_ratio": 0.36,
+    "quant_score": 51.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 96,
-        "nisa_required_capital_yen": 403968,
+        "nisa_required_capital_yen": 414816,
         "specific_required_shares": 120,
-        "specific_required_capital_yen": 504960
+        "specific_required_capital_yen": 518520
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 477,
-        "nisa_required_capital_yen": 2007216,
+        "nisa_required_capital_yen": 2061117,
         "specific_required_shares": 598,
-        "specific_required_capital_yen": 2516384
+        "specific_required_capital_yen": 2583958
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 953,
-        "nisa_required_capital_yen": 4010224,
+        "nisa_required_capital_yen": 4117913,
         "specific_required_shares": 1196,
-        "specific_required_capital_yen": 5032768
+        "specific_required_capital_yen": 5167916
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 12026464,
+        "nisa_required_capital_yen": 12349418,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 15089888
+        "specific_required_capital_yen": 15495106
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4762,
-        "nisa_required_capital_yen": 20038496,
+        "nisa_required_capital_yen": 20576602,
         "specific_required_shares": 5976,
-        "specific_required_capital_yen": 25147008
+        "specific_required_capital_yen": 25822296
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128025,
-        "upper_90_yen": 169887,
-        "lower_10_yen": 97168
+        "median_yen": 128216,
+        "upper_90_yen": 170235,
+        "lower_10_yen": 97261
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 272146,
-        "upper_90_yen": 404773,
-        "lower_10_yen": 185784
+        "median_yen": 272943,
+        "upper_90_yen": 406315,
+        "lower_10_yen": 186172
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 434388,
-        "upper_90_yen": 708615,
-        "lower_10_yen": 272525
+        "median_yen": 436308,
+        "upper_90_yen": 712600,
+        "lower_10_yen": 273418
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 617028,
-        "upper_90_yen": 1091617,
-        "lower_10_yen": 359699
+        "median_yen": 620712,
+        "upper_90_yen": 1099799,
+        "lower_10_yen": 361320
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 822633,
-        "upper_90_yen": 1567123,
-        "lower_10_yen": 448662
+        "median_yen": 828863,
+        "upper_90_yen": 1581898,
+        "lower_10_yen": 451254
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1054088,
-        "upper_90_yen": 2151415,
-        "lower_10_yen": 540401
+        "median_yen": 1063819,
+        "upper_90_yen": 2175984,
+        "lower_10_yen": 544232
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1314644,
-        "upper_90_yen": 2863938,
-        "lower_10_yen": 635728
+        "median_yen": 1329033,
+        "upper_90_yen": 2902509,
+        "lower_10_yen": 641094
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1607960,
-        "upper_90_yen": 3727709,
-        "lower_10_yen": 735373
+        "median_yen": 1628401,
+        "upper_90_yen": 3785753,
+        "lower_10_yen": 742605
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1938154,
-        "upper_90_yen": 4769857,
-        "lower_10_yen": 840032
+        "median_yen": 1966322,
+        "upper_90_yen": 4854406,
+        "lower_10_yen": 849500
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2309865,
-        "upper_90_yen": 6022262,
-        "lower_10_yen": 950391
+        "median_yen": 2347760,
+        "upper_90_yen": 6142285,
+        "lower_10_yen": 962510
       }
     ]
   },
   "seo": {
     "seo_title": "ＡＤＥＫＡ(4401)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＡＤＥＫＡ(4401)を1株(4,208円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＡＤＥＫＡ(4401)を1株(4,321円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,208円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.67%、幾何成長率は8.85%",
-      "新NISAで月1万円の配当金を得るには953株（約4,010,224円）が必要"
+      "最小4,321円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.72%、幾何成長率は9.2%",
+      "新NISAで月1万円の配当金を得るには953株（約4,117,913円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＡＤＥＫＡは単元未満株（S株・かぶミニ等）を利用することで1株（約4,208円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,309,865円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり126.0円（利回り2.99%）です。月次95%VaR（最大想定損失率）は-10.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＡＤＥＫＡは単元未満株（S株・かぶミニ等）を利用することで1株（約4,321円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,347,760円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり126.0円（利回り2.92%）です。月次95%VaR（最大想定損失率）は-10.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＡＤＥＫＡは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,208円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,321円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、953株（元本目安：約4,010,224円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、953株（元本目安：約4,117,913円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 4208.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 4321.0
   }
 }

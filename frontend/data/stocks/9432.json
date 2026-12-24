@@ -1,154 +1,154 @@
 {
   "metrics": {
     "code": "9432",
-    "name": "日本電信電話",
+    "name": "ＮＴＴ",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 169.9,
-    "min_s_kabu_yen": 170,
-    "unit_lot_yen": 16990,
-    "dps_yen": 5.4,
-    "dividend_yield_pct": 3.18,
-    "raw_annual_return_pct": 8.62,
-    "capped_annual_return_pct": 8.62,
-    "geometric_growth_pct": 7.2,
-    "annual_volatility_pct": 16.83,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 179.1,
+    "min_s_kabu_yen": 180,
+    "unit_lot_yen": 17910,
+    "dps_yen": 5.35,
+    "dividend_yield_pct": 2.99,
+    "raw_annual_return_pct": 9.95,
+    "capped_annual_return_pct": 9.95,
+    "geometric_growth_pct": 8.54,
+    "annual_volatility_pct": 16.79,
     "max_drawdown_pct": -23.7,
-    "monthly_var_95_pct": -5.69,
-    "sharpe_ratio": 0.56,
-    "quant_score": 72.5,
+    "monthly_var_95_pct": -5.7,
+    "sharpe_ratio": 0.63,
+    "quant_score": 72.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 377688,
-        "specific_required_shares": 2789,
-        "specific_required_capital_yen": 473851
+        "nisa_required_shares": 2243,
+        "nisa_required_capital_yen": 401721,
+        "specific_required_shares": 2815,
+        "specific_required_capital_yen": 504167
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 11112,
-        "nisa_required_capital_yen": 1887929,
-        "specific_required_shares": 13944,
-        "specific_required_capital_yen": 2369086
+        "nisa_required_shares": 11215,
+        "nisa_required_capital_yen": 2008607,
+        "specific_required_shares": 14075,
+        "specific_required_capital_yen": 2520833
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 3775688,
-        "specific_required_shares": 27888,
-        "specific_required_capital_yen": 4738171
+        "nisa_required_shares": 22430,
+        "nisa_required_capital_yen": 4017213,
+        "specific_required_shares": 28149,
+        "specific_required_capital_yen": 5041486
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 66667,
-        "nisa_required_capital_yen": 11326723,
-        "specific_required_shares": 83663,
-        "specific_required_capital_yen": 14214343
+        "nisa_required_shares": 67290,
+        "nisa_required_capital_yen": 12051639,
+        "specific_required_shares": 84445,
+        "specific_required_capital_yen": 15124100
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 111112,
-        "nisa_required_capital_yen": 18877928,
-        "specific_required_shares": 139438,
-        "specific_required_capital_yen": 23690515
+        "nisa_required_shares": 112150,
+        "nisa_required_capital_yen": 20086066,
+        "specific_required_shares": 140742,
+        "specific_required_capital_yen": 25206893
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126998,
-        "upper_90_yen": 148176,
-        "lower_10_yen": 109081
+        "median_yen": 127800,
+        "upper_90_yen": 149079,
+        "lower_10_yen": 109793
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267890,
-        "upper_90_yen": 332322,
-        "lower_10_yen": 216947
+        "median_yen": 271210,
+        "upper_90_yen": 336412,
+        "lower_10_yen": 219648
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 424195,
-        "upper_90_yen": 552834,
-        "lower_10_yen": 327782
+        "median_yen": 432138,
+        "upper_90_yen": 563275,
+        "lower_10_yen": 333847
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 597599,
-        "upper_90_yen": 813152,
-        "lower_10_yen": 443323
+        "median_yen": 612723,
+        "upper_90_yen": 834125,
+        "lower_10_yen": 454282
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 789974,
-        "upper_90_yen": 1117904,
-        "lower_10_yen": 564785
+        "median_yen": 815366,
+        "upper_90_yen": 1154807,
+        "lower_10_yen": 582362
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1003394,
-        "upper_90_yen": 1472653,
-        "lower_10_yen": 693203
+        "median_yen": 1042762,
+        "upper_90_yen": 1532346,
+        "lower_10_yen": 719348
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1240162,
-        "upper_90_yen": 1883880,
-        "lower_10_yen": 829545
+        "median_yen": 1297933,
+        "upper_90_yen": 1974971,
+        "lower_10_yen": 866475
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1502832,
-        "upper_90_yen": 2359028,
-        "lower_10_yen": 974772
+        "median_yen": 1584274,
+        "upper_90_yen": 2492226,
+        "lower_10_yen": 1025007
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1794238,
-        "upper_90_yen": 2906598,
-        "lower_10_yen": 1129870
+        "median_yen": 1905590,
+        "upper_90_yen": 3095114,
+        "lower_10_yen": 1196275
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2117523,
-        "upper_90_yen": 3536261,
-        "lower_10_yen": 1295869
+        "median_yen": 2266155,
+        "upper_90_yen": 3796296,
+        "lower_10_yen": 1381705
       }
     ]
   },
   "seo": {
-    "seo_title": "日本電信電話(9432)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本電信電話(9432)を1株(170円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "seo_title": "ＮＴＴ(9432)の単元未満株・NISA積立と配当金シミュレーション",
+    "meta_description": "ＮＴＴ(9432)を1株(180円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小170円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.83%、幾何成長率は7.2%",
-      "新NISAで月1万円の配当金を得るには22,223株（約3,775,688円）が必要"
+      "最小180円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.79%、幾何成長率は8.54%",
+      "新NISAで月1万円の配当金を得るには22,430株（約4,017,213円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本電信電話は単元未満株（S株・かぶミニ等）を利用することで1株（約170円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,117,523円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.4円（利回り3.18%）です。月次95%VaR（最大想定損失率）は-5.69%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＮＴＴは単元未満株（S株・かぶミニ等）を利用することで1株（約180円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,266,155円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.35円（利回り2.99%）です。月次95%VaR（最大想定損失率）は-5.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
-        "question": "日本電信電話は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約170円から購入可能です。"
+        "question": "ＮＴＴは1株いくらから買えますか？",
+        "answer": "単元未満株制度を利用すれば、1株あたり約180円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、22,223株（元本目安：約3,775,688円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、22,430株（元本目安：約4,017,213円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 169.9
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 179.1
   }
 }

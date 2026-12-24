@@ -3,152 +3,152 @@
     "code": "9502",
     "name": "中部電力",
     "sector": "電気・ガス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2507.5,
-    "min_s_kabu_yen": 2508,
-    "unit_lot_yen": 250750,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2602.0,
+    "min_s_kabu_yen": 2602,
+    "unit_lot_yen": 260200,
     "dps_yen": 70.0,
-    "dividend_yield_pct": 2.79,
-    "raw_annual_return_pct": 19.02,
-    "capped_annual_return_pct": 19.02,
-    "geometric_growth_pct": 15.51,
-    "annual_volatility_pct": 26.49,
+    "dividend_yield_pct": 2.69,
+    "raw_annual_return_pct": 18.6,
+    "capped_annual_return_pct": 18.6,
+    "geometric_growth_pct": 15.07,
+    "annual_volatility_pct": 26.6,
     "max_drawdown_pct": -27.93,
-    "monthly_var_95_pct": -9.41,
-    "sharpe_ratio": 0.65,
-    "quant_score": 62.2,
+    "monthly_var_95_pct": -9.59,
+    "sharpe_ratio": 0.63,
+    "quant_score": 60.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 431290,
+        "nisa_required_capital_yen": 447544,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 541620
+        "specific_required_capital_yen": 562032
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 2151435,
+        "nisa_required_capital_yen": 2232516,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 2698070
+        "specific_required_capital_yen": 2799752
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 4300362,
+        "nisa_required_capital_yen": 4462430,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 5396140
+        "specific_required_capital_yen": 5599504
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 12896072,
+        "nisa_required_capital_yen": 13382086,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 16183405
+        "specific_required_capital_yen": 16793308
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 21494290,
+        "nisa_required_capital_yen": 22304344,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 26973178
+        "specific_required_capital_yen": 27989714
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132693,
-        "upper_90_yen": 169580,
-        "lower_10_yen": 104379
+        "median_yen": 132288,
+        "upper_90_yen": 169214,
+        "lower_10_yen": 103973
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292042,
-        "upper_90_yen": 412717,
-        "lower_10_yen": 208979
+        "median_yen": 290283,
+        "upper_90_yen": 410685,
+        "lower_10_yen": 207512
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 483403,
-        "upper_90_yen": 741903,
-        "lower_10_yen": 320324
+        "median_yen": 478978,
+        "upper_90_yen": 735988,
+        "lower_10_yen": 317071
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 713206,
-        "upper_90_yen": 1177758,
-        "lower_10_yen": 441569
+        "median_yen": 704341,
+        "upper_90_yen": 1164519,
+        "lower_10_yen": 435668
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 989174,
-        "upper_90_yen": 1747340,
-        "lower_10_yen": 575348
+        "median_yen": 973496,
+        "upper_90_yen": 1721659,
+        "lower_10_yen": 565766
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1320581,
-        "upper_90_yen": 2485078,
-        "lower_10_yen": 724287
+        "median_yen": 1294953,
+        "upper_90_yen": 2439558,
+        "lower_10_yen": 709769
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1718564,
-        "upper_90_yen": 3434364,
-        "lower_10_yen": 891200
+        "median_yen": 1678875,
+        "upper_90_yen": 3358523,
+        "lower_10_yen": 870221
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2196497,
-        "upper_90_yen": 4649643,
-        "lower_10_yen": 1079216
+        "median_yen": 2137400,
+        "upper_90_yen": 4528855,
+        "lower_10_yen": 1049924
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2770441,
-        "upper_90_yen": 6199060,
-        "lower_10_yen": 1291879
+        "median_yen": 2685025,
+        "upper_90_yen": 6013167,
+        "lower_10_yen": 1252023
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3459685,
-        "upper_90_yen": 8167762,
-        "lower_10_yen": 1533244
+        "median_yen": 3339064,
+        "upper_90_yen": 7889261,
+        "lower_10_yen": 1480090
       }
     ]
   },
   "seo": {
     "seo_title": "中部電力(9502)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中部電力(9502)を1株(2,508円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "中部電力(9502)を1株(2,602円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,508円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.49%、幾何成長率は15.51%",
-      "新NISAで月1万円の配当金を得るには1,715株（約4,300,362円）が必要"
+      "最小2,602円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.6%、幾何成長率は15.07%",
+      "新NISAで月1万円の配当金を得るには1,715株（約4,462,430円）が必要"
     ],
-    "accumulation_strategy_analysis": "中部電力は単元未満株（S株・かぶミニ等）を利用することで1株（約2,508円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,459,685円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り2.79%）です。月次95%VaR（最大想定損失率）は-9.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中部電力は単元未満株（S株・かぶミニ等）を利用することで1株（約2,602円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,339,064円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り2.69%）です。月次95%VaR（最大想定損失率）は-9.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "中部電力は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,508円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,602円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約4,300,362円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約4,462,430円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2507.5
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2602.0
   }
 }

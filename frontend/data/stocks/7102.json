@@ -3,152 +3,152 @@
     "code": "7102",
     "name": "日本車輌製造",
     "sector": "輸送用機器",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3365.0,
-    "min_s_kabu_yen": 3365,
-    "unit_lot_yen": 336500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3695.0,
+    "min_s_kabu_yen": 3695,
+    "unit_lot_yen": 369500,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 1.49,
-    "raw_annual_return_pct": 11.15,
-    "capped_annual_return_pct": 11.15,
-    "geometric_growth_pct": 7.09,
-    "annual_volatility_pct": 28.47,
+    "dividend_yield_pct": 1.35,
+    "raw_annual_return_pct": 13.49,
+    "capped_annual_return_pct": 13.49,
+    "geometric_growth_pct": 9.4,
+    "annual_volatility_pct": 28.59,
     "max_drawdown_pct": -36.33,
-    "monthly_var_95_pct": -9.28,
-    "sharpe_ratio": 0.27,
-    "quant_score": 40.1,
+    "monthly_var_95_pct": -9.6,
+    "sharpe_ratio": 0.34,
+    "quant_score": 40.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 807600,
+        "nisa_required_capital_yen": 886800,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 1016230
+        "specific_required_capital_yen": 1115890
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 4038000,
+        "nisa_required_capital_yen": 4434000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 5067690
+        "specific_required_capital_yen": 5564670
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 8076000,
+        "nisa_required_capital_yen": 8868000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 10135380
+        "specific_required_capital_yen": 11129340
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 24228000,
+        "nisa_required_capital_yen": 26604000,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 30406140
+        "specific_required_capital_yen": 33388020
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 40380000,
+        "nisa_required_capital_yen": 44340000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 50676900
+        "specific_required_capital_yen": 55646700
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125747,
-        "upper_90_yen": 163354,
-        "lower_10_yen": 97396
+        "median_yen": 127261,
+        "upper_90_yen": 165583,
+        "lower_10_yen": 98416
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262761,
-        "upper_90_yen": 378860,
-        "lower_10_yen": 184664
+        "median_yen": 268975,
+        "upper_90_yen": 388964,
+        "lower_10_yen": 188484
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 412050,
-        "upper_90_yen": 646036,
-        "lower_10_yen": 268173
+        "median_yen": 426784,
+        "upper_90_yen": 672134,
+        "lower_10_yen": 276527
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 574715,
-        "upper_90_yen": 969390,
-        "lower_10_yen": 350066
+        "median_yen": 602516,
+        "upper_90_yen": 1022530,
+        "lower_10_yen": 364730
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 751954,
-        "upper_90_yen": 1355249,
-        "lower_10_yen": 431528
+        "median_yen": 798206,
+        "upper_90_yen": 1450011,
+        "lower_10_yen": 454366
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 945072,
-        "upper_90_yen": 1811299,
-        "lower_10_yen": 513346
+        "median_yen": 1016121,
+        "upper_90_yen": 1966541,
+        "lower_10_yen": 546347
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1155493,
-        "upper_90_yen": 2346511,
-        "lower_10_yen": 596109
+        "median_yen": 1258785,
+        "upper_90_yen": 2586257,
+        "lower_10_yen": 641408
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1384767,
-        "upper_90_yen": 2971186,
-        "lower_10_yen": 680289
+        "median_yen": 1529009,
+        "upper_90_yen": 3325683,
+        "lower_10_yen": 740198
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1634582,
-        "upper_90_yen": 3697056,
-        "lower_10_yen": 766293
+        "median_yen": 1829923,
+        "upper_90_yen": 4204031,
+        "lower_10_yen": 843322
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1906779,
-        "upper_90_yen": 4537429,
-        "lower_10_yen": 854484
+        "median_yen": 2165012,
+        "upper_90_yen": 5243569,
+        "lower_10_yen": 951368
       }
     ]
   },
   "seo": {
     "seo_title": "日本車輌製造(7102)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本車輌製造(7102)を1株(3,365円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本車輌製造(7102)を1株(3,695円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,365円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.47%、幾何成長率は7.09%",
-      "新NISAで月1万円の配当金を得るには2,400株（約8,076,000円）が必要"
+      "最小3,695円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.59%、幾何成長率は9.4%",
+      "新NISAで月1万円の配当金を得るには2,400株（約8,868,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本車輌製造は単元未満株（S株・かぶミニ等）を利用することで1株（約3,365円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,906,779円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り1.49%）です。月次95%VaR（最大想定損失率）は-9.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本車輌製造は単元未満株（S株・かぶミニ等）を利用することで1株（約3,695円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,165,012円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り1.35%）です。月次95%VaR（最大想定損失率）は-9.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本車輌製造は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,365円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,695円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約8,076,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約8,868,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3365.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3695.0
   }
 }

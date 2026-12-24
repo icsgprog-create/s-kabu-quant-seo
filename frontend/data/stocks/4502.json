@@ -3,152 +3,153 @@
     "code": "4502",
     "name": "武田薬品工業",
     "sector": "医薬品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 6931.0,
-    "min_s_kabu_yen": 6931,
-    "unit_lot_yen": 693100,
-    "dps_yen": 204.0,
-    "dividend_yield_pct": 2.94,
-    "raw_annual_return_pct": 19.6,
-    "capped_annual_return_pct": 19.6,
-    "geometric_growth_pct": 17.74,
-    "annual_volatility_pct": 19.29,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 6920.0,
+    "min_s_kabu_yen": 6920,
+    "unit_lot_yen": 692000,
+    "dps_yen": 202.0,
+    "dividend_yield_pct": 2.92,
+    "raw_annual_return_pct": 20.12,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 18.08,
+    "annual_volatility_pct": 19.59,
     "max_drawdown_pct": -19.39,
-    "monthly_var_95_pct": -5.83,
+    "monthly_var_95_pct": -5.85,
     "sharpe_ratio": 1.02,
-    "quant_score": 79.3,
+    "quant_score": 78.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
-        "nisa_required_shares": 59,
-        "nisa_required_capital_yen": 408929,
-        "specific_required_shares": 74,
-        "specific_required_capital_yen": 512894
+        "nisa_required_shares": 60,
+        "nisa_required_capital_yen": 415200,
+        "specific_required_shares": 75,
+        "specific_required_capital_yen": 519000
       },
       {
         "target_monthly_yen": 5000,
-        "nisa_required_shares": 295,
-        "nisa_required_capital_yen": 2044645,
-        "specific_required_shares": 370,
-        "specific_required_capital_yen": 2564470
+        "nisa_required_shares": 298,
+        "nisa_required_capital_yen": 2062160,
+        "specific_required_shares": 373,
+        "specific_required_capital_yen": 2581160
       },
       {
         "target_monthly_yen": 10000,
-        "nisa_required_shares": 589,
-        "nisa_required_capital_yen": 4082359,
-        "specific_required_shares": 739,
-        "specific_required_capital_yen": 5122009
+        "nisa_required_shares": 595,
+        "nisa_required_capital_yen": 4117400,
+        "specific_required_shares": 746,
+        "specific_required_capital_yen": 5162320
       },
       {
         "target_monthly_yen": 30000,
-        "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 12233215,
-        "specific_required_shares": 2215,
-        "specific_required_capital_yen": 15352165
+        "nisa_required_shares": 1783,
+        "nisa_required_capital_yen": 12338360,
+        "specific_required_shares": 2237,
+        "specific_required_capital_yen": 15480040
       },
       {
         "target_monthly_yen": 50000,
-        "nisa_required_shares": 2942,
-        "nisa_required_capital_yen": 20391002,
-        "specific_required_shares": 3692,
-        "specific_required_capital_yen": 25589252
+        "nisa_required_shares": 2971,
+        "nisa_required_capital_yen": 20559320,
+        "specific_required_shares": 3728,
+        "specific_required_capital_yen": 25797760
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134466,
-        "upper_90_yen": 160733,
-        "lower_10_yen": 112806
+        "median_yen": 134703,
+        "upper_90_yen": 161472,
+        "lower_10_yen": 112696
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299832,
-        "upper_90_yen": 385676,
-        "lower_10_yen": 234475
+        "median_yen": 300884,
+        "upper_90_yen": 388609,
+        "lower_10_yen": 234384
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 503200,
-        "upper_90_yen": 687560,
-        "lower_10_yen": 371545
+        "median_yen": 505901,
+        "upper_90_yen": 694810,
+        "lower_10_yen": 371723
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 753303,
-        "upper_90_yen": 1086169,
-        "lower_10_yen": 528525
+        "median_yen": 758828,
+        "upper_90_yen": 1100842,
+        "lower_10_yen": 529335
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1060880,
-        "upper_90_yen": 1607498,
-        "lower_10_yen": 710042
+        "median_yen": 1070861,
+        "upper_90_yen": 1634063,
+        "lower_10_yen": 711985
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1439140,
-        "upper_90_yen": 2284922,
-        "lower_10_yen": 921303
+        "median_yen": 1455813,
+        "upper_90_yen": 2329718,
+        "lower_10_yen": 925055
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1904326,
-        "upper_90_yen": 3160980,
-        "lower_10_yen": 1168364
+        "median_yen": 1930725,
+        "upper_90_yen": 3232896,
+        "lower_10_yen": 1174824
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2476413,
-        "upper_90_yen": 4289715,
-        "lower_10_yen": 1458369
+        "median_yen": 2516619,
+        "upper_90_yen": 4401089,
+        "lower_10_yen": 1468723
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3179968,
-        "upper_90_yen": 5739654,
-        "lower_10_yen": 1799806
+        "median_yen": 3239431,
+        "upper_90_yen": 5907469,
+        "lower_10_yen": 1815605
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4045203,
-        "upper_90_yen": 7597586,
-        "lower_10_yen": 2202797
+        "median_yen": 4131156,
+        "upper_90_yen": 7845052,
+        "lower_10_yen": 2226056
       }
     ]
   },
   "seo": {
-    "seo_title": "武田薬品工業(4502)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "武田薬品工業(4502)を1株(6,931円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4502",
+    "seo_title": "武田薬品工業(4502)の新NISA・1株積立シミュレーションと配当分析",
+    "meta_description": "武田薬品工業(4502)の単元未満株投資。配当利回り2.92%、1株6,920円からの新NISA積立、ボラティリティ19.59%、月次VaR-5.85%を解説。",
     "summary_points": [
-      "最小6,931円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.29%、幾何成長率は17.74%",
-      "新NISAで月1万円の配当金を得るには589株（約4,082,359円）が必要"
+      "1株6,920円から単元未満株取引が可能",
+      "配当利回り2.92%、1株あたり年間配当202.0円",
+      "ボラティリティ19.59%、月次VaR-5.85%と比較的落ち着いたリスク特性"
     ],
-    "accumulation_strategy_analysis": "武田薬品工業は単元未満株（S株・かぶミニ等）を利用することで1株（約6,931円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,045,203円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり204.0円（利回り2.94%）です。月次95%VaR（最大想定損失率）は-5.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "武田薬品工業は単元株（100株）購入に約69万円が必要ですが、単元未満株なら6,920円から購入可能です。月1万円積立では約595株（元本約4,117,400円）の保有見込みとなり、幾何成長率18.08%を前提とした10年資産中央値は4,131,156円と推計されます。医薬品セクターとしてのディフェンシブ性を生かした長期積立戦略が検討されます。",
+    "dividend_and_risk_commentary": "配当利回りは2.92%、1株あたり配当金は202.0円です。年率ボラティリティは19.59%、月次VaR(95%)は-5.85%と、他の高利回り銘柄に比べて価格変動が比較的マイルドな推移を示しています。",
     "faqs": [
       {
-        "question": "武田薬品工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,931円から購入可能です。"
+        "question": "新NISAで武田薬品工業を積立投資するメリットは何ですか？",
+        "answer": "高単価な大型株に1株から分散投資でき、非課税で継続的に配当金を受け取れる点にあります。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、589株（元本目安：約4,082,359円）が必要です。"
+        "question": "過去データに基づく年間変動率はどの程度ですか？",
+        "answer": "年率ボラティリティは19.59%となっており、20%を下回る水準で推移しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 6931.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 6920.0
   }
 }

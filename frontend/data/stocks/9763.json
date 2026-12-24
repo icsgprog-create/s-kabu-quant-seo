@@ -3,152 +3,152 @@
     "code": "9763",
     "name": "丸建リース",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1216.0,
-    "min_s_kabu_yen": 1216,
-    "unit_lot_yen": 121600,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1260.0,
+    "min_s_kabu_yen": 1260,
+    "unit_lot_yen": 126000,
     "dps_yen": 56.0,
-    "dividend_yield_pct": 4.61,
-    "raw_annual_return_pct": 18.8,
-    "capped_annual_return_pct": 18.8,
-    "geometric_growth_pct": 16.01,
-    "annual_volatility_pct": 23.62,
+    "dividend_yield_pct": 4.44,
+    "raw_annual_return_pct": 20.76,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 17.2,
+    "annual_volatility_pct": 23.65,
     "max_drawdown_pct": -29.05,
     "monthly_var_95_pct": -8.14,
-    "sharpe_ratio": 0.83,
-    "quant_score": 84.0,
+    "sharpe_ratio": 0.87,
+    "quant_score": 83.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 215,
-        "nisa_required_capital_yen": 261440,
+        "nisa_required_capital_yen": 270900,
         "specific_required_shares": 269,
-        "specific_required_capital_yen": 327104
+        "specific_required_capital_yen": 338940
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1072,
-        "nisa_required_capital_yen": 1303552,
+        "nisa_required_capital_yen": 1350720,
         "specific_required_shares": 1345,
-        "specific_required_capital_yen": 1635520
+        "specific_required_capital_yen": 1694700
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2143,
-        "nisa_required_capital_yen": 2605888,
+        "nisa_required_capital_yen": 2700180,
         "specific_required_shares": 2690,
-        "specific_required_capital_yen": 3271040
+        "specific_required_capital_yen": 3389400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6429,
-        "nisa_required_capital_yen": 7817664,
+        "nisa_required_capital_yen": 8100540,
         "specific_required_shares": 8068,
-        "specific_required_capital_yen": 9810688
+        "specific_required_capital_yen": 10165680
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10715,
-        "nisa_required_capital_yen": 13029440,
+        "nisa_required_capital_yen": 13500900,
         "specific_required_shares": 13446,
-        "specific_required_capital_yen": 16350336
+        "specific_required_capital_yen": 16941960
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134410,
-        "upper_90_yen": 167294,
-        "lower_10_yen": 108444
+        "median_yen": 135192,
+        "upper_90_yen": 168344,
+        "lower_10_yen": 109024
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299586,
-        "upper_90_yen": 408071,
-        "lower_10_yen": 221898
+        "median_yen": 303059,
+        "upper_90_yen": 413185,
+        "lower_10_yen": 224261
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 502571,
-        "upper_90_yen": 737347,
-        "lower_10_yen": 347123
+        "median_yen": 511501,
+        "upper_90_yen": 751544,
+        "lower_10_yen": 352766
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 752018,
-        "upper_90_yen": 1178783,
-        "lower_10_yen": 488156
+        "median_yen": 770324,
+        "upper_90_yen": 1209929,
+        "lower_10_yen": 498986
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1058564,
-        "upper_90_yen": 1763720,
-        "lower_10_yen": 648873
+        "median_yen": 1091706,
+        "upper_90_yen": 1823705,
+        "lower_10_yen": 667336
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1435276,
-        "upper_90_yen": 2532677,
-        "lower_10_yen": 833487
+        "median_yen": 1490766,
+        "upper_90_yen": 2639046,
+        "lower_10_yen": 862719
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1898217,
-        "upper_90_yen": 3537650,
-        "lower_10_yen": 1046803
+        "median_yen": 1986281,
+        "upper_90_yen": 3715821,
+        "lower_10_yen": 1090813
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2467124,
-        "upper_90_yen": 4845118,
-        "lower_10_yen": 1294409
+        "median_yen": 2601563,
+        "upper_90_yen": 5131398,
+        "lower_10_yen": 1358314
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3166253,
-        "upper_90_yen": 6539906,
-        "lower_10_yen": 1582875
+        "median_yen": 3365561,
+        "upper_90_yen": 6985558,
+        "lower_10_yen": 1673185
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4025410,
-        "upper_90_yen": 8730087,
-        "lower_10_yen": 1919969
+        "median_yen": 4314220,
+        "upper_90_yen": 9406812,
+        "lower_10_yen": 2044948
       }
     ]
   },
   "seo": {
     "seo_title": "丸建リース(9763)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "丸建リース(9763)を1株(1,216円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "丸建リース(9763)を1株(1,260円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,216円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.62%、幾何成長率は16.01%",
-      "新NISAで月1万円の配当金を得るには2,143株（約2,605,888円）が必要"
+      "最小1,260円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.65%、幾何成長率は17.2%",
+      "新NISAで月1万円の配当金を得るには2,143株（約2,700,180円）が必要"
     ],
-    "accumulation_strategy_analysis": "丸建リースは単元未満株（S株・かぶミニ等）を利用することで1株（約1,216円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,025,410円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり56.0円（利回り4.61%）です。月次95%VaR（最大想定損失率）は-8.14%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "丸建リースは単元未満株（S株・かぶミニ等）を利用することで1株（約1,260円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,314,220円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり56.0円（利回り4.44%）です。月次95%VaR（最大想定損失率）は-8.14%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "丸建リースは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,216円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,260円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,143株（元本目安：約2,605,888円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,143株（元本目安：約2,700,180円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1216.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1260.0
   }
 }

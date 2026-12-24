@@ -3,18 +3,18 @@
     "code": "7048",
     "name": "ベルトラ",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 130.0,
-    "min_s_kabu_yen": 130,
-    "unit_lot_yen": 13000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 122.0,
+    "min_s_kabu_yen": 122,
+    "unit_lot_yen": 12200,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -30.17,
+    "raw_annual_return_pct": -26.74,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -29.61,
-    "annual_volatility_pct": 54.05,
+    "geometric_growth_pct": -29.36,
+    "annual_volatility_pct": 53.6,
     "max_drawdown_pct": -84.86,
-    "monthly_var_95_pct": -23.78,
+    "monthly_var_95_pct": -23.53,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102591,
-        "upper_90_yen": 166777,
-        "lower_10_yen": 64559
+        "median_yen": 102719,
+        "upper_90_yen": 166316,
+        "lower_10_yen": 64875
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 178894,
-        "upper_90_yen": 345757,
-        "lower_10_yen": 97302
+        "median_yen": 179301,
+        "upper_90_yen": 344693,
+        "lower_10_yen": 97966
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 235643,
-        "upper_90_yen": 516087,
-        "lower_10_yen": 116284
+        "median_yen": 236396,
+        "upper_90_yen": 514511,
+        "lower_10_yen": 117236
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 277851,
-        "upper_90_yen": 670852,
-        "lower_10_yen": 127827
+        "median_yen": 278963,
+        "upper_90_yen": 668925,
+        "lower_10_yen": 129003
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 309242,
-        "upper_90_yen": 807718,
-        "lower_10_yen": 135043
+        "median_yen": 310698,
+        "upper_90_yen": 805615,
+        "lower_10_yen": 136387
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 332590,
-        "upper_90_yen": 926555,
-        "lower_10_yen": 139638
+        "median_yen": 334358,
+        "upper_90_yen": 924433,
+        "lower_10_yen": 141106
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 349955,
-        "upper_90_yen": 1028352,
-        "lower_10_yen": 142604
+        "median_yen": 351997,
+        "upper_90_yen": 1026340,
+        "lower_10_yen": 144164
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 362870,
-        "upper_90_yen": 1114644,
-        "lower_10_yen": 144540
+        "median_yen": 365148,
+        "upper_90_yen": 1112839,
+        "lower_10_yen": 146166
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 372475,
-        "upper_90_yen": 1187176,
-        "lower_10_yen": 145813
+        "median_yen": 374953,
+        "upper_90_yen": 1185647,
+        "lower_10_yen": 147488
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 379619,
-        "upper_90_yen": 1247718,
-        "lower_10_yen": 146657
+        "median_yen": 382263,
+        "upper_90_yen": 1246508,
+        "lower_10_yen": 148367
       }
     ]
   },
   "seo": {
     "seo_title": "ベルトラ(7048)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ベルトラ(7048)を1株(130円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ベルトラ(7048)を1株(122円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小130円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.05%、幾何成長率は-29.61%",
+      "最小122円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.6%、幾何成長率は-29.36%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベルトラは単元未満株（S株・かぶミニ等）を利用することで1株（約130円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は379,619円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ベルトラは単元未満株（S株・かぶミニ等）を利用することで1株（約122円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は382,263円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ベルトラは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約130円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約122円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 130.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 122.0
   }
 }

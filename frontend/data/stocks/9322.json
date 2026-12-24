@@ -3,152 +3,153 @@
     "code": "9322",
     "name": "川西倉庫",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2311.0,
-    "min_s_kabu_yen": 2311,
-    "unit_lot_yen": 231100,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2163.0,
+    "min_s_kabu_yen": 2163,
+    "unit_lot_yen": 216300,
     "dps_yen": 181.0,
-    "dividend_yield_pct": 7.83,
-    "raw_annual_return_pct": 15.93,
-    "capped_annual_return_pct": 15.93,
-    "geometric_growth_pct": 13.13,
-    "annual_volatility_pct": 23.68,
+    "dividend_yield_pct": 8.37,
+    "raw_annual_return_pct": 16.96,
+    "capped_annual_return_pct": 16.96,
+    "geometric_growth_pct": 14.22,
+    "annual_volatility_pct": 23.42,
     "max_drawdown_pct": -24.03,
-    "monthly_var_95_pct": -8.18,
-    "sharpe_ratio": 0.84,
-    "quant_score": 87.4,
+    "monthly_var_95_pct": -8.08,
+    "sharpe_ratio": 0.92,
+    "quant_score": 89.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 67,
-        "nisa_required_capital_yen": 154837,
+        "nisa_required_capital_yen": 144921,
         "specific_required_shares": 84,
-        "specific_required_capital_yen": 194124
+        "specific_required_capital_yen": 181692
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 332,
-        "nisa_required_capital_yen": 767252,
+        "nisa_required_capital_yen": 718116,
         "specific_required_shares": 417,
-        "specific_required_capital_yen": 963687
+        "specific_required_capital_yen": 901971
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 663,
-        "nisa_required_capital_yen": 1532193,
+        "nisa_required_capital_yen": 1434069,
         "specific_required_shares": 833,
-        "specific_required_capital_yen": 1925063
+        "specific_required_capital_yen": 1801779
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1989,
-        "nisa_required_capital_yen": 4596579,
+        "nisa_required_capital_yen": 4302207,
         "specific_required_shares": 2497,
-        "specific_required_capital_yen": 5770567
+        "specific_required_capital_yen": 5401011
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3315,
-        "nisa_required_capital_yen": 7660965,
+        "nisa_required_capital_yen": 7170345,
         "specific_required_shares": 4161,
-        "specific_required_capital_yen": 9616071
+        "specific_required_capital_yen": 9000243
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134670,
-        "upper_90_yen": 167723,
-        "lower_10_yen": 108588
+        "median_yen": 135901,
+        "upper_90_yen": 168904,
+        "lower_10_yen": 109798
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300740,
-        "upper_90_yen": 410046,
-        "lower_10_yen": 222542
+        "median_yen": 306236,
+        "upper_90_yen": 416483,
+        "lower_10_yen": 227132
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 505531,
-        "upper_90_yen": 742671,
-        "lower_10_yen": 348722
+        "median_yen": 519728,
+        "upper_90_yen": 761485,
+        "lower_10_yen": 359341
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 758071,
-        "upper_90_yen": 1190244,
-        "lower_10_yen": 491292
+        "median_yen": 787313,
+        "upper_90_yen": 1232869,
+        "lower_10_yen": 511317
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1069492,
-        "upper_90_yen": 1785480,
-        "lower_10_yen": 654293
+        "median_yen": 1122696,
+        "upper_90_yen": 1869525,
+        "lower_10_yen": 688065
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1453524,
-        "upper_90_yen": 2570824,
-        "lower_10_yen": 842148
+        "median_yen": 1543054,
+        "upper_90_yen": 2722658,
+        "lower_10_yen": 895255
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1927096,
-        "upper_90_yen": 3600933,
-        "lower_10_yen": 1059927
+        "median_yen": 2069919,
+        "upper_90_yen": 3859265,
+        "lower_10_yen": 1139549
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2511086,
-        "upper_90_yen": 4945946,
-        "lower_10_yen": 1313553
+        "median_yen": 2730276,
+        "upper_90_yen": 5366723,
+        "lower_10_yen": 1428896
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3231238,
-        "upper_90_yen": 6695684,
-        "lower_10_yen": 1610017
+        "median_yen": 3557947,
+        "upper_90_yen": 7358777,
+        "lower_10_yen": 1772857
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4119300,
-        "upper_90_yen": 8965008,
-        "lower_10_yen": 1957614
+        "median_yen": 4595325,
+        "upper_90_yen": 9983287,
+        "lower_10_yen": 2182976
       }
     ]
   },
   "seo": {
-    "seo_title": "川西倉庫(9322)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "川西倉庫(9322)を1株(2,311円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9322",
+    "seo_title": "川西倉庫(9322)の新NISA・1株投資分析｜利回り8.37%と高成長データ",
+    "meta_description": "川西倉庫(9322)の単元未満株・新NISA活用分析。配当利回り8.37%、幾何平均成長率14.22%、1株投資額2,163円の定量シミュレーションを解説。",
     "summary_points": [
-      "最小2,311円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.68%、幾何成長率は13.13%",
-      "新NISAで月1万円の配当金を得るには663株（約1,532,193円）が必要"
+      "配当利回り8.37%（年間配当181.0円）の高還元",
+      "幾何平均成長率14.22%と高いリターン実績",
+      "1株2,163円から取引可能、月次VaRは-8.08%"
     ],
-    "accumulation_strategy_analysis": "川西倉庫は単元未満株（S株・かぶミニ等）を利用することで1株（約2,311円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,119,300円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり181.0円（利回り7.83%）です。月次95%VaR（最大想定損失率）は-8.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低投資額は2,163円であり、少額での分散積立に適しています。月1万円の積立を継続した場合、10年間の累計株数は663株、投入元本は約1,434,069円となり、10年後の資産中央値は4,595,325円に達する推計結果です。幾何平均成長率14.22%という力強い推移が、長期の複利効果シミュレーションを押し上げる要因となっています。",
+    "dividend_and_risk_commentary": "配当利回りは8.37%と極めて高位にあります。一方で、年率ボラティリティは23.42%、月次VaR(95%)は-8.08%と、価格変動リスクは相応に高めです。倉庫・物流業界における保管料動向や物流インフラ投資に伴う業績ブレを念頭に置き、高利回り享受と下値変動のバランスを見極める必要があります。",
     "faqs": [
       {
-        "question": "川西倉庫は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,311円から購入可能です。"
+        "question": "川西倉庫の10年積立シミュレーション結果は？",
+        "answer": "月1万円積立の場合、10年で約663株（元本約143.4万円）を取得し、中央値推計資産額は約4,595,325円となります。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、663株（元本目安：約1,532,193円）が必要です。"
+        "question": "投資リスクの指標は？",
+        "answer": "年率ボラティリティは23.42%、月次VaR(95%)は-8.08%と、下振れ時の変動幅がやや大きい点に注意が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2311.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2163.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8541",
     "name": "愛媛銀行",
     "sector": "銀行業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3120.0,
-    "min_s_kabu_yen": 3120,
-    "unit_lot_yen": 312000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2494.0,
+    "min_s_kabu_yen": 2494,
+    "unit_lot_yen": 249400,
     "dps_yen": 57.0,
-    "dividend_yield_pct": 1.83,
-    "raw_annual_return_pct": 31.42,
+    "dividend_yield_pct": 2.29,
+    "raw_annual_return_pct": 25.57,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.33,
-    "annual_volatility_pct": 30.55,
-    "max_drawdown_pct": -29.89,
-    "monthly_var_95_pct": -10.85,
-    "sharpe_ratio": 0.53,
-    "quant_score": 47.3,
+    "geometric_growth_pct": 15.08,
+    "annual_volatility_pct": 31.38,
+    "max_drawdown_pct": -32.5,
+    "monthly_var_95_pct": -11.9,
+    "sharpe_ratio": 0.52,
+    "quant_score": 49.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 211,
-        "nisa_required_capital_yen": 658320,
+        "nisa_required_capital_yen": 526234,
         "specific_required_shares": 265,
-        "specific_required_capital_yen": 826800
+        "specific_required_capital_yen": 660910
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1053,
-        "nisa_required_capital_yen": 3285360,
+        "nisa_required_capital_yen": 2626182,
         "specific_required_shares": 1321,
-        "specific_required_capital_yen": 4121520
+        "specific_required_capital_yen": 3294574
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2106,
-        "nisa_required_capital_yen": 6570720,
+        "nisa_required_capital_yen": 5252364,
         "specific_required_shares": 2642,
-        "specific_required_capital_yen": 8243040
+        "specific_required_capital_yen": 6589148
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6316,
-        "nisa_required_capital_yen": 19705920,
+        "nisa_required_capital_yen": 15752104,
         "specific_required_shares": 7926,
-        "specific_required_capital_yen": 24729120
+        "specific_required_capital_yen": 19767444
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10527,
-        "nisa_required_capital_yen": 32844240,
+        "nisa_required_capital_yen": 26254338,
         "specific_required_shares": 13210,
-        "specific_required_capital_yen": 41215200
+        "specific_required_capital_yen": 32945740
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131849,
-        "upper_90_yen": 174994,
-        "lower_10_yen": 100043
+        "median_yen": 131996,
+        "upper_90_yen": 176568,
+        "lower_10_yen": 99411
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288378,
-        "upper_90_yen": 429816,
-        "lower_10_yen": 196394
+        "median_yen": 289017,
+        "upper_90_yen": 435613,
+        "lower_10_yen": 194799
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 474209,
-        "upper_90_yen": 777212,
-        "lower_10_yen": 295924
+        "median_yen": 475807,
+        "upper_90_yen": 790803,
+        "lower_10_yen": 293160
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 694826,
-        "upper_90_yen": 1238789,
-        "lower_10_yen": 401466
+        "median_yen": 698010,
+        "upper_90_yen": 1265132,
+        "lower_10_yen": 397350
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 956740,
-        "upper_90_yen": 1842885,
-        "lower_10_yen": 515102
+        "median_yen": 962339,
+        "upper_90_yen": 1888817,
+        "lower_10_yen": 509460
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1267683,
-        "upper_90_yen": 2625427,
-        "lower_10_yen": 638725
+        "median_yen": 1276781,
+        "upper_90_yen": 2700282,
+        "lower_10_yen": 631380
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1636832,
-        "upper_90_yen": 3631480,
-        "lower_10_yen": 774242
+        "median_yen": 1650836,
+        "upper_90_yen": 3747886,
+        "lower_10_yen": 765007
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2075082,
-        "upper_90_yen": 4917295,
-        "lower_10_yen": 923676
+        "median_yen": 2095807,
+        "upper_90_yen": 5092194,
+        "lower_10_yen": 912360
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2595370,
-        "upper_90_yen": 6552887,
-        "lower_10_yen": 1089242
+        "median_yen": 2625139,
+        "upper_90_yen": 6808855,
+        "lower_10_yen": 1075643
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3213051,
-        "upper_90_yen": 8625243,
-        "lower_10_yen": 1273408
+        "median_yen": 3254823,
+        "upper_90_yen": 8992168,
+        "lower_10_yen": 1257312
       }
     ]
   },
   "seo": {
     "seo_title": "愛媛銀行(8541)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "愛媛銀行(8541)を1株(3,120円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "愛媛銀行(8541)を1株(2,494円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,120円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.55%、幾何成長率は15.33%",
-      "新NISAで月1万円の配当金を得るには2,106株（約6,570,720円）が必要"
+      "最小2,494円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.38%、幾何成長率は15.08%",
+      "新NISAで月1万円の配当金を得るには2,106株（約5,252,364円）が必要"
     ],
-    "accumulation_strategy_analysis": "愛媛銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約3,120円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,213,051円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.0円（利回り1.83%）です。月次95%VaR（最大想定損失率）は-10.85%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "愛媛銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,494円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,254,823円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.0円（利回り2.29%）です。月次95%VaR（最大想定損失率）は-11.9%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "愛媛銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,120円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,494円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,106株（元本目安：約6,570,720円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,106株（元本目安：約5,252,364円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3120.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2494.0
   }
 }

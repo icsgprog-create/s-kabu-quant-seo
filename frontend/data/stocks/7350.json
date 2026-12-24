@@ -3,152 +3,152 @@
     "code": "7350",
     "name": "おきなわフィナンシャルグループ",
     "sector": "銀行業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 6720.0,
-    "min_s_kabu_yen": 6720,
-    "unit_lot_yen": 672000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 6000.0,
+    "min_s_kabu_yen": 6000,
+    "unit_lot_yen": 600000,
     "dps_yen": 215.0,
-    "dividend_yield_pct": 3.2,
-    "raw_annual_return_pct": 27.35,
+    "dividend_yield_pct": 3.58,
+    "raw_annual_return_pct": 23.24,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 14.87,
-    "annual_volatility_pct": 32.03,
+    "geometric_growth_pct": 14.95,
+    "annual_volatility_pct": 31.78,
     "max_drawdown_pct": -28.7,
-    "monthly_var_95_pct": -9.8,
-    "sharpe_ratio": 0.53,
-    "quant_score": 56.9,
+    "monthly_var_95_pct": -10.28,
+    "sharpe_ratio": 0.55,
+    "quant_score": 60.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 56,
-        "nisa_required_capital_yen": 376320,
+        "nisa_required_capital_yen": 336000,
         "specific_required_shares": 71,
-        "specific_required_capital_yen": 477120
+        "specific_required_capital_yen": 426000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 1881600,
+        "nisa_required_capital_yen": 1680000,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 2358720
+        "specific_required_capital_yen": 2106000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 559,
-        "nisa_required_capital_yen": 3756480,
+        "nisa_required_capital_yen": 3354000,
         "specific_required_shares": 701,
-        "specific_required_capital_yen": 4710720
+        "specific_required_capital_yen": 4206000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1675,
-        "nisa_required_capital_yen": 11256000,
+        "nisa_required_capital_yen": 10050000,
         "specific_required_shares": 2102,
-        "specific_required_capital_yen": 14125440
+        "specific_required_capital_yen": 12612000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 18755520,
+        "nisa_required_capital_yen": 16746000,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 23540160
+        "specific_required_capital_yen": 21018000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132519,
-        "upper_90_yen": 178370,
-        "lower_10_yen": 99217
+        "median_yen": 132860,
+        "upper_90_yen": 178438,
+        "lower_10_yen": 99679
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 291285,
-        "upper_90_yen": 443023,
-        "lower_10_yen": 194680
+        "median_yen": 292773,
+        "upper_90_yen": 443975,
+        "lower_10_yen": 196200
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 481498,
-        "upper_90_yen": 809543,
-        "lower_10_yen": 293530
+        "median_yen": 485247,
+        "upper_90_yen": 813009,
+        "lower_10_yen": 296723
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 709384,
-        "upper_90_yen": 1303652,
-        "lower_10_yen": 398737
+        "median_yen": 716911,
+        "upper_90_yen": 1312357,
+        "lower_10_yen": 404304
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 982407,
-        "upper_90_yen": 1959311,
-        "lower_10_yen": 512513
+        "median_yen": 995746,
+        "upper_90_yen": 1977514,
+        "lower_10_yen": 521280
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1309507,
-        "upper_90_yen": 2820028,
-        "lower_10_yen": 636899
+        "median_yen": 1331356,
+        "upper_90_yen": 2854130,
+        "lower_10_yen": 649846
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1701393,
-        "upper_90_yen": 3941007,
-        "lower_10_yen": 773973
+        "median_yen": 1735301,
+        "upper_90_yen": 4000366,
+        "lower_10_yen": 792275
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2170898,
-        "upper_90_yen": 5391968,
-        "lower_10_yen": 925966
+        "median_yen": 2221495,
+        "upper_90_yen": 5490009,
+        "lower_10_yen": 951033
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2733395,
-        "upper_90_yen": 7260733,
-        "lower_10_yen": 1095347
+        "median_yen": 2806686,
+        "upper_90_yen": 7416411,
+        "lower_10_yen": 1128870
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3407303,
-        "upper_90_yen": 9657711,
-        "lower_10_yen": 1284884
+        "median_yen": 3511031,
+        "upper_90_yen": 9897465,
+        "lower_10_yen": 1328898
       }
     ]
   },
   "seo": {
     "seo_title": "おきなわフィナンシャルグループ(7350)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "おきなわフィナンシャルグループ(7350)を1株(6,720円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "おきなわフィナンシャルグループ(7350)を1株(6,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,720円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.03%、幾何成長率は14.87%",
-      "新NISAで月1万円の配当金を得るには559株（約3,756,480円）が必要"
+      "最小6,000円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.78%、幾何成長率は14.95%",
+      "新NISAで月1万円の配当金を得るには559株（約3,354,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "おきなわフィナンシャルグループは単元未満株（S株・かぶミニ等）を利用することで1株（約6,720円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,407,303円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり215.0円（利回り3.2%）です。月次95%VaR（最大想定損失率）は-9.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "おきなわフィナンシャルグループは単元未満株（S株・かぶミニ等）を利用することで1株（約6,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,511,031円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり215.0円（利回り3.58%）です。月次95%VaR（最大想定損失率）は-10.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "おきなわフィナンシャルグループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,720円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,000円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、559株（元本目安：約3,756,480円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、559株（元本目安：約3,354,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 6720.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 6000.0
   }
 }

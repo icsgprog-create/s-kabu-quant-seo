@@ -3,152 +3,153 @@
     "code": "9769",
     "name": "学究社",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2388.0,
-    "min_s_kabu_yen": 2388,
-    "unit_lot_yen": 238800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2429.0,
+    "min_s_kabu_yen": 2429,
+    "unit_lot_yen": 242900,
     "dps_yen": 115.0,
-    "dividend_yield_pct": 4.82,
-    "raw_annual_return_pct": 14.32,
-    "capped_annual_return_pct": 14.32,
-    "geometric_growth_pct": 12.69,
-    "annual_volatility_pct": 18.04,
+    "dividend_yield_pct": 4.73,
+    "raw_annual_return_pct": 13.76,
+    "capped_annual_return_pct": 13.76,
+    "geometric_growth_pct": 12.16,
+    "annual_volatility_pct": 17.91,
     "max_drawdown_pct": -15.22,
-    "monthly_var_95_pct": -4.5,
-    "sharpe_ratio": 0.91,
-    "quant_score": 93.4,
+    "monthly_var_95_pct": -4.6,
+    "sharpe_ratio": 0.89,
+    "quant_score": 92.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 105,
-        "nisa_required_capital_yen": 250740,
+        "nisa_required_capital_yen": 255045,
         "specific_required_shares": 131,
-        "specific_required_capital_yen": 312828
+        "specific_required_capital_yen": 318199
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 1246536,
+        "nisa_required_capital_yen": 1267938,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 1564140
+        "specific_required_capital_yen": 1590995
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1044,
-        "nisa_required_capital_yen": 2493072,
+        "nisa_required_capital_yen": 2535876,
         "specific_required_shares": 1310,
-        "specific_required_capital_yen": 3128280
+        "specific_required_capital_yen": 3181990
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3131,
-        "nisa_required_capital_yen": 7476828,
+        "nisa_required_capital_yen": 7605199,
         "specific_required_shares": 3929,
-        "specific_required_capital_yen": 9382452
+        "specific_required_capital_yen": 9543541
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 12460584,
+        "nisa_required_capital_yen": 12674522,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 15636624
+        "specific_required_capital_yen": 15905092
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132102,
-        "upper_90_yen": 156012,
-        "lower_10_yen": 112130
+        "median_yen": 131652,
+        "upper_90_yen": 155273,
+        "lower_10_yen": 111894
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289474,
-        "upper_90_yen": 365804,
-        "lower_10_yen": 230266
+        "median_yen": 287528,
+        "upper_90_yen": 362614,
+        "lower_10_yen": 229164
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 476950,
-        "upper_90_yen": 637017,
-        "lower_10_yen": 359916
+        "median_yen": 472086,
+        "upper_90_yen": 628859,
+        "lower_10_yen": 357152
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 700289,
-        "upper_90_yen": 982335,
-        "lower_10_yen": 504408
+        "median_yen": 690603,
+        "upper_90_yen": 965611,
+        "lower_10_yen": 498991
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 966351,
-        "upper_90_yen": 1418094,
-        "lower_10_yen": 666898
+        "median_yen": 949328,
+        "upper_90_yen": 1387779,
+        "lower_10_yen": 657588
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1283310,
-        "upper_90_yen": 1964652,
-        "lower_10_yen": 850745
+        "median_yen": 1255660,
+        "upper_90_yen": 1913851,
+        "lower_10_yen": 836000
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1660900,
-        "upper_90_yen": 2647122,
-        "lower_10_yen": 1059689
+        "median_yen": 1618358,
+        "upper_90_yen": 2566491,
+        "lower_10_yen": 1037599
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2110721,
-        "upper_90_yen": 3496342,
-        "lower_10_yen": 1297989
+        "median_yen": 2047793,
+        "upper_90_yen": 3373363,
+        "lower_10_yen": 1266187
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2646590,
-        "upper_90_yen": 4550097,
-        "lower_10_yen": 1570531
+        "median_yen": 2556246,
+        "upper_90_yen": 4368141,
+        "lower_10_yen": 1526102
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3284967,
-        "upper_90_yen": 5854616,
-        "lower_10_yen": 1882962
+        "median_yen": 3158256,
+        "upper_90_yen": 5591762,
+        "lower_10_yen": 1822319
       }
     ]
   },
   "seo": {
-    "seo_title": "学究社(9769)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "学究社(9769)を1株(2,388円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9769",
+    "seo_title": "学究社(9769)の配当利回り4.73%と新NISA1株積立データ解説",
+    "meta_description": "進学塾展開の学究社(9769)の配当利回り4.73%、1株2,429円からの少額積立。10年シミュレーション中央値約315万円と月次VaR-4.60%の低変動性を分析。",
     "summary_points": [
-      "最小2,388円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.04%、幾何成長率は12.69%",
-      "新NISAで月1万円の配当金を得るには1,044株（約2,493,072円）が必要"
+      "配当利回りは4.73%、1株あたり配当金は115.0円。",
+      "月次VaR(95%)は-4.60%、年率ボラティリティ17.91%と比較的落ち着いた値動き。",
+      "1株約2,429円から新NISAでの定期積立が可能。"
     ],
-    "accumulation_strategy_analysis": "学究社は単元未満株（S株・かぶミニ等）を利用することで1株（約2,388円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,284,967円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り4.82%）です。月次95%VaR（最大想定損失率）は-4.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "学究社は1株約2,429円で購入でき、少額からの定期買付に適しています。月1万円を10年間積み立てる試算では約1,044株を取得し、累計元本約253.6万円に対して評価額中央値は約315.8万円となります。幾何平均成長率は12.16%と堅調で、教育事業のディフェンシブ性を背景に下値リスクが抑制された資産形成が期待できます。",
+    "dividend_and_risk_commentary": "4.73%の利回りを誇りながら、月次VaR(95%)は-4.60%と今回比較する高配当株群の中では低水準に抑えられています。少子化の影響を受けやすいビジネスモデルである一方、都立中高一貫校受験での強固な実績が収益を支えています。業績悪化による減配リスクを定期的にモニタリングしつつ保有することが望まれます。",
     "faqs": [
       {
-        "question": "学究社は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,388円から購入可能です。"
+        "question": "学究社は新NISAのつみたて投資枠で買えますか？",
+        "answer": "いいえ、個別株式であるためつみたて投資枠の対象外です。新NISAで購入する場合は「成長投資枠」を利用します。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約2,493,072円）が必要です。"
+        "question": "配当金に対する課税はどうなりますか？",
+        "answer": "新NISA成長投資枠で保有していれば配当金は全額非課税です。課税口座では通常20.315%の税率で源泉徴収されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2388.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2429.0
   }
 }

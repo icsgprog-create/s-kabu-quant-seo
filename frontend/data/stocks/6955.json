@@ -3,20 +3,20 @@
     "code": "6955",
     "name": "ＦＤＫ",
     "sector": "電気機器",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 309.0,
-    "min_s_kabu_yen": 309,
-    "unit_lot_yen": 30900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 304.0,
+    "min_s_kabu_yen": 304,
+    "unit_lot_yen": 30400,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -25.9,
+    "raw_annual_return_pct": -23.4,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -23.77,
-    "annual_volatility_pct": 41.87,
-    "max_drawdown_pct": -72.46,
-    "monthly_var_95_pct": -19.62,
+    "geometric_growth_pct": -23.73,
+    "annual_volatility_pct": 41.78,
+    "max_drawdown_pct": -73.57,
+    "monthly_var_95_pct": -20.55,
     "sharpe_ratio": -0.59,
-    "quant_score": 3.1,
+    "quant_score": 3.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 105751,
-        "upper_90_yen": 154091,
-        "lower_10_yen": 73570
+        "median_yen": 105773,
+        "upper_90_yen": 153991,
+        "lower_10_yen": 73645
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 189131,
-        "upper_90_yen": 315583,
-        "lower_10_yen": 116791
+        "median_yen": 189204,
+        "upper_90_yen": 315337,
+        "lower_10_yen": 116956
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 254874,
-        "upper_90_yen": 469709,
-        "lower_10_yen": 144899
+        "median_yen": 255013,
+        "upper_90_yen": 469319,
+        "lower_10_yen": 145147
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 306709,
-        "upper_90_yen": 611620,
-        "lower_10_yen": 163865
+        "median_yen": 306921,
+        "upper_90_yen": 611103,
+        "lower_10_yen": 164183
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 347578,
-        "upper_90_yen": 739571,
-        "lower_10_yen": 176936
+        "median_yen": 347865,
+        "upper_90_yen": 738952,
+        "lower_10_yen": 177313
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 379803,
-        "upper_90_yen": 853307,
-        "lower_10_yen": 186076
+        "median_yen": 380161,
+        "upper_90_yen": 852613,
+        "lower_10_yen": 186499
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 405210,
-        "upper_90_yen": 953356,
-        "lower_10_yen": 192534
+        "median_yen": 405635,
+        "upper_90_yen": 952610,
+        "lower_10_yen": 192994
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 425243,
-        "upper_90_yen": 1040653,
-        "lower_10_yen": 197135
+        "median_yen": 425728,
+        "upper_90_yen": 1039876,
+        "lower_10_yen": 197624
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 441038,
-        "upper_90_yen": 1116326,
-        "lower_10_yen": 200434
+        "median_yen": 441577,
+        "upper_90_yen": 1115536,
+        "lower_10_yen": 200947
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 453491,
-        "upper_90_yen": 1181568,
-        "lower_10_yen": 202813
+        "median_yen": 454078,
+        "upper_90_yen": 1180780,
+        "lower_10_yen": 203343
       }
     ]
   },
   "seo": {
     "seo_title": "ＦＤＫ(6955)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＦＤＫ(6955)を1株(309円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＦＤＫ(6955)を1株(304円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小309円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.87%、幾何成長率は-23.77%",
+      "最小304円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.78%、幾何成長率は-23.73%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＦＤＫは単元未満株（S株・かぶミニ等）を利用することで1株（約309円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は453,491円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＦＤＫは単元未満株（S株・かぶミニ等）を利用することで1株（約304円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は454,078円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-20.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＦＤＫは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約309円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約304円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 309.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 304.0
   }
 }

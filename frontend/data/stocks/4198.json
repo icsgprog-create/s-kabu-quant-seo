@@ -3,152 +3,152 @@
     "code": "4198",
     "name": "テンダ",
     "sector": "情報・通信業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 403.0,
-    "min_s_kabu_yen": 403,
-    "unit_lot_yen": 40300,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 378.0,
+    "min_s_kabu_yen": 378,
+    "unit_lot_yen": 37800,
     "dps_yen": 22.0,
-    "dividend_yield_pct": 5.46,
-    "raw_annual_return_pct": -9.61,
-    "capped_annual_return_pct": -9.61,
-    "geometric_growth_pct": -16.47,
-    "annual_volatility_pct": 37.04,
-    "max_drawdown_pct": -60.3,
-    "monthly_var_95_pct": -14.51,
-    "sharpe_ratio": -0.32,
-    "quant_score": 48.0,
+    "dividend_yield_pct": 5.82,
+    "raw_annual_return_pct": -5.26,
+    "capped_annual_return_pct": -5.26,
+    "geometric_growth_pct": -11.92,
+    "annual_volatility_pct": 36.52,
+    "max_drawdown_pct": -62.2,
+    "monthly_var_95_pct": -13.51,
+    "sharpe_ratio": -0.19,
+    "quant_score": 48.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 220038,
+        "nisa_required_capital_yen": 206388,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 276055
+        "specific_required_capital_yen": 258930
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 1099384,
+        "nisa_required_capital_yen": 1031184,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 1379469
+        "specific_required_capital_yen": 1293894
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 2198365,
+        "nisa_required_capital_yen": 2061990,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 2758938
+        "specific_required_capital_yen": 2587788
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 16364,
-        "nisa_required_capital_yen": 6594692,
+        "nisa_required_capital_yen": 6185592,
         "specific_required_shares": 20536,
-        "specific_required_capital_yen": 8276008
+        "specific_required_capital_yen": 7762608
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 27273,
-        "nisa_required_capital_yen": 10991019,
+        "nisa_required_capital_yen": 10309194,
         "specific_required_shares": 34226,
-        "specific_required_capital_yen": 13793078
+        "specific_required_capital_yen": 12937428
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113110,
-        "upper_90_yen": 158284,
-        "lower_10_yen": 81688
+        "median_yen": 116115,
+        "upper_90_yen": 161930,
+        "lower_10_yen": 84120
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 214430,
-        "upper_90_yen": 340441,
-        "lower_10_yen": 138218
+        "median_yen": 225355,
+        "upper_90_yen": 356845,
+        "lower_10_yen": 145526
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 305187,
-        "upper_90_yen": 533569,
-        "lower_10_yen": 180947
+        "median_yen": 328126,
+        "upper_90_yen": 573335,
+        "lower_10_yen": 194401
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 386484,
-        "upper_90_yen": 731965,
-        "lower_10_yen": 214304
+        "median_yen": 424811,
+        "upper_90_yen": 806433,
+        "lower_10_yen": 234556
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 459306,
-        "upper_90_yen": 932039,
-        "lower_10_yen": 240837
+        "median_yen": 515771,
+        "upper_90_yen": 1052892,
+        "lower_10_yen": 268160
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 524537,
-        "upper_90_yen": 1131292,
-        "lower_10_yen": 262210
+        "median_yen": 601346,
+        "upper_90_yen": 1310281,
+        "lower_10_yen": 296634
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 582968,
-        "upper_90_yen": 1327904,
-        "lower_10_yen": 279587
+        "median_yen": 681852,
+        "upper_90_yen": 1576651,
+        "lower_10_yen": 320983
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 635308,
-        "upper_90_yen": 1520524,
-        "lower_10_yen": 293818
+        "median_yen": 757592,
+        "upper_90_yen": 1850376,
+        "lower_10_yen": 341953
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 682192,
-        "upper_90_yen": 1708145,
-        "lower_10_yen": 305540
+        "median_yen": 828847,
+        "upper_90_yen": 2130062,
+        "lower_10_yen": 360116
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 724188,
-        "upper_90_yen": 1890025,
-        "lower_10_yen": 315242
+        "median_yen": 895883,
+        "upper_90_yen": 2414495,
+        "lower_10_yen": 375923
       }
     ]
   },
   "seo": {
     "seo_title": "テンダ(4198)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テンダ(4198)を1株(403円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "テンダ(4198)を1株(378円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小403円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.04%、幾何成長率は-16.47%",
-      "新NISAで月1万円の配当金を得るには5,455株（約2,198,365円）が必要"
+      "最小378円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.52%、幾何成長率は-11.92%",
+      "新NISAで月1万円の配当金を得るには5,455株（約2,061,990円）が必要"
     ],
-    "accumulation_strategy_analysis": "テンダは単元未満株（S株・かぶミニ等）を利用することで1株（約403円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は724,188円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り5.46%）です。月次95%VaR（最大想定損失率）は-14.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テンダは単元未満株（S株・かぶミニ等）を利用することで1株（約378円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は895,883円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り5.82%）です。月次95%VaR（最大想定損失率）は-13.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "テンダは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約403円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約378円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約2,198,365円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約2,061,990円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 403.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 378.0
   }
 }

@@ -3,19 +3,19 @@
     "code": "6579",
     "name": "ログリー",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 320.0,
-    "min_s_kabu_yen": 320,
-    "unit_lot_yen": 32000,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 313.0,
+    "min_s_kabu_yen": 313,
+    "unit_lot_yen": 31300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -19.59,
-    "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -36.7,
-    "annual_volatility_pct": 65.89,
+    "raw_annual_return_pct": -13.89,
+    "capped_annual_return_pct": -13.89,
+    "geometric_growth_pct": -35.57,
+    "annual_volatility_pct": 65.84,
     "max_drawdown_pct": -81.03,
-    "monthly_var_95_pct": -24.9,
-    "sharpe_ratio": -0.57,
+    "monthly_var_95_pct": -24.53,
+    "sharpe_ratio": -0.56,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 98913,
-        "upper_90_yen": 178728,
-        "lower_10_yen": 56625
+        "median_yen": 99492,
+        "upper_90_yen": 179810,
+        "lower_10_yen": 56942
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 167438,
-        "upper_90_yen": 372251,
-        "lower_10_yen": 81127
+        "median_yen": 169207,
+        "upper_90_yen": 376630,
+        "lower_10_yen": 81877
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 214910,
-        "upper_90_yen": 553336,
-        "lower_10_yen": 93645
+        "median_yen": 218058,
+        "upper_90_yen": 562863,
+        "lower_10_yen": 94766
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 247798,
-        "upper_90_yen": 713482,
-        "lower_10_yen": 100427
+        "median_yen": 252289,
+        "upper_90_yen": 729417,
+        "lower_10_yen": 101831
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 270582,
-        "upper_90_yen": 850510,
-        "lower_10_yen": 104227
+        "median_yen": 276275,
+        "upper_90_yen": 873540,
+        "lower_10_yen": 105836
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 286366,
-        "upper_90_yen": 965163,
-        "lower_10_yen": 106406
+        "median_yen": 293083,
+        "upper_90_yen": 995494,
+        "lower_10_yen": 108158
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 297301,
-        "upper_90_yen": 1059526,
-        "lower_10_yen": 107676
+        "median_yen": 304860,
+        "upper_90_yen": 1097004,
+        "lower_10_yen": 109528
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 304876,
-        "upper_90_yen": 1136202,
-        "lower_10_yen": 108426
+        "median_yen": 313112,
+        "upper_90_yen": 1180424,
+        "lower_10_yen": 110346
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 310124,
-        "upper_90_yen": 1197868,
-        "lower_10_yen": 108873
+        "median_yen": 318895,
+        "upper_90_yen": 1248275,
+        "lower_10_yen": 110839
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 313760,
-        "upper_90_yen": 1247041,
-        "lower_10_yen": 109143
+        "median_yen": 322947,
+        "upper_90_yen": 1302996,
+        "lower_10_yen": 111140
       }
     ]
   },
   "seo": {
     "seo_title": "ログリー(6579)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ログリー(6579)を1株(320円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ログリー(6579)を1株(313円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小320円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは65.89%、幾何成長率は-36.7%",
+      "最小313円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは65.84%、幾何成長率は-35.57%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ログリーは単元未満株（S株・かぶミニ等）を利用することで1株（約320円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は313,760円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.9%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ログリーは単元未満株（S株・かぶミニ等）を利用することで1株（約313円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は322,947円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ログリーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約320円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約313円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 320.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 313.0
   }
 }

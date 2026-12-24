@@ -3,152 +3,152 @@
     "code": "8039",
     "name": "築地魚市場",
     "sector": "卸売業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 3585.0,
-    "min_s_kabu_yen": 3585,
-    "unit_lot_yen": 358500,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 3640.0,
+    "min_s_kabu_yen": 3640,
+    "unit_lot_yen": 364000,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 0.98,
-    "raw_annual_return_pct": 11.96,
-    "capped_annual_return_pct": 11.96,
-    "geometric_growth_pct": 10.22,
-    "annual_volatility_pct": 18.66,
+    "dividend_yield_pct": 0.96,
+    "raw_annual_return_pct": 12.37,
+    "capped_annual_return_pct": 12.37,
+    "geometric_growth_pct": 10.62,
+    "annual_volatility_pct": 18.7,
     "max_drawdown_pct": -25.74,
     "monthly_var_95_pct": -9.12,
-    "sharpe_ratio": 0.55,
-    "quant_score": 52.8,
+    "sharpe_ratio": 0.57,
+    "quant_score": 53.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 1229655,
+        "nisa_required_capital_yen": 1248520,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 1545135
+        "specific_required_capital_yen": 1568840
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 6148275,
+        "nisa_required_capital_yen": 6242600,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 7714920
+        "specific_required_capital_yen": 7833280
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 12292965,
+        "nisa_required_capital_yen": 12481560,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 15426255
+        "specific_required_capital_yen": 15662920
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 36875310,
+        "nisa_required_capital_yen": 37441040,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 46275180
+        "specific_required_capital_yen": 46985120
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 61457655,
+        "nisa_required_capital_yen": 62400520,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 77127690
+        "specific_required_capital_yen": 78310960
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127570,
-        "upper_90_yen": 151399,
-        "lower_10_yen": 107775
+        "median_yen": 127838,
+        "upper_90_yen": 151779,
+        "lower_10_yen": 107959
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270256,
-        "upper_90_yen": 343422,
-        "lower_10_yen": 213883
+        "median_yen": 271368,
+        "upper_90_yen": 345062,
+        "lower_10_yen": 214626
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 429848,
-        "upper_90_yen": 577180,
-        "lower_10_yen": 322891
+        "median_yen": 432516,
+        "upper_90_yen": 581290,
+        "lower_10_yen": 324609
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 608350,
-        "upper_90_yen": 857279,
-        "lower_10_yen": 436685
+        "median_yen": 613446,
+        "upper_90_yen": 865466,
+        "lower_10_yen": 439842
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 808002,
-        "upper_90_yen": 1189812,
-        "lower_10_yen": 556588
+        "median_yen": 816585,
+        "upper_90_yen": 1204166,
+        "lower_10_yen": 561709
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1031311,
-        "upper_90_yen": 1582117,
-        "lower_10_yen": 683728
+        "median_yen": 1044660,
+        "upper_90_yen": 1605313,
+        "lower_10_yen": 691410
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1281080,
-        "upper_90_yen": 2042799,
-        "lower_10_yen": 819170
+        "median_yen": 1300731,
+        "upper_90_yen": 2078218,
+        "lower_10_yen": 830094
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1560443,
-        "upper_90_yen": 2581829,
-        "lower_10_yen": 963978
+        "median_yen": 1588235,
+        "upper_90_yen": 2633711,
+        "lower_10_yen": 978920
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1872908,
-        "upper_90_yen": 3210703,
-        "lower_10_yen": 1119252
+        "median_yen": 1911031,
+        "upper_90_yen": 3284319,
+        "lower_10_yen": 1139096
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2222396,
-        "upper_90_yen": 3942635,
-        "lower_10_yen": 1286148
+        "median_yen": 2273451,
+        "upper_90_yen": 4044492,
+        "lower_10_yen": 1311904
       }
     ]
   },
   "seo": {
     "seo_title": "築地魚市場(8039)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "築地魚市場(8039)を1株(3,585円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "築地魚市場(8039)を1株(3,640円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,585円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.66%、幾何成長率は10.22%",
-      "新NISAで月1万円の配当金を得るには3,429株（約12,292,965円）が必要"
+      "最小3,640円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは18.7%、幾何成長率は10.62%",
+      "新NISAで月1万円の配当金を得るには3,429株（約12,481,560円）が必要"
     ],
-    "accumulation_strategy_analysis": "築地魚市場は単元未満株（S株・かぶミニ等）を利用することで1株（約3,585円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,222,396円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り0.98%）です。月次95%VaR（最大想定損失率）は-9.12%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "築地魚市場は単元未満株（S株・かぶミニ等）を利用することで1株（約3,640円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,273,451円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り0.96%）です。月次95%VaR（最大想定損失率）は-9.12%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "築地魚市場は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,585円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,640円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約12,292,965円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約12,481,560円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 3585.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 3640.0
   }
 }

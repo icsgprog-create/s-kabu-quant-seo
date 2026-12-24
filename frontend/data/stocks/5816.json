@@ -3,152 +3,152 @@
     "code": "5816",
     "name": "オーナンバ",
     "sector": "非鉄金属",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1443.0,
-    "min_s_kabu_yen": 1443,
-    "unit_lot_yen": 144300,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1495.0,
+    "min_s_kabu_yen": 1495,
+    "unit_lot_yen": 149500,
     "dps_yen": 56.0,
-    "dividend_yield_pct": 3.88,
-    "raw_annual_return_pct": 23.06,
+    "dividend_yield_pct": 3.75,
+    "raw_annual_return_pct": 26.77,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 12.13,
-    "annual_volatility_pct": 39.68,
-    "max_drawdown_pct": -37.03,
+    "geometric_growth_pct": 12.18,
+    "annual_volatility_pct": 39.54,
+    "max_drawdown_pct": -39.13,
     "monthly_var_95_pct": -12.58,
     "sharpe_ratio": 0.38,
-    "quant_score": 50.8,
+    "quant_score": 49.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 215,
-        "nisa_required_capital_yen": 310245,
+        "nisa_required_capital_yen": 321425,
         "specific_required_shares": 269,
-        "specific_required_capital_yen": 388167
+        "specific_required_capital_yen": 402155
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1072,
-        "nisa_required_capital_yen": 1546896,
+        "nisa_required_capital_yen": 1602640,
         "specific_required_shares": 1345,
-        "specific_required_capital_yen": 1940835
+        "specific_required_capital_yen": 2010775
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2143,
-        "nisa_required_capital_yen": 3092349,
+        "nisa_required_capital_yen": 3203785,
         "specific_required_shares": 2690,
-        "specific_required_capital_yen": 3881670
+        "specific_required_capital_yen": 4021550
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6429,
-        "nisa_required_capital_yen": 9277047,
+        "nisa_required_capital_yen": 9611355,
         "specific_required_shares": 8068,
-        "specific_required_capital_yen": 11642124
+        "specific_required_capital_yen": 12061660
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10715,
-        "nisa_required_capital_yen": 15461745,
+        "nisa_required_capital_yen": 16018925,
         "specific_required_shares": 13446,
-        "specific_required_capital_yen": 19402578
+        "specific_required_capital_yen": 20101770
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131009,
-        "upper_90_yen": 189403,
-        "lower_10_yen": 91700
+        "median_yen": 130951,
+        "upper_90_yen": 189065,
+        "lower_10_yen": 91775
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 284762,
-        "upper_90_yen": 478979,
-        "lower_10_yen": 173625
+        "median_yen": 284514,
+        "upper_90_yen": 477633,
+        "lower_10_yen": 173781
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 465209,
-        "upper_90_yen": 885647,
-        "lower_10_yen": 253862
+        "median_yen": 464594,
+        "upper_90_yen": 882310,
+        "lower_10_yen": 254084
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 676983,
-        "upper_90_yen": 1438039,
-        "lower_10_yen": 335173
+        "median_yen": 675769,
+        "upper_90_yen": 1431277,
+        "lower_10_yen": 335440
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 925523,
-        "upper_90_yen": 2173817,
-        "lower_10_yen": 419227
+        "median_yen": 923410,
+        "upper_90_yen": 2161588,
+        "lower_10_yen": 419510
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1217213,
-        "upper_90_yen": 3140890,
-        "lower_10_yen": 507292
+        "median_yen": 1213812,
+        "upper_90_yen": 3120328,
+        "lower_10_yen": 507557
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1559543,
-        "upper_90_yen": 4399534,
-        "lower_10_yen": 600476
+        "median_yen": 1554359,
+        "upper_90_yen": 4366682,
+        "lower_10_yen": 600682
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1961305,
-        "upper_90_yen": 6025191,
-        "lower_10_yen": 699837
+        "median_yen": 1953711,
+        "upper_90_yen": 5974640,
+        "lower_10_yen": 699935
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2432817,
-        "upper_90_yen": 8111982,
-        "lower_10_yen": 806443
+        "median_yen": 2422022,
+        "upper_90_yen": 8036421,
+        "lower_10_yen": 806373
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2986190,
-        "upper_90_yen": 10777076,
-        "lower_10_yen": 921408
+        "median_yen": 2971199,
+        "upper_90_yen": 10666695,
+        "lower_10_yen": 921100
       }
     ]
   },
   "seo": {
     "seo_title": "オーナンバ(5816)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オーナンバ(5816)を1株(1,443円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オーナンバ(5816)を1株(1,495円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,443円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.68%、幾何成長率は12.13%",
-      "新NISAで月1万円の配当金を得るには2,143株（約3,092,349円）が必要"
+      "最小1,495円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.54%、幾何成長率は12.18%",
+      "新NISAで月1万円の配当金を得るには2,143株（約3,203,785円）が必要"
     ],
-    "accumulation_strategy_analysis": "オーナンバは単元未満株（S株・かぶミニ等）を利用することで1株（約1,443円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,986,190円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり56.0円（利回り3.88%）です。月次95%VaR（最大想定損失率）は-12.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オーナンバは単元未満株（S株・かぶミニ等）を利用することで1株（約1,495円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,971,199円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり56.0円（利回り3.75%）です。月次95%VaR（最大想定損失率）は-12.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オーナンバは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,443円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,495円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,143株（元本目安：約3,092,349円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,143株（元本目安：約3,203,785円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1443.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1495.0
   }
 }

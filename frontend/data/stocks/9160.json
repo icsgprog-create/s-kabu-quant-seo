@@ -3,20 +3,20 @@
     "code": "9160",
     "name": "オンザページ",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 318.0,
-    "min_s_kabu_yen": 318,
-    "unit_lot_yen": 31800,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 300.0,
+    "min_s_kabu_yen": 300,
+    "unit_lot_yen": 30000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -14.62,
-    "capped_annual_return_pct": -14.62,
-    "geometric_growth_pct": -19.42,
-    "annual_volatility_pct": 30.97,
+    "raw_annual_return_pct": -15.87,
+    "capped_annual_return_pct": -15.0,
+    "geometric_growth_pct": -19.77,
+    "annual_volatility_pct": 30.87,
     "max_drawdown_pct": -54.21,
-    "monthly_var_95_pct": -16.92,
-    "sharpe_ratio": -0.66,
-    "quant_score": 14.0,
+    "monthly_var_95_pct": -16.6,
+    "sharpe_ratio": -0.67,
+    "quant_score": 14.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 108187,
-        "upper_90_yen": 142895,
-        "lower_10_yen": 82521
+        "median_yen": 107990,
+        "upper_90_yen": 142492,
+        "lower_10_yen": 82450
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 197280,
-        "upper_90_yen": 288202,
-        "lower_10_yen": 137264
+        "median_yen": 196612,
+        "upper_90_yen": 286795,
+        "lower_10_yen": 136993
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 270647,
-        "upper_90_yen": 426022,
-        "lower_10_yen": 176371
+        "median_yen": 269340,
+        "upper_90_yen": 423128,
+        "lower_10_yen": 175839
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 331065,
-        "upper_90_yen": 553314,
-        "lower_10_yen": 205075
+        "median_yen": 329024,
+        "upper_90_yen": 548565,
+        "lower_10_yen": 204263
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 380819,
-        "upper_90_yen": 669071,
-        "lower_10_yen": 226475
+        "median_yen": 378003,
+        "upper_90_yen": 662204,
+        "lower_10_yen": 225389
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 421792,
-        "upper_90_yen": 773238,
-        "lower_10_yen": 242600
+        "median_yen": 418198,
+        "upper_90_yen": 764081,
+        "lower_10_yen": 241257
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 455533,
-        "upper_90_yen": 866253,
-        "lower_10_yen": 254846
+        "median_yen": 451184,
+        "upper_90_yen": 854712,
+        "lower_10_yen": 253268
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 483318,
-        "upper_90_yen": 948811,
-        "lower_10_yen": 264202
+        "median_yen": 478254,
+        "upper_90_yen": 934857,
+        "lower_10_yen": 262415
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 506200,
-        "upper_90_yen": 1021735,
-        "lower_10_yen": 271384
+        "median_yen": 500469,
+        "upper_90_yen": 1005389,
+        "lower_10_yen": 269415
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 525043,
-        "upper_90_yen": 1085891,
-        "lower_10_yen": 276920
+        "median_yen": 518700,
+        "upper_90_yen": 1067212,
+        "lower_10_yen": 274793
       }
     ]
   },
   "seo": {
     "seo_title": "オンザページ(9160)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オンザページ(9160)を1株(318円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オンザページ(9160)を1株(300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小318円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.97%、幾何成長率は-19.42%",
+      "最小300円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.87%、幾何成長率は-19.77%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "オンザページは単元未満株（S株・かぶミニ等）を利用することで1株（約318円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は525,043円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-16.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オンザページは単元未満株（S株・かぶミニ等）を利用することで1株（約300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は518,700円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-16.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オンザページは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約318円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約300円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 318.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 300.0
   }
 }

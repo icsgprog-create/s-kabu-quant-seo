@@ -3,152 +3,152 @@
     "code": "9505",
     "name": "北陸電力",
     "sector": "電気・ガス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1089.0,
-    "min_s_kabu_yen": 1089,
-    "unit_lot_yen": 108900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1078.5,
+    "min_s_kabu_yen": 1079,
+    "unit_lot_yen": 107850,
     "dps_yen": 27.5,
-    "dividend_yield_pct": 2.53,
-    "raw_annual_return_pct": 15.16,
-    "capped_annual_return_pct": 15.16,
-    "geometric_growth_pct": 10.38,
-    "annual_volatility_pct": 30.92,
+    "dividend_yield_pct": 2.55,
+    "raw_annual_return_pct": 13.55,
+    "capped_annual_return_pct": 13.55,
+    "geometric_growth_pct": 8.73,
+    "annual_volatility_pct": 31.05,
     "max_drawdown_pct": -40.19,
     "monthly_var_95_pct": -12.48,
-    "sharpe_ratio": 0.38,
-    "quant_score": 48.9,
+    "sharpe_ratio": 0.33,
+    "quant_score": 47.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 437,
-        "nisa_required_capital_yen": 475893,
+        "nisa_required_capital_yen": 471304,
         "specific_required_shares": 548,
-        "specific_required_capital_yen": 596772
+        "specific_required_capital_yen": 591018
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 2376198,
+        "nisa_required_capital_yen": 2353287,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 2982771
+        "specific_required_capital_yen": 2954012
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4364,
-        "nisa_required_capital_yen": 4752396,
+        "nisa_required_capital_yen": 4706574,
         "specific_required_shares": 5477,
-        "specific_required_capital_yen": 5964453
+        "specific_required_capital_yen": 5906944
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13091,
-        "nisa_required_capital_yen": 14256099,
+        "nisa_required_capital_yen": 14118644,
         "specific_required_shares": 16429,
-        "specific_required_capital_yen": 17891181
+        "specific_required_capital_yen": 17718676
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 21819,
-        "nisa_required_capital_yen": 23760891,
+        "nisa_required_capital_yen": 23531792,
         "specific_required_shares": 27381,
-        "specific_required_capital_yen": 29817909
+        "specific_required_capital_yen": 29530408
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128774,
-        "upper_90_yen": 171332,
-        "lower_10_yen": 97490
+        "median_yen": 127630,
+        "upper_90_yen": 169938,
+        "lower_10_yen": 96557
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 275279,
-        "upper_90_yen": 411111,
-        "lower_10_yen": 187197
+        "median_yen": 270503,
+        "upper_90_yen": 404182,
+        "lower_10_yen": 183889
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 441958,
-        "upper_90_yen": 724932,
-        "lower_10_yen": 275838
+        "median_yen": 430441,
+        "upper_90_yen": 706019,
+        "lower_10_yen": 268747
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 631588,
-        "upper_90_yen": 1125085,
-        "lower_10_yen": 365785
+        "median_yen": 609482,
+        "upper_90_yen": 1084895,
+        "lower_10_yen": 353432
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 847329,
-        "upper_90_yen": 1627569,
-        "lower_10_yen": 458479
+        "median_yen": 809907,
+        "upper_90_yen": 1553217,
+        "lower_10_yen": 439268
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1092776,
-        "upper_90_yen": 2252023,
-        "lower_10_yen": 555011
+        "median_yen": 1034270,
+        "upper_90_yen": 2126084,
+        "lower_10_yen": 527192
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1372021,
-        "upper_90_yen": 3022122,
-        "lower_10_yen": 656318
+        "median_yen": 1285431,
+        "upper_90_yen": 2821455,
+        "lower_10_yen": 617954
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1689717,
-        "upper_90_yen": 3966192,
-        "lower_10_yen": 763274
+        "median_yen": 1566589,
+        "upper_90_yen": 3660490,
+        "lower_10_yen": 712211
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2051158,
-        "upper_90_yen": 5117986,
-        "lower_10_yen": 876740
+        "median_yen": 1881329,
+        "upper_90_yen": 4667995,
+        "lower_10_yen": 810572
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2462368,
-        "upper_90_yen": 6517625,
-        "lower_10_yen": 997593
+        "median_yen": 2233661,
+        "upper_90_yen": 5872969,
+        "lower_10_yen": 913628
       }
     ]
   },
   "seo": {
     "seo_title": "北陸電力(9505)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "北陸電力(9505)を1株(1,089円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "北陸電力(9505)を1株(1,079円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,089円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.92%、幾何成長率は10.38%",
-      "新NISAで月1万円の配当金を得るには4,364株（約4,752,396円）が必要"
+      "最小1,079円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.05%、幾何成長率は8.73%",
+      "新NISAで月1万円の配当金を得るには4,364株（約4,706,574円）が必要"
     ],
-    "accumulation_strategy_analysis": "北陸電力は単元未満株（S株・かぶミニ等）を利用することで1株（約1,089円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,462,368円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.5円（利回り2.53%）です。月次95%VaR（最大想定損失率）は-12.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "北陸電力は単元未満株（S株・かぶミニ等）を利用することで1株（約1,079円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,233,661円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.5円（利回り2.55%）です。月次95%VaR（最大想定損失率）は-12.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "北陸電力は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,089円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,079円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,364株（元本目安：約4,752,396円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,364株（元本目安：約4,706,574円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1089.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1078.5
   }
 }

@@ -3,152 +3,152 @@
     "code": "8524",
     "name": "北洋銀行",
     "sector": "銀行業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 1162.0,
-    "min_s_kabu_yen": 1162,
-    "unit_lot_yen": 116200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 1011.0,
+    "min_s_kabu_yen": 1011,
+    "unit_lot_yen": 101100,
     "dps_yen": 32.5,
-    "dividend_yield_pct": 2.8,
-    "raw_annual_return_pct": 35.86,
+    "dividend_yield_pct": 3.21,
+    "raw_annual_return_pct": 31.72,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 12.93,
-    "annual_volatility_pct": 37.6,
+    "geometric_growth_pct": 12.82,
+    "annual_volatility_pct": 37.89,
     "max_drawdown_pct": -40.13,
-    "monthly_var_95_pct": -12.38,
-    "sharpe_ratio": 0.39,
-    "quant_score": 44.6,
+    "monthly_var_95_pct": -13.08,
+    "sharpe_ratio": 0.4,
+    "quant_score": 47.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 370,
-        "nisa_required_capital_yen": 429940,
+        "nisa_required_capital_yen": 374070,
         "specific_required_shares": 464,
-        "specific_required_capital_yen": 539168
+        "specific_required_capital_yen": 469104
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1847,
-        "nisa_required_capital_yen": 2146214,
+        "nisa_required_capital_yen": 1867317,
         "specific_required_shares": 2317,
-        "specific_required_capital_yen": 2692354
+        "specific_required_capital_yen": 2342487
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3693,
-        "nisa_required_capital_yen": 4291266,
+        "nisa_required_capital_yen": 3733623,
         "specific_required_shares": 4634,
-        "specific_required_capital_yen": 5384708
+        "specific_required_capital_yen": 4684974
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11077,
-        "nisa_required_capital_yen": 12871474,
+        "nisa_required_capital_yen": 11198847,
         "specific_required_shares": 13901,
-        "specific_required_capital_yen": 16152962
+        "specific_required_capital_yen": 14053911
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 18462,
-        "nisa_required_capital_yen": 21452844,
+        "nisa_required_capital_yen": 18665082,
         "specific_required_shares": 23169,
-        "specific_required_capital_yen": 26922378
+        "specific_required_capital_yen": 23423859
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130806,
-        "upper_90_yen": 185418,
-        "lower_10_yen": 93268
+        "median_yen": 131028,
+        "upper_90_yen": 186271,
+        "lower_10_yen": 93172
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283893,
-        "upper_90_yen": 464280,
-        "lower_10_yen": 177575
+        "median_yen": 284844,
+        "upper_90_yen": 467810,
+        "lower_10_yen": 177478
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 463058,
-        "upper_90_yen": 851165,
-        "lower_10_yen": 260702
+        "median_yen": 465411,
+        "upper_90_yen": 860128,
+        "lower_10_yen": 260745
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 672740,
-        "upper_90_yen": 1371225,
-        "lower_10_yen": 345359
+        "median_yen": 677383,
+        "upper_90_yen": 1389679,
+        "lower_10_yen": 345712
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 918140,
-        "upper_90_yen": 2057440,
-        "lower_10_yen": 433210
+        "median_yen": 926220,
+        "upper_90_yen": 2091216,
+        "lower_10_yen": 434070
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1205341,
-        "upper_90_yen": 2951530,
-        "lower_10_yen": 525545
+        "median_yen": 1218335,
+        "upper_90_yen": 3008842,
+        "lower_10_yen": 527142
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1541464,
-        "upper_90_yen": 4105666,
-        "lower_10_yen": 623507
+        "median_yen": 1561253,
+        "upper_90_yen": 4197902,
+        "lower_10_yen": 626112
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1934841,
-        "upper_90_yen": 5584736,
-        "lower_10_yen": 728197
+        "median_yen": 1963812,
+        "upper_90_yen": 5727485,
+        "lower_10_yen": 732127
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2395226,
-        "upper_90_yen": 7469187,
-        "lower_10_yen": 840735
+        "median_yen": 2436383,
+        "upper_90_yen": 7683565,
+        "lower_10_yen": 846361
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2934032,
-        "upper_90_yen": 9858539,
-        "lower_10_yen": 962299
+        "median_yen": 2991143,
+        "upper_90_yen": 10172898,
+        "lower_10_yen": 970055
       }
     ]
   },
   "seo": {
     "seo_title": "北洋銀行(8524)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "北洋銀行(8524)を1株(1,162円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "北洋銀行(8524)を1株(1,011円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,162円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.6%、幾何成長率は12.93%",
-      "新NISAで月1万円の配当金を得るには3,693株（約4,291,266円）が必要"
+      "最小1,011円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.89%、幾何成長率は12.82%",
+      "新NISAで月1万円の配当金を得るには3,693株（約3,733,623円）が必要"
     ],
-    "accumulation_strategy_analysis": "北洋銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,162円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,934,032円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.5円（利回り2.8%）です。月次95%VaR（最大想定損失率）は-12.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "北洋銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,011円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,991,143円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.5円（利回り3.21%）です。月次95%VaR（最大想定損失率）は-13.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "北洋銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,162円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,011円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,693株（元本目安：約4,291,266円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,693株（元本目安：約3,733,623円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 1162.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 1011.0
   }
 }

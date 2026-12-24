@@ -3,152 +3,152 @@
     "code": "7073",
     "name": "ジェイック",
     "sector": "サービス業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 2204.0,
-    "min_s_kabu_yen": 2204,
-    "unit_lot_yen": 220400,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 2520.0,
+    "min_s_kabu_yen": 2520,
+    "unit_lot_yen": 252000,
     "dps_yen": 55.0,
-    "dividend_yield_pct": 2.5,
-    "raw_annual_return_pct": -1.93,
-    "capped_annual_return_pct": -1.93,
-    "geometric_growth_pct": -16.73,
-    "annual_volatility_pct": 54.41,
+    "dividend_yield_pct": 2.18,
+    "raw_annual_return_pct": 1.46,
+    "capped_annual_return_pct": 1.46,
+    "geometric_growth_pct": -13.33,
+    "annual_volatility_pct": 54.39,
     "max_drawdown_pct": -70.48,
     "monthly_var_95_pct": -16.02,
-    "sharpe_ratio": -0.28,
-    "quant_score": 20.0,
+    "sharpe_ratio": -0.22,
+    "quant_score": 17.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 482676,
+        "nisa_required_capital_yen": 551880,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 603896
+        "specific_required_capital_yen": 690480
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 2404564,
+        "nisa_required_capital_yen": 2749320,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 3019480
+        "specific_required_capital_yen": 3452400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 4809128,
+        "nisa_required_capital_yen": 5498640,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 6036756
+        "specific_required_capital_yen": 6902280
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 14427384,
+        "nisa_required_capital_yen": 16495920,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 18105860
+        "specific_required_capital_yen": 20701800
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 24045640,
+        "nisa_required_capital_yen": 27493200,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 30174964
+        "specific_required_capital_yen": 34501320
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111189,
-        "upper_90_yen": 182540,
-        "lower_10_yen": 69292
+        "median_yen": 113026,
+        "upper_90_yen": 185758,
+        "lower_10_yen": 70356
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 207627,
-        "upper_90_yen": 410880,
-        "lower_10_yen": 110293
+        "median_yen": 214128,
+        "upper_90_yen": 425229,
+        "lower_10_yen": 113324
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 291270,
-        "upper_90_yen": 664506,
-        "lower_10_yen": 137988
+        "median_yen": 304564,
+        "upper_90_yen": 699479,
+        "lower_10_yen": 143266
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 363817,
-        "upper_90_yen": 933491,
-        "lower_10_yen": 157610
+        "median_yen": 385460,
+        "upper_90_yen": 999399,
+        "lower_10_yen": 165147
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 426738,
-        "upper_90_yen": 1211141,
-        "lower_10_yen": 171901
+        "median_yen": 457821,
+        "upper_90_yen": 1318639,
+        "lower_10_yen": 181586
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 481312,
-        "upper_90_yen": 1492510,
-        "lower_10_yen": 182506
+        "median_yen": 522549,
+        "upper_90_yen": 1652257,
+        "lower_10_yen": 194167
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 528646,
-        "upper_90_yen": 1773811,
-        "lower_10_yen": 190483
+        "median_yen": 580448,
+        "upper_90_yen": 1996212,
+        "lower_10_yen": 203928
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 569700,
-        "upper_90_yen": 2052097,
-        "lower_10_yen": 196547
+        "median_yen": 632239,
+        "upper_90_yen": 2347114,
+        "lower_10_yen": 211582
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 605307,
-        "upper_90_yen": 2325076,
-        "lower_10_yen": 201197
+        "median_yen": 678566,
+        "upper_90_yen": 2702082,
+        "lower_10_yen": 217636
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 636191,
-        "upper_90_yen": 2590973,
-        "lower_10_yen": 204788
+        "median_yen": 720006,
+        "upper_90_yen": 3058652,
+        "lower_10_yen": 222457
       }
     ]
   },
   "seo": {
     "seo_title": "ジェイック(7073)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジェイック(7073)を1株(2,204円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ジェイック(7073)を1株(2,520円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,204円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.41%、幾何成長率は-16.73%",
-      "新NISAで月1万円の配当金を得るには2,182株（約4,809,128円）が必要"
+      "最小2,520円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.39%、幾何成長率は-13.33%",
+      "新NISAで月1万円の配当金を得るには2,182株（約5,498,640円）が必要"
     ],
-    "accumulation_strategy_analysis": "ジェイックは単元未満株（S株・かぶミニ等）を利用することで1株（約2,204円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は636,191円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.5%）です。月次95%VaR（最大想定損失率）は-16.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ジェイックは単元未満株（S株・かぶミニ等）を利用することで1株（約2,520円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は720,006円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.18%）です。月次95%VaR（最大想定損失率）は-16.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ジェイックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,204円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,520円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約4,809,128円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約5,498,640円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 2204.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 2520.0
   }
 }

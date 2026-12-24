@@ -3,18 +3,18 @@
     "code": "4880",
     "name": "セルソース",
     "sector": "医薬品",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 272.0,
-    "min_s_kabu_yen": 272,
-    "unit_lot_yen": 27200,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 229.0,
+    "min_s_kabu_yen": 229,
+    "unit_lot_yen": 22900,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -66.28,
+    "raw_annual_return_pct": -61.17,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -30.07,
-    "annual_volatility_pct": 54.9,
-    "max_drawdown_pct": -96.47,
-    "monthly_var_95_pct": -26.76,
+    "geometric_growth_pct": -29.27,
+    "annual_volatility_pct": 53.41,
+    "max_drawdown_pct": -96.03,
+    "monthly_var_95_pct": -26.2,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102346,
-        "upper_90_yen": 167650,
-        "lower_10_yen": 63962
+        "median_yen": 102772,
+        "upper_90_yen": 166125,
+        "lower_10_yen": 65006
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 178115,
-        "upper_90_yen": 347765,
-        "lower_10_yen": 96052
+        "median_yen": 179469,
+        "upper_90_yen": 344252,
+        "lower_10_yen": 98242
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 234208,
-        "upper_90_yen": 519048,
-        "lower_10_yen": 114496
+        "median_yen": 236706,
+        "upper_90_yen": 513856,
+        "lower_10_yen": 117632
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 275734,
-        "upper_90_yen": 674447,
-        "lower_10_yen": 125625
+        "median_yen": 279421,
+        "upper_90_yen": 668124,
+        "lower_10_yen": 129492
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 306476,
-        "upper_90_yen": 811614,
-        "lower_10_yen": 132531
+        "median_yen": 311299,
+        "upper_90_yen": 804737,
+        "lower_10_yen": 136946
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 329236,
-        "upper_90_yen": 930452,
-        "lower_10_yen": 136898
+        "median_yen": 335088,
+        "upper_90_yen": 923542,
+        "lower_10_yen": 141718
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 346085,
-        "upper_90_yen": 1032005,
-        "lower_10_yen": 139698
+        "median_yen": 352842,
+        "upper_90_yen": 1025491,
+        "lower_10_yen": 144814
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 358558,
-        "upper_90_yen": 1117870,
-        "lower_10_yen": 141512
+        "median_yen": 366091,
+        "upper_90_yen": 1112072,
+        "lower_10_yen": 146844
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 367793,
-        "upper_90_yen": 1189848,
-        "lower_10_yen": 142698
+        "median_yen": 375979,
+        "upper_90_yen": 1184991,
+        "lower_10_yen": 148187
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 374629,
-        "upper_90_yen": 1249759,
-        "lower_10_yen": 143479
+        "median_yen": 383358,
+        "upper_90_yen": 1245980,
+        "lower_10_yen": 149080
       }
     ]
   },
   "seo": {
     "seo_title": "セルソース(4880)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セルソース(4880)を1株(272円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セルソース(4880)を1株(229円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小272円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.9%、幾何成長率は-30.07%",
+      "最小229円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.41%、幾何成長率は-29.27%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "セルソースは単元未満株（S株・かぶミニ等）を利用することで1株（約272円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は374,629円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-26.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セルソースは単元未満株（S株・かぶミニ等）を利用することで1株（約229円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は383,358円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-26.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セルソースは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約272円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約229円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 272.0
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 229.0
   }
 }

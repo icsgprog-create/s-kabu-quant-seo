@@ -3,152 +3,153 @@
     "code": "9364",
     "name": "上組",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-11-17",
-    "current_price_yen": 4949.0,
-    "min_s_kabu_yen": 4949,
-    "unit_lot_yen": 494900,
+    "updated_at": "2026-12-23",
+    "current_price_yen": 4843.0,
+    "min_s_kabu_yen": 4843,
+    "unit_lot_yen": 484300,
     "dps_yen": 215.0,
-    "dividend_yield_pct": 4.34,
-    "raw_annual_return_pct": 19.89,
-    "capped_annual_return_pct": 19.89,
-    "geometric_growth_pct": 17.64,
-    "annual_volatility_pct": 21.18,
+    "dividend_yield_pct": 4.44,
+    "raw_annual_return_pct": 19.58,
+    "capped_annual_return_pct": 19.58,
+    "geometric_growth_pct": 17.35,
+    "annual_volatility_pct": 21.1,
     "max_drawdown_pct": -18.62,
     "monthly_var_95_pct": -5.6,
     "sharpe_ratio": 0.99,
-    "quant_score": 88.3,
+    "quant_score": 89.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 56,
-        "nisa_required_capital_yen": 277144,
+        "nisa_required_capital_yen": 271208,
         "specific_required_shares": 71,
-        "specific_required_capital_yen": 351379
+        "specific_required_capital_yen": 343853
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 1385720,
+        "nisa_required_capital_yen": 1356040,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 1737099
+        "specific_required_capital_yen": 1699893
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 559,
-        "nisa_required_capital_yen": 2766491,
+        "nisa_required_capital_yen": 2707237,
         "specific_required_shares": 701,
-        "specific_required_capital_yen": 3469249
+        "specific_required_capital_yen": 3394943
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1675,
-        "nisa_required_capital_yen": 8289575,
+        "nisa_required_capital_yen": 8112025,
         "specific_required_shares": 2102,
-        "specific_required_capital_yen": 10402798
+        "specific_required_capital_yen": 10179986
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 13812659,
+        "nisa_required_capital_yen": 13516813,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 17336347
+        "specific_required_capital_yen": 16965029
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135449,
-        "upper_90_yen": 164829,
-        "lower_10_yen": 111681
+        "median_yen": 135301,
+        "upper_90_yen": 164517,
+        "lower_10_yen": 111646
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 304207,
-        "upper_90_yen": 401465,
-        "lower_10_yen": 232152
+        "median_yen": 303549,
+        "upper_90_yen": 400121,
+        "lower_10_yen": 231913
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 514468,
-        "upper_90_yen": 725961,
-        "lower_10_yen": 368475
+        "median_yen": 512765,
+        "upper_90_yen": 722456,
+        "lower_10_yen": 367789
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 776436,
-        "upper_90_yen": 1163074,
-        "lower_10_yen": 525544
+        "median_yen": 772927,
+        "upper_90_yen": 1155683,
+        "lower_10_yen": 524088
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1102830,
-        "upper_90_yen": 1745758,
-        "lower_10_yen": 708436
+        "median_yen": 1096439,
+        "upper_90_yen": 1731913,
+        "lower_10_yen": 705777
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1509491,
-        "upper_90_yen": 2516983,
-        "lower_10_yen": 922924
+        "median_yen": 1498727,
+        "upper_90_yen": 2492937,
+        "lower_10_yen": 918490
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2016160,
-        "upper_90_yen": 3532414,
-        "lower_10_yen": 1175796
+        "median_yen": 1998974,
+        "upper_90_yen": 3492774,
+        "lower_10_yen": 1168836
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2647432,
-        "upper_90_yen": 4863935,
-        "lower_10_yen": 1475141
+        "median_yen": 2621033,
+        "upper_90_yen": 4801041,
+        "lower_10_yen": 1464673
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3433948,
-        "upper_90_yen": 6604209,
-        "lower_10_yen": 1830670
+        "median_yen": 3394566,
+        "upper_90_yen": 6507283,
+        "lower_10_yen": 1815420
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4413889,
-        "upper_90_yen": 8872527,
-        "lower_10_yen": 2254083
+        "median_yen": 4356457,
+        "upper_90_yen": 8726532,
+        "lower_10_yen": 2232399
       }
     ]
   },
   "seo": {
-    "seo_title": "上組(9364)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "上組(9364)を1株(4,949円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9364",
+    "seo_title": "上組(9364)の新NISA・1株投資分析｜成長率17.35%と港湾運送の安定性",
+    "meta_description": "上組(9364)の1株投資・新NISA積立データを徹底解説。幾何平均成長率17.35%、配当利回り4.44%、月次VaR-5.60%の低リスク・高成長プロファイル。",
     "summary_points": [
-      "最小4,949円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.18%、幾何成長率は17.64%",
-      "新NISAで月1万円の配当金を得るには559株（約2,766,491円）が必要"
+      "幾何平均成長率17.35%と高水準のパフォーマンス",
+      "月次VaR(95%)は-5.60%と下値ブレが相対的に小さい",
+      "1株投資額は4,843円、年間配当は215.0円（利回り4.44%）"
     ],
-    "accumulation_strategy_analysis": "上組は単元未満株（S株・かぶミニ等）を利用することで1株（約4,949円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,413,889円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり215.0円（利回り4.34%）です。月次95%VaR（最大想定損失率）は-5.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低投資額が4,843円とやや高めですが、単元（約48万円）に比べて単元未満株であれば数千円から手掛けられます。月1万円の積立では10年間で559株を累計取得、元本累計は2,707,237円、10年後の中央値資産額は4,356,457円に達する推計です。幾何平均成長率17.35%を背景に、長期積立における良好な資産形成推移が示されています。",
+    "dividend_and_risk_commentary": "配当利回りは4.44%で、年間配当は1株あたり215.0円です。年率ボラティリティは21.10%ですが、月次VaR(95%)は-5.60%と今回分析した銘柄の中で最も下振れリスクが抑えられています。港湾運送を中心とした強固な参入障壁と財務基盤が、下落耐性に寄与していると考えられます。",
     "faqs": [
       {
-        "question": "上組は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,949円から購入可能です。"
+        "question": "上組は1株からいくらで投資できますか？",
+        "answer": "単元未満株取引を利用することで、1株4,843円から購入できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、559株（元本目安：約2,766,491円）が必要です。"
+        "question": "上組のリスク指標の特徴は？",
+        "answer": "月次VaR(95%)が-5.60%と低く、下落局面での変動が比較的マイルドな傾向が見られます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-11-17",
-    "snapshot_price_yen": 4949.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-23",
+    "snapshot_price_yen": 4843.0
   }
 }
