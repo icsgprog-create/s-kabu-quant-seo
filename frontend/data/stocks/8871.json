@@ -3,152 +3,153 @@
     "code": "8871",
     "name": "ゴールドクレスト",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2435.0,
-    "min_s_kabu_yen": 2435,
-    "unit_lot_yen": 243500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2474.0,
+    "min_s_kabu_yen": 2474,
+    "unit_lot_yen": 247400,
     "dps_yen": 130.0,
-    "dividend_yield_pct": 5.34,
-    "raw_annual_return_pct": 12.33,
-    "capped_annual_return_pct": 12.33,
-    "geometric_growth_pct": 9.39,
-    "annual_volatility_pct": 24.26,
+    "dividend_yield_pct": 5.25,
+    "raw_annual_return_pct": 12.73,
+    "capped_annual_return_pct": 12.73,
+    "geometric_growth_pct": 9.78,
+    "annual_volatility_pct": 24.27,
     "max_drawdown_pct": -34.61,
     "monthly_var_95_pct": -9.26,
-    "sharpe_ratio": 0.57,
-    "quant_score": 79.9,
+    "sharpe_ratio": 0.58,
+    "quant_score": 80.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 93,
-        "nisa_required_capital_yen": 226455,
+        "nisa_required_capital_yen": 230082,
         "specific_required_shares": 116,
-        "specific_required_capital_yen": 282460
+        "specific_required_capital_yen": 286984
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 1124970,
+        "nisa_required_capital_yen": 1142988,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 1412300
+        "specific_required_capital_yen": 1434920
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 2249940,
+        "nisa_required_capital_yen": 2285976,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 2822165
+        "specific_required_capital_yen": 2867366
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 6744950,
+        "nisa_required_capital_yen": 6852980,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 8464060
+        "specific_required_capital_yen": 8599624
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 11239960,
+        "nisa_required_capital_yen": 11419984,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 14105955
+        "specific_required_capital_yen": 14331882
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130083,
-        "upper_90_yen": 162707,
-        "lower_10_yen": 104463
+        "median_yen": 130305,
+        "upper_90_yen": 163008,
+        "lower_10_yen": 104627
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280808,
-        "upper_90_yen": 384557,
-        "lower_10_yen": 207001
+        "median_yen": 281754,
+        "upper_90_yen": 385963,
+        "lower_10_yen": 207639
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 455451,
-        "upper_90_yen": 671488,
-        "lower_10_yen": 313383
+        "median_yen": 457777,
+        "upper_90_yen": 675222,
+        "lower_10_yen": 314840
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 657808,
-        "upper_90_yen": 1035065,
-        "lower_10_yen": 426073
+        "median_yen": 662363,
+        "upper_90_yen": 1042892,
+        "lower_10_yen": 428743
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 892276,
-        "upper_90_yen": 1490263,
-        "lower_10_yen": 546899
+        "median_yen": 900146,
+        "upper_90_yen": 1504647,
+        "lower_10_yen": 551245
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1163952,
-        "upper_90_yen": 2055535,
-        "lower_10_yen": 677516
+        "median_yen": 1176512,
+        "upper_90_yen": 2079846,
+        "lower_10_yen": 684079
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1478739,
-        "upper_90_yen": 2753285,
-        "lower_10_yen": 819574
+        "median_yen": 1497723,
+        "upper_90_yen": 2792057,
+        "lower_10_yen": 828991
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1843479,
-        "upper_90_yen": 3610542,
-        "lower_10_yen": 974802
+        "median_yen": 1871055,
+        "upper_90_yen": 3669801,
+        "lower_10_yen": 987823
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2266098,
-        "upper_90_yen": 4659806,
-        "lower_10_yen": 1145063
+        "median_yen": 2304966,
+        "upper_90_yen": 4747478,
+        "lower_10_yen": 1162571
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2755782,
-        "upper_90_yen": 5940077,
-        "lower_10_yen": 1332399
+        "median_yen": 2809284,
+        "upper_90_yen": 6066501,
+        "lower_10_yen": 1355434
       }
     ]
   },
   "seo": {
-    "seo_title": "ゴールドクレスト(8871)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ゴールドクレスト(8871)を1株(2,435円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8871",
+    "seo_title": "ゴールドクレスト(8871) 配当利回り5.25%と新NISA1株積立シミュレーション",
+    "meta_description": "ゴールドクレスト(8871)の配当利回り5.25%や1株2474円からの積立投資データを検証。10年シミュレーション中央値280万円超とリスク指標を解説。",
     "summary_points": [
-      "最小2,435円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.26%、幾何成長率は9.39%",
-      "新NISAで月1万円の配当金を得るには924株（約2,249,940円）が必要"
+      "最低投資金額は約2,474円(1株)から可能",
+      "配当利回り5.25%、1株あたり配当金130.0円の高還元",
+      "10年間の月1万円積立で資産評価額中央値2,809,284円の試算"
     ],
-    "accumulation_strategy_analysis": "ゴールドクレストは単元未満株（S株・かぶミニ等）を利用することで1株（約2,435円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,755,782円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り5.34%）です。月次95%VaR（最大想定損失率）は-9.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "首都圏でマンション分譲を展開するゴールドクレスト(8871)は、1株あたり約2,474円から投資可能です。月1万円のペースで10年間積立を実施した場合、累計株数は924株、投下元本は2,285,976円となります。幾何平均成長率9.78%を前提とした10年後の評価額中央値は2,809,284円と算出されており、堅実なキャピタル成長とインカムゲインを同時に追求できる推移を見せています。",
+    "dividend_and_risk_commentary": "配当金は年間130.0円で、配当利回りは5.25%と5%を超える高い水準です。年率ボラティリティは24.27%、月次VaR(95%)は-9.26%とやや高めのリスクプロファイルを示しています。不動産セクター特有の販売進捗や金利動向による株価急変動のリスクがあるため、積立投資による平均取得単価の平準化が有効です。",
     "faqs": [
       {
-        "question": "ゴールドクレストは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,435円から購入可能です。"
+        "question": "1株単位でも配当金を受け取れますか？",
+        "answer": "はい、単元未満株でも保有株数に応じて1株あたり130.0円の配当金が指定口座へ支払われます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約2,249,940円）が必要です。"
+        "question": "株価の変動要因は何ですか？",
+        "answer": "主に首都圏のマンション市況、用地取得状況、日銀の金融政策に伴う長期金利の動向などが挙げられます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2435.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2474.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7297",
     "name": "カーメイト",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 825.0,
-    "min_s_kabu_yen": 825,
-    "unit_lot_yen": 82500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 828.0,
+    "min_s_kabu_yen": 828,
+    "unit_lot_yen": 82800,
     "dps_yen": 18.0,
-    "dividend_yield_pct": 2.18,
-    "raw_annual_return_pct": -0.22,
-    "capped_annual_return_pct": -0.22,
-    "geometric_growth_pct": -2.38,
+    "dividend_yield_pct": 2.17,
+    "raw_annual_return_pct": -0.08,
+    "capped_annual_return_pct": -0.08,
+    "geometric_growth_pct": -2.24,
     "annual_volatility_pct": 20.8,
     "max_drawdown_pct": -18.59,
-    "monthly_var_95_pct": -4.77,
-    "sharpe_ratio": -0.06,
-    "quant_score": 45.2,
+    "monthly_var_95_pct": -4.75,
+    "sharpe_ratio": -0.05,
+    "quant_score": 45.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 667,
-        "nisa_required_capital_yen": 550275,
+        "nisa_required_capital_yen": 552276,
         "specific_required_shares": 837,
-        "specific_required_capital_yen": 690525
+        "specific_required_capital_yen": 693036
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 2750550,
+        "nisa_required_capital_yen": 2760552,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 3451800
+        "specific_required_capital_yen": 3464352
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6667,
-        "nisa_required_capital_yen": 5500275,
+        "nisa_required_capital_yen": 5520276,
         "specific_required_shares": 8367,
-        "specific_required_capital_yen": 6902775
+        "specific_required_capital_yen": 6927876
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 16500000,
+        "nisa_required_capital_yen": 16560000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 20706675
+        "specific_required_capital_yen": 20781972
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 33334,
-        "nisa_required_capital_yen": 27500550,
+        "nisa_required_capital_yen": 27600552,
         "specific_required_shares": 41832,
-        "specific_required_capital_yen": 34511400
+        "specific_required_capital_yen": 34636896
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119872,
-        "upper_90_yen": 144834,
-        "lower_10_yen": 99540
+        "median_yen": 119954,
+        "upper_90_yen": 144937,
+        "lower_10_yen": 99606
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 239507,
-        "upper_90_yen": 311239,
-        "lower_10_yen": 185635
+        "median_yen": 239824,
+        "upper_90_yen": 311670,
+        "lower_10_yen": 185868
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 358906,
-        "upper_90_yen": 493791,
-        "lower_10_yen": 263773
+        "median_yen": 359608,
+        "upper_90_yen": 494814,
+        "lower_10_yen": 264259
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 478069,
-        "upper_90_yen": 690540,
-        "lower_10_yen": 335976
+        "median_yen": 479309,
+        "upper_90_yen": 692452,
+        "lower_10_yen": 336786
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 596997,
-        "upper_90_yen": 900405,
-        "lower_10_yen": 403393
+        "median_yen": 598925,
+        "upper_90_yen": 903534,
+        "lower_10_yen": 404592
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 715690,
-        "upper_90_yen": 1122691,
-        "lower_10_yen": 466788
+        "median_yen": 718456,
+        "upper_90_yen": 1127392,
+        "lower_10_yen": 468434
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 834149,
-        "upper_90_yen": 1356918,
-        "lower_10_yen": 526712
+        "median_yen": 837903,
+        "upper_90_yen": 1363575,
+        "lower_10_yen": 528856
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 952375,
-        "upper_90_yen": 1602735,
-        "lower_10_yen": 583583
+        "median_yen": 957266,
+        "upper_90_yen": 1611760,
+        "lower_10_yen": 586274
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1070367,
-        "upper_90_yen": 1859882,
-        "lower_10_yen": 637733
+        "median_yen": 1076544,
+        "upper_90_yen": 1871714,
+        "lower_10_yen": 641014
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1188126,
-        "upper_90_yen": 2128160,
-        "lower_10_yen": 689430
+        "median_yen": 1195738,
+        "upper_90_yen": 2143264,
+        "lower_10_yen": 693341
       }
     ]
   },
   "seo": {
     "seo_title": "カーメイト(7297)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "カーメイト(7297)を1株(825円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "カーメイト(7297)を1株(828円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小825円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.8%、幾何成長率は-2.38%",
-      "新NISAで月1万円の配当金を得るには6,667株（約5,500,275円）が必要"
+      "最小828円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.8%、幾何成長率は-2.24%",
+      "新NISAで月1万円の配当金を得るには6,667株（約5,520,276円）が必要"
     ],
-    "accumulation_strategy_analysis": "カーメイトは単元未満株（S株・かぶミニ等）を利用することで1株（約825円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,188,126円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.0円（利回り2.18%）です。月次95%VaR（最大想定損失率）は-4.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "カーメイトは単元未満株（S株・かぶミニ等）を利用することで1株（約828円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,195,738円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.0円（利回り2.17%）です。月次95%VaR（最大想定損失率）は-4.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "カーメイトは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約825円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約828円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,667株（元本目安：約5,500,275円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,667株（元本目安：約5,520,276円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 825.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 828.0
   }
 }

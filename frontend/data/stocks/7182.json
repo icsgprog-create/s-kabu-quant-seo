@@ -3,152 +3,152 @@
     "code": "7182",
     "name": "ゆうちょ銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2798.0,
-    "min_s_kabu_yen": 2798,
-    "unit_lot_yen": 279800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2831.5,
+    "min_s_kabu_yen": 2832,
+    "unit_lot_yen": 283150,
     "dps_yen": 74.0,
-    "dividend_yield_pct": 2.64,
-    "raw_annual_return_pct": 23.62,
+    "dividend_yield_pct": 2.61,
+    "raw_annual_return_pct": 23.9,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.92,
-    "annual_volatility_pct": 28.57,
+    "annual_volatility_pct": 28.58,
     "max_drawdown_pct": -25.49,
     "monthly_var_95_pct": -9.88,
     "sharpe_ratio": 0.61,
-    "quant_score": 58.0,
+    "quant_score": 57.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 163,
-        "nisa_required_capital_yen": 456074,
+        "nisa_required_capital_yen": 461534,
         "specific_required_shares": 204,
-        "specific_required_capital_yen": 570792
+        "specific_required_capital_yen": 577626
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 811,
-        "nisa_required_capital_yen": 2269178,
+        "nisa_required_capital_yen": 2296346,
         "specific_required_shares": 1018,
-        "specific_required_capital_yen": 2848364
+        "specific_required_capital_yen": 2882467
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1622,
-        "nisa_required_capital_yen": 4538356,
+        "nisa_required_capital_yen": 4592693,
         "specific_required_shares": 2036,
-        "specific_required_capital_yen": 5696728
+        "specific_required_capital_yen": 5764934
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4865,
-        "nisa_required_capital_yen": 13612270,
+        "nisa_required_capital_yen": 13775248,
         "specific_required_shares": 6106,
-        "specific_required_capital_yen": 17084588
+        "specific_required_capital_yen": 17289139
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8109,
-        "nisa_required_capital_yen": 22688982,
+        "nisa_required_capital_yen": 22960634,
         "specific_required_shares": 10176,
-        "specific_required_capital_yen": 28472448
+        "specific_required_capital_yen": 28813344
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132882,
-        "upper_90_yen": 173175,
-        "lower_10_yen": 102593
+        "median_yen": 132858,
+        "upper_90_yen": 173149,
+        "lower_10_yen": 102571
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292869,
-        "upper_90_yen": 425553,
-        "lower_10_yen": 204196
+        "median_yen": 292764,
+        "upper_90_yen": 425414,
+        "lower_10_yen": 204118
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485488,
-        "upper_90_yen": 771358,
-        "lower_10_yen": 311606
+        "median_yen": 485224,
+        "upper_90_yen": 770960,
+        "lower_10_yen": 311430
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 717396,
-        "upper_90_yen": 1233923,
-        "lower_10_yen": 427964
+        "median_yen": 716865,
+        "upper_90_yen": 1233034,
+        "lower_10_yen": 427644
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 996607,
-        "upper_90_yen": 1843994,
-        "lower_10_yen": 555828
+        "median_yen": 995663,
+        "upper_90_yen": 1842269,
+        "lower_10_yen": 555306
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1332769,
-        "upper_90_yen": 2640923,
-        "lower_10_yen": 697699
+        "median_yen": 1331220,
+        "upper_90_yen": 2637856,
+        "lower_10_yen": 696905
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1737498,
-        "upper_90_yen": 3674597,
-        "lower_10_yen": 856236
+        "median_yen": 1735090,
+        "upper_90_yen": 3669466,
+        "lower_10_yen": 855085
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2224780,
-        "upper_90_yen": 5007987,
-        "lower_10_yen": 1034377
+        "median_yen": 2221180,
+        "upper_90_yen": 4999775,
+        "lower_10_yen": 1032766
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2811454,
-        "upper_90_yen": 6720384,
-        "lower_10_yen": 1235439
+        "median_yen": 2806230,
+        "upper_90_yen": 6707677,
+        "lower_10_yen": 1233242
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3517792,
-        "upper_90_yen": 8911447,
-        "lower_10_yen": 1463209
+        "median_yen": 3510384,
+        "upper_90_yen": 8892300,
+        "lower_10_yen": 1460273
       }
     ]
   },
   "seo": {
     "seo_title": "ゆうちょ銀行(7182)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ゆうちょ銀行(7182)を1株(2,798円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ゆうちょ銀行(7182)を1株(2,832円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,798円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.57%、幾何成長率は15.92%",
-      "新NISAで月1万円の配当金を得るには1,622株（約4,538,356円）が必要"
+      "最小2,832円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.58%、幾何成長率は15.92%",
+      "新NISAで月1万円の配当金を得るには1,622株（約4,592,693円）が必要"
     ],
-    "accumulation_strategy_analysis": "ゆうちょ銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,798円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,517,792円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり74.0円（利回り2.64%）です。月次95%VaR（最大想定損失率）は-9.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ゆうちょ銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,832円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,510,384円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり74.0円（利回り2.61%）です。月次95%VaR（最大想定損失率）は-9.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ゆうちょ銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,798円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,832円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,622株（元本目安：約4,538,356円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,622株（元本目安：約4,592,693円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2798.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2831.5
   }
 }

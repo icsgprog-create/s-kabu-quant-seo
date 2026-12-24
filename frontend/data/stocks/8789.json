@@ -3,152 +3,152 @@
     "code": "8789",
     "name": "フィンテック　グローバル",
     "sector": "その他金融業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 113.0,
-    "min_s_kabu_yen": 113,
-    "unit_lot_yen": 11300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 114.0,
+    "min_s_kabu_yen": 114,
+    "unit_lot_yen": 11400,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 4.42,
-    "raw_annual_return_pct": 20.95,
+    "dividend_yield_pct": 4.39,
+    "raw_annual_return_pct": 21.13,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 9.06,
     "annual_volatility_pct": 46.78,
     "max_drawdown_pct": -40.44,
     "monthly_var_95_pct": -15.07,
     "sharpe_ratio": 0.27,
-    "quant_score": 47.1,
+    "quant_score": 46.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 271200,
+        "nisa_required_capital_yen": 273600,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 340356
+        "specific_required_capital_yen": 343368
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 1356000,
+        "nisa_required_capital_yen": 1368000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 1701780
+        "specific_required_capital_yen": 1716840
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 2712000,
+        "nisa_required_capital_yen": 2736000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 3403447
+        "specific_required_capital_yen": 3433566
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 8136000,
+        "nisa_required_capital_yen": 8208000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 10210228
+        "specific_required_capital_yen": 10300584
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 13560000,
+        "nisa_required_capital_yen": 13680000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 17017009
+        "specific_required_capital_yen": 17167602
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129189,
-        "upper_90_yen": 199567,
-        "lower_10_yen": 85024
+        "median_yen": 129161,
+        "upper_90_yen": 199523,
+        "lower_10_yen": 85006
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277026,
-        "upper_90_yen": 511354,
-        "lower_10_yen": 155466
+        "median_yen": 276907,
+        "upper_90_yen": 511123,
+        "lower_10_yen": 155404
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 446202,
-        "upper_90_yen": 952215,
-        "lower_10_yen": 220577
+        "median_yen": 445913,
+        "upper_90_yen": 951551,
+        "lower_10_yen": 220447
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 639797,
-        "upper_90_yen": 1551593,
-        "lower_10_yen": 283238
+        "median_yen": 639237,
+        "upper_90_yen": 1550105,
+        "lower_10_yen": 283020
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 861337,
-        "upper_90_yen": 2347882,
-        "lower_10_yen": 344975
+        "median_yen": 860379,
+        "upper_90_yen": 2344991,
+        "lower_10_yen": 344643
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1114854,
-        "upper_90_yen": 3389286,
-        "lower_10_yen": 406774
+        "median_yen": 1113342,
+        "upper_90_yen": 3384155,
+        "lower_10_yen": 406305
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1404965,
-        "upper_90_yen": 4735567,
-        "lower_10_yen": 469361
+        "median_yen": 1402704,
+        "upper_90_yen": 4727015,
+        "lower_10_yen": 468728
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1736952,
-        "upper_90_yen": 6460373,
-        "lower_10_yen": 533324
+        "median_yen": 1733703,
+        "upper_90_yen": 6446765,
+        "lower_10_yen": 532498
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2116858,
-        "upper_90_yen": 8654140,
-        "lower_10_yen": 599171
+        "median_yen": 2112331,
+        "upper_90_yen": 8633247,
+        "lower_10_yen": 598121
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2551602,
-        "upper_90_yen": 11427632,
-        "lower_10_yen": 667370
+        "median_yen": 2545439,
+        "upper_90_yen": 11396447,
+        "lower_10_yen": 666060
       }
     ]
   },
   "seo": {
     "seo_title": "フィンテック　グローバル(8789)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フィンテック　グローバル(8789)を1株(113円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フィンテック　グローバル(8789)を1株(114円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小113円（1株）から単元未満株で購入可能",
+      "最小114円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは46.78%、幾何成長率は9.06%",
-      "新NISAで月1万円の配当金を得るには24,000株（約2,712,000円）が必要"
+      "新NISAで月1万円の配当金を得るには24,000株（約2,736,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "フィンテック　グローバルは単元未満株（S株・かぶミニ等）を利用することで1株（約113円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,551,602円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り4.42%）です。月次95%VaR（最大想定損失率）は-15.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フィンテック　グローバルは単元未満株（S株・かぶミニ等）を利用することで1株（約114円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,545,439円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り4.39%）です。月次95%VaR（最大想定損失率）は-15.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フィンテック　グローバルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約113円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約114円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約2,712,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約2,736,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 113.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 114.0
   }
 }

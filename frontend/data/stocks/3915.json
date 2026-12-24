@@ -3,152 +3,152 @@
     "code": "3915",
     "name": "テラスカイ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2183.0,
-    "min_s_kabu_yen": 2183,
-    "unit_lot_yen": 218300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2173.0,
+    "min_s_kabu_yen": 2173,
+    "unit_lot_yen": 217300,
     "dps_yen": 16.0,
-    "dividend_yield_pct": 0.73,
-    "raw_annual_return_pct": 3.8,
-    "capped_annual_return_pct": 3.8,
-    "geometric_growth_pct": -11.11,
+    "dividend_yield_pct": 0.74,
+    "raw_annual_return_pct": 3.93,
+    "capped_annual_return_pct": 3.93,
+    "geometric_growth_pct": -10.98,
     "annual_volatility_pct": 54.6,
     "max_drawdown_pct": -56.44,
-    "monthly_var_95_pct": -22.77,
+    "monthly_var_95_pct": -22.73,
     "sharpe_ratio": -0.21,
     "quant_score": 5.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 1637250,
+        "nisa_required_capital_yen": 1629750,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 2056386
+        "specific_required_capital_yen": 2046966
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 8186250,
+        "nisa_required_capital_yen": 8148750,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 10275381
+        "specific_required_capital_yen": 10228311
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 16372500,
+        "nisa_required_capital_yen": 16297500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 20548579
+        "specific_required_capital_yen": 20454449
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 22500,
-        "nisa_required_capital_yen": 49117500,
+        "nisa_required_capital_yen": 48892500,
         "specific_required_shares": 28237,
-        "specific_required_capital_yen": 61641371
+        "specific_required_capital_yen": 61359001
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 37500,
-        "nisa_required_capital_yen": 81862500,
+        "nisa_required_capital_yen": 81487500,
         "specific_required_shares": 47061,
-        "specific_required_capital_yen": 102734163
+        "specific_required_capital_yen": 102263553
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113492,
-        "upper_90_yen": 186952,
-        "lower_10_yen": 70495
+        "median_yen": 113573,
+        "upper_90_yen": 187093,
+        "lower_10_yen": 70543
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 215798,
-        "upper_90_yen": 430134,
-        "lower_10_yen": 113825
+        "median_yen": 216089,
+        "upper_90_yen": 430774,
+        "lower_10_yen": 113961
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 308021,
-        "upper_90_yen": 711050,
-        "lower_10_yen": 144223
+        "median_yen": 308625,
+        "upper_90_yen": 712639,
+        "lower_10_yen": 144462
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 391154,
-        "upper_90_yen": 1020876,
-        "lower_10_yen": 166593
+        "median_yen": 392152,
+        "upper_90_yen": 1023925,
+        "lower_10_yen": 166939
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 466094,
-        "upper_90_yen": 1353436,
-        "lower_10_yen": 183518
+        "median_yen": 467547,
+        "upper_90_yen": 1358496,
+        "lower_10_yen": 183968
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 533648,
-        "upper_90_yen": 1703876,
-        "lower_10_yen": 196564
+        "median_yen": 535603,
+        "upper_90_yen": 1711524,
+        "lower_10_yen": 197111
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 594543,
-        "upper_90_yen": 2068173,
-        "lower_10_yen": 206759
+        "median_yen": 597033,
+        "upper_90_yen": 2079001,
+        "lower_10_yen": 207396
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 649437,
-        "upper_90_yen": 2442898,
-        "lower_10_yen": 214811
+        "median_yen": 652482,
+        "upper_90_yen": 2457501,
+        "lower_10_yen": 215530
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 698920,
-        "upper_90_yen": 2825085,
-        "lower_10_yen": 221226
+        "median_yen": 702533,
+        "upper_90_yen": 2844052,
+        "lower_10_yen": 222019
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 743526,
-        "upper_90_yen": 3212146,
-        "lower_10_yen": 226372
+        "median_yen": 747712,
+        "upper_90_yen": 3236055,
+        "lower_10_yen": 227231
       }
     ]
   },
   "seo": {
     "seo_title": "テラスカイ(3915)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テラスカイ(3915)を1株(2,183円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "テラスカイ(3915)を1株(2,173円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,183円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.6%、幾何成長率は-11.11%",
-      "新NISAで月1万円の配当金を得るには7,500株（約16,372,500円）が必要"
+      "最小2,173円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.6%、幾何成長率は-10.98%",
+      "新NISAで月1万円の配当金を得るには7,500株（約16,297,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "テラスカイは単元未満株（S株・かぶミニ等）を利用することで1株（約2,183円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は743,526円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り0.73%）です。月次95%VaR（最大想定損失率）は-22.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テラスカイは単元未満株（S株・かぶミニ等）を利用することで1株（約2,173円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は747,712円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り0.74%）です。月次95%VaR（最大想定損失率）は-22.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "テラスカイは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,183円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,173円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,500株（元本目安：約16,372,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,500株（元本目安：約16,297,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2183.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2173.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "5706",
     "name": "三井金属",
     "sector": "非鉄金属",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1233.5,
-    "min_s_kabu_yen": 1234,
-    "unit_lot_yen": 123350,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1248.5,
+    "min_s_kabu_yen": 1249,
+    "unit_lot_yen": 124850,
     "dps_yen": 28.5,
-    "dividend_yield_pct": 2.31,
-    "raw_annual_return_pct": 31.02,
+    "dividend_yield_pct": 2.28,
+    "raw_annual_return_pct": 31.23,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 6.59,
-    "annual_volatility_pct": 51.79,
+    "annual_volatility_pct": 51.8,
     "max_drawdown_pct": -80.35,
     "monthly_var_95_pct": -23.28,
     "sharpe_ratio": 0.15,
-    "quant_score": 27.3,
+    "quant_score": 27.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 422,
-        "nisa_required_capital_yen": 520537,
+        "nisa_required_capital_yen": 526867,
         "specific_required_shares": 529,
-        "specific_required_capital_yen": 652522
+        "specific_required_capital_yen": 660456
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2106,
-        "nisa_required_capital_yen": 2597751,
+        "nisa_required_capital_yen": 2629341,
         "specific_required_shares": 2642,
-        "specific_required_capital_yen": 3258907
+        "specific_required_capital_yen": 3298537
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4211,
-        "nisa_required_capital_yen": 5194268,
+        "nisa_required_capital_yen": 5257434,
         "specific_required_shares": 5284,
-        "specific_required_capital_yen": 6517814
+        "specific_required_capital_yen": 6597074
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12632,
-        "nisa_required_capital_yen": 15581572,
+        "nisa_required_capital_yen": 15771052,
         "specific_required_shares": 15852,
-        "specific_required_capital_yen": 19553442
+        "specific_required_capital_yen": 19791222
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 21053,
-        "nisa_required_capital_yen": 25968876,
+        "nisa_required_capital_yen": 26284670,
         "specific_required_shares": 26420,
-        "specific_required_capital_yen": 32589070
+        "specific_required_capital_yen": 32985370
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125966,
-        "upper_90_yen": 203695,
-        "lower_10_yen": 79500
+        "median_yen": 125946,
+        "upper_90_yen": 203664,
+        "lower_10_yen": 79487
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263655,
-        "upper_90_yen": 518027,
-        "lower_10_yen": 140175
+        "median_yen": 263573,
+        "upper_90_yen": 517865,
+        "lower_10_yen": 140133
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 414156,
-        "upper_90_yen": 952355,
-        "lower_10_yen": 192514
+        "median_yen": 413964,
+        "upper_90_yen": 951891,
+        "lower_10_yen": 192431
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 578663,
-        "upper_90_yen": 1526939,
-        "lower_10_yen": 239735
+        "median_yen": 578301,
+        "upper_90_yen": 1525915,
+        "lower_10_yen": 239601
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 758478,
-        "upper_90_yen": 2267872,
-        "lower_10_yen": 283462
+        "median_yen": 757880,
+        "upper_90_yen": 2265916,
+        "lower_10_yen": 283268
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 955026,
-        "upper_90_yen": 3206830,
-        "lower_10_yen": 324672
+        "median_yen": 954113,
+        "upper_90_yen": 3203429,
+        "lower_10_yen": 324409
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1169864,
-        "upper_90_yen": 4381560,
-        "lower_10_yen": 364017
+        "median_yen": 1168544,
+        "upper_90_yen": 4376018,
+        "lower_10_yen": 363677
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1404695,
-        "upper_90_yen": 5836671,
-        "lower_10_yen": 401961
+        "median_yen": 1402862,
+        "upper_90_yen": 5828066,
+        "lower_10_yen": 401535
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1661378,
-        "upper_90_yen": 7624642,
-        "lower_10_yen": 438850
+        "median_yen": 1658911,
+        "upper_90_yen": 7611767,
+        "lower_10_yen": 438330
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1941947,
-        "upper_90_yen": 9807017,
-        "lower_10_yen": 474954
+        "median_yen": 1938706,
+        "upper_90_yen": 9788311,
+        "lower_10_yen": 474332
       }
     ]
   },
   "seo": {
     "seo_title": "三井金属(5706)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三井金属(5706)を1株(1,234円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三井金属(5706)を1株(1,249円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,234円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは51.79%、幾何成長率は6.59%",
-      "新NISAで月1万円の配当金を得るには4,211株（約5,194,268円）が必要"
+      "最小1,249円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは51.8%、幾何成長率は6.59%",
+      "新NISAで月1万円の配当金を得るには4,211株（約5,257,434円）が必要"
     ],
-    "accumulation_strategy_analysis": "三井金属は単元未満株（S株・かぶミニ等）を利用することで1株（約1,234円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,941,947円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.5円（利回り2.31%）です。月次95%VaR（最大想定損失率）は-23.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三井金属は単元未満株（S株・かぶミニ等）を利用することで1株（約1,249円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,938,706円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.5円（利回り2.28%）です。月次95%VaR（最大想定損失率）は-23.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三井金属は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,234円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,249円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,211株（元本目安：約5,194,268円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,211株（元本目安：約5,257,434円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1233.5
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1248.5
   }
 }

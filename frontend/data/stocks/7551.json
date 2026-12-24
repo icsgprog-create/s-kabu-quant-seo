@@ -3,16 +3,16 @@
     "code": "7551",
     "name": "ウェッズ",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 658.0,
-    "min_s_kabu_yen": 658,
-    "unit_lot_yen": 65800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 660.0,
+    "min_s_kabu_yen": 660,
+    "unit_lot_yen": 66000,
     "dps_yen": 27.0,
-    "dividend_yield_pct": 4.1,
-    "raw_annual_return_pct": 11.79,
-    "capped_annual_return_pct": 11.79,
-    "geometric_growth_pct": 10.01,
-    "annual_volatility_pct": 18.86,
+    "dividend_yield_pct": 4.09,
+    "raw_annual_return_pct": 11.86,
+    "capped_annual_return_pct": 11.86,
+    "geometric_growth_pct": 10.08,
+    "annual_volatility_pct": 18.87,
     "max_drawdown_pct": -22.71,
     "monthly_var_95_pct": -6.87,
     "sharpe_ratio": 0.7,
@@ -21,134 +21,135 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 292810,
+        "nisa_required_capital_yen": 293700,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 367164
+        "specific_required_capital_yen": 368280
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 1462734,
+        "nisa_required_capital_yen": 1467180,
         "specific_required_shares": 2789,
-        "specific_required_capital_yen": 1835162
+        "specific_required_capital_yen": 1840740
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 2924810,
+        "nisa_required_capital_yen": 2933700,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 3670324
+        "specific_required_capital_yen": 3681480
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 8773772,
+        "nisa_required_capital_yen": 8800440,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 11010314
+        "specific_required_capital_yen": 11043780
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 14622734,
+        "nisa_required_capital_yen": 14667180,
         "specific_required_shares": 27888,
-        "specific_required_capital_yen": 18350304
+        "specific_required_capital_yen": 18406080
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129644,
-        "upper_90_yen": 154211,
-        "lower_10_yen": 109284
+        "median_yen": 129678,
+        "upper_90_yen": 154254,
+        "lower_10_yen": 109312
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 278946,
-        "upper_90_yen": 355826,
-        "lower_10_yen": 219935
+        "median_yen": 279093,
+        "upper_90_yen": 356022,
+        "lower_10_yen": 220045
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 450887,
-        "upper_90_yen": 608749,
-        "lower_10_yen": 336879
+        "median_yen": 451247,
+        "upper_90_yen": 609261,
+        "lower_10_yen": 337133
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 648900,
-        "upper_90_yen": 921015,
-        "lower_10_yen": 462485
+        "median_yen": 649601,
+        "upper_90_yen": 922069,
+        "lower_10_yen": 462954
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 876939,
-        "upper_90_yen": 1302959,
-        "lower_10_yen": 598671
+        "median_yen": 878143,
+        "upper_90_yen": 1304860,
+        "lower_10_yen": 599440
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1139555,
-        "upper_90_yen": 1767168,
-        "lower_10_yen": 747274
+        "median_yen": 1141468,
+        "upper_90_yen": 1770326,
+        "lower_10_yen": 748441
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1441994,
-        "upper_90_yen": 2328726,
-        "lower_10_yen": 910188
+        "median_yen": 1444868,
+        "upper_90_yen": 2333677,
+        "lower_10_yen": 911871
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1790292,
-        "upper_90_yen": 3005582,
-        "lower_10_yen": 1089445
+        "median_yen": 1794443,
+        "upper_90_yen": 3013023,
+        "lower_10_yen": 1091783
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2191404,
-        "upper_90_yen": 3819017,
-        "lower_10_yen": 1287264
+        "median_yen": 2197221,
+        "upper_90_yen": 3829848,
+        "lower_10_yen": 1290421
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2653337,
-        "upper_90_yen": 4794220,
-        "lower_10_yen": 1506101
+        "median_yen": 2661297,
+        "upper_90_yen": 4809590,
+        "lower_10_yen": 1510269
       }
     ]
   },
   "seo": {
-    "seo_title": "ウェッズ(7551)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ウェッズ(7551)を1株(658円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7551",
+    "seo_title": "ウェッズ(7551)の配当利回り4.09%・新NISA1株積立シミュレーション",
+    "meta_description": "アルミホイール卸のウェッズ(7551)をデータ分析。1株約660円、配当利回り4.09%、年間配当27円の指標と10年資産形成試算を客観的に解説。",
     "summary_points": [
-      "最小658円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.86%、幾何成長率は10.01%",
-      "新NISAで月1万円の配当金を得るには4,445株（約2,924,810円）が必要"
+      "配当利回り4.09%（年間配当27.0円）の好配当水準",
+      "1株約660円と手軽に少額積立を継続できる価格帯",
+      "年率ボラティリティ18.87%、幾何成長率10.08%とバランス型"
     ],
-    "accumulation_strategy_analysis": "ウェッズは単元未満株（S株・かぶミニ等）を利用することで1株（約658円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,653,337円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り4.1%）です。月次95%VaR（最大想定損失率）は-6.87%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "自動車用アルミホイール大手のウェッズは、最低投資金額約660円から買付可能です。月1万円の積立を10年継続すると約4,445株（元本約2,933,700円）が蓄積され、10年資産中央値試算は2,661,297円となります。幾何成長率10.08%と堅調で、少額で無理のない積立投資を実践しやすい銘柄です。",
+    "dividend_and_risk_commentary": "配当利回りは4.09%で、年間配当は27.0円です。年率ボラティリティは18.87%、月次VaRは-6.87%と、輸送用機器セクターとしては比較的リスクが中位に収まっています。降雪量やアフターマーケット市況が業績に影響する点を把握しておく必要があります。",
     "faqs": [
       {
-        "question": "ウェッズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約658円から購入可能です。"
+        "question": "ウェッズの強みと株価の動きやすさは？",
+        "answer": "カスタムホイール市場での地位が高く、ボラティリティは18.87%と業界内では比較的安定した推移を示しています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約2,924,810円）が必要です。"
+        "question": "1株単位での買増しは有効ですか？",
+        "answer": "単価が600円台と低いため、余剰資金や配当金再投資で端数株をコツコツ積み増すスタイルに適しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 658.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 660.0
   }
 }

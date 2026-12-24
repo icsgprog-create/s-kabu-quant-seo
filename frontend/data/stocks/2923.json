@@ -3,152 +3,152 @@
     "code": "2923",
     "name": "サトウ食品",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 6800.0,
-    "min_s_kabu_yen": 6800,
-    "unit_lot_yen": 680000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 6770.0,
+    "min_s_kabu_yen": 6770,
+    "unit_lot_yen": 677000,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 1.1,
-    "raw_annual_return_pct": 8.44,
-    "capped_annual_return_pct": 8.44,
-    "geometric_growth_pct": 5.06,
+    "dividend_yield_pct": 1.11,
+    "raw_annual_return_pct": 8.31,
+    "capped_annual_return_pct": 8.31,
+    "geometric_growth_pct": 4.93,
     "annual_volatility_pct": 26.01,
     "max_drawdown_pct": -29.95,
     "monthly_var_95_pct": -8.59,
-    "sharpe_ratio": 0.2,
-    "quant_score": 37.8,
+    "sharpe_ratio": 0.19,
+    "quant_score": 37.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 1088000,
+        "nisa_required_capital_yen": 1083200,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 1366800
+        "specific_required_capital_yen": 1360770
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 5440000,
+        "nisa_required_capital_yen": 5416000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 6827200
+        "specific_required_capital_yen": 6797080
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 10880000,
+        "nisa_required_capital_yen": 10832000,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 13654400
+        "specific_required_capital_yen": 13594160
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 32640000,
+        "nisa_required_capital_yen": 32496000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 40963200
+        "specific_required_capital_yen": 40782480
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 54400000,
+        "nisa_required_capital_yen": 54160000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 68272000
+        "specific_required_capital_yen": 67970800
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124091,
-        "upper_90_yen": 157490,
-        "lower_10_yen": 98280
+        "median_yen": 124005,
+        "upper_90_yen": 157378,
+        "lower_10_yen": 98214
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 256068,
-        "upper_90_yen": 357050,
-        "lower_10_yen": 185694
+        "median_yen": 255723,
+        "upper_90_yen": 356546,
+        "lower_10_yen": 185456
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 396431,
-        "upper_90_yen": 595887,
-        "lower_10_yen": 268259
+        "median_yen": 395633,
+        "upper_90_yen": 594614,
+        "lower_10_yen": 267755
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 545713,
-        "upper_90_yen": 875499,
-        "lower_10_yen": 348011
+        "median_yen": 544245,
+        "upper_90_yen": 872974,
+        "lower_10_yen": 347148
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 704480,
-        "upper_90_yen": 1198647,
-        "lower_10_yen": 426055
+        "median_yen": 702100,
+        "upper_90_yen": 1194268,
+        "lower_10_yen": 424743
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 873337,
-        "upper_90_yen": 1568847,
-        "lower_10_yen": 503106
+        "median_yen": 869773,
+        "upper_90_yen": 1561878,
+        "lower_10_yen": 501253
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1052923,
-        "upper_90_yen": 1990217,
-        "lower_10_yen": 579672
+        "median_yen": 1047874,
+        "upper_90_yen": 1979771,
+        "lower_10_yen": 577184
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1243920,
-        "upper_90_yen": 2467427,
-        "lower_10_yen": 656140
+        "median_yen": 1237052,
+        "upper_90_yen": 2452445,
+        "lower_10_yen": 652922
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1447054,
-        "upper_90_yen": 3005695,
-        "lower_10_yen": 732820
+        "median_yen": 1437995,
+        "upper_90_yen": 2984921,
+        "lower_10_yen": 728773
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1663095,
-        "upper_90_yen": 3610800,
-        "lower_10_yen": 809972
+        "median_yen": 1651437,
+        "upper_90_yen": 3582758,
+        "lower_10_yen": 804995
       }
     ]
   },
   "seo": {
     "seo_title": "サトウ食品(2923)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サトウ食品(2923)を1株(6,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サトウ食品(2923)を1株(6,770円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,800円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.01%、幾何成長率は5.06%",
-      "新NISAで月1万円の配当金を得るには1,600株（約10,880,000円）が必要"
+      "最小6,770円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.01%、幾何成長率は4.93%",
+      "新NISAで月1万円の配当金を得るには1,600株（約10,832,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サトウ食品は単元未満株（S株・かぶミニ等）を利用することで1株（約6,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,663,095円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.1%）です。月次95%VaR（最大想定損失率）は-8.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サトウ食品は単元未満株（S株・かぶミニ等）を利用することで1株（約6,770円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,651,437円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.11%）です。月次95%VaR（最大想定損失率）は-8.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サトウ食品は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,800円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,770円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約10,880,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約10,832,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 6800.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 6770.0
   }
 }

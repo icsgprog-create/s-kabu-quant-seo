@@ -3,152 +3,153 @@
     "code": "6382",
     "name": "トリニティ工業",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1186.0,
-    "min_s_kabu_yen": 1186,
-    "unit_lot_yen": 118600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1199.0,
+    "min_s_kabu_yen": 1199,
+    "unit_lot_yen": 119900,
     "dps_yen": 71.0,
-    "dividend_yield_pct": 5.99,
-    "raw_annual_return_pct": 12.49,
-    "capped_annual_return_pct": 12.49,
-    "geometric_growth_pct": 8.96,
+    "dividend_yield_pct": 5.92,
+    "raw_annual_return_pct": 12.76,
+    "capped_annual_return_pct": 12.76,
+    "geometric_growth_pct": 9.22,
     "annual_volatility_pct": 26.61,
     "max_drawdown_pct": -39.11,
     "monthly_var_95_pct": -9.91,
-    "sharpe_ratio": 0.52,
-    "quant_score": 76.5,
+    "sharpe_ratio": 0.53,
+    "quant_score": 76.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 170,
-        "nisa_required_capital_yen": 201620,
+        "nisa_required_capital_yen": 203830,
         "specific_required_shares": 213,
-        "specific_required_capital_yen": 252618
+        "specific_required_capital_yen": 255387
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 846,
-        "nisa_required_capital_yen": 1003356,
+        "nisa_required_capital_yen": 1014354,
         "specific_required_shares": 1061,
-        "specific_required_capital_yen": 1258346
+        "specific_required_capital_yen": 1272139
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1691,
-        "nisa_required_capital_yen": 2005526,
+        "nisa_required_capital_yen": 2027509,
         "specific_required_shares": 2122,
-        "specific_required_capital_yen": 2516692
+        "specific_required_capital_yen": 2544278
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5071,
-        "nisa_required_capital_yen": 6014206,
+        "nisa_required_capital_yen": 6080129,
         "specific_required_shares": 6364,
-        "specific_required_capital_yen": 7547704
+        "specific_required_capital_yen": 7630436
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8451,
-        "nisa_required_capital_yen": 10022886,
+        "nisa_required_capital_yen": 10132749,
         "specific_required_shares": 10606,
-        "specific_required_capital_yen": 12578716
+        "specific_required_capital_yen": 12716594
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130236,
-        "upper_90_yen": 166504,
-        "lower_10_yen": 102414
+        "median_yen": 130383,
+        "upper_90_yen": 166704,
+        "lower_10_yen": 102522
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281462,
-        "upper_90_yen": 397581,
-        "lower_10_yen": 201539
+        "median_yen": 282085,
+        "upper_90_yen": 398529,
+        "lower_10_yen": 201951
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 457060,
-        "upper_90_yen": 700270,
-        "lower_10_yen": 303504
+        "median_yen": 458594,
+        "upper_90_yen": 702817,
+        "lower_10_yen": 304435
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 660957,
-        "upper_90_yen": 1087966,
-        "lower_10_yen": 410811
+        "median_yen": 663965,
+        "upper_90_yen": 1093356,
+        "lower_10_yen": 412506
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 897715,
-        "upper_90_yen": 1578045,
-        "lower_10_yen": 525250
+        "median_yen": 902917,
+        "upper_90_yen": 1588035,
+        "lower_10_yen": 527992
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1172629,
-        "upper_90_yen": 2192025,
-        "lower_10_yen": 648398
+        "median_yen": 1180943,
+        "upper_90_yen": 2209040,
+        "lower_10_yen": 652519
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1491849,
-        "upper_90_yen": 2956169,
-        "lower_10_yen": 781801
+        "median_yen": 1504430,
+        "upper_90_yen": 2983503,
+        "lower_10_yen": 787687
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1862515,
-        "upper_90_yen": 3902340,
-        "lower_10_yen": 927057
+        "median_yen": 1880813,
+        "upper_90_yen": 3944404,
+        "lower_10_yen": 935162
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2292919,
-        "upper_90_yen": 5069066,
-        "lower_10_yen": 1085877
+        "median_yen": 2318741,
+        "upper_90_yen": 5131705,
+        "lower_10_yen": 1096734
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2792687,
-        "upper_90_yen": 6502839,
-        "lower_10_yen": 1260124
+        "median_yen": 2828278,
+        "upper_90_yen": 6593733,
+        "lower_10_yen": 1274360
       }
     ]
   },
   "seo": {
-    "seo_title": "トリニティ工業(6382)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トリニティ工業(6382)を1株(1,186円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "6382",
+    "seo_title": "トリニティ工業(6382)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "トリニティ工業(6382)の1株投資指標。配当利回り5.92%、年間配当71円、年率ボラティリティ26.61%の特性を客観解説。",
     "summary_points": [
-      "最小1,186円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.61%、幾何成長率は8.96%",
-      "新NISAで月1万円の配当金を得るには1,691株（約2,005,526円）が必要"
+      "最低投資金額は約1,199円で手軽に買付可能",
+      "配当利回り5.92%・年間配当金71.0円の好配当銘柄",
+      "幾何平均成長率9.22%、10年シミュレーション中央値282万円"
     ],
-    "accumulation_strategy_analysis": "トリニティ工業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,186円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,792,687円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり71.0円（利回り5.99%）です。月次95%VaR（最大想定損失率）は-9.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株あたり約1,199円と参入しやすい価格帯であり、少額での分散積立に向いています。幾何平均成長率は9.22%で、10年間のシミュレーション資産中央値は2,828,278円です。月1万円を積み立てた場合、想定株数1,691株、累計元本202万7,509円となり、機械セクターの高配当枠として段階的なポジション構築が行えます。",
+    "dividend_and_risk_commentary": "配当利回りは5.92%と高水準ですが、年率ボラティリティは26.61%、月次VaR(95%)は-9.91%と下振れリスクも存在します。自動車メーカー向けの塗装設備が主力であるため、自動車業界の設備投資計画やEV化に伴う生産ライン更新のペースが収益を大きく左右します。",
     "faqs": [
       {
-        "question": "トリニティ工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,186円から購入可能です。"
+        "question": "トリニティ工業はどのような業種に属していますか？",
+        "answer": "機械セクターに属し、主に自動車向けの塗装プラントや産業用設備の製造・エンジニアリングを手掛けています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,691株（元本目安：約2,005,526円）が必要です。"
+        "question": "1株投資でも議決権は得られますか？",
+        "answer": "単元未満株(1株〜99株)の間は議決権がありませんが、100株(単元株)に到達した時点で議決権が付与されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1186.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1199.0
   }
 }

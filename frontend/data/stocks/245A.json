@@ -3,152 +3,152 @@
     "code": "245A",
     "name": "ＩＮＧＳ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2439.0,
-    "min_s_kabu_yen": 2439,
-    "unit_lot_yen": 243900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2430.0,
+    "min_s_kabu_yen": 2430,
+    "unit_lot_yen": 243000,
     "dps_yen": 31.0,
-    "dividend_yield_pct": 1.27,
-    "raw_annual_return_pct": -4.02,
-    "capped_annual_return_pct": -4.02,
-    "geometric_growth_pct": -11.99,
-    "annual_volatility_pct": 39.91,
+    "dividend_yield_pct": 1.28,
+    "raw_annual_return_pct": -4.18,
+    "capped_annual_return_pct": -4.18,
+    "geometric_growth_pct": -12.13,
+    "annual_volatility_pct": 39.88,
     "max_drawdown_pct": -38.18,
     "monthly_var_95_pct": -21.08,
-    "sharpe_ratio": -0.29,
+    "sharpe_ratio": -0.3,
     "quant_score": 15.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 388,
-        "nisa_required_capital_yen": 946332,
+        "nisa_required_capital_yen": 942840,
         "specific_required_shares": 486,
-        "specific_required_capital_yen": 1185354
+        "specific_required_capital_yen": 1180980
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1936,
-        "nisa_required_capital_yen": 4721904,
+        "nisa_required_capital_yen": 4704480,
         "specific_required_shares": 2429,
-        "specific_required_capital_yen": 5924331
+        "specific_required_capital_yen": 5902470
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 9441369,
+        "nisa_required_capital_yen": 9406530,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 11848662
+        "specific_required_capital_yen": 11804940
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11613,
-        "nisa_required_capital_yen": 28324107,
+        "nisa_required_capital_yen": 28219590,
         "specific_required_shares": 14574,
-        "specific_required_capital_yen": 35545986
+        "specific_required_capital_yen": 35414820
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 19355,
-        "nisa_required_capital_yen": 47206845,
+        "nisa_required_capital_yen": 47032650,
         "specific_required_shares": 24290,
-        "specific_required_capital_yen": 59243310
+        "specific_required_capital_yen": 59024700
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113285,
-        "upper_90_yen": 162793,
-        "lower_10_yen": 79807
+        "median_yen": 113201,
+        "upper_90_yen": 162611,
+        "lower_10_yen": 79776
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 215056,
-        "upper_90_yen": 354300,
-        "lower_10_yen": 134084
+        "median_yen": 214755,
+        "upper_90_yen": 353595,
+        "lower_10_yen": 133969
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 306484,
-        "upper_90_yen": 560594,
-        "lower_10_yen": 174691
+        "median_yen": 305860,
+        "upper_90_yen": 559008,
+        "lower_10_yen": 174463
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 388618,
-        "upper_90_yen": 775391,
-        "lower_10_yen": 206146
+        "median_yen": 387591,
+        "upper_90_yen": 772561,
+        "lower_10_yen": 205791
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 462405,
-        "upper_90_yen": 994635,
-        "lower_10_yen": 231008
+        "median_yen": 460912,
+        "upper_90_yen": 990207,
+        "lower_10_yen": 230521
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 528692,
-        "upper_90_yen": 1215417,
-        "lower_10_yen": 250929
+        "median_yen": 526689,
+        "upper_90_yen": 1209051,
+        "lower_10_yen": 250311
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 588241,
-        "upper_90_yen": 1435547,
-        "lower_10_yen": 267052
+        "median_yen": 585699,
+        "upper_90_yen": 1426925,
+        "lower_10_yen": 266306
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 641738,
-        "upper_90_yen": 1653338,
-        "lower_10_yen": 280202
+        "median_yen": 638637,
+        "upper_90_yen": 1642166,
+        "lower_10_yen": 279335
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 689798,
-        "upper_90_yen": 1867478,
-        "lower_10_yen": 290995
+        "median_yen": 686128,
+        "upper_90_yen": 1853486,
+        "lower_10_yen": 290015
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 732973,
-        "upper_90_yen": 2076947,
-        "lower_10_yen": 299899
+        "median_yen": 728733,
+        "upper_90_yen": 2059892,
+        "lower_10_yen": 298814
       }
     ]
   },
   "seo": {
     "seo_title": "ＩＮＧＳ(245A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＩＮＧＳ(245A)を1株(2,439円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＩＮＧＳ(245A)を1株(2,430円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,439円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.91%、幾何成長率は-11.99%",
-      "新NISAで月1万円の配当金を得るには3,871株（約9,441,369円）が必要"
+      "最小2,430円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.88%、幾何成長率は-12.13%",
+      "新NISAで月1万円の配当金を得るには3,871株（約9,406,530円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＩＮＧＳは単元未満株（S株・かぶミニ等）を利用することで1株（約2,439円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は732,973円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り1.27%）です。月次95%VaR（最大想定損失率）は-21.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＩＮＧＳは単元未満株（S株・かぶミニ等）を利用することで1株（約2,430円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は728,733円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り1.28%）です。月次95%VaR（最大想定損失率）は-21.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＩＮＧＳは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,439円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,430円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約9,441,369円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約9,406,530円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2439.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2430.0
   }
 }

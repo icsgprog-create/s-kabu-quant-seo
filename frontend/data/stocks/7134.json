@@ -3,152 +3,152 @@
     "code": "7134",
     "name": "アップガレージグループ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1402.0,
-    "min_s_kabu_yen": 1402,
-    "unit_lot_yen": 140200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1407.0,
+    "min_s_kabu_yen": 1407,
+    "unit_lot_yen": 140700,
     "dps_yen": 36.5,
-    "dividend_yield_pct": 2.6,
-    "raw_annual_return_pct": 22.5,
+    "dividend_yield_pct": 2.59,
+    "raw_annual_return_pct": 22.91,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 13.84,
-    "annual_volatility_pct": 35.1,
-    "max_drawdown_pct": -37.19,
-    "monthly_var_95_pct": -10.79,
+    "annual_volatility_pct": 35.09,
+    "max_drawdown_pct": -36.14,
+    "monthly_var_95_pct": -10.73,
     "sharpe_ratio": 0.44,
     "quant_score": 46.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 329,
-        "nisa_required_capital_yen": 461258,
+        "nisa_required_capital_yen": 462903,
         "specific_required_shares": 413,
-        "specific_required_capital_yen": 579026
+        "specific_required_capital_yen": 581091
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 2304888,
+        "nisa_required_capital_yen": 2313108,
         "specific_required_shares": 2063,
-        "specific_required_capital_yen": 2892326
+        "specific_required_capital_yen": 2902641
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3288,
-        "nisa_required_capital_yen": 4609776,
+        "nisa_required_capital_yen": 4626216,
         "specific_required_shares": 4126,
-        "specific_required_capital_yen": 5784652
+        "specific_required_capital_yen": 5805282
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9864,
-        "nisa_required_capital_yen": 13829328,
+        "nisa_required_capital_yen": 13878648,
         "specific_required_shares": 12378,
-        "specific_required_capital_yen": 17353956
+        "specific_required_capital_yen": 17415846
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16439,
-        "nisa_required_capital_yen": 23047478,
+        "nisa_required_capital_yen": 23129673,
         "specific_required_shares": 20630,
-        "specific_required_capital_yen": 28923260
+        "specific_required_capital_yen": 29026410
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131325,
-        "upper_90_yen": 181868,
-        "lower_10_yen": 95714
+        "median_yen": 131321,
+        "upper_90_yen": 181846,
+        "lower_10_yen": 95718
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286122,
-        "upper_90_yen": 452836,
-        "lower_10_yen": 184389
+        "median_yen": 286103,
+        "upper_90_yen": 452751,
+        "lower_10_yen": 184397
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 468585,
-        "upper_90_yen": 827217,
-        "lower_10_yen": 273463
+        "median_yen": 468537,
+        "upper_90_yen": 827005,
+        "lower_10_yen": 273473
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 683659,
-        "upper_90_yen": 1329434,
-        "lower_10_yen": 365677
+        "median_yen": 683563,
+        "upper_90_yen": 1329006,
+        "lower_10_yen": 365686
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 937172,
-        "upper_90_yen": 1991560,
-        "lower_10_yen": 462831
+        "median_yen": 937004,
+        "upper_90_yen": 1990787,
+        "lower_10_yen": 462835
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1235994,
-        "upper_90_yen": 2854275,
-        "lower_10_yen": 566414
+        "median_yen": 1235724,
+        "upper_90_yen": 2852979,
+        "lower_10_yen": 566409
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1588224,
-        "upper_90_yen": 3968615,
-        "lower_10_yen": 677821
+        "median_yen": 1587810,
+        "upper_90_yen": 3966548,
+        "lower_10_yen": 677803
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2003407,
-        "upper_90_yen": 5398274,
-        "lower_10_yen": 798459
+        "median_yen": 2002798,
+        "upper_90_yen": 5395099,
+        "lower_10_yen": 798421
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2492793,
-        "upper_90_yen": 7222505,
-        "lower_10_yen": 929811
+        "median_yen": 2491924,
+        "upper_90_yen": 7217768,
+        "lower_10_yen": 929746
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3069645,
-        "upper_90_yen": 9539719,
-        "lower_10_yen": 1073477
+        "median_yen": 3068435,
+        "upper_90_yen": 9532811,
+        "lower_10_yen": 1073376
       }
     ]
   },
   "seo": {
     "seo_title": "アップガレージグループ(7134)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アップガレージグループ(7134)を1株(1,402円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アップガレージグループ(7134)を1株(1,407円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,402円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.1%、幾何成長率は13.84%",
-      "新NISAで月1万円の配当金を得るには3,288株（約4,609,776円）が必要"
+      "最小1,407円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.09%、幾何成長率は13.84%",
+      "新NISAで月1万円の配当金を得るには3,288株（約4,626,216円）が必要"
     ],
-    "accumulation_strategy_analysis": "アップガレージグループは単元未満株（S株・かぶミニ等）を利用することで1株（約1,402円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,069,645円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.5円（利回り2.6%）です。月次95%VaR（最大想定損失率）は-10.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アップガレージグループは単元未満株（S株・かぶミニ等）を利用することで1株（約1,407円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,068,435円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.5円（利回り2.59%）です。月次95%VaR（最大想定損失率）は-10.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アップガレージグループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,402円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,407円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,288株（元本目安：約4,609,776円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,288株（元本目安：約4,626,216円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1402.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1407.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8198",
     "name": "マックスバリュ東海",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3190.0,
-    "min_s_kabu_yen": 3190,
-    "unit_lot_yen": 319000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3200.0,
+    "min_s_kabu_yen": 3200,
+    "unit_lot_yen": 320000,
     "dps_yen": 85.0,
     "dividend_yield_pct": 2.66,
-    "raw_annual_return_pct": 5.66,
-    "capped_annual_return_pct": 5.66,
-    "geometric_growth_pct": 4.5,
+    "raw_annual_return_pct": 5.59,
+    "capped_annual_return_pct": 5.59,
+    "geometric_growth_pct": 4.43,
     "annual_volatility_pct": 15.21,
     "max_drawdown_pct": -20.65,
     "monthly_var_95_pct": -6.01,
-    "sharpe_ratio": 0.41,
-    "quant_score": 66.2,
+    "sharpe_ratio": 0.4,
+    "quant_score": 66.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 142,
-        "nisa_required_capital_yen": 452980,
+        "nisa_required_capital_yen": 454400,
         "specific_required_shares": 178,
-        "specific_required_capital_yen": 567820
+        "specific_required_capital_yen": 569600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 2252140,
+        "nisa_required_capital_yen": 2259200,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 2826340
+        "specific_required_capital_yen": 2835200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1412,
-        "nisa_required_capital_yen": 4504280,
+        "nisa_required_capital_yen": 4518400,
         "specific_required_shares": 1772,
-        "specific_required_capital_yen": 5652680
+        "specific_required_capital_yen": 5670400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4236,
-        "nisa_required_capital_yen": 13512840,
+        "nisa_required_capital_yen": 13555200,
         "specific_required_shares": 5316,
-        "specific_required_capital_yen": 16958040
+        "specific_required_capital_yen": 17011200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 22518210,
+        "nisa_required_capital_yen": 22588800,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 28260210
+        "specific_required_capital_yen": 28348800
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124777,
-        "upper_90_yen": 143372,
-        "lower_10_yen": 108785
+        "median_yen": 124722,
+        "upper_90_yen": 143305,
+        "lower_10_yen": 108740
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 258824,
-        "upper_90_yen": 314075,
-        "lower_10_yen": 214102
+        "median_yen": 258605,
+        "upper_90_yen": 313792,
+        "lower_10_yen": 213932
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 402831,
-        "upper_90_yen": 510584,
-        "lower_10_yen": 319666
+        "median_yen": 402320,
+        "upper_90_yen": 509894,
+        "lower_10_yen": 319289
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 557537,
-        "upper_90_yen": 733894,
-        "lower_10_yen": 426869
+        "median_yen": 556591,
+        "upper_90_yen": 732563,
+        "lower_10_yen": 426195
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 723738,
-        "upper_90_yen": 985748,
-        "lower_10_yen": 536565
+        "median_yen": 722192,
+        "upper_90_yen": 983492,
+        "lower_10_yen": 535503
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 902287,
-        "upper_90_yen": 1268338,
-        "lower_10_yen": 649394
+        "median_yen": 899956,
+        "upper_90_yen": 1264820,
+        "lower_10_yen": 647843
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1094102,
-        "upper_90_yen": 1584219,
-        "lower_10_yen": 765886
+        "median_yen": 1090776,
+        "upper_90_yen": 1579038,
+        "lower_10_yen": 763739
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1300169,
-        "upper_90_yen": 1936276,
-        "lower_10_yen": 886514
+        "median_yen": 1295611,
+        "upper_90_yen": 1928961,
+        "lower_10_yen": 883656
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1521547,
-        "upper_90_yen": 2327723,
-        "lower_10_yen": 1011723
+        "median_yen": 1515489,
+        "upper_90_yen": 2317726,
+        "lower_10_yen": 1008027
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1759372,
-        "upper_90_yen": 2762115,
-        "lower_10_yen": 1141940
+        "median_yen": 1751517,
+        "upper_90_yen": 2748796,
+        "lower_10_yen": 1137272
       }
     ]
   },
   "seo": {
     "seo_title": "マックスバリュ東海(8198)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マックスバリュ東海(8198)を1株(3,190円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マックスバリュ東海(8198)を1株(3,200円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,190円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.21%、幾何成長率は4.5%",
-      "新NISAで月1万円の配当金を得るには1,412株（約4,504,280円）が必要"
+      "最小3,200円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは15.21%、幾何成長率は4.43%",
+      "新NISAで月1万円の配当金を得るには1,412株（約4,518,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "マックスバリュ東海は単元未満株（S株・かぶミニ等）を利用することで1株（約3,190円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,759,372円となっています。",
+    "accumulation_strategy_analysis": "マックスバリュ東海は単元未満株（S株・かぶミニ等）を利用することで1株（約3,200円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,751,517円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり85.0円（利回り2.66%）です。月次95%VaR（最大想定損失率）は-6.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マックスバリュ東海は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,190円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,200円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,412株（元本目安：約4,504,280円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,412株（元本目安：約4,518,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3190.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3200.0
   }
 }

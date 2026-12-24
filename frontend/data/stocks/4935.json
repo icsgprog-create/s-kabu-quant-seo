@@ -3,15 +3,15 @@
     "code": "4935",
     "name": "リベルタ",
     "sector": "化学",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 123.0,
     "min_s_kabu_yen": 123,
     "unit_lot_yen": 12300,
     "dps_yen": 2.0,
     "dividend_yield_pct": 1.63,
-    "raw_annual_return_pct": 12.34,
-    "capped_annual_return_pct": 12.34,
-    "geometric_growth_pct": -26.99,
+    "raw_annual_return_pct": 12.4,
+    "capped_annual_return_pct": 12.4,
+    "geometric_growth_pct": -26.93,
     "annual_volatility_pct": 88.69,
     "max_drawdown_pct": -91.66,
     "monthly_var_95_pct": -36.14,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104875,
-        "upper_90_yen": 236128,
-        "lower_10_yen": 49503
+        "median_yen": 104905,
+        "upper_90_yen": 236204,
+        "lower_10_yen": 49515
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 186255,
-        "upper_90_yen": 567509,
-        "lower_10_yen": 69844
+        "median_yen": 186353,
+        "upper_90_yen": 567869,
+        "lower_10_yen": 69873
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 249405,
-        "upper_90_yen": 952196,
-        "lower_10_yen": 80321
+        "median_yen": 249590,
+        "upper_90_yen": 953096,
+        "lower_10_yen": 80364
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 298407,
-        "upper_90_yen": 1366490,
-        "lower_10_yen": 86161
+        "median_yen": 298688,
+        "upper_90_yen": 1368197,
+        "lower_10_yen": 86215
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 336432,
-        "upper_90_yen": 1793425,
-        "lower_10_yen": 89567
+        "median_yen": 336807,
+        "upper_90_yen": 1796201,
+        "lower_10_yen": 89630
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 365938,
-        "upper_90_yen": 2220402,
-        "lower_10_yen": 91616
+        "median_yen": 366403,
+        "upper_90_yen": 2224480,
+        "lower_10_yen": 91685
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 388834,
-        "upper_90_yen": 2638091,
-        "lower_10_yen": 92876
+        "median_yen": 389382,
+        "upper_90_yen": 2643674,
+        "lower_10_yen": 92950
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 406601,
-        "upper_90_yen": 3039744,
-        "lower_10_yen": 93665
+        "median_yen": 407223,
+        "upper_90_yen": 3046995,
+        "lower_10_yen": 93742
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 420388,
-        "upper_90_yen": 3420672,
-        "lower_10_yen": 94165
+        "median_yen": 421074,
+        "upper_90_yen": 3429716,
+        "lower_10_yen": 94245
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 431086,
-        "upper_90_yen": 3777830,
-        "lower_10_yen": 94487
+        "median_yen": 431829,
+        "upper_90_yen": 3788752,
+        "lower_10_yen": 94568
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "リベルタ(4935)を1株(123円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小123円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは88.69%、幾何成長率は-26.99%",
+      "過去5年の年率ボラティリティは88.69%、幾何成長率は-26.93%",
       "新NISAで月1万円の配当金を得るには60,000株（約7,380,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "リベルタは単元未満株（S株・かぶミニ等）を利用することで1株（約123円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は431,086円となっています。",
+    "accumulation_strategy_analysis": "リベルタは単元未満株（S株・かぶミニ等）を利用することで1株（約123円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は431,829円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り1.63%）です。月次95%VaR（最大想定損失率）は-36.14%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 123.0
   }
 }

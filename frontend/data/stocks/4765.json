@@ -3,152 +3,152 @@
     "code": "4765",
     "name": "ＳＢＩグローバルアセットマネジメント",
     "sector": "証券、商品先物取引業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 598.0,
-    "min_s_kabu_yen": 598,
-    "unit_lot_yen": 59800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 608.0,
+    "min_s_kabu_yen": 608,
+    "unit_lot_yen": 60800,
     "dps_yen": 23.25,
-    "dividend_yield_pct": 3.89,
-    "raw_annual_return_pct": 2.45,
-    "capped_annual_return_pct": 2.45,
-    "geometric_growth_pct": -0.39,
+    "dividend_yield_pct": 3.82,
+    "raw_annual_return_pct": 3.11,
+    "capped_annual_return_pct": 3.11,
+    "geometric_growth_pct": 0.26,
     "annual_volatility_pct": 23.85,
     "max_drawdown_pct": -31.91,
     "monthly_var_95_pct": -8.48,
-    "sharpe_ratio": 0.1,
-    "quant_score": 59.9,
+    "sharpe_ratio": 0.13,
+    "quant_score": 60.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 517,
-        "nisa_required_capital_yen": 309166,
+        "nisa_required_capital_yen": 314336,
         "specific_required_shares": 648,
-        "specific_required_capital_yen": 387504
+        "specific_required_capital_yen": 393984
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2581,
-        "nisa_required_capital_yen": 1543438,
+        "nisa_required_capital_yen": 1569248,
         "specific_required_shares": 3239,
-        "specific_required_capital_yen": 1936922
+        "specific_required_capital_yen": 1969312
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5162,
-        "nisa_required_capital_yen": 3086876,
+        "nisa_required_capital_yen": 3138496,
         "specific_required_shares": 6478,
-        "specific_required_capital_yen": 3873844
+        "specific_required_capital_yen": 3938624
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15484,
-        "nisa_required_capital_yen": 9259432,
+        "nisa_required_capital_yen": 9414272,
         "specific_required_shares": 19432,
-        "specific_required_capital_yen": 11620336
+        "specific_required_capital_yen": 11814656
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25807,
-        "nisa_required_capital_yen": 15432586,
+        "nisa_required_capital_yen": 15690656,
         "specific_required_shares": 32386,
-        "specific_required_capital_yen": 19366828
+        "specific_required_capital_yen": 19690688
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122301,
-        "upper_90_yen": 152071,
-        "lower_10_yen": 98786
+        "median_yen": 122694,
+        "upper_90_yen": 152578,
+        "lower_10_yen": 99092
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248953,
-        "upper_90_yen": 337055,
-        "lower_10_yen": 185611
+        "median_yen": 250504,
+        "upper_90_yen": 339266,
+        "lower_10_yen": 186705
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 380112,
-        "upper_90_yen": 550541,
-        "lower_10_yen": 266252
+        "median_yen": 383645,
+        "upper_90_yen": 555990,
+        "lower_10_yen": 268560
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 515938,
-        "upper_90_yen": 791982,
-        "lower_10_yen": 342705
+        "median_yen": 522338,
+        "upper_90_yen": 802541,
+        "lower_10_yen": 346622
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 656597,
-        "upper_90_yen": 1061818,
-        "lower_10_yen": 416058
+        "median_yen": 666814,
+        "upper_90_yen": 1079714,
+        "lower_10_yen": 421963
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 802261,
-        "upper_90_yen": 1360970,
-        "lower_10_yen": 487010
+        "median_yen": 817316,
+        "upper_90_yen": 1388817,
+        "lower_10_yen": 495268
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 953108,
-        "upper_90_yen": 1690662,
-        "lower_10_yen": 556049
+        "median_yen": 974095,
+        "upper_90_yen": 1731488,
+        "lower_10_yen": 567018
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1109323,
-        "upper_90_yen": 2052340,
-        "lower_10_yen": 623538
+        "median_yen": 1137411,
+        "upper_90_yen": 2109626,
+        "lower_10_yen": 637572
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1271096,
-        "upper_90_yen": 2447637,
-        "lower_10_yen": 689758
+        "median_yen": 1307538,
+        "upper_90_yen": 2525356,
+        "lower_10_yen": 707208
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1438626,
-        "upper_90_yen": 2878352,
-        "lower_10_yen": 754933
+        "median_yen": 1484760,
+        "upper_90_yen": 2981011,
+        "lower_10_yen": 776150
       }
     ]
   },
   "seo": {
     "seo_title": "ＳＢＩグローバルアセットマネジメント(4765)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＳＢＩグローバルアセットマネジメント(4765)を1株(598円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＳＢＩグローバルアセットマネジメント(4765)を1株(608円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小598円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.85%、幾何成長率は-0.39%",
-      "新NISAで月1万円の配当金を得るには5,162株（約3,086,876円）が必要"
+      "最小608円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.85%、幾何成長率は0.26%",
+      "新NISAで月1万円の配当金を得るには5,162株（約3,138,496円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＳＢＩグローバルアセットマネジメントは単元未満株（S株・かぶミニ等）を利用することで1株（約598円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,438,626円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.25円（利回り3.89%）です。月次95%VaR（最大想定損失率）は-8.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＳＢＩグローバルアセットマネジメントは単元未満株（S株・かぶミニ等）を利用することで1株（約608円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,484,760円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.25円（利回り3.82%）です。月次95%VaR（最大想定損失率）は-8.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＳＢＩグローバルアセットマネジメントは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約598円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約608円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,162株（元本目安：約3,086,876円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,162株（元本目安：約3,138,496円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 598.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 608.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "1878",
     "name": "大東建託",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3427.0,
-    "min_s_kabu_yen": 3427,
-    "unit_lot_yen": 342700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3442.0,
+    "min_s_kabu_yen": 3442,
+    "unit_lot_yen": 344200,
     "dps_yen": 163.0,
-    "dividend_yield_pct": 4.76,
-    "raw_annual_return_pct": 9.5,
-    "capped_annual_return_pct": 9.5,
-    "geometric_growth_pct": 7.1,
+    "dividend_yield_pct": 4.74,
+    "raw_annual_return_pct": 9.79,
+    "capped_annual_return_pct": 9.79,
+    "geometric_growth_pct": 7.39,
     "annual_volatility_pct": 21.9,
     "max_drawdown_pct": -23.09,
     "monthly_var_95_pct": -9.39,
-    "sharpe_ratio": 0.5,
-    "quant_score": 78.5,
+    "sharpe_ratio": 0.51,
+    "quant_score": 78.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 74,
-        "nisa_required_capital_yen": 253598,
+        "nisa_required_capital_yen": 254708,
         "specific_required_shares": 93,
-        "specific_required_capital_yen": 318711
+        "specific_required_capital_yen": 320106
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 369,
-        "nisa_required_capital_yen": 1264563,
+        "nisa_required_capital_yen": 1270098,
         "specific_required_shares": 462,
-        "specific_required_capital_yen": 1583274
+        "specific_required_capital_yen": 1590204
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 737,
-        "nisa_required_capital_yen": 2525699,
+        "nisa_required_capital_yen": 2536754,
         "specific_required_shares": 924,
-        "specific_required_capital_yen": 3166548
+        "specific_required_capital_yen": 3180408
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2209,
-        "nisa_required_capital_yen": 7570243,
+        "nisa_required_capital_yen": 7603378,
         "specific_required_shares": 2772,
-        "specific_required_capital_yen": 9499644
+        "specific_required_capital_yen": 9541224
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3681,
-        "nisa_required_capital_yen": 12614787,
+        "nisa_required_capital_yen": 12670002,
         "specific_required_shares": 4620,
-        "specific_required_capital_yen": 15832740
+        "specific_required_capital_yen": 15902040
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128034,
-        "upper_90_yen": 156592,
-        "lower_10_yen": 105065
+        "median_yen": 128224,
+        "upper_90_yen": 156825,
+        "lower_10_yen": 105220
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 272185,
-        "upper_90_yen": 360874,
-        "lower_10_yen": 206894
+        "median_yen": 272976,
+        "upper_90_yen": 361951,
+        "lower_10_yen": 207478
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 434483,
-        "upper_90_yen": 614894,
-        "lower_10_yen": 310655
+        "median_yen": 436388,
+        "upper_90_yen": 617698,
+        "lower_10_yen": 311958
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 617210,
-        "upper_90_yen": 924962,
-        "lower_10_yen": 418389
+        "median_yen": 620864,
+        "upper_90_yen": 930706,
+        "lower_10_yen": 420732
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 822939,
-        "upper_90_yen": 1299354,
-        "lower_10_yen": 531478
+        "median_yen": 829120,
+        "upper_90_yen": 1309658,
+        "lower_10_yen": 535222
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1054566,
-        "upper_90_yen": 1748092,
-        "lower_10_yen": 651073
+        "median_yen": 1064221,
+        "upper_90_yen": 1765076,
+        "lower_10_yen": 656624
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1315350,
-        "upper_90_yen": 2283022,
-        "lower_10_yen": 778240
+        "median_yen": 1329628,
+        "upper_90_yen": 2309419,
+        "lower_10_yen": 786061
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1608963,
-        "upper_90_yen": 2918010,
-        "lower_10_yen": 914033
+        "median_yen": 1629247,
+        "upper_90_yen": 2957309,
+        "lower_10_yen": 924651
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1939535,
-        "upper_90_yen": 3669209,
-        "lower_10_yen": 1059532
+        "median_yen": 1967488,
+        "upper_90_yen": 3725823,
+        "lower_10_yen": 1073548
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2311721,
-        "upper_90_yen": 4555383,
-        "lower_10_yen": 1215874
+        "median_yen": 2349331,
+        "upper_90_yen": 4634848,
+        "lower_10_yen": 1233971
       }
     ]
   },
   "seo": {
-    "seo_title": "大東建託(1878)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大東建託(1878)を1株(3,427円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1878",
+    "seo_title": "【大東建託(1878)】新NISA・1株投資での配当利回り4.74%とリスク検証",
+    "meta_description": "大東建託(1878)の単元未満株定量データ。配当利回り4.74%、年間配当163円、新NISA10年積立シミュレーションの客観的指標。",
     "summary_points": [
-      "最小3,427円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.9%、幾何成長率は7.1%",
-      "新NISAで月1万円の配当金を得るには737株（約2,525,699円）が必要"
+      "単元未満株は1株約3,442円から購入可能",
+      "配当利回り4.74%、年間配当金163円のインカム",
+      "年率ボラティリティ21.90%、月次VaR-9.39%"
     ],
-    "accumulation_strategy_analysis": "大東建託は単元未満株（S株・かぶミニ等）を利用することで1株（約3,427円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,311,721円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり163.0円（利回り4.76%）です。月次95%VaR（最大想定損失率）は-9.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "賃貸住宅建設・不動産管理の大東建託(1878)は1株約3,442円から単元未満株取引が可能です。幾何平均成長率は7.39%で推移しており、月1万円枠の10年積立モデルでは737株を取得、累計元本2,536,754円に対して資産評価額中央値は2,349,331円となります。安定した賃貸管理基盤をベースとした堅実な買増しに適しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.74%と高水準で、1株あたり年間配当は163円に達します。年率ボラティリティは21.90%、月次VaR(95%)は-9.39%となっており、月次ベースでの一時的な価格調整リスクはやや大きいため、購入タイミングを長期で分散させる運用手法が合致しています。",
     "faqs": [
       {
-        "question": "大東建託は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,427円から購入可能です。"
+        "question": "1株積立で配当金はどのように還元されますか？",
+        "answer": "証券口座に保有株数(737株なら737×163円)に応じた配当金が自動的に入金されます。新NISA口座であれば全額非課税です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、737株（元本目安：約2,525,699円）が必要です。"
+        "question": "不動産セクター特有の金利上昇リスクはどう影響しますか？",
+        "answer": "金利上昇による建築需要への懸念などが月次VaR-9.39%の振れ幅に影響することがあるため、配当利回り水準と併せて市況を確認することが重要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3427.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3442.0
   }
 }

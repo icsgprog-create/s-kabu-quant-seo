@@ -3,152 +3,152 @@
     "code": "9450",
     "name": "ファイバーゲート",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 729.0,
-    "min_s_kabu_yen": 729,
-    "unit_lot_yen": 72900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 724.0,
+    "min_s_kabu_yen": 724,
+    "unit_lot_yen": 72400,
     "dps_yen": 27.0,
-    "dividend_yield_pct": 3.7,
-    "raw_annual_return_pct": -8.49,
-    "capped_annual_return_pct": -8.49,
-    "geometric_growth_pct": -15.76,
+    "dividend_yield_pct": 3.73,
+    "raw_annual_return_pct": -8.52,
+    "capped_annual_return_pct": -8.52,
+    "geometric_growth_pct": -15.79,
     "annual_volatility_pct": 38.14,
     "max_drawdown_pct": -55.62,
     "monthly_var_95_pct": -17.73,
     "sharpe_ratio": -0.34,
-    "quant_score": 36.5,
+    "quant_score": 36.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 324405,
+        "nisa_required_capital_yen": 322180,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 406782
+        "specific_required_capital_yen": 403992
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 1620567,
+        "nisa_required_capital_yen": 1609452,
         "specific_required_shares": 2789,
-        "specific_required_capital_yen": 2033181
+        "specific_required_capital_yen": 2019236
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 3240405,
+        "nisa_required_capital_yen": 3218180,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 4066362
+        "specific_required_capital_yen": 4038472
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 9720486,
+        "nisa_required_capital_yen": 9653816,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 12198357
+        "specific_required_capital_yen": 12114692
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 16200567,
+        "nisa_required_capital_yen": 16089452,
         "specific_required_shares": 27888,
-        "specific_required_capital_yen": 20330352
+        "specific_required_capital_yen": 20190912
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112479,
-        "upper_90_yen": 158948,
-        "lower_10_yen": 80493
+        "median_yen": 112480,
+        "upper_90_yen": 158950,
+        "lower_10_yen": 80494
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 212179,
-        "upper_90_yen": 341307,
-        "lower_10_yen": 135180
+        "median_yen": 212183,
+        "upper_90_yen": 341315,
+        "lower_10_yen": 135182
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 300552,
-        "upper_90_yen": 533587,
-        "lower_10_yen": 175876
+        "median_yen": 300560,
+        "upper_90_yen": 533606,
+        "lower_10_yen": 175879
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 378884,
-        "upper_90_yen": 729841,
-        "lower_10_yen": 207185
+        "median_yen": 378897,
+        "upper_90_yen": 729874,
+        "lower_10_yen": 207190
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 448317,
-        "upper_90_yen": 926374,
-        "lower_10_yen": 231742
+        "median_yen": 448336,
+        "upper_90_yen": 926425,
+        "lower_10_yen": 231748
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 509861,
-        "upper_90_yen": 1120662,
-        "lower_10_yen": 251254
+        "median_yen": 509886,
+        "upper_90_yen": 1120736,
+        "lower_10_yen": 251263
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 564413,
-        "upper_90_yen": 1310914,
-        "lower_10_yen": 266908
+        "median_yen": 564445,
+        "upper_90_yen": 1311013,
+        "lower_10_yen": 266918
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 612767,
-        "upper_90_yen": 1495843,
-        "lower_10_yen": 279560
+        "median_yen": 612805,
+        "upper_90_yen": 1495970,
+        "lower_10_yen": 279571
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 655627,
-        "upper_90_yen": 1674532,
-        "lower_10_yen": 289846
+        "median_yen": 655672,
+        "upper_90_yen": 1674689,
+        "lower_10_yen": 289859
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 693618,
-        "upper_90_yen": 1846342,
-        "lower_10_yen": 298251
+        "median_yen": 693670,
+        "upper_90_yen": 1846532,
+        "lower_10_yen": 298266
       }
     ]
   },
   "seo": {
     "seo_title": "ファイバーゲート(9450)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ファイバーゲート(9450)を1株(729円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ファイバーゲート(9450)を1株(724円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小729円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.14%、幾何成長率は-15.76%",
-      "新NISAで月1万円の配当金を得るには4,445株（約3,240,405円）が必要"
+      "最小724円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは38.14%、幾何成長率は-15.79%",
+      "新NISAで月1万円の配当金を得るには4,445株（約3,218,180円）が必要"
     ],
-    "accumulation_strategy_analysis": "ファイバーゲートは単元未満株（S株・かぶミニ等）を利用することで1株（約729円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は693,618円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り3.7%）です。月次95%VaR（最大想定損失率）は-17.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ファイバーゲートは単元未満株（S株・かぶミニ等）を利用することで1株（約724円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は693,670円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り3.73%）です。月次95%VaR（最大想定損失率）は-17.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ファイバーゲートは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約729円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約724円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約3,240,405円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約3,218,180円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 729.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 724.0
   }
 }

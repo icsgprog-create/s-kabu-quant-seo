@@ -3,152 +3,152 @@
     "code": "7602",
     "name": "レダックス",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 130.0,
-    "min_s_kabu_yen": 130,
-    "unit_lot_yen": 13000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 129.0,
+    "min_s_kabu_yen": 129,
+    "unit_lot_yen": 12900,
     "dps_yen": 1.0,
-    "dividend_yield_pct": 0.77,
-    "raw_annual_return_pct": -11.16,
-    "capped_annual_return_pct": -11.16,
-    "geometric_growth_pct": -20.72,
+    "dividend_yield_pct": 0.78,
+    "raw_annual_return_pct": -10.97,
+    "capped_annual_return_pct": -10.97,
+    "geometric_growth_pct": -20.52,
     "annual_volatility_pct": 43.71,
-    "max_drawdown_pct": -61.47,
+    "max_drawdown_pct": -61.77,
     "monthly_var_95_pct": -13.35,
-    "sharpe_ratio": -0.48,
-    "quant_score": 7.4,
+    "sharpe_ratio": -0.47,
+    "quant_score": 7.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 1560000,
+        "nisa_required_capital_yen": 1548000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 1957800
+        "specific_required_capital_yen": 1942740
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 7800000,
+        "nisa_required_capital_yen": 7740000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 9788610
+        "specific_required_capital_yen": 9713313
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 15600000,
+        "nisa_required_capital_yen": 15480000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 19577090
+        "specific_required_capital_yen": 19426497
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 360000,
-        "nisa_required_capital_yen": 46800000,
+        "nisa_required_capital_yen": 46440000,
         "specific_required_shares": 451779,
-        "specific_required_capital_yen": 58731270
+        "specific_required_capital_yen": 58279491
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 600000,
-        "nisa_required_capital_yen": 78000000,
+        "nisa_required_capital_yen": 77400000,
         "specific_required_shares": 752965,
-        "specific_required_capital_yen": 97885450
+        "specific_required_capital_yen": 97132485
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107888,
-        "upper_90_yen": 160080,
-        "lower_10_yen": 73797
+        "median_yen": 108004,
+        "upper_90_yen": 160254,
+        "lower_10_yen": 73874
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 196268,
-        "upper_90_yen": 336432,
-        "lower_10_yen": 118279
+        "median_yen": 196659,
+        "upper_90_yen": 337148,
+        "lower_10_yen": 118497
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 268666,
-        "upper_90_yen": 512734,
-        "lower_10_yen": 148086
+        "median_yen": 269431,
+        "upper_90_yen": 514346,
+        "lower_10_yen": 148460
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 327972,
-        "upper_90_yen": 682519,
-        "lower_10_yen": 168840
+        "median_yen": 329166,
+        "upper_90_yen": 685339,
+        "lower_10_yen": 169366
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 376555,
-        "upper_90_yen": 842495,
-        "lower_10_yen": 183615
+        "median_yen": 378199,
+        "upper_90_yen": 846779,
+        "lower_10_yen": 184280
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 416352,
-        "upper_90_yen": 991011,
-        "lower_10_yen": 194292
+        "median_yen": 418447,
+        "upper_90_yen": 996957,
+        "lower_10_yen": 195080
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 448953,
-        "upper_90_yen": 1127392,
-        "lower_10_yen": 202093
+        "median_yen": 451485,
+        "upper_90_yen": 1135144,
+        "lower_10_yen": 202986
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 475659,
-        "upper_90_yen": 1251572,
-        "lower_10_yen": 207841
+        "median_yen": 478604,
+        "upper_90_yen": 1261224,
+        "lower_10_yen": 208825
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 497536,
-        "upper_90_yen": 1363874,
-        "lower_10_yen": 212106
+        "median_yen": 500865,
+        "upper_90_yen": 1375475,
+        "lower_10_yen": 213165
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 515457,
-        "upper_90_yen": 1464862,
-        "lower_10_yen": 215288
+        "median_yen": 519138,
+        "upper_90_yen": 1478424,
+        "lower_10_yen": 216411
       }
     ]
   },
   "seo": {
     "seo_title": "レダックス(7602)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "レダックス(7602)を1株(130円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "レダックス(7602)を1株(129円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小130円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは43.71%、幾何成長率は-20.72%",
-      "新NISAで月1万円の配当金を得るには120,000株（約15,600,000円）が必要"
+      "最小129円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは43.71%、幾何成長率は-20.52%",
+      "新NISAで月1万円の配当金を得るには120,000株（約15,480,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "レダックスは単元未満株（S株・かぶミニ等）を利用することで1株（約130円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は515,457円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.77%）です。月次95%VaR（最大想定損失率）は-13.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "レダックスは単元未満株（S株・かぶミニ等）を利用することで1株（約129円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は519,138円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.78%）です。月次95%VaR（最大想定損失率）は-13.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "レダックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約130円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約129円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、120,000株（元本目安：約15,600,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、120,000株（元本目安：約15,480,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 130.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 129.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3461",
     "name": "パルマ",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 608.0,
-    "min_s_kabu_yen": 608,
-    "unit_lot_yen": 60800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 604.0,
+    "min_s_kabu_yen": 604,
+    "unit_lot_yen": 60400,
     "dps_yen": 13.0,
-    "dividend_yield_pct": 2.14,
-    "raw_annual_return_pct": 8.09,
-    "capped_annual_return_pct": 8.09,
-    "geometric_growth_pct": 1.07,
+    "dividend_yield_pct": 2.15,
+    "raw_annual_return_pct": 7.68,
+    "capped_annual_return_pct": 7.68,
+    "geometric_growth_pct": 0.67,
     "annual_volatility_pct": 37.45,
     "max_drawdown_pct": -50.65,
     "monthly_var_95_pct": -15.22,
-    "sharpe_ratio": 0.06,
-    "quant_score": 31.1,
+    "sharpe_ratio": 0.05,
+    "quant_score": 31.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 561792,
+        "nisa_required_capital_yen": 558096,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 704672
+        "specific_required_capital_yen": 700036
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 2806528,
+        "nisa_required_capital_yen": 2788064,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 3522144
+        "specific_required_capital_yen": 3498972
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 5612448,
+        "nisa_required_capital_yen": 5575524,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 7043680
+        "specific_required_capital_yen": 6997340
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 27693,
-        "nisa_required_capital_yen": 16837344,
+        "nisa_required_capital_yen": 16726572,
         "specific_required_shares": 34753,
-        "specific_required_capital_yen": 21129824
+        "specific_required_capital_yen": 20990812
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 46154,
-        "nisa_required_capital_yen": 28061632,
+        "nisa_required_capital_yen": 27877016,
         "specific_required_shares": 57921,
-        "specific_required_capital_yen": 35215968
+        "specific_required_capital_yen": 34984284
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122110,
-        "upper_90_yen": 172234,
-        "lower_10_yen": 87504
+        "median_yen": 121851,
+        "upper_90_yen": 171844,
+        "lower_10_yen": 87331
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248202,
-        "upper_90_yen": 400935,
-        "lower_10_yen": 157243
+        "median_yen": 247186,
+        "upper_90_yen": 399143,
+        "lower_10_yen": 156659
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 378408,
-        "upper_90_yen": 680834,
-        "lower_10_yen": 217927
+        "median_yen": 376105,
+        "upper_90_yen": 676244,
+        "lower_10_yen": 216751
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 512861,
-        "upper_90_yen": 1012709,
-        "lower_10_yen": 272472
+        "median_yen": 508710,
+        "upper_90_yen": 1003519,
+        "lower_10_yen": 270553
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 651699,
-        "upper_90_yen": 1398967,
-        "lower_10_yen": 322429
+        "median_yen": 645107,
+        "upper_90_yen": 1382936,
+        "lower_10_yen": 319638
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 795065,
-        "upper_90_yen": 1842879,
-        "lower_10_yen": 368771
+        "median_yen": 785405,
+        "upper_90_yen": 1817285,
+        "lower_10_yen": 364994
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 943108,
-        "upper_90_yen": 2348323,
-        "lower_10_yen": 412164
+        "median_yen": 929714,
+        "upper_90_yen": 2309912,
+        "lower_10_yen": 407298
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1095980,
-        "upper_90_yen": 2919685,
-        "lower_10_yen": 453091
+        "median_yen": 1078150,
+        "upper_90_yen": 2864611,
+        "lower_10_yen": 447045
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1253839,
-        "upper_90_yen": 3561808,
-        "lower_10_yen": 491921
+        "median_yen": 1230830,
+        "upper_90_yen": 3485575,
+        "lower_10_yen": 484606
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1416846,
-        "upper_90_yen": 4279979,
-        "lower_10_yen": 528938
+        "median_yen": 1387876,
+        "upper_90_yen": 4177372,
+        "lower_10_yen": 520275
       }
     ]
   },
   "seo": {
     "seo_title": "パルマ(3461)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "パルマ(3461)を1株(608円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "パルマ(3461)を1株(604円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小608円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.45%、幾何成長率は1.07%",
-      "新NISAで月1万円の配当金を得るには9,231株（約5,612,448円）が必要"
+      "最小604円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.45%、幾何成長率は0.67%",
+      "新NISAで月1万円の配当金を得るには9,231株（約5,575,524円）が必要"
     ],
-    "accumulation_strategy_analysis": "パルマは単元未満株（S株・かぶミニ等）を利用することで1株（約608円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,416,846円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り2.14%）です。月次95%VaR（最大想定損失率）は-15.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "パルマは単元未満株（S株・かぶミニ等）を利用することで1株（約604円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,387,876円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り2.15%）です。月次95%VaR（最大想定損失率）は-15.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "パルマは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約608円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約604円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約5,612,448円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約5,575,524円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 608.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 604.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "1967",
     "name": "ヤマト",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2367.0,
-    "min_s_kabu_yen": 2367,
-    "unit_lot_yen": 236700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2324.0,
+    "min_s_kabu_yen": 2324,
+    "unit_lot_yen": 232400,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 2.53,
-    "raw_annual_return_pct": 25.92,
+    "dividend_yield_pct": 2.58,
+    "raw_annual_return_pct": 25.71,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.46,
-    "annual_volatility_pct": 30.14,
+    "annual_volatility_pct": 30.15,
     "max_drawdown_pct": -25.19,
     "monthly_var_95_pct": -9.47,
-    "sharpe_ratio": 0.56,
-    "quant_score": 54.2,
+    "sharpe_ratio": 0.57,
+    "quant_score": 54.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 473400,
+        "nisa_required_capital_yen": 464800,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 594117
+        "specific_required_capital_yen": 583324
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 2367000,
+        "nisa_required_capital_yen": 2324000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 2970585
+        "specific_required_capital_yen": 2916620
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 4734000,
+        "nisa_required_capital_yen": 4648000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 5941170
+        "specific_required_capital_yen": 5833240
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 14202000,
+        "nisa_required_capital_yen": 13944000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 17823510
+        "specific_required_capital_yen": 17499720
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 23670000,
+        "nisa_required_capital_yen": 23240000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 29705850
+        "specific_required_capital_yen": 29166200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132462,
-        "upper_90_yen": 175153,
-        "lower_10_yen": 100864
+        "median_yen": 132495,
+        "upper_90_yen": 175214,
+        "lower_10_yen": 100879
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 291039,
-        "upper_90_yen": 431614,
-        "lower_10_yen": 199116
+        "median_yen": 291180,
+        "upper_90_yen": 431892,
+        "lower_10_yen": 199182
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 480879,
-        "upper_90_yen": 783501,
-        "lower_10_yen": 301657
+        "median_yen": 481233,
+        "upper_90_yen": 784247,
+        "lower_10_yen": 301818
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 708145,
-        "upper_90_yen": 1254234,
-        "lower_10_yen": 411475
+        "median_yen": 708855,
+        "upper_90_yen": 1255830,
+        "lower_10_yen": 411781
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 980216,
-        "upper_90_yen": 1874645,
-        "lower_10_yen": 530868
+        "median_yen": 981471,
+        "upper_90_yen": 1877653,
+        "lower_10_yen": 531381
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1305924,
-        "upper_90_yen": 2684087,
-        "lower_10_yen": 662002
+        "median_yen": 1307976,
+        "upper_90_yen": 2689317,
+        "lower_10_yen": 662795
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1695845,
-        "upper_90_yen": 3732301,
-        "lower_10_yen": 807115
+        "median_yen": 1699022,
+        "upper_90_yen": 3740897,
+        "lower_10_yen": 808280
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2162638,
-        "upper_90_yen": 5081865,
-        "lower_10_yen": 968637
+        "median_yen": 2167367,
+        "upper_90_yen": 5095421,
+        "lower_10_yen": 970283
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2721456,
-        "upper_90_yen": 6811301,
-        "lower_10_yen": 1149269
+        "median_yen": 2728291,
+        "upper_90_yen": 6832015,
+        "lower_10_yen": 1151528
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3390444,
-        "upper_90_yen": 9018958,
-        "lower_10_yen": 1352058
+        "median_yen": 3400094,
+        "upper_90_yen": 9049831,
+        "lower_10_yen": 1355091
       }
     ]
   },
   "seo": {
     "seo_title": "ヤマト(1967)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヤマト(1967)を1株(2,367円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ヤマト(1967)を1株(2,324円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,367円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.14%、幾何成長率は15.46%",
-      "新NISAで月1万円の配当金を得るには2,000株（約4,734,000円）が必要"
+      "最小2,324円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.15%、幾何成長率は15.46%",
+      "新NISAで月1万円の配当金を得るには2,000株（約4,648,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヤマトは単元未満株（S株・かぶミニ等）を利用することで1株（約2,367円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,390,444円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り2.53%）です。月次95%VaR（最大想定損失率）は-9.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ヤマトは単元未満株（S株・かぶミニ等）を利用することで1株（約2,324円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,400,094円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り2.58%）です。月次95%VaR（最大想定損失率）は-9.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ヤマトは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,367円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,324円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約4,734,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約4,648,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2367.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2324.0
   }
 }

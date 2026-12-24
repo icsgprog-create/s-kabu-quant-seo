@@ -3,152 +3,152 @@
     "code": "6920",
     "name": "レーザーテック",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 37900.0,
-    "min_s_kabu_yen": 37900,
-    "unit_lot_yen": 3790000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 37950.0,
+    "min_s_kabu_yen": 37950,
+    "unit_lot_yen": 3795000,
     "dps_yen": 329.0,
     "dividend_yield_pct": 0.87,
-    "raw_annual_return_pct": 3.75,
-    "capped_annual_return_pct": 3.75,
-    "geometric_growth_pct": -14.7,
-    "annual_volatility_pct": 60.75,
+    "raw_annual_return_pct": 3.0,
+    "capped_annual_return_pct": 3.0,
+    "geometric_growth_pct": -15.44,
+    "annual_volatility_pct": 60.73,
     "max_drawdown_pct": -76.65,
     "monthly_var_95_pct": -25.49,
-    "sharpe_ratio": -0.24,
+    "sharpe_ratio": -0.26,
     "quant_score": 6.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 37,
-        "nisa_required_capital_yen": 1402300,
+        "nisa_required_capital_yen": 1404150,
         "specific_required_shares": 46,
-        "specific_required_capital_yen": 1743400
+        "specific_required_capital_yen": 1745700
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 183,
-        "nisa_required_capital_yen": 6935700,
+        "nisa_required_capital_yen": 6944850,
         "specific_required_shares": 229,
-        "specific_required_capital_yen": 8679100
+        "specific_required_capital_yen": 8690550
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 365,
-        "nisa_required_capital_yen": 13833500,
+        "nisa_required_capital_yen": 13851750,
         "specific_required_shares": 458,
-        "specific_required_capital_yen": 17358200
+        "specific_required_capital_yen": 17381100
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1095,
-        "nisa_required_capital_yen": 41500500,
+        "nisa_required_capital_yen": 41555250,
         "specific_required_shares": 1374,
-        "specific_required_capital_yen": 52074600
+        "specific_required_capital_yen": 52143300
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 1824,
-        "nisa_required_capital_yen": 69129600,
+        "nisa_required_capital_yen": 69220800,
         "specific_required_shares": 2289,
-        "specific_required_capital_yen": 86753100
+        "specific_required_capital_yen": 86867550
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111425,
-        "upper_90_yen": 194120,
-        "lower_10_yen": 65803
+        "median_yen": 110990,
+        "upper_90_yen": 193252,
+        "lower_10_yen": 65584
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 208454,
-        "upper_90_yen": 448274,
-        "lower_10_yen": 103155
+        "median_yen": 206931,
+        "upper_90_yen": 444409,
+        "lower_10_yen": 102538
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 292947,
-        "upper_90_yen": 739935,
-        "lower_10_yen": 127754
+        "median_yen": 289864,
+        "upper_90_yen": 730496,
+        "lower_10_yen": 126698
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 366524,
-        "upper_90_yen": 1057837,
-        "lower_10_yen": 144844
+        "median_yen": 361551,
+        "upper_90_yen": 1040011,
+        "lower_10_yen": 143361
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 430595,
-        "upper_90_yen": 1394027,
-        "lower_10_yen": 157088
+        "median_yen": 423518,
+        "upper_90_yen": 1364908,
+        "lower_10_yen": 155213
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 486388,
-        "upper_90_yen": 1742336,
-        "lower_10_yen": 166045
+        "median_yen": 477083,
+        "upper_90_yen": 1699024,
+        "lower_10_yen": 163819
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 534973,
-        "upper_90_yen": 2097783,
-        "lower_10_yen": 172699
+        "median_yen": 523385,
+        "upper_90_yen": 2037465,
+        "lower_10_yen": 170166
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 577281,
-        "upper_90_yen": 2456278,
-        "lower_10_yen": 177700
+        "median_yen": 563409,
+        "upper_90_yen": 2376283,
+        "lower_10_yen": 174902
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 614123,
-        "upper_90_yen": 2814440,
-        "lower_10_yen": 181496
+        "median_yen": 598006,
+        "upper_90_yen": 2712284,
+        "lower_10_yen": 178470
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 646205,
-        "upper_90_yen": 3169473,
-        "lower_10_yen": 184399
+        "median_yen": 627912,
+        "upper_90_yen": 3042889,
+        "lower_10_yen": 181178
       }
     ]
   },
   "seo": {
     "seo_title": "レーザーテック(6920)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "レーザーテック(6920)を1株(37,900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "レーザーテック(6920)を1株(37,950円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小37,900円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.75%、幾何成長率は-14.7%",
-      "新NISAで月1万円の配当金を得るには365株（約13,833,500円）が必要"
+      "最小37,950円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.73%、幾何成長率は-15.44%",
+      "新NISAで月1万円の配当金を得るには365株（約13,851,750円）が必要"
     ],
-    "accumulation_strategy_analysis": "レーザーテックは単元未満株（S株・かぶミニ等）を利用することで1株（約37,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は646,205円となっています。",
+    "accumulation_strategy_analysis": "レーザーテックは単元未満株（S株・かぶミニ等）を利用することで1株（約37,950円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は627,912円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり329.0円（利回り0.87%）です。月次95%VaR（最大想定損失率）は-25.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "レーザーテックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約37,900円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約37,950円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、365株（元本目安：約13,833,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、365株（元本目安：約13,851,750円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 37900.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 37950.0
   }
 }

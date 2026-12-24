@@ -3,152 +3,153 @@
     "code": "3861",
     "name": "王子ホールディングス",
     "sector": "パルプ・紙",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 853.9,
-    "min_s_kabu_yen": 854,
-    "unit_lot_yen": 85390,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 861.5,
+    "min_s_kabu_yen": 862,
+    "unit_lot_yen": 86150,
     "dps_yen": 36.0,
-    "dividend_yield_pct": 4.22,
-    "raw_annual_return_pct": 12.2,
-    "capped_annual_return_pct": 12.2,
-    "geometric_growth_pct": 9.89,
+    "dividend_yield_pct": 4.18,
+    "raw_annual_return_pct": 12.52,
+    "capped_annual_return_pct": 12.52,
+    "geometric_growth_pct": 10.21,
     "annual_volatility_pct": 21.51,
     "max_drawdown_pct": -22.76,
     "monthly_var_95_pct": -7.9,
-    "sharpe_ratio": 0.61,
+    "sharpe_ratio": 0.62,
     "quant_score": 77.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 334,
-        "nisa_required_capital_yen": 285203,
+        "nisa_required_capital_yen": 287741,
         "specific_required_shares": 419,
-        "specific_required_capital_yen": 357784
+        "specific_required_capital_yen": 360968
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1667,
-        "nisa_required_capital_yen": 1423451,
+        "nisa_required_capital_yen": 1436120,
         "specific_required_shares": 2092,
-        "specific_required_capital_yen": 1786359
+        "specific_required_capital_yen": 1802258
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 2846903,
+        "nisa_required_capital_yen": 2872241,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 3572718
+        "specific_required_capital_yen": 3604516
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 8539000,
+        "nisa_required_capital_yen": 8615000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 10716445
+        "specific_required_capital_yen": 10811825
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16667,
-        "nisa_required_capital_yen": 14231952,
+        "nisa_required_capital_yen": 14358620,
         "specific_required_shares": 20916,
-        "specific_required_capital_yen": 17860173
+        "specific_required_capital_yen": 18019134
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129633,
-        "upper_90_yen": 158023,
-        "lower_10_yen": 106717
+        "median_yen": 129839,
+        "upper_90_yen": 158282,
+        "lower_10_yen": 106881
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 278901,
-        "upper_90_yen": 368261,
-        "lower_10_yen": 212806
+        "median_yen": 279774,
+        "upper_90_yen": 369467,
+        "lower_10_yen": 213440
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 450779,
-        "upper_90_yen": 635134,
-        "lower_10_yen": 323570
+        "median_yen": 452916,
+        "upper_90_yen": 638310,
+        "lower_10_yen": 325016
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 648689,
-        "upper_90_yen": 967796,
-        "lower_10_yen": 441366
+        "median_yen": 652855,
+        "upper_90_yen": 974391,
+        "lower_10_yen": 444016
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 876577,
-        "upper_90_yen": 1378069,
-        "lower_10_yen": 567990
+        "median_yen": 883740,
+        "upper_90_yen": 1390072,
+        "lower_10_yen": 572303
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1138981,
-        "upper_90_yen": 1880410,
-        "lower_10_yen": 705100
+        "median_yen": 1150360,
+        "upper_90_yen": 1900496,
+        "lower_10_yen": 711611
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1441131,
-        "upper_90_yen": 2492205,
-        "lower_10_yen": 854360
+        "median_yen": 1458246,
+        "upper_90_yen": 2523923,
+        "lower_10_yen": 863700
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1789046,
-        "upper_90_yen": 3234219,
-        "lower_10_yen": 1017524
+        "median_yen": 1813785,
+        "upper_90_yen": 3282218,
+        "lower_10_yen": 1030435
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2189658,
-        "upper_90_yen": 4131167,
-        "lower_10_yen": 1196486
+        "median_yen": 2224353,
+        "upper_90_yen": 4201480,
+        "lower_10_yen": 1213840
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2650949,
-        "upper_90_yen": 5212399,
-        "lower_10_yen": 1393321
+        "median_yen": 2698466,
+        "upper_90_yen": 5312796,
+        "lower_10_yen": 1416141
       }
     ]
   },
   "seo": {
-    "seo_title": "王子ホールディングス(3861)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "王子ホールディングス(3861)を1株(854円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3861",
+    "seo_title": "王子ホールディングス(3861)の配当利回り4.18%・1株投資と新NISA積立データ",
+    "meta_description": "パルプ・紙大手の王子ホールディングス(3861)を分析。1株862円、配当利回り4.18%。10年積立シミュレーション中央値269.8万円とリスク指標を解説。",
     "summary_points": [
-      "最小854円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.51%、幾何成長率は9.89%",
-      "新NISAで月1万円の配当金を得るには3,334株（約2,846,903円）が必要"
+      "1株約862円から購入可能なパルプ・紙セクターの大型株",
+      "配当利回り4.18%、年間配当金は1株あたり36.0円",
+      "新NISAで月1万円配当を目指す必要元本は約287.2万円"
     ],
-    "accumulation_strategy_analysis": "王子ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約854円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,650,949円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り4.22%）です。月次95%VaR（最大想定損失率）は-7.9%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率は10.21%、年次ボラティリティは21.51%、10年積立中央値は2,698,466円となっています。月次95%VaRが-7.90%とやや高めであるため、素材セクター特有の市況変動リスクを緩和するためのドルコスト平均法が有効です。",
+    "dividend_and_risk_commentary": "利回り4.18%と4%台の安定した配当水準を誇ります。月1万円の配当金を得るには約3,334株（約287.2万円）が必要です。パルプ価格や為替レート、原燃料コストの変動が業績に影響を与える点には注視が必要です。",
     "faqs": [
       {
-        "question": "王子ホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約854円から購入可能です。"
+        "question": "王子ホールディングスの株価と配当金は？",
+        "answer": "1株あたり約862円、年間配当金は1株36.0円（配当利回り4.18%）です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,334株（元本目安：約2,846,903円）が必要です。"
+        "question": "新NISAで月1万円の配当を得るには何株必要ですか？",
+        "answer": "年間12万円の配当達成には約3,334株が必要で、概算投資額は約287.2万円となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 853.9
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 861.5
   }
 }

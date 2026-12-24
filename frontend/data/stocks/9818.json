@@ -3,152 +3,152 @@
     "code": "9818",
     "name": "大丸エナウィン",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1509.0,
-    "min_s_kabu_yen": 1509,
-    "unit_lot_yen": 150900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1549.0,
+    "min_s_kabu_yen": 1549,
+    "unit_lot_yen": 154900,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 1.99,
-    "raw_annual_return_pct": 4.71,
-    "capped_annual_return_pct": 4.71,
-    "geometric_growth_pct": -0.98,
-    "annual_volatility_pct": 33.73,
+    "dividend_yield_pct": 1.94,
+    "raw_annual_return_pct": 5.25,
+    "capped_annual_return_pct": 5.25,
+    "geometric_growth_pct": -0.45,
+    "annual_volatility_pct": 33.75,
     "max_drawdown_pct": -39.53,
-    "monthly_var_95_pct": -10.34,
-    "sharpe_ratio": 0.0,
-    "quant_score": 32.2,
+    "monthly_var_95_pct": -10.27,
+    "sharpe_ratio": 0.01,
+    "quant_score": 32.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 603600,
+        "nisa_required_capital_yen": 619600,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 757518
+        "specific_required_capital_yen": 777598
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 3018000,
+        "nisa_required_capital_yen": 3098000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 3787590
+        "specific_required_capital_yen": 3887990
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 6036000,
+        "nisa_required_capital_yen": 6196000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 7575180
+        "specific_required_capital_yen": 7775980
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 18108000,
+        "nisa_required_capital_yen": 18588000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 22725540
+        "specific_required_capital_yen": 23327940
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 30180000,
+        "nisa_required_capital_yen": 30980000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 37874391
+        "specific_required_capital_yen": 38878351
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120657,
-        "upper_90_yen": 164297,
-        "lower_10_yen": 89382
+        "median_yen": 120974,
+        "upper_90_yen": 164780,
+        "lower_10_yen": 89589
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 242536,
-        "upper_90_yen": 372561,
-        "lower_10_yen": 160889
+        "median_yen": 243763,
+        "upper_90_yen": 374682,
+        "lower_10_yen": 161603
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 365648,
-        "upper_90_yen": 617754,
-        "lower_10_yen": 222799
+        "median_yen": 368396,
+        "upper_90_yen": 623018,
+        "lower_10_yen": 224248
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 490007,
-        "upper_90_yen": 898284,
-        "lower_10_yen": 277988
+        "median_yen": 494899,
+        "upper_90_yen": 908537,
+        "lower_10_yen": 280359
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 615625,
-        "upper_90_yen": 1213908,
-        "lower_10_yen": 328026
+        "median_yen": 623302,
+        "upper_90_yen": 1231348,
+        "lower_10_yen": 331477
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 742514,
-        "upper_90_yen": 1564997,
-        "lower_10_yen": 373918
+        "median_yen": 753632,
+        "upper_90_yen": 1592188,
+        "lower_10_yen": 378583
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 870689,
-        "upper_90_yen": 1952274,
-        "lower_10_yen": 416364
+        "median_yen": 885919,
+        "upper_90_yen": 1992167,
+        "lower_10_yen": 422361
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1000161,
-        "upper_90_yen": 2376695,
-        "lower_10_yen": 455881
+        "median_yen": 1020191,
+        "upper_90_yen": 2432648,
+        "lower_10_yen": 463312
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1130943,
-        "upper_90_yen": 2839386,
-        "lower_10_yen": 492864
+        "median_yen": 1156479,
+        "upper_90_yen": 2915193,
+        "lower_10_yen": 501822
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1263050,
-        "upper_90_yen": 3341607,
-        "lower_10_yen": 527628
+        "median_yen": 1294813,
+        "upper_90_yen": 3441520,
+        "lower_10_yen": 538195
       }
     ]
   },
   "seo": {
     "seo_title": "大丸エナウィン(9818)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大丸エナウィン(9818)を1株(1,509円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大丸エナウィン(9818)を1株(1,549円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,509円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.73%、幾何成長率は-0.98%",
-      "新NISAで月1万円の配当金を得るには4,000株（約6,036,000円）が必要"
+      "最小1,549円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.75%、幾何成長率は-0.45%",
+      "新NISAで月1万円の配当金を得るには4,000株（約6,196,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "大丸エナウィンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,509円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,263,050円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り1.99%）です。月次95%VaR（最大想定損失率）は-10.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大丸エナウィンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,549円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,294,813円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り1.94%）です。月次95%VaR（最大想定損失率）は-10.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大丸エナウィンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,509円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,549円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約6,036,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約6,196,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1509.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1549.0
   }
 }

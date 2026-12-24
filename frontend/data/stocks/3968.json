@@ -3,152 +3,152 @@
     "code": "3968",
     "name": "セグエグループ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1007.0,
-    "min_s_kabu_yen": 1007,
-    "unit_lot_yen": 100700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1010.0,
+    "min_s_kabu_yen": 1010,
+    "unit_lot_yen": 101000,
     "dps_yen": 16.0,
-    "dividend_yield_pct": 1.59,
-    "raw_annual_return_pct": 29.5,
+    "dividend_yield_pct": 1.58,
+    "raw_annual_return_pct": 30.21,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 9.16,
-    "annual_volatility_pct": 46.57,
+    "geometric_growth_pct": 9.17,
+    "annual_volatility_pct": 46.54,
     "max_drawdown_pct": -40.67,
-    "monthly_var_95_pct": -21.78,
+    "monthly_var_95_pct": -21.53,
     "sharpe_ratio": 0.21,
     "quant_score": 22.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 755250,
+        "nisa_required_capital_yen": 757500,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 948594
+        "specific_required_capital_yen": 951420
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 3776250,
+        "nisa_required_capital_yen": 3787500,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 4739949
+        "specific_required_capital_yen": 4754070
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 7552500,
+        "nisa_required_capital_yen": 7575000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 9478891
+        "specific_required_capital_yen": 9507130
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 22500,
-        "nisa_required_capital_yen": 22657500,
+        "nisa_required_capital_yen": 22725000,
         "specific_required_shares": 28237,
-        "specific_required_capital_yen": 28434659
+        "specific_required_capital_yen": 28519370
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 37500,
-        "nisa_required_capital_yen": 37762500,
+        "nisa_required_capital_yen": 37875000,
         "specific_required_shares": 47061,
-        "specific_required_capital_yen": 47390427
+        "specific_required_capital_yen": 47531610
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127253,
-        "upper_90_yen": 195990,
-        "lower_10_yen": 83992
+        "median_yen": 127258,
+        "upper_90_yen": 195953,
+        "lower_10_yen": 84012
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 268944,
-        "upper_90_yen": 493637,
-        "lower_10_yen": 151769
+        "median_yen": 268962,
+        "upper_90_yen": 493516,
+        "lower_10_yen": 151822
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 426709,
-        "upper_90_yen": 902801,
-        "lower_10_yen": 212778
+        "median_yen": 426753,
+        "upper_90_yen": 902547,
+        "lower_10_yen": 212870
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 602373,
-        "upper_90_yen": 1443678,
-        "lower_10_yen": 269948
+        "median_yen": 602458,
+        "upper_90_yen": 1443236,
+        "lower_10_yen": 270086
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 797967,
-        "upper_90_yen": 2142407,
-        "lower_10_yen": 324790
+        "median_yen": 798108,
+        "upper_90_yen": 2141712,
+        "lower_10_yen": 324979
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1015751,
-        "upper_90_yen": 3031038,
-        "lower_10_yen": 378235
+        "median_yen": 1015969,
+        "upper_90_yen": 3030018,
+        "lower_10_yen": 378481
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1258243,
-        "upper_90_yen": 4148216,
-        "lower_10_yen": 430929
+        "median_yen": 1258563,
+        "upper_90_yen": 4146790,
+        "lower_10_yen": 431239
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1528246,
-        "upper_90_yen": 5540176,
-        "lower_10_yen": 483353
+        "median_yen": 1528696,
+        "upper_90_yen": 5538252,
+        "lower_10_yen": 483733
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1828882,
-        "upper_90_yen": 7262005,
-        "lower_10_yen": 535890
+        "median_yen": 1829496,
+        "upper_90_yen": 7259482,
+        "lower_10_yen": 536345
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2163625,
-        "upper_90_yen": 9379147,
-        "lower_10_yen": 588858
+        "median_yen": 2164444,
+        "upper_90_yen": 9375917,
+        "lower_10_yen": 589395
       }
     ]
   },
   "seo": {
     "seo_title": "セグエグループ(3968)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セグエグループ(3968)を1株(1,007円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セグエグループ(3968)を1株(1,010円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,007円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.57%、幾何成長率は9.16%",
-      "新NISAで月1万円の配当金を得るには7,500株（約7,552,500円）が必要"
+      "最小1,010円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは46.54%、幾何成長率は9.17%",
+      "新NISAで月1万円の配当金を得るには7,500株（約7,575,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "セグエグループは単元未満株（S株・かぶミニ等）を利用することで1株（約1,007円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,163,625円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り1.59%）です。月次95%VaR（最大想定損失率）は-21.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セグエグループは単元未満株（S株・かぶミニ等）を利用することで1株（約1,010円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,164,444円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り1.58%）です。月次95%VaR（最大想定損失率）は-21.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セグエグループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,007円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,010円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,500株（元本目安：約7,552,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,500株（元本目安：約7,575,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1007.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1010.0
   }
 }

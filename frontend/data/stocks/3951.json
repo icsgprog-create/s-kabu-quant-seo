@@ -3,152 +3,153 @@
     "code": "3951",
     "name": "朝日印刷",
     "sector": "パルプ・紙",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 920.0,
-    "min_s_kabu_yen": 920,
-    "unit_lot_yen": 92000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 925.0,
+    "min_s_kabu_yen": 925,
+    "unit_lot_yen": 92500,
     "dps_yen": 38.0,
-    "dividend_yield_pct": 4.13,
-    "raw_annual_return_pct": 6.55,
-    "capped_annual_return_pct": 6.55,
-    "geometric_growth_pct": 5.68,
+    "dividend_yield_pct": 4.11,
+    "raw_annual_return_pct": 6.83,
+    "capped_annual_return_pct": 6.83,
+    "geometric_growth_pct": 5.97,
     "annual_volatility_pct": 13.14,
     "max_drawdown_pct": -18.09,
     "monthly_var_95_pct": -3.56,
-    "sharpe_ratio": 0.67,
-    "quant_score": 84.8,
+    "sharpe_ratio": 0.69,
+    "quant_score": 85.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 316,
-        "nisa_required_capital_yen": 290720,
+        "nisa_required_capital_yen": 292300,
         "specific_required_shares": 397,
-        "specific_required_capital_yen": 365240
+        "specific_required_capital_yen": 367225
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1579,
-        "nisa_required_capital_yen": 1452680,
+        "nisa_required_capital_yen": 1460575,
         "specific_required_shares": 1982,
-        "specific_required_capital_yen": 1823440
+        "specific_required_capital_yen": 1833350
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3158,
-        "nisa_required_capital_yen": 2905360,
+        "nisa_required_capital_yen": 2921150,
         "specific_required_shares": 3963,
-        "specific_required_capital_yen": 3645960
+        "specific_required_capital_yen": 3665775
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9474,
-        "nisa_required_capital_yen": 8716080,
+        "nisa_required_capital_yen": 8763450,
         "specific_required_shares": 11889,
-        "specific_required_capital_yen": 10937880
+        "specific_required_capital_yen": 10997325
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15790,
-        "nisa_required_capital_yen": 14526800,
+        "nisa_required_capital_yen": 14605750,
         "specific_required_shares": 19815,
-        "specific_required_capital_yen": 18229800
+        "specific_required_capital_yen": 18328875
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126602,
-        "upper_90_yen": 142766,
-        "lower_10_yen": 112416
+        "median_yen": 126784,
+        "upper_90_yen": 142969,
+        "lower_10_yen": 112578
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 266261,
-        "upper_90_yen": 314871,
-        "lower_10_yen": 225788
+        "median_yen": 267005,
+        "upper_90_yen": 315760,
+        "lower_10_yen": 226413
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 420321,
-        "upper_90_yen": 516399,
-        "lower_10_yen": 343588
+        "median_yen": 422089,
+        "upper_90_yen": 518614,
+        "lower_10_yen": 345004
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 590268,
-        "upper_90_yen": 749761,
-        "lower_10_yen": 467374
+        "median_yen": 593611,
+        "upper_90_yen": 754117,
+        "lower_10_yen": 469948
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 777740,
-        "upper_90_yen": 1018225,
-        "lower_10_yen": 598305
+        "median_yen": 783313,
+        "upper_90_yen": 1025747,
+        "lower_10_yen": 602450
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 984545,
-        "upper_90_yen": 1325706,
-        "lower_10_yen": 737413
+        "median_yen": 993123,
+        "upper_90_yen": 1337659,
+        "lower_10_yen": 743594
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1212677,
-        "upper_90_yen": 1676726,
-        "lower_10_yen": 885691
+        "median_yen": 1225170,
+        "upper_90_yen": 1694660,
+        "lower_10_yen": 894437
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1464334,
-        "upper_90_yen": 2076433,
-        "lower_10_yen": 1044148
+        "median_yen": 1481813,
+        "upper_90_yen": 2102231,
+        "lower_10_yen": 1056054
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1741942,
-        "upper_90_yen": 2530652,
-        "lower_10_yen": 1213828
+        "median_yen": 1765658,
+        "upper_90_yen": 2566587,
+        "lower_10_yen": 1229571
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2048179,
-        "upper_90_yen": 3045942,
-        "lower_10_yen": 1395835
+        "median_yen": 2079589,
+        "upper_90_yen": 3094744,
+        "lower_10_yen": 1416180
       }
     ]
   },
   "seo": {
-    "seo_title": "朝日印刷(3951)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "朝日印刷(3951)を1株(920円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3951",
+    "seo_title": "朝日印刷(3951)の単元未満株・新NISA積立と配当利回りデータ分析",
+    "meta_description": "朝日印刷(3951)の1株投資データ。配当利回り4.11%、1株約925円から投資可能。年率ボラティリティ13.14%の安定性と10年積立シミュレーション結果を客観的に解説。",
     "summary_points": [
-      "最小920円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは13.14%、幾何成長率は5.68%",
-      "新NISAで月1万円の配当金を得るには3,158株（約2,905,360円）が必要"
+      "最低投資金額は約925円と1株から手軽に積立可能",
+      "配当利回りは4.11%、1株あたり年間配当金は38.0円",
+      "年率ボラティリティは13.14%、月次VaR95%は-3.56%と値動きが比較的穏やか"
     ],
-    "accumulation_strategy_analysis": "朝日印刷は単元未満株（S株・かぶミニ等）を利用することで1株（約920円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,048,179円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり38.0円（利回り4.13%）です。月次95%VaR（最大想定損失率）は-3.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "朝日印刷は1株あたり約925円で購入可能なため、毎月の予算に応じた細かな積立投資が行いやすい銘柄です。幾何平均成長率は年率5.97%、年率ボラティリティは13.14%となっており、ディフェンシブな値動きを示しています。毎月1万円枠を活用したシミュレーションでは、累計元本約292万円に対し10年後の資産評価額の中央値が約208万円となっており、株価変動と配当を含めた長期運用のシミュレーション指標として参考になります。",
+    "dividend_and_risk_commentary": "配当利回りは4.11%、1株配当金は38.0円水準を維持しています。月次VaR(95%)は-3.56%と下落リスクのブレ幅が比較的小さい特徴を持ちますが、医薬品包装資材など原材料価格の変動や需要動向による利益率の変化には注意が必要です。",
     "faqs": [
       {
-        "question": "朝日印刷は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約920円から購入可能です。"
+        "question": "朝日印刷は1株単位(単元未満株)でいくらから買えますか？",
+        "answer": "株価約925円前後のため、単元未満株取引サービスを利用すれば1,000円未満の少額から1株単位で購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約2,905,360円）が必要です。"
+        "question": "配当の権利確定月と配当金の実績は？",
+        "answer": "年間配当金は1株あたり38.0円となっており、現行水準での配当利回りは約4.11%です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 920.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 925.0
   }
 }

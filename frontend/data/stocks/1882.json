@@ -3,152 +3,153 @@
     "code": "1882",
     "name": "東亜道路工業",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1556.0,
-    "min_s_kabu_yen": 1556,
-    "unit_lot_yen": 155600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1576.0,
+    "min_s_kabu_yen": 1576,
+    "unit_lot_yen": 157600,
     "dps_yen": 90.0,
-    "dividend_yield_pct": 5.78,
-    "raw_annual_return_pct": 27.75,
+    "dividend_yield_pct": 5.71,
+    "raw_annual_return_pct": 28.39,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 17.09,
-    "annual_volatility_pct": 24.11,
+    "geometric_growth_pct": 17.1,
+    "annual_volatility_pct": 24.1,
     "max_drawdown_pct": -22.07,
     "monthly_var_95_pct": -7.79,
-    "sharpe_ratio": 0.91,
-    "quant_score": 88.6,
+    "sharpe_ratio": 0.9,
+    "quant_score": 88.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 134,
-        "nisa_required_capital_yen": 208504,
+        "nisa_required_capital_yen": 211184,
         "specific_required_shares": 168,
-        "specific_required_capital_yen": 261408
+        "specific_required_capital_yen": 264768
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 667,
-        "nisa_required_capital_yen": 1037852,
+        "nisa_required_capital_yen": 1051192,
         "specific_required_shares": 837,
-        "specific_required_capital_yen": 1302372
+        "specific_required_capital_yen": 1319112
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1334,
-        "nisa_required_capital_yen": 2075704,
+        "nisa_required_capital_yen": 2102384,
         "specific_required_shares": 1674,
-        "specific_required_capital_yen": 2604744
+        "specific_required_capital_yen": 2638224
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 6224000,
+        "nisa_required_capital_yen": 6304000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 7811120
+        "specific_required_capital_yen": 7911520
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6667,
-        "nisa_required_capital_yen": 10373852,
+        "nisa_required_capital_yen": 10507192,
         "specific_required_shares": 8367,
-        "specific_required_capital_yen": 13019052
+        "specific_required_capital_yen": 13186392
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 136126,
-        "upper_90_yen": 170280,
-        "lower_10_yen": 109297
+        "median_yen": 136072,
+        "upper_90_yen": 170191,
+        "lower_10_yen": 109267
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 307244,
-        "upper_90_yen": 421742,
-        "lower_10_yen": 225893
+        "median_yen": 307002,
+        "upper_90_yen": 421327,
+        "lower_10_yen": 225758
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 522351,
-        "upper_90_yen": 774274,
-        "lower_10_yen": 357249
+        "median_yen": 521721,
+        "upper_90_yen": 773135,
+        "lower_10_yen": 356909
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 792755,
-        "upper_90_yen": 1258581,
-        "lower_10_yen": 508307
+        "median_yen": 791447,
+        "upper_90_yen": 1256086,
+        "lower_10_yen": 507633
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1132669,
-        "upper_90_yen": 1916049,
-        "lower_10_yen": 684121
+        "median_yen": 1130269,
+        "upper_90_yen": 1911226,
+        "lower_10_yen": 682940
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1559963,
-        "upper_90_yen": 2801393,
-        "lower_10_yen": 890420
+        "median_yen": 1555891,
+        "upper_90_yen": 2792784,
+        "lower_10_yen": 888506
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2097100,
-        "upper_90_yen": 3986499,
-        "lower_10_yen": 1133944
+        "median_yen": 2090548,
+        "upper_90_yen": 3971952,
+        "lower_10_yen": 1131002
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2772314,
-        "upper_90_yen": 5565515,
-        "lower_10_yen": 1422753
+        "median_yen": 2762172,
+        "upper_90_yen": 5541906,
+        "lower_10_yen": 1418397
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3621102,
-        "upper_90_yen": 7661515,
-        "lower_10_yen": 1766554
+        "median_yen": 3605850,
+        "upper_90_yen": 7624351,
+        "lower_10_yen": 1760282
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4688083,
-        "upper_90_yen": 10435148,
-        "lower_10_yen": 2177093
+        "median_yen": 4665661,
+        "upper_90_yen": 10378036,
+        "lower_10_yen": 2168256
       }
     ]
   },
   "seo": {
-    "seo_title": "東亜道路工業(1882)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東亜道路工業(1882)を1株(1,556円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1882",
+    "seo_title": "東亜道路工業(1882)の配当利回り5.71%と新NISA戦略",
+    "meta_description": "東亜道路工業(1882)の1株投資指標。配当利回り5.71%、年間配当90円。幾何平均成長率17.1%の積立シミュレーションとリスク特性を解説。",
     "summary_points": [
-      "最小1,556円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.11%、幾何成長率は17.09%",
-      "新NISAで月1万円の配当金を得るには1,334株（約2,075,704円）が必要"
+      "配当利回り5.71%と極めて高いインカム水準",
+      "1株約1,576円と少額から積立可能",
+      "10年積立シミュレーション中央値は466万5,661円"
     ],
-    "accumulation_strategy_analysis": "東亜道路工業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,556円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,688,083円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり90.0円（利回り5.78%）です。月次95%VaR（最大想定損失率）は-7.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株あたり約1,576円と買い付けやすい価格帯にあり、新NISAでの端株積立が容易です。過去データによる幾何平均成長率は17.1%を記録し、10年積立中央値は466万円強と高パフォーマンスです。月1万円相当の配当には約1,334株（元本約210万2,384円）が必要となります。",
+    "dividend_and_risk_commentary": "高配当5.71%が魅力である一方、年率ボラティリティは24.1%、月次VaR(95%)は-7.79%と価格変動リスクは高めです。公共投資の動向や原材料費の高騰による業績変動リスクに留意する必要があります。",
     "faqs": [
       {
-        "question": "東亜道路工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,556円から購入可能です。"
+        "question": "東亜道路工業はどのような事業を行っていますか？",
+        "answer": "独立系の大手道路舗装会社で、アスファルト合材の製造・販売や土木舗装工事を手掛けています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,334株（元本目安：約2,075,704円）が必要です。"
+        "question": "配当の権利確定月はいつですか？",
+        "answer": "配当権利確定月は主に3月末（期末配当）および9月末（中間配当）となっています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1556.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1576.0
   }
 }

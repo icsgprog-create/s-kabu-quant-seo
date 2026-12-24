@@ -3,152 +3,152 @@
     "code": "9778",
     "name": "昴",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 5860.0,
-    "min_s_kabu_yen": 5860,
-    "unit_lot_yen": 586000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 5900.0,
+    "min_s_kabu_yen": 5900,
+    "unit_lot_yen": 590000,
     "dps_yen": 120.0,
-    "dividend_yield_pct": 2.05,
-    "raw_annual_return_pct": 6.43,
-    "capped_annual_return_pct": 6.43,
-    "geometric_growth_pct": 5.02,
+    "dividend_yield_pct": 2.03,
+    "raw_annual_return_pct": 6.57,
+    "capped_annual_return_pct": 6.57,
+    "geometric_growth_pct": 5.16,
     "annual_volatility_pct": 16.81,
     "max_drawdown_pct": -32.86,
     "monthly_var_95_pct": -6.63,
-    "sharpe_ratio": 0.36,
-    "quant_score": 58.6,
+    "sharpe_ratio": 0.37,
+    "quant_score": 58.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 100,
-        "nisa_required_capital_yen": 586000,
+        "nisa_required_capital_yen": 590000,
         "specific_required_shares": 126,
-        "specific_required_capital_yen": 738360
+        "specific_required_capital_yen": 743400
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 2930000,
+        "nisa_required_capital_yen": 2950000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 3680080
+        "specific_required_capital_yen": 3705200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 5860000,
+        "nisa_required_capital_yen": 5900000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 7354300
+        "specific_required_capital_yen": 7404500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 17580000,
+        "nisa_required_capital_yen": 17700000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 22062900
+        "specific_required_capital_yen": 22213500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 29300000,
+        "nisa_required_capital_yen": 29500000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 36771500
+        "specific_required_capital_yen": 37022500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124710,
-        "upper_90_yen": 145411,
-        "lower_10_yen": 107186
+        "median_yen": 124793,
+        "upper_90_yen": 145514,
+        "lower_10_yen": 107253
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 258554,
-        "upper_90_yen": 320237,
-        "lower_10_yen": 209720
+        "median_yen": 258891,
+        "upper_90_yen": 320680,
+        "lower_10_yen": 209977
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 402202,
-        "upper_90_yen": 522757,
-        "lower_10_yen": 311649
+        "median_yen": 402988,
+        "upper_90_yen": 523844,
+        "lower_10_yen": 312218
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 556372,
-        "upper_90_yen": 754030,
-        "lower_10_yen": 414449
+        "median_yen": 557828,
+        "upper_90_yen": 756138,
+        "lower_10_yen": 415458
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 721835,
-        "upper_90_yen": 1015941,
-        "lower_10_yen": 519002
+        "median_yen": 724213,
+        "upper_90_yen": 1019529,
+        "lower_10_yen": 520586
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 899417,
-        "upper_90_yen": 1310870,
-        "lower_10_yen": 625946
+        "median_yen": 903005,
+        "upper_90_yen": 1316490,
+        "lower_10_yen": 628250
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1090007,
-        "upper_90_yen": 1641594,
-        "lower_10_yen": 735795
+        "median_yen": 1095127,
+        "upper_90_yen": 1649903,
+        "lower_10_yen": 738972
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1294557,
-        "upper_90_yen": 2011257,
-        "lower_10_yen": 848996
+        "median_yen": 1301574,
+        "upper_90_yen": 2023029,
+        "lower_10_yen": 853212
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1514090,
-        "upper_90_yen": 2423361,
-        "lower_10_yen": 965957
+        "median_yen": 1523413,
+        "upper_90_yen": 2439505,
+        "lower_10_yen": 971390
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1749703,
-        "upper_90_yen": 2881786,
-        "lower_10_yen": 1087065
+        "median_yen": 1761794,
+        "upper_90_yen": 2903363,
+        "lower_10_yen": 1093908
       }
     ]
   },
   "seo": {
     "seo_title": "昴(9778)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "昴(9778)を1株(5,860円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "昴(9778)を1株(5,900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小5,860円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.81%、幾何成長率は5.02%",
-      "新NISAで月1万円の配当金を得るには1,000株（約5,860,000円）が必要"
+      "最小5,900円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.81%、幾何成長率は5.16%",
+      "新NISAで月1万円の配当金を得るには1,000株（約5,900,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "昴は単元未満株（S株・かぶミニ等）を利用することで1株（約5,860円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,749,703円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-6.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "昴は単元未満株（S株・かぶミニ等）を利用することで1株（約5,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,761,794円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り2.03%）です。月次95%VaR（最大想定損失率）は-6.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "昴は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約5,860円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約5,900円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約5,860,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約5,900,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 5860.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 5900.0
   }
 }

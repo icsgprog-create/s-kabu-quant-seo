@@ -3,152 +3,153 @@
     "code": "1905",
     "name": "テノックス",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1393.0,
-    "min_s_kabu_yen": 1393,
-    "unit_lot_yen": 139300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1392.0,
+    "min_s_kabu_yen": 1392,
+    "unit_lot_yen": 139200,
     "dps_yen": 65.5,
-    "dividend_yield_pct": 4.7,
-    "raw_annual_return_pct": 15.31,
-    "capped_annual_return_pct": 15.31,
-    "geometric_growth_pct": 11.96,
+    "dividend_yield_pct": 4.71,
+    "raw_annual_return_pct": 15.05,
+    "capped_annual_return_pct": 15.05,
+    "geometric_growth_pct": 11.69,
     "annual_volatility_pct": 25.91,
     "max_drawdown_pct": -22.48,
     "monthly_var_95_pct": -7.54,
-    "sharpe_ratio": 0.6,
-    "quant_score": 76.8,
+    "sharpe_ratio": 0.59,
+    "quant_score": 76.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 184,
-        "nisa_required_capital_yen": 256312,
+        "nisa_required_capital_yen": 256128,
         "specific_required_shares": 230,
-        "specific_required_capital_yen": 320390
+        "specific_required_capital_yen": 320160
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 917,
-        "nisa_required_capital_yen": 1277381,
+        "nisa_required_capital_yen": 1276464,
         "specific_required_shares": 1150,
-        "specific_required_capital_yen": 1601950
+        "specific_required_capital_yen": 1600800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1833,
-        "nisa_required_capital_yen": 2553369,
+        "nisa_required_capital_yen": 2551536,
         "specific_required_shares": 2300,
-        "specific_required_capital_yen": 3203900
+        "specific_required_capital_yen": 3201600
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5497,
-        "nisa_required_capital_yen": 7657321,
+        "nisa_required_capital_yen": 7651824,
         "specific_required_shares": 6898,
-        "specific_required_capital_yen": 9608914
+        "specific_required_capital_yen": 9602016
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9161,
-        "nisa_required_capital_yen": 12761273,
+        "nisa_required_capital_yen": 12752112,
         "specific_required_shares": 11496,
-        "specific_required_capital_yen": 16013928
+        "specific_required_capital_yen": 16002432
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131482,
-        "upper_90_yen": 167070,
-        "lower_10_yen": 104001
+        "median_yen": 131291,
+        "upper_90_yen": 166810,
+        "lower_10_yen": 103860
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286798,
-        "upper_90_yen": 401826,
-        "lower_10_yen": 206912
+        "median_yen": 285976,
+        "upper_90_yen": 400584,
+        "lower_10_yen": 206365
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 470267,
-        "upper_90_yen": 713665,
-        "lower_10_yen": 314952
+        "median_yen": 468221,
+        "upper_90_yen": 710302,
+        "lower_10_yen": 313699
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 686992,
-        "upper_90_yen": 1118950,
-        "lower_10_yen": 430921
+        "median_yen": 682937,
+        "upper_90_yen": 1111770,
+        "lower_10_yen": 428610
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 943002,
-        "upper_90_yen": 1638973,
-        "lower_10_yen": 557019
+        "median_yen": 935911,
+        "upper_90_yen": 1625539,
+        "lower_10_yen": 553233
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1245418,
-        "upper_90_yen": 2300426,
-        "lower_10_yen": 695340
+        "median_yen": 1233958,
+        "upper_90_yen": 2277320,
+        "lower_10_yen": 689581
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1602651,
-        "upper_90_yen": 3136387,
-        "lower_10_yen": 848050
+        "median_yen": 1585110,
+        "upper_90_yen": 3098892,
+        "lower_10_yen": 839720
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2024637,
-        "upper_90_yen": 4187635,
-        "lower_10_yen": 1017493
+        "median_yen": 1998828,
+        "upper_90_yen": 4129329,
+        "lower_10_yen": 1005877
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2523115,
-        "upper_90_yen": 5504299,
-        "lower_10_yen": 1206263
+        "median_yen": 2486260,
+        "upper_90_yen": 5416539,
+        "lower_10_yen": 1190504
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3111950,
-        "upper_90_yen": 7147904,
-        "lower_10_yen": 1417268
+        "median_yen": 3060541,
+        "upper_90_yen": 7019154,
+        "lower_10_yen": 1396341
       }
     ]
   },
   "seo": {
-    "seo_title": "テノックス(1905)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テノックス(1905)を1株(1,393円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1905",
+    "seo_title": "テノックス(1905)の配当利回りと新NISA1株積立データ分析",
+    "meta_description": "テノックス(1905)の配当利回り4.71%、年間配当65.5円。1株1,392円から始める新NISA積立投資の運用試算とボラティリティなどのリスク指標を客観的に解説。",
     "summary_points": [
-      "最小1,393円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.91%、幾何成長率は11.96%",
-      "新NISAで月1万円の配当金を得るには1,833株（約2,553,369円）が必要"
+      "1株1,392円から売買可能な建設基礎工事の大手企業",
+      "配当利回り4.71%、1株あたり配当金65.5円の高配当水準",
+      "10年積立シミュレーション中央値は3,060,541円"
     ],
-    "accumulation_strategy_analysis": "テノックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,393円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,111,950円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.5円（利回り4.7%）です。月次95%VaR（最大想定損失率）は-7.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テノックスは1株あたり1,392円から取引可能で、初心者でも少額積立を始めやすい価格帯です。月1万円積立を実施した場合、投下元本2,551,536円に対して約1,833株が積み上がります。幾何平均成長率は11.69%であり、10年後の資産評価額中央値は3,060,541円と試算されます。建設業における市況変動の影響を抑えるためにもドルコスト平均法による時間分散が効果的です。",
+    "dividend_and_risk_commentary": "配当利回りは4.71%と高く、インカムゲイン重視の投資家にとって注目度の高い水準です。年率ボラティリティは25.91%、月次VaR（95%）は-7.54%と、価格変動リスクは標準的な建設株と同水準にあります。業績変動に伴う配当政策の推移を注視する必要があります。",
     "faqs": [
       {
-        "question": "テノックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,393円から購入可能です。"
+        "question": "テノックスの1株投資における配当収入はどの程度ですか？",
+        "answer": "1株あたりの年間配当金（DPS）は65.5円、配当利回りは約4.71%となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,833株（元本目安：約2,553,369円）が必要です。"
+        "question": "下落リスクを示すVaR数値はどのくらいですか？",
+        "answer": "月次VaR（95%信頼水準）は-7.54%となっており、通常の相場環境下で1ヶ月に想定される最大下落率の目安が約7.5%です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1393.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1392.0
   }
 }

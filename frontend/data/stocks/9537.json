@@ -3,152 +3,152 @@
     "code": "9537",
     "name": "北陸瓦斯",
     "sector": "電気・ガス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4080.0,
-    "min_s_kabu_yen": 4080,
-    "unit_lot_yen": 408000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4095.0,
+    "min_s_kabu_yen": 4095,
+    "unit_lot_yen": 409500,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 1.96,
-    "raw_annual_return_pct": 7.52,
-    "capped_annual_return_pct": 7.52,
-    "geometric_growth_pct": 4.6,
-    "annual_volatility_pct": 24.18,
+    "dividend_yield_pct": 1.95,
+    "raw_annual_return_pct": 7.31,
+    "capped_annual_return_pct": 7.31,
+    "geometric_growth_pct": 4.39,
+    "annual_volatility_pct": 24.17,
     "max_drawdown_pct": -29.11,
     "monthly_var_95_pct": -7.18,
-    "sharpe_ratio": 0.23,
-    "quant_score": 47.3,
+    "sharpe_ratio": 0.22,
+    "quant_score": 47.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 612000,
+        "nisa_required_capital_yen": 614250,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 771120
+        "specific_required_capital_yen": 773955
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 3060000,
+        "nisa_required_capital_yen": 3071250,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 3843360
+        "specific_required_capital_yen": 3857490
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 6120000,
+        "nisa_required_capital_yen": 6142500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 7682640
+        "specific_required_capital_yen": 7710885
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 18360000,
+        "nisa_required_capital_yen": 18427500,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 23043840
+        "specific_required_capital_yen": 23128560
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 30600000,
+        "nisa_required_capital_yen": 30712500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 38405040
+        "specific_required_capital_yen": 38546235
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124365,
-        "upper_90_yen": 155193,
-        "lower_10_yen": 100104
+        "median_yen": 124218,
+        "upper_90_yen": 154993,
+        "lower_10_yen": 99997
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257164,
-        "upper_90_yen": 350225,
-        "lower_10_yen": 190648
+        "median_yen": 256575,
+        "upper_90_yen": 349348,
+        "lower_10_yen": 190252
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 398971,
-        "upper_90_yen": 582644,
-        "lower_10_yen": 277237
+        "median_yen": 397606,
+        "upper_90_yen": 580455,
+        "lower_10_yen": 276382
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 550397,
-        "upper_90_yen": 853996,
-        "lower_10_yen": 361786
+        "median_yen": 547877,
+        "upper_90_yen": 849686,
+        "lower_10_yen": 360303
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 712093,
-        "upper_90_yen": 1167021,
-        "lower_10_yen": 445349
+        "median_yen": 707996,
+        "upper_90_yen": 1159590,
+        "lower_10_yen": 443068
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 884756,
-        "upper_90_yen": 1525187,
-        "lower_10_yen": 528615
+        "median_yen": 878606,
+        "upper_90_yen": 1513413,
+        "lower_10_yen": 525364
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1069131,
-        "upper_90_yen": 1932548,
-        "lower_10_yen": 612090
+        "median_yen": 1060396,
+        "upper_90_yen": 1914960,
+        "lower_10_yen": 607690
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1266011,
-        "upper_90_yen": 2393703,
-        "lower_10_yen": 696166
+        "median_yen": 1254098,
+        "upper_90_yen": 2368546,
+        "lower_10_yen": 690431
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1476245,
-        "upper_90_yen": 2913795,
-        "lower_10_yen": 781167
+        "median_yen": 1460493,
+        "upper_90_yen": 2878993,
+        "lower_10_yen": 773904
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1700738,
-        "upper_90_yen": 3498533,
-        "lower_10_yen": 867373
+        "median_yen": 1680412,
+        "upper_90_yen": 3451641,
+        "lower_10_yen": 858379
       }
     ]
   },
   "seo": {
     "seo_title": "北陸瓦斯(9537)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "北陸瓦斯(9537)を1株(4,080円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "北陸瓦斯(9537)を1株(4,095円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,080円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.18%、幾何成長率は4.6%",
-      "新NISAで月1万円の配当金を得るには1,500株（約6,120,000円）が必要"
+      "最小4,095円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.17%、幾何成長率は4.39%",
+      "新NISAで月1万円の配当金を得るには1,500株（約6,142,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "北陸瓦斯は単元未満株（S株・かぶミニ等）を利用することで1株（約4,080円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,700,738円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り1.96%）です。月次95%VaR（最大想定損失率）は-7.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "北陸瓦斯は単元未満株（S株・かぶミニ等）を利用することで1株（約4,095円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,680,412円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り1.95%）です。月次95%VaR（最大想定損失率）は-7.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "北陸瓦斯は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,080円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,095円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約6,120,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約6,142,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4080.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4095.0
   }
 }

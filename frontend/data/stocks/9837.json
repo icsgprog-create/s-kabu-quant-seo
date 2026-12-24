@@ -3,152 +3,153 @@
     "code": "9837",
     "name": "モリト",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1733.0,
-    "min_s_kabu_yen": 1733,
-    "unit_lot_yen": 173300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1748.0,
+    "min_s_kabu_yen": 1748,
+    "unit_lot_yen": 174800,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 4.33,
-    "raw_annual_return_pct": 22.15,
+    "dividend_yield_pct": 4.29,
+    "raw_annual_return_pct": 22.32,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.05,
     "annual_volatility_pct": 24.3,
     "max_drawdown_pct": -23.45,
     "monthly_var_95_pct": -6.19,
     "sharpe_ratio": 0.84,
-    "quant_score": 81.3,
+    "quant_score": 81.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 277280,
+        "nisa_required_capital_yen": 279680,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 348333
+        "specific_required_capital_yen": 351348
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 1386400,
+        "nisa_required_capital_yen": 1398400,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 1739932
+        "specific_required_capital_yen": 1754992
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 2772800,
+        "nisa_required_capital_yen": 2796800,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 3479864
+        "specific_required_capital_yen": 3509984
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 8318400,
+        "nisa_required_capital_yen": 8390400,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 10439592
+        "specific_required_capital_yen": 10529952
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 13864000,
+        "nisa_required_capital_yen": 13984000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 17399320
+        "specific_required_capital_yen": 17549920
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134986,
-        "upper_90_yen": 169104,
-        "lower_10_yen": 108229
+        "median_yen": 134957,
+        "upper_90_yen": 169071,
+        "lower_10_yen": 108205
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 302142,
-        "upper_90_yen": 415446,
-        "lower_10_yen": 221803
+        "median_yen": 302015,
+        "upper_90_yen": 415276,
+        "lower_10_yen": 221708
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 509136,
-        "upper_90_yen": 755951,
-        "lower_10_yen": 347735
+        "median_yen": 508809,
+        "upper_90_yen": 755469,
+        "lower_10_yen": 347513
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 765462,
-        "upper_90_yen": 1217091,
-        "lower_10_yen": 490295
+        "median_yen": 764791,
+        "upper_90_yen": 1216016,
+        "lower_10_yen": 489873
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1082877,
-        "upper_90_yen": 1834154,
-        "lower_10_yen": 653645
+        "median_yen": 1081661,
+        "upper_90_yen": 1832058,
+        "lower_10_yen": 652932
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1475941,
-        "upper_90_yen": 2653150,
-        "lower_10_yen": 842357
+        "median_yen": 1473901,
+        "upper_90_yen": 2649396,
+        "lower_10_yen": 841235
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1962682,
-        "upper_90_yen": 3733638,
-        "lower_10_yen": 1061692
+        "median_yen": 1959439,
+        "upper_90_yen": 3727297,
+        "lower_10_yen": 1060011
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2565425,
-        "upper_90_yen": 5152455,
-        "lower_10_yen": 1317819
+        "median_yen": 2560466,
+        "upper_90_yen": 5142192,
+        "lower_10_yen": 1315387
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3311819,
-        "upper_90_yen": 7008527,
-        "lower_10_yen": 1618041
+        "median_yen": 3304453,
+        "upper_90_yen": 6992446,
+        "lower_10_yen": 1614614
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4236097,
-        "upper_90_yen": 9429031,
-        "lower_10_yen": 1971054
+        "median_yen": 4225404,
+        "upper_90_yen": 9404464,
+        "lower_10_yen": 1966323
       }
     ]
   },
   "seo": {
-    "seo_title": "モリト(9837)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "モリト(9837)を1株(1,733円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9837",
+    "seo_title": "モリト(9837)の1株投資と配当・業績成長率データの客観的分析",
+    "meta_description": "モリト(9837)の配当利回り4.29%、年間配当75.0円、最低投資額約1,748円。幾何平均成長率17.05%と10年資産シミュレーションデータを解説。",
     "summary_points": [
-      "最小1,733円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.3%、幾何成長率は17.05%",
-      "新NISAで月1万円の配当金を得るには1,600株（約2,772,800円）が必要"
+      "1株投資は約1,748円からスタート可能",
+      "配当利回り4.29%、年間配当金75.0円",
+      "幾何平均成長率17.05%、10年積立中央値約423万円"
     ],
-    "accumulation_strategy_analysis": "モリトは単元未満株（S株・かぶミニ等）を利用することで1株（約1,733円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,236,097円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り4.33%）です。月次95%VaR（最大想定損失率）は-6.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株あたり約1,748円で取引でき、新NISA成長投資枠での単元未満株積立にも活用しやすい株価帯です。過去データに基づく幾何平均成長率は17.05%と堅調で、10年積立シミュレーション中央値は422万円超を示しています。月1万円の配当には約1,600株（必要元本約280万円）が必要となります。",
+    "dividend_and_risk_commentary": "配当利回り4.29%と高いインカムゲイン水準を維持しています。年率ボラティリティは24.30%、月次VaR(95%)は-6.19%となっており、卸売業としての安定基盤がある一方で、原材料コストや為替変動による利益率への影響に留意が必要です。",
     "faqs": [
       {
-        "question": "モリトは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,733円から購入可能です。"
+        "question": "モリトの単元未満株投資に必要な最低金額は？",
+        "answer": "1株あたり約1,748円から売買が可能です（手数料等除く）。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約2,772,800円）が必要です。"
+        "question": "配当金を月1万円得るための保有株数は？",
+        "answer": "年間12万円の配当金を得るには、1株配当75円換算で1,600株（約279.7万円相当）が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1733.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1748.0
   }
 }

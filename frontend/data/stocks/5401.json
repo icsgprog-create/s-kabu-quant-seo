@@ -3,152 +3,152 @@
     "code": "5401",
     "name": "日本製鉄",
     "sector": "鉄鋼",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 694.8,
-    "min_s_kabu_yen": 695,
-    "unit_lot_yen": 69480,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 706.0,
+    "min_s_kabu_yen": 706,
+    "unit_lot_yen": 70600,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 3.45,
-    "raw_annual_return_pct": 19.27,
-    "capped_annual_return_pct": 19.27,
-    "geometric_growth_pct": 15.72,
-    "annual_volatility_pct": 26.66,
+    "dividend_yield_pct": 3.4,
+    "raw_annual_return_pct": 19.61,
+    "capped_annual_return_pct": 19.61,
+    "geometric_growth_pct": 16.05,
+    "annual_volatility_pct": 26.67,
     "max_drawdown_pct": -24.17,
     "monthly_var_95_pct": -9.6,
-    "sharpe_ratio": 0.68,
-    "quant_score": 68.0,
+    "sharpe_ratio": 0.69,
+    "quant_score": 67.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 347400,
+        "nisa_required_capital_yen": 353000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 436334
+        "specific_required_capital_yen": 443368
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 1737000,
+        "nisa_required_capital_yen": 1765000,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 2180282
+        "specific_required_capital_yen": 2215428
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 3474000,
+        "nisa_required_capital_yen": 3530000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 4359870
+        "specific_required_capital_yen": 4430150
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 10422000,
+        "nisa_required_capital_yen": 10590000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 13079610
+        "specific_required_capital_yen": 13290450
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 17370000,
+        "nisa_required_capital_yen": 17650000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 21798655
+        "specific_required_capital_yen": 22150044
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133335,
-        "upper_90_yen": 170706,
-        "lower_10_yen": 104703
+        "median_yen": 133543,
+        "upper_90_yen": 170996,
+        "lower_10_yen": 104853
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 294847,
-        "upper_90_yen": 417850,
-        "lower_10_yen": 210422
+        "median_yen": 295762,
+        "upper_90_yen": 419263,
+        "lower_10_yen": 211016
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 490493,
-        "upper_90_yen": 755626,
-        "lower_10_yen": 323851
+        "median_yen": 492815,
+        "upper_90_yen": 759537,
+        "lower_10_yen": 325238
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 727486,
-        "upper_90_yen": 1207028,
-        "lower_10_yen": 448361
+        "median_yen": 732181,
+        "upper_90_yen": 1215563,
+        "lower_10_yen": 450966
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1014563,
-        "upper_90_yen": 1802378,
-        "lower_10_yen": 586862
+        "median_yen": 1022946,
+        "upper_90_yen": 1818716,
+        "lower_10_yen": 591211
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1362309,
-        "upper_90_yen": 2580580,
-        "lower_10_yen": 742324
+        "median_yen": 1376148,
+        "upper_90_yen": 2609346,
+        "lower_10_yen": 749068
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1783546,
-        "upper_90_yen": 3591093,
-        "lower_10_yen": 917983
+        "median_yen": 1805194,
+        "upper_90_yen": 3638899,
+        "lower_10_yen": 927930
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2293805,
-        "upper_90_yen": 4896547,
-        "lower_10_yen": 1117490
+        "median_yen": 2326370,
+        "upper_90_yen": 4972707,
+        "lower_10_yen": 1131641
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2911898,
-        "upper_90_yen": 6576058,
-        "lower_10_yen": 1345025
+        "median_yen": 2959459,
+        "upper_90_yen": 6693542,
+        "lower_10_yen": 1364618
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3660616,
-        "upper_90_yen": 8729407,
-        "lower_10_yen": 1605419
+        "median_yen": 3728492,
+        "upper_90_yen": 8906102,
+        "lower_10_yen": 1631983
       }
     ]
   },
   "seo": {
     "seo_title": "日本製鉄(5401)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本製鉄(5401)を1株(695円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本製鉄(5401)を1株(706円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小695円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.66%、幾何成長率は15.72%",
-      "新NISAで月1万円の配当金を得るには5,000株（約3,474,000円）が必要"
+      "最小706円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.67%、幾何成長率は16.05%",
+      "新NISAで月1万円の配当金を得るには5,000株（約3,530,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本製鉄は単元未満株（S株・かぶミニ等）を利用することで1株（約695円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,660,616円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り3.45%）です。月次95%VaR（最大想定損失率）は-9.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本製鉄は単元未満株（S株・かぶミニ等）を利用することで1株（約706円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,728,492円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り3.4%）です。月次95%VaR（最大想定損失率）は-9.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本製鉄は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約695円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約706円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約3,474,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約3,530,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 694.8
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 706.0
   }
 }

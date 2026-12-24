@@ -3,152 +3,153 @@
     "code": "7914",
     "name": "共同印刷",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1620.0,
-    "min_s_kabu_yen": 1620,
-    "unit_lot_yen": 162000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1647.0,
+    "min_s_kabu_yen": 1647,
+    "unit_lot_yen": 164700,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 4.94,
-    "raw_annual_return_pct": 19.3,
-    "capped_annual_return_pct": 19.3,
-    "geometric_growth_pct": 15.9,
-    "annual_volatility_pct": 26.09,
+    "dividend_yield_pct": 4.86,
+    "raw_annual_return_pct": 20.39,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 16.61,
+    "annual_volatility_pct": 26.04,
     "max_drawdown_pct": -22.71,
-    "monthly_var_95_pct": -8.46,
-    "sharpe_ratio": 0.76,
-    "quant_score": 82.4,
+    "monthly_var_95_pct": -8.43,
+    "sharpe_ratio": 0.79,
+    "quant_score": 82.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 243000,
+        "nisa_required_capital_yen": 247050,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 306180
+        "specific_required_capital_yen": 311283
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 1215000,
+        "nisa_required_capital_yen": 1235250,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 1526040
+        "specific_required_capital_yen": 1551474
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 2430000,
+        "nisa_required_capital_yen": 2470500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 3050460
+        "specific_required_capital_yen": 3101301
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 7290000,
+        "nisa_required_capital_yen": 7411500,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 9149760
+        "specific_required_capital_yen": 9302256
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 12150000,
+        "nisa_required_capital_yen": 12352500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 15249060
+        "specific_required_capital_yen": 15503211
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134579,
-        "upper_90_yen": 171430,
-        "lower_10_yen": 106191
+        "median_yen": 135054,
+        "upper_90_yen": 171981,
+        "lower_10_yen": 106597
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300334,
-        "upper_90_yen": 422789,
-        "lower_10_yen": 215661
+        "median_yen": 302447,
+        "upper_90_yen": 425649,
+        "lower_10_yen": 217225
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 504487,
-        "upper_90_yen": 771169,
-        "lower_10_yen": 335405
+        "median_yen": 509921,
+        "upper_90_yen": 779372,
+        "lower_10_yen": 339029
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 755934,
-        "upper_90_yen": 1243540,
-        "lower_10_yen": 469340
+        "median_yen": 767076,
+        "upper_90_yen": 1261933,
+        "lower_10_yen": 476154
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1065630,
-        "upper_90_yen": 1875831,
-        "lower_10_yen": 621106
+        "median_yen": 1085805,
+        "upper_90_yen": 1911847,
+        "lower_10_yen": 632544
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1447070,
-        "upper_90_yen": 2714796,
-        "lower_10_yen": 794602
+        "median_yen": 1480854,
+        "upper_90_yen": 2779532,
+        "lower_10_yen": 812480
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1916873,
-        "upper_90_yen": 3820822,
-        "lower_10_yen": 994230
+        "median_yen": 1970497,
+        "upper_90_yen": 3930509,
+        "lower_10_yen": 1020855
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2495510,
-        "upper_90_yen": 5271612,
-        "lower_10_yen": 1225085
+        "median_yen": 2577384,
+        "upper_90_yen": 5449636,
+        "lower_10_yen": 1263379
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3208192,
-        "upper_90_yen": 7166945,
-        "lower_10_yen": 1493139
+        "median_yen": 3329590,
+        "upper_90_yen": 7446582,
+        "lower_10_yen": 1546794
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4085972,
-        "upper_90_yen": 9634738,
-        "lower_10_yen": 1805436
+        "median_yen": 4261910,
+        "upper_90_yen": 10062859,
+        "lower_10_yen": 1879110
       }
     ]
   },
   "seo": {
-    "seo_title": "共同印刷(7914)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "共同印刷(7914)を1株(1,620円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7914",
+    "seo_title": "共同印刷(7914)の新NISA・1株配当利回り4.86%とリスク分析",
+    "meta_description": "共同印刷(7914)の単元未満株投資データ。利回り4.86%、DPS80円、幾何平均成長率16.61%。10年積立中央値約426万円と新NISAでの配当設計を検証。",
     "summary_points": [
-      "最小1,620円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.09%、幾何成長率は15.9%",
-      "新NISAで月1万円の配当金を得るには1,500株（約2,430,000円）が必要"
+      "最低投資金額1,647円、配当利回りは4.86%",
+      "幾何平均成長率16.61%、10年積立中央値は4,261,910円",
+      "月次VaR(95%)は-8.43%、価格変動リスクに留意"
     ],
-    "accumulation_strategy_analysis": "共同印刷は単元未満株（S株・かぶミニ等）を利用することで1株（約1,620円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,085,972円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り4.94%）です。月次95%VaR（最大想定損失率）は-8.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "印刷大手の共同印刷は、最低投資額1,647円から1株投資が可能です。幾何平均成長率は16.61%と堅調で、10年積立シミュレーション中央値は4,261,910円を記録しています。月1万円配当を目指す場合の想定必要株数は1,500株（約2,470,500円）です。新NISAの成長投資枠で定期的な買付を行う運用シナリオが考えられます。",
+    "dividend_and_risk_commentary": "配当利回りは4.86%、1株配当は80.0円です。一方、年率ボラティリティは26.04%、月次VaR(95%)は-8.43%と、短期的には下振れリスクがやや大きい点に留意が必要です。原材料価格の変動やデジタル化に伴う出版印刷需要の変化が事業リスク要因となります。",
     "faqs": [
       {
-        "question": "共同印刷は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,620円から購入可能です。"
+        "question": "共同印刷は1株いくらで購入できますか？",
+        "answer": "単元未満株取引を通じて、約1,647円から購入できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約2,430,000円）が必要です。"
+        "question": "新NISAで月1万円の配当を得るための基準は？",
+        "answer": "1株80円配当の場合、1,500株（約2,470,500円）の保有で月1万円（年間12万円）の配当となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1620.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1647.0
   }
 }

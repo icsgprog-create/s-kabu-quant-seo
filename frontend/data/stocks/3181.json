@@ -3,152 +3,152 @@
     "code": "3181",
     "name": "買取王国",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1011.0,
-    "min_s_kabu_yen": 1011,
-    "unit_lot_yen": 101100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1021.0,
+    "min_s_kabu_yen": 1021,
+    "unit_lot_yen": 102100,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 0.99,
-    "raw_annual_return_pct": 26.19,
+    "dividend_yield_pct": 0.98,
+    "raw_annual_return_pct": 26.91,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 11.12,
-    "annual_volatility_pct": 42.15,
+    "annual_volatility_pct": 42.13,
     "max_drawdown_pct": -57.31,
     "monthly_var_95_pct": -14.82,
     "sharpe_ratio": 0.26,
-    "quant_score": 22.4,
+    "quant_score": 22.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1213200,
+        "nisa_required_capital_yen": 1225200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1522566
+        "specific_required_capital_yen": 1537626
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6066000,
+        "nisa_required_capital_yen": 6126000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 7612830
+        "specific_required_capital_yen": 7688130
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 12132000,
+        "nisa_required_capital_yen": 12252000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 15225660
+        "specific_required_capital_yen": 15376260
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 36396000,
+        "nisa_required_capital_yen": 36756000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 45674958
+        "specific_required_capital_yen": 46126738
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 60660000,
+        "nisa_required_capital_yen": 61260000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 76125267
+        "specific_required_capital_yen": 76878237
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128211,
-        "upper_90_yen": 189489,
-        "lower_10_yen": 87924
+        "median_yen": 128209,
+        "upper_90_yen": 189458,
+        "lower_10_yen": 87935
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 272925,
-        "upper_90_yen": 472815,
-        "lower_10_yen": 162132
+        "median_yen": 272916,
+        "upper_90_yen": 472698,
+        "lower_10_yen": 162158
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 436264,
-        "upper_90_yen": 859821,
-        "lower_10_yen": 231236
+        "median_yen": 436242,
+        "upper_90_yen": 859549,
+        "lower_10_yen": 231278
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 620626,
-        "upper_90_yen": 1370040,
-        "lower_10_yen": 297967
+        "median_yen": 620584,
+        "upper_90_yen": 1369518,
+        "lower_10_yen": 298028
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 828717,
-        "upper_90_yen": 2028837,
-        "lower_10_yen": 363783
+        "median_yen": 828647,
+        "upper_90_yen": 2027939,
+        "lower_10_yen": 363863
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1063591,
-        "upper_90_yen": 2867512,
-        "lower_10_yen": 429632
+        "median_yen": 1063482,
+        "upper_90_yen": 2866072,
+        "lower_10_yen": 429733
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1328696,
-        "upper_90_yen": 3924083,
-        "lower_10_yen": 496211
+        "median_yen": 1328534,
+        "upper_90_yen": 3921886,
+        "lower_10_yen": 496333
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1627921,
-        "upper_90_yen": 5244398,
-        "lower_10_yen": 564079
+        "median_yen": 1627691,
+        "upper_90_yen": 5241164,
+        "lower_10_yen": 564224
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1965660,
-        "upper_90_yen": 6883527,
-        "lower_10_yen": 633719
+        "median_yen": 1965342,
+        "upper_90_yen": 6878898,
+        "lower_10_yen": 633886
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2346868,
-        "upper_90_yen": 8907445,
-        "lower_10_yen": 705565
+        "median_yen": 2346441,
+        "upper_90_yen": 8900964,
+        "lower_10_yen": 705757
       }
     ]
   },
   "seo": {
     "seo_title": "買取王国(3181)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "買取王国(3181)を1株(1,011円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "買取王国(3181)を1株(1,021円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,011円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.15%、幾何成長率は11.12%",
-      "新NISAで月1万円の配当金を得るには12,000株（約12,132,000円）が必要"
+      "最小1,021円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.13%、幾何成長率は11.12%",
+      "新NISAで月1万円の配当金を得るには12,000株（約12,252,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "買取王国は単元未満株（S株・かぶミニ等）を利用することで1株（約1,011円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,346,868円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.99%）です。月次95%VaR（最大想定損失率）は-14.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "買取王国は単元未満株（S株・かぶミニ等）を利用することで1株（約1,021円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,346,441円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.98%）です。月次95%VaR（最大想定損失率）は-14.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "買取王国は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,011円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,021円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約12,132,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約12,252,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1011.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1021.0
   }
 }

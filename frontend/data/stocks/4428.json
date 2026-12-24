@@ -3,19 +3,19 @@
     "code": "4428",
     "name": "シノプス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 598.0,
     "min_s_kabu_yen": 598,
     "unit_lot_yen": 59800,
     "dps_yen": 16.0,
     "dividend_yield_pct": 2.68,
-    "raw_annual_return_pct": -12.74,
-    "capped_annual_return_pct": -12.74,
-    "geometric_growth_pct": -20.83,
-    "annual_volatility_pct": 40.23,
+    "raw_annual_return_pct": -12.18,
+    "capped_annual_return_pct": -12.18,
+    "geometric_growth_pct": -20.27,
+    "annual_volatility_pct": 40.21,
     "max_drawdown_pct": -57.66,
-    "monthly_var_95_pct": -15.34,
-    "sharpe_ratio": -0.48,
+    "monthly_var_95_pct": -15.24,
+    "sharpe_ratio": -0.46,
     "quant_score": 26.2,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 108908,
-        "upper_90_yen": 156600,
-        "lower_10_yen": 76696
+        "median_yen": 109234,
+        "upper_90_yen": 157069,
+        "lower_10_yen": 76923
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 199734,
-        "upper_90_yen": 328158,
-        "lower_10_yen": 124955
+        "median_yen": 200849,
+        "upper_90_yen": 330085,
+        "lower_10_yen": 125612
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 275478,
-        "upper_90_yen": 500013,
-        "lower_10_yen": 158412
+        "median_yen": 277687,
+        "upper_90_yen": 504367,
+        "lower_10_yen": 159562
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 338647,
-        "upper_90_yen": 666346,
-        "lower_10_yen": 182439
+        "median_yen": 342131,
+        "upper_90_yen": 673994,
+        "lower_10_yen": 184084
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 391327,
-        "upper_90_yen": 824128,
-        "lower_10_yen": 200049
+        "median_yen": 396181,
+        "upper_90_yen": 835805,
+        "lower_10_yen": 202160
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 435260,
-        "upper_90_yen": 971771,
-        "lower_10_yen": 213135
+        "median_yen": 441513,
+        "upper_90_yen": 988071,
+        "lower_10_yen": 215669
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 471898,
-        "upper_90_yen": 1108548,
-        "lower_10_yen": 222957
+        "median_yen": 479533,
+        "upper_90_yen": 1129924,
+        "lower_10_yen": 225868
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 502453,
-        "upper_90_yen": 1234273,
-        "lower_10_yen": 230389
+        "median_yen": 511420,
+        "upper_90_yen": 1261051,
+        "lower_10_yen": 233628
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 527935,
-        "upper_90_yen": 1349115,
-        "lower_10_yen": 236046
+        "median_yen": 538164,
+        "upper_90_yen": 1381503,
+        "lower_10_yen": 239570
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 549186,
-        "upper_90_yen": 1453474,
-        "lower_10_yen": 240376
+        "median_yen": 560594,
+        "upper_90_yen": 1491577,
+        "lower_10_yen": 244143
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "シノプス(4428)を1株(598円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小598円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.23%、幾何成長率は-20.83%",
+      "過去5年の年率ボラティリティは40.21%、幾何成長率は-20.27%",
       "新NISAで月1万円の配当金を得るには7,500株（約4,485,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "シノプスは単元未満株（S株・かぶミニ等）を利用することで1株（約598円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は549,186円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り2.68%）です。月次95%VaR（最大想定損失率）は-15.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "シノプスは単元未満株（S株・かぶミニ等）を利用することで1株（約598円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は560,594円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り2.68%）です。月次95%VaR（最大想定損失率）は-15.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "シノプスは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 598.0
   }
 }

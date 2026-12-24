@@ -3,20 +3,20 @@
     "code": "5905",
     "name": "日本製罐",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1360.0,
     "min_s_kabu_yen": 1360,
     "unit_lot_yen": 136000,
     "dps_yen": 20.0,
     "dividend_yield_pct": 1.47,
-    "raw_annual_return_pct": 5.69,
-    "capped_annual_return_pct": 5.69,
-    "geometric_growth_pct": 2.39,
+    "raw_annual_return_pct": 5.84,
+    "capped_annual_return_pct": 5.84,
+    "geometric_growth_pct": 2.54,
     "annual_volatility_pct": 25.67,
     "max_drawdown_pct": -37.37,
     "monthly_var_95_pct": -12.1,
-    "sharpe_ratio": 0.11,
-    "quant_score": 38.9,
+    "sharpe_ratio": 0.12,
+    "quant_score": 39.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122545,
-        "upper_90_yen": 154974,
-        "lower_10_yen": 97389
+        "median_yen": 122646,
+        "upper_90_yen": 155103,
+        "lower_10_yen": 97469
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249915,
-        "upper_90_yen": 346495,
-        "lower_10_yen": 182222
+        "median_yen": 250314,
+        "upper_90_yen": 347068,
+        "lower_10_yen": 182502
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 382301,
-        "upper_90_yen": 570176,
-        "lower_10_yen": 260645
+        "median_yen": 383211,
+        "upper_90_yen": 571604,
+        "lower_10_yen": 261230
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 519901,
-        "upper_90_yen": 825787,
-        "lower_10_yen": 334764
+        "median_yen": 521551,
+        "upper_90_yen": 828578,
+        "lower_10_yen": 335751
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 662920,
-        "upper_90_yen": 1114181,
-        "lower_10_yen": 405724
+        "median_yen": 665556,
+        "upper_90_yen": 1118946,
+        "lower_10_yen": 407204
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 811570,
-        "upper_90_yen": 1436757,
-        "lower_10_yen": 474254
+        "median_yen": 815459,
+        "upper_90_yen": 1444219,
+        "lower_10_yen": 476315
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 966075,
-        "upper_90_yen": 1795269,
-        "lower_10_yen": 540862
+        "median_yen": 971501,
+        "upper_90_yen": 1806273,
+        "lower_10_yen": 543591
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1126664,
-        "upper_90_yen": 2191749,
-        "lower_10_yen": 605926
+        "median_yen": 1133933,
+        "upper_90_yen": 2207274,
+        "lower_10_yen": 609407
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1293577,
-        "upper_90_yen": 2628469,
-        "lower_10_yen": 669736
+        "median_yen": 1303018,
+        "upper_90_yen": 2649641,
+        "lower_10_yen": 674052
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1467063,
-        "upper_90_yen": 3107923,
-        "lower_10_yen": 732525
+        "median_yen": 1479027,
+        "upper_90_yen": 3136026,
+        "lower_10_yen": 737760
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "日本製罐(5905)を1株(1,360円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,360円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.67%、幾何成長率は2.39%",
+      "過去5年の年率ボラティリティは25.67%、幾何成長率は2.54%",
       "新NISAで月1万円の配当金を得るには6,000株（約8,160,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本製罐は単元未満株（S株・かぶミニ等）を利用することで1株（約1,360円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,467,063円となっています。",
+    "accumulation_strategy_analysis": "日本製罐は単元未満株（S株・かぶミニ等）を利用することで1株（約1,360円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,479,027円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.47%）です。月次95%VaR（最大想定損失率）は-12.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1360.0
   }
 }

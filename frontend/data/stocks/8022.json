@@ -3,152 +3,152 @@
     "code": "8022",
     "name": "美津濃",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3785.0,
-    "min_s_kabu_yen": 3785,
-    "unit_lot_yen": 378500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3800.0,
+    "min_s_kabu_yen": 3800,
+    "unit_lot_yen": 380000,
     "dps_yen": 68.0,
-    "dividend_yield_pct": 1.8,
-    "raw_annual_return_pct": 35.01,
+    "dividend_yield_pct": 1.79,
+    "raw_annual_return_pct": 35.16,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 13.41,
-    "annual_volatility_pct": 36.3,
+    "annual_volatility_pct": 36.29,
     "max_drawdown_pct": -34.65,
     "monthly_var_95_pct": -10.09,
     "sharpe_ratio": 0.39,
-    "quant_score": 37.9,
+    "quant_score": 37.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 177,
-        "nisa_required_capital_yen": 669945,
+        "nisa_required_capital_yen": 672600,
         "specific_required_shares": 222,
-        "specific_required_capital_yen": 840270
+        "specific_required_capital_yen": 843600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 883,
-        "nisa_required_capital_yen": 3342155,
+        "nisa_required_capital_yen": 3355400,
         "specific_required_shares": 1108,
-        "specific_required_capital_yen": 4193780
+        "specific_required_capital_yen": 4210400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 6680525,
+        "nisa_required_capital_yen": 6707000,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 8383775
+        "specific_required_capital_yen": 8417000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5295,
-        "nisa_required_capital_yen": 20041575,
+        "nisa_required_capital_yen": 20121000,
         "specific_required_shares": 6644,
-        "specific_required_capital_yen": 25147540
+        "specific_required_capital_yen": 25247200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8824,
-        "nisa_required_capital_yen": 33398840,
+        "nisa_required_capital_yen": 33531200,
         "specific_required_shares": 11074,
-        "specific_required_capital_yen": 41915090
+        "specific_required_capital_yen": 42081200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130430,
-        "upper_90_yen": 182608,
-        "lower_10_yen": 94092
+        "median_yen": 130425,
+        "upper_90_yen": 182599,
+        "lower_10_yen": 94089
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282286,
-        "upper_90_yen": 453507,
-        "lower_10_yen": 179468
+        "median_yen": 282265,
+        "upper_90_yen": 453468,
+        "lower_10_yen": 179456
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 459088,
-        "upper_90_yen": 825218,
-        "lower_10_yen": 263711
+        "median_yen": 459036,
+        "upper_90_yen": 825108,
+        "lower_10_yen": 263686
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 664934,
-        "upper_90_yen": 1319922,
-        "lower_10_yen": 349472
+        "median_yen": 664831,
+        "upper_90_yen": 1319685,
+        "lower_10_yen": 349427
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 904596,
-        "upper_90_yen": 1966614,
-        "lower_10_yen": 438377
+        "median_yen": 904418,
+        "upper_90_yen": 1966164,
+        "lower_10_yen": 438306
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1183628,
-        "upper_90_yen": 2801742,
-        "lower_10_yen": 531682
+        "median_yen": 1183342,
+        "upper_90_yen": 2800957,
+        "lower_10_yen": 531577
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1508497,
-        "upper_90_yen": 3870553,
-        "lower_10_yen": 630495
+        "median_yen": 1508065,
+        "upper_90_yen": 3869267,
+        "lower_10_yen": 630346
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1886734,
-        "upper_90_yen": 5228910,
-        "lower_10_yen": 735879
+        "median_yen": 1886105,
+        "upper_90_yen": 5226890,
+        "lower_10_yen": 735677
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2327106,
-        "upper_90_yen": 6945548,
-        "lower_10_yen": 848907
+        "median_yen": 2326218,
+        "upper_90_yen": 6942479,
+        "lower_10_yen": 848641
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2839820,
-        "upper_90_yen": 9104856,
-        "lower_10_yen": 970705
+        "median_yen": 2838594,
+        "upper_90_yen": 9100319,
+        "lower_10_yen": 970361
       }
     ]
   },
   "seo": {
     "seo_title": "美津濃(8022)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "美津濃(8022)を1株(3,785円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "美津濃(8022)を1株(3,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,785円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.3%、幾何成長率は13.41%",
-      "新NISAで月1万円の配当金を得るには1,765株（約6,680,525円）が必要"
+      "最小3,800円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.29%、幾何成長率は13.41%",
+      "新NISAで月1万円の配当金を得るには1,765株（約6,707,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "美津濃は単元未満株（S株・かぶミニ等）を利用することで1株（約3,785円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,839,820円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.0円（利回り1.8%）です。月次95%VaR（最大想定損失率）は-10.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "美津濃は単元未満株（S株・かぶミニ等）を利用することで1株（約3,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,838,594円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.0円（利回り1.79%）です。月次95%VaR（最大想定損失率）は-10.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "美津濃は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,785円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,800円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,765株（元本目安：約6,680,525円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,765株（元本目安：約6,707,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3785.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3800.0
   }
 }

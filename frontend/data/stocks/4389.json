@@ -3,20 +3,20 @@
     "code": "4389",
     "name": "プロパティデータバンク",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1156.0,
     "min_s_kabu_yen": 1156,
     "unit_lot_yen": 115600,
     "dps_yen": 32.0,
     "dividend_yield_pct": 2.77,
-    "raw_annual_return_pct": 10.43,
-    "capped_annual_return_pct": 10.43,
-    "geometric_growth_pct": 0.56,
-    "annual_volatility_pct": 44.44,
+    "raw_annual_return_pct": 9.58,
+    "capped_annual_return_pct": 9.58,
+    "geometric_growth_pct": -0.28,
+    "annual_volatility_pct": 44.4,
     "max_drawdown_pct": -55.09,
     "monthly_var_95_pct": -15.81,
-    "sharpe_ratio": 0.05,
-    "quant_score": 29.0,
+    "sharpe_ratio": 0.03,
+    "quant_score": 28.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122189,
-        "upper_90_yen": 183977,
-        "lower_10_yen": 82383
+        "median_yen": 121632,
+        "upper_90_yen": 183017,
+        "lower_10_yen": 82061
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248515,
-        "upper_90_yen": 440094,
-        "lower_10_yen": 144967
+        "median_yen": 246331,
+        "upper_90_yen": 435632,
+        "lower_10_yen": 143889
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 379117,
-        "upper_90_yen": 763977,
-        "lower_10_yen": 197771
+        "median_yen": 374174,
+        "upper_90_yen": 752370,
+        "lower_10_yen": 195626
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 514140,
-        "upper_90_yen": 1158476,
-        "lower_10_yen": 244073
+        "median_yen": 505239,
+        "upper_90_yen": 1134891,
+        "lower_10_yen": 240618
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 653735,
-        "upper_90_yen": 1628523,
-        "lower_10_yen": 285591
+        "median_yen": 639608,
+        "upper_90_yen": 1586802,
+        "lower_10_yen": 280630
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 798054,
-        "upper_90_yen": 2180263,
-        "lower_10_yen": 323387
+        "median_yen": 777365,
+        "upper_90_yen": 2112765,
+        "lower_10_yen": 316755
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 947260,
-        "upper_90_yen": 2820788,
-        "lower_10_yen": 358179
+        "median_yen": 918595,
+        "upper_90_yen": 2718201,
+        "lower_10_yen": 349733
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1101516,
-        "upper_90_yen": 3558038,
-        "lower_10_yen": 390483
+        "median_yen": 1063385,
+        "upper_90_yen": 3409173,
+        "lower_10_yen": 380100
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1260995,
-        "upper_90_yen": 4400774,
-        "lower_10_yen": 420686
+        "median_yen": 1211826,
+        "upper_90_yen": 4192339,
+        "lower_10_yen": 408257
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1425872,
-        "upper_90_yen": 5358589,
-        "lower_10_yen": 449088
+        "median_yen": 1364008,
+        "upper_90_yen": 5074936,
+        "lower_10_yen": 434516
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "プロパティデータバンク(4389)を1株(1,156円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,156円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.44%、幾何成長率は0.56%",
+      "過去5年の年率ボラティリティは44.4%、幾何成長率は-0.28%",
       "新NISAで月1万円の配当金を得るには3,750株（約4,335,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "プロパティデータバンクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,156円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,425,872円となっています。",
+    "accumulation_strategy_analysis": "プロパティデータバンクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,156円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,364,008円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.0円（利回り2.77%）です。月次95%VaR（最大想定損失率）は-15.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1156.0
   }
 }

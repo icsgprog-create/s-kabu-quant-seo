@@ -3,20 +3,20 @@
     "code": "7896",
     "name": "セブン工業",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 498.0,
     "min_s_kabu_yen": 498,
     "unit_lot_yen": 49800,
     "dps_yen": 20.0,
     "dividend_yield_pct": 4.02,
-    "raw_annual_return_pct": 3.54,
-    "capped_annual_return_pct": 3.54,
-    "geometric_growth_pct": 1.53,
-    "annual_volatility_pct": 20.02,
+    "raw_annual_return_pct": 2.72,
+    "capped_annual_return_pct": 2.72,
+    "geometric_growth_pct": 0.73,
+    "annual_volatility_pct": 19.94,
     "max_drawdown_pct": -22.21,
     "monthly_var_95_pct": -5.93,
-    "sharpe_ratio": 0.23,
-    "quant_score": 67.8,
+    "sharpe_ratio": 0.19,
+    "quant_score": 66.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123677,
-        "upper_90_yen": 148505,
-        "lower_10_yen": 103315
+        "median_yen": 123139,
+        "upper_90_yen": 147728,
+        "lower_10_yen": 102954
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254409,
-        "upper_90_yen": 328204,
-        "lower_10_yen": 198508
+        "median_yen": 252267,
+        "upper_90_yen": 324978,
+        "lower_10_yen": 197108
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 392599,
-        "upper_90_yen": 536241,
-        "lower_10_yen": 290351
+        "median_yen": 387676,
+        "upper_90_yen": 528475,
+        "lower_10_yen": 287259
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 538672,
-        "upper_90_yen": 773025,
-        "lower_10_yen": 380500
+        "median_yen": 529671,
+        "upper_90_yen": 758180,
+        "lower_10_yen": 375069
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 693079,
-        "upper_90_yen": 1039856,
-        "lower_10_yen": 469877
+        "median_yen": 678572,
+        "upper_90_yen": 1014910,
+        "lower_10_yen": 461456
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 856294,
-        "upper_90_yen": 1338522,
-        "lower_10_yen": 559093
+        "median_yen": 834717,
+        "upper_90_yen": 1299918,
+        "lower_10_yen": 547023
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1028820,
-        "upper_90_yen": 1671160,
-        "lower_10_yen": 648594
+        "median_yen": 998456,
+        "upper_90_yen": 1614753,
+        "lower_10_yen": 632197
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1211189,
-        "upper_90_yen": 2040206,
-        "lower_10_yen": 738730
+        "median_yen": 1170159,
+        "upper_90_yen": 1961200,
+        "lower_10_yen": 717311
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1403961,
-        "upper_90_yen": 2448368,
-        "lower_10_yen": 829789
+        "median_yen": 1350214,
+        "upper_90_yen": 2341251,
+        "lower_10_yen": 802628
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1607730,
-        "upper_90_yen": 2898630,
-        "lower_10_yen": 922019
+        "median_yen": 1539027,
+        "upper_90_yen": 2757095,
+        "lower_10_yen": 888370
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "セブン工業(7896)を1株(498円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小498円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.02%、幾何成長率は1.53%",
+      "過去5年の年率ボラティリティは19.94%、幾何成長率は0.73%",
       "新NISAで月1万円の配当金を得るには6,000株（約2,988,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "セブン工業は単元未満株（S株・かぶミニ等）を利用することで1株（約498円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,607,730円となっています。",
+    "accumulation_strategy_analysis": "セブン工業は単元未満株（S株・かぶミニ等）を利用することで1株（約498円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,539,027円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り4.02%）です。月次95%VaR（最大想定損失率）は-5.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 498.0
   }
 }

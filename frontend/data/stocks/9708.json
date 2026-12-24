@@ -3,152 +3,152 @@
     "code": "9708",
     "name": "帝国ホテル",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 934.0,
-    "min_s_kabu_yen": 934,
-    "unit_lot_yen": 93400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 940.0,
+    "min_s_kabu_yen": 940,
+    "unit_lot_yen": 94000,
     "dps_yen": 7.0,
-    "dividend_yield_pct": 0.75,
-    "raw_annual_return_pct": 0.63,
-    "capped_annual_return_pct": 0.63,
-    "geometric_growth_pct": -1.2,
-    "annual_volatility_pct": 19.12,
+    "dividend_yield_pct": 0.74,
+    "raw_annual_return_pct": 0.99,
+    "capped_annual_return_pct": 0.99,
+    "geometric_growth_pct": -0.83,
+    "annual_volatility_pct": 19.11,
     "max_drawdown_pct": -45.92,
     "monthly_var_95_pct": -9.37,
-    "sharpe_ratio": -0.08,
-    "quant_score": 35.0,
+    "sharpe_ratio": -0.06,
+    "quant_score": 35.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1601810,
+        "nisa_required_capital_yen": 1612100,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2009968
+        "specific_required_capital_yen": 2022880
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 8006248,
+        "nisa_required_capital_yen": 8057680,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 10047038
+        "specific_required_capital_yen": 10111580
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 16011562,
+        "nisa_required_capital_yen": 16114420,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 20094076
+        "specific_required_capital_yen": 20223160
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 48034686,
+        "nisa_required_capital_yen": 48343260,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 60280360
+        "specific_required_capital_yen": 60667600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 80057810,
+        "nisa_required_capital_yen": 80572100,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 100467578
+        "specific_required_capital_yen": 101112980
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119707,
-        "upper_90_yen": 142419,
-        "lower_10_yen": 100899
+        "median_yen": 119943,
+        "upper_90_yen": 142700,
+        "lower_10_yen": 101097
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 238874,
-        "upper_90_yen": 303802,
-        "lower_10_yen": 188966
+        "median_yen": 239780,
+        "upper_90_yen": 304981,
+        "lower_10_yen": 189663
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 357504,
-        "upper_90_yen": 479055,
-        "lower_10_yen": 269307
+        "median_yen": 359511,
+        "upper_90_yen": 481846,
+        "lower_10_yen": 270757
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 475600,
-        "upper_90_yen": 666293,
-        "lower_10_yen": 343819
+        "median_yen": 479137,
+        "upper_90_yen": 671490,
+        "lower_10_yen": 346243
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 593163,
-        "upper_90_yen": 864440,
-        "lower_10_yen": 413590
+        "median_yen": 598657,
+        "upper_90_yen": 872908,
+        "lower_10_yen": 417184
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 710197,
-        "upper_90_yen": 1072778,
-        "lower_10_yen": 479348
+        "median_yen": 718072,
+        "upper_90_yen": 1085455,
+        "lower_10_yen": 484290
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 826703,
-        "upper_90_yen": 1290792,
-        "lower_10_yen": 541620
+        "median_yen": 837381,
+        "upper_90_yen": 1308680,
+        "lower_10_yen": 548071
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 942684,
-        "upper_90_yen": 1518089,
-        "lower_10_yen": 600810
+        "median_yen": 956586,
+        "upper_90_yen": 1542253,
+        "lower_10_yen": 608917
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1058142,
-        "upper_90_yen": 1754359,
-        "lower_10_yen": 657239
+        "median_yen": 1075685,
+        "upper_90_yen": 1785929,
+        "lower_10_yen": 667137
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1173079,
-        "upper_90_yen": 1999351,
-        "lower_10_yen": 711169
+        "median_yen": 1194679,
+        "upper_90_yen": 2039517,
+        "lower_10_yen": 722981
       }
     ]
   },
   "seo": {
     "seo_title": "帝国ホテル(9708)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "帝国ホテル(9708)を1株(934円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "帝国ホテル(9708)を1株(940円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小934円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.12%、幾何成長率は-1.2%",
-      "新NISAで月1万円の配当金を得るには17,143株（約16,011,562円）が必要"
+      "最小940円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは19.11%、幾何成長率は-0.83%",
+      "新NISAで月1万円の配当金を得るには17,143株（約16,114,420円）が必要"
     ],
-    "accumulation_strategy_analysis": "帝国ホテルは単元未満株（S株・かぶミニ等）を利用することで1株（約934円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,173,079円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り0.75%）です。月次95%VaR（最大想定損失率）は-9.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "帝国ホテルは単元未満株（S株・かぶミニ等）を利用することで1株（約940円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,194,679円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り0.74%）です。月次95%VaR（最大想定損失率）は-9.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "帝国ホテルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約934円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約940円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約16,011,562円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約16,114,420円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 934.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 940.0
   }
 }

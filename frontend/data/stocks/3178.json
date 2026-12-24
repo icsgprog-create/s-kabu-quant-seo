@@ -3,152 +3,152 @@
     "code": "3178",
     "name": "チムニー",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1123.0,
-    "min_s_kabu_yen": 1123,
-    "unit_lot_yen": 112300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1125.0,
+    "min_s_kabu_yen": 1125,
+    "unit_lot_yen": 112500,
     "dps_yen": 7.0,
     "dividend_yield_pct": 0.62,
-    "raw_annual_return_pct": -0.69,
-    "capped_annual_return_pct": -0.69,
-    "geometric_growth_pct": -2.29,
-    "annual_volatility_pct": 17.85,
+    "raw_annual_return_pct": -0.22,
+    "capped_annual_return_pct": -0.22,
+    "geometric_growth_pct": -1.8,
+    "annual_volatility_pct": 17.82,
     "max_drawdown_pct": -32.03,
     "monthly_var_95_pct": -8.93,
-    "sharpe_ratio": -0.15,
-    "quant_score": 33.4,
+    "sharpe_ratio": -0.12,
+    "quant_score": 34.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1925945,
+        "nisa_required_capital_yen": 1929375,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2416696
+        "specific_required_capital_yen": 2421000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 9626356,
+        "nisa_required_capital_yen": 9643500,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 12080111
+        "specific_required_capital_yen": 12101625
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 19251589,
+        "nisa_required_capital_yen": 19285875,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 24160222
+        "specific_required_capital_yen": 24203250
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 57754767,
+        "nisa_required_capital_yen": 57857625,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 72478420
+        "specific_required_capital_yen": 72607500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 96257945,
+        "nisa_required_capital_yen": 96429375,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 120797741
+        "specific_required_capital_yen": 121012875
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118925,
-        "upper_90_yen": 139831,
-        "lower_10_yen": 101393
+        "median_yen": 119235,
+        "upper_90_yen": 140169,
+        "lower_10_yen": 101674
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 235890,
-        "upper_90_yen": 295055,
-        "lower_10_yen": 189591
+        "median_yen": 237068,
+        "upper_90_yen": 296485,
+        "lower_10_yen": 190562
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 350926,
-        "upper_90_yen": 460636,
-        "lower_10_yen": 269545
+        "median_yen": 353517,
+        "upper_90_yen": 464013,
+        "lower_10_yen": 271540
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 464065,
-        "upper_90_yen": 634597,
-        "lower_10_yen": 343150
+        "median_yen": 468597,
+        "upper_90_yen": 640848,
+        "lower_10_yen": 346454
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 575338,
-        "upper_90_yen": 815742,
-        "lower_10_yen": 411520
+        "median_yen": 582324,
+        "upper_90_yen": 825855,
+        "lower_10_yen": 416381
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 684777,
-        "upper_90_yen": 1003230,
-        "lower_10_yen": 475412
+        "median_yen": 694715,
+        "upper_90_yen": 1018248,
+        "lower_10_yen": 482050
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 792411,
-        "upper_90_yen": 1196425,
-        "lower_10_yen": 535388
+        "median_yen": 805785,
+        "upper_90_yen": 1217437,
+        "lower_10_yen": 543994
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 898271,
-        "upper_90_yen": 1394811,
-        "lower_10_yen": 591883
+        "median_yen": 915550,
+        "upper_90_yen": 1422951,
+        "lower_10_yen": 602628
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1002385,
-        "upper_90_yen": 1597965,
-        "lower_10_yen": 645247
+        "median_yen": 1024025,
+        "upper_90_yen": 1634404,
+        "lower_10_yen": 658282
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1104782,
-        "upper_90_yen": 1805520,
-        "lower_10_yen": 695771
+        "median_yen": 1131225,
+        "upper_90_yen": 1851465,
+        "lower_10_yen": 711231
       }
     ]
   },
   "seo": {
     "seo_title": "チムニー(3178)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "チムニー(3178)を1株(1,123円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "チムニー(3178)を1株(1,125円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,123円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.85%、幾何成長率は-2.29%",
-      "新NISAで月1万円の配当金を得るには17,143株（約19,251,589円）が必要"
+      "最小1,125円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは17.82%、幾何成長率は-1.8%",
+      "新NISAで月1万円の配当金を得るには17,143株（約19,285,875円）が必要"
     ],
-    "accumulation_strategy_analysis": "チムニーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,123円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,104,782円となっています。",
+    "accumulation_strategy_analysis": "チムニーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,125円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,131,225円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り0.62%）です。月次95%VaR（最大想定損失率）は-8.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "チムニーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,123円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,125円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約19,251,589円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約19,285,875円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1123.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1125.0
   }
 }

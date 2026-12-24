@@ -3,152 +3,152 @@
     "code": "8393",
     "name": "宮崎銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1961.0,
-    "min_s_kabu_yen": 1961,
-    "unit_lot_yen": 196100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2005.0,
+    "min_s_kabu_yen": 2005,
+    "unit_lot_yen": 200500,
     "dps_yen": 57.0,
-    "dividend_yield_pct": 2.91,
-    "raw_annual_return_pct": 35.39,
+    "dividend_yield_pct": 2.84,
+    "raw_annual_return_pct": 35.91,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 14.36,
-    "annual_volatility_pct": 33.58,
+    "annual_volatility_pct": 33.59,
     "max_drawdown_pct": -35.66,
     "monthly_var_95_pct": -11.95,
     "sharpe_ratio": 0.48,
-    "quant_score": 51.8,
+    "quant_score": 51.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 211,
-        "nisa_required_capital_yen": 413771,
+        "nisa_required_capital_yen": 423055,
         "specific_required_shares": 265,
-        "specific_required_capital_yen": 519665
+        "specific_required_capital_yen": 531325
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1053,
-        "nisa_required_capital_yen": 2064933,
+        "nisa_required_capital_yen": 2111265,
         "specific_required_shares": 1321,
-        "specific_required_capital_yen": 2590481
+        "specific_required_capital_yen": 2648605
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2106,
-        "nisa_required_capital_yen": 4129866,
+        "nisa_required_capital_yen": 4222530,
         "specific_required_shares": 2642,
-        "specific_required_capital_yen": 5180962
+        "specific_required_capital_yen": 5297210
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6316,
-        "nisa_required_capital_yen": 12385676,
+        "nisa_required_capital_yen": 12663580,
         "specific_required_shares": 7926,
-        "specific_required_capital_yen": 15542886
+        "specific_required_capital_yen": 15891630
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10527,
-        "nisa_required_capital_yen": 20643447,
+        "nisa_required_capital_yen": 21106635,
         "specific_required_shares": 13210,
-        "specific_required_capital_yen": 25904810
+        "specific_required_capital_yen": 26486050
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131929,
-        "upper_90_yen": 180151,
-        "lower_10_yen": 97439
+        "median_yen": 131879,
+        "upper_90_yen": 180100,
+        "lower_10_yen": 97394
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288725,
-        "upper_90_yen": 448063,
-        "lower_10_yen": 189436
+        "median_yen": 288510,
+        "upper_90_yen": 447779,
+        "lower_10_yen": 189276
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 475076,
-        "upper_90_yen": 818729,
-        "lower_10_yen": 283265
+        "median_yen": 474538,
+        "upper_90_yen": 817892,
+        "lower_10_yen": 282920
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 696553,
-        "upper_90_yen": 1317282,
-        "lower_10_yen": 381760
+        "median_yen": 695481,
+        "upper_90_yen": 1315386,
+        "lower_10_yen": 381150
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 959776,
-        "upper_90_yen": 1976813,
-        "lower_10_yen": 486903
+        "median_yen": 957892,
+        "upper_90_yen": 1973096,
+        "lower_10_yen": 485934
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1272615,
-        "upper_90_yen": 2839515,
-        "lower_10_yen": 600425
+        "median_yen": 1269553,
+        "upper_90_yen": 2832862,
+        "lower_10_yen": 598988
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1644421,
-        "upper_90_yen": 3958625,
-        "lower_10_yen": 724023
+        "median_yen": 1639708,
+        "upper_90_yen": 3947443,
+        "lower_10_yen": 721990
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2086309,
-        "upper_90_yen": 5400995,
-        "lower_10_yen": 859470
+        "median_yen": 2079337,
+        "upper_90_yen": 5383043,
+        "lower_10_yen": 856687
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2611490,
-        "upper_90_yen": 7250330,
-        "lower_10_yen": 1008680
+        "median_yen": 2601477,
+        "upper_90_yen": 7222501,
+        "lower_10_yen": 1004965
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3235662,
-        "upper_90_yen": 9611236,
-        "lower_10_yen": 1173764
+        "median_yen": 3221614,
+        "upper_90_yen": 9569265,
+        "lower_10_yen": 1168904
       }
     ]
   },
   "seo": {
     "seo_title": "宮崎銀行(8393)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "宮崎銀行(8393)を1株(1,961円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "宮崎銀行(8393)を1株(2,005円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,961円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.58%、幾何成長率は14.36%",
-      "新NISAで月1万円の配当金を得るには2,106株（約4,129,866円）が必要"
+      "最小2,005円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.59%、幾何成長率は14.36%",
+      "新NISAで月1万円の配当金を得るには2,106株（約4,222,530円）が必要"
     ],
-    "accumulation_strategy_analysis": "宮崎銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,961円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,235,662円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.0円（利回り2.91%）です。月次95%VaR（最大想定損失率）は-11.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "宮崎銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,005円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,221,614円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.0円（利回り2.84%）です。月次95%VaR（最大想定損失率）は-11.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "宮崎銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,961円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,005円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,106株（元本目安：約4,129,866円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,106株（元本目安：約4,222,530円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1961.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2005.0
   }
 }

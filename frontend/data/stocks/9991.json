@@ -3,152 +3,153 @@
     "code": "9991",
     "name": "ジェコス",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1847.0,
-    "min_s_kabu_yen": 1847,
-    "unit_lot_yen": 184700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1850.0,
+    "min_s_kabu_yen": 1850,
+    "unit_lot_yen": 185000,
     "dps_yen": 71.0,
     "dividend_yield_pct": 3.84,
-    "raw_annual_return_pct": 21.37,
+    "raw_annual_return_pct": 21.33,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.03,
     "annual_volatility_pct": 24.37,
     "max_drawdown_pct": -35.51,
     "monthly_var_95_pct": -8.09,
     "sharpe_ratio": 0.82,
-    "quant_score": 76.8,
+    "quant_score": 76.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 170,
-        "nisa_required_capital_yen": 313990,
+        "nisa_required_capital_yen": 314500,
         "specific_required_shares": 213,
-        "specific_required_capital_yen": 393411
+        "specific_required_capital_yen": 394050
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 846,
-        "nisa_required_capital_yen": 1562562,
+        "nisa_required_capital_yen": 1565100,
         "specific_required_shares": 1061,
-        "specific_required_capital_yen": 1959667
+        "specific_required_capital_yen": 1962850
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1691,
-        "nisa_required_capital_yen": 3123277,
+        "nisa_required_capital_yen": 3128350,
         "specific_required_shares": 2122,
-        "specific_required_capital_yen": 3919334
+        "specific_required_capital_yen": 3925700
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5071,
-        "nisa_required_capital_yen": 9366137,
+        "nisa_required_capital_yen": 9381350,
         "specific_required_shares": 6364,
-        "specific_required_capital_yen": 11754308
+        "specific_required_capital_yen": 11773400
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8451,
-        "nisa_required_capital_yen": 15608997,
+        "nisa_required_capital_yen": 15634350,
         "specific_required_shares": 10606,
-        "specific_required_capital_yen": 19589282
+        "specific_required_capital_yen": 19621100
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134607,
-        "upper_90_yen": 168735,
-        "lower_10_yen": 107862
+        "median_yen": 134603,
+        "upper_90_yen": 168728,
+        "lower_10_yen": 107859
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300460,
-        "upper_90_yen": 413440,
-        "lower_10_yen": 220420
+        "median_yen": 300439,
+        "upper_90_yen": 413408,
+        "lower_10_yen": 220407
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 504810,
-        "upper_90_yen": 750108,
-        "lower_10_yen": 344555
+        "median_yen": 504758,
+        "upper_90_yen": 750021,
+        "lower_10_yen": 344523
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 756595,
-        "upper_90_yen": 1203899,
-        "lower_10_yen": 484337
+        "median_yen": 756487,
+        "upper_90_yen": 1203709,
+        "lower_10_yen": 484276
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1066825,
-        "upper_90_yen": 1808234,
-        "lower_10_yen": 643662
+        "median_yen": 1066630,
+        "upper_90_yen": 1807869,
+        "lower_10_yen": 643557
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1449066,
-        "upper_90_yen": 2606494,
-        "lower_10_yen": 826762
+        "median_yen": 1448741,
+        "upper_90_yen": 2605848,
+        "lower_10_yen": 826596
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1920034,
-        "upper_90_yen": 3654560,
-        "lower_10_yen": 1038465
+        "median_yen": 1919519,
+        "upper_90_yen": 3653479,
+        "lower_10_yen": 1038217
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2500325,
-        "upper_90_yen": 5024163,
-        "lower_10_yen": 1284395
+        "median_yen": 2499539,
+        "upper_90_yen": 5022429,
+        "lower_10_yen": 1284035
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3215313,
-        "upper_90_yen": 6807187,
-        "lower_10_yen": 1571172
+        "median_yen": 3214151,
+        "upper_90_yen": 6804493,
+        "lower_10_yen": 1570664
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4096267,
-        "upper_90_yen": 9121160,
-        "lower_10_yen": 1906631
+        "median_yen": 4094587,
+        "upper_90_yen": 9117074,
+        "lower_10_yen": 1905930
       }
     ]
   },
   "seo": {
-    "seo_title": "ジェコス(9991)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジェコス(9991)を1株(1,847円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9991",
+    "seo_title": "ジェコス(9991)の株価・配当金・新NISA1株積立シミュレーション",
+    "meta_description": "ジェコス(9991)の配当利回り3.84%、1株1,850円から始める新NISA積立投資の試算結果。幾何平均成長率17.03%やボラティリティ24.37%などの定量リスク分析を解説。",
     "summary_points": [
-      "最小1,847円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.37%、幾何成長率は17.03%",
-      "新NISAで月1万円の配当金を得るには1,691株（約3,123,277円）が必要"
+      "単元未満株として1株あたり1,850円から少額投資が可能",
+      "配当利回りは3.84%、年間1株あたり配当金71.0円の水準",
+      "過去データに基づく10年積立シミュレーションの中央値は4,094,587円"
     ],
-    "accumulation_strategy_analysis": "ジェコスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,847円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,096,267円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり71.0円（利回り3.84%）です。月次95%VaR（最大想定損失率）は-8.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ジェコスは単元未満株（S株）により1株1,850円から買い付けが可能です。月1万円を積み立てた場合、投資元本は約3,128,350円で約1,691株の保有規模となります。幾何平均成長率は17.03%と堅調な伸びを示しており、10年間の積立シミュレーション中央値は4,094,587円に達します。少額から時間分散を図りながら新NISAの成長投資枠を活用するアプローチに適した特性を持っています。",
+    "dividend_and_risk_commentary": "配当利回りは3.84%（DPS 71.0円）と高めの水準を誇ります。一方で年率ボラティリティは24.37%、月次VaR（95%信頼水準）は-8.09%となっており、相場下落局面では単月で8%前後の下振れリスクが存在します。卸売業セクター特有の市況変動リスクを念頭に置いた分散投資が求められます。",
     "faqs": [
       {
-        "question": "ジェコスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,847円から購入可能です。"
+        "question": "ジェコスを新NISAで1株から購入する場合の最低資金額はいくらですか？",
+        "answer": "ジェコスは1株あたり1,850円から購入可能です。新NISAの成長投資枠を活用することで、配当金や売却益を非課税で受け取ることができます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,691株（元本目安：約3,123,277円）が必要です。"
+        "question": "月1万円の積立を継続した場合のシミュレーション想定は？",
+        "answer": "月1万円を積み立てた場合、累計元本約3,128,350円（約1,691株）に対して、10年後の資産評価額の中央値は4,094,587円と試算されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1847.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1850.0
   }
 }

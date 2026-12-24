@@ -3,152 +3,152 @@
     "code": "3374",
     "name": "内外テック",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1911.0,
-    "min_s_kabu_yen": 1911,
-    "unit_lot_yen": 191100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1908.0,
+    "min_s_kabu_yen": 1908,
+    "unit_lot_yen": 190800,
     "dps_yen": 52.5,
     "dividend_yield_pct": 2.75,
-    "raw_annual_return_pct": 5.07,
-    "capped_annual_return_pct": 5.07,
-    "geometric_growth_pct": -3.21,
+    "raw_annual_return_pct": 4.88,
+    "capped_annual_return_pct": 4.88,
+    "geometric_growth_pct": -3.4,
     "annual_volatility_pct": 40.69,
     "max_drawdown_pct": -48.79,
-    "monthly_var_95_pct": -16.57,
+    "monthly_var_95_pct": -16.51,
     "sharpe_ratio": -0.04,
-    "quant_score": 30.4,
+    "quant_score": 30.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 229,
-        "nisa_required_capital_yen": 437619,
+        "nisa_required_capital_yen": 436932,
         "specific_required_shares": 287,
-        "specific_required_capital_yen": 548457
+        "specific_required_capital_yen": 547596
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1143,
-        "nisa_required_capital_yen": 2184273,
+        "nisa_required_capital_yen": 2180844,
         "specific_required_shares": 1435,
-        "specific_required_capital_yen": 2742285
+        "specific_required_capital_yen": 2737980
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2286,
-        "nisa_required_capital_yen": 4368546,
+        "nisa_required_capital_yen": 4361688,
         "specific_required_shares": 2869,
-        "specific_required_capital_yen": 5482659
+        "specific_required_capital_yen": 5474052
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6858,
-        "nisa_required_capital_yen": 13105638,
+        "nisa_required_capital_yen": 13085064,
         "specific_required_shares": 8606,
-        "specific_required_capital_yen": 16446066
+        "specific_required_capital_yen": 16420248
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 11429,
-        "nisa_required_capital_yen": 21840819,
+        "nisa_required_capital_yen": 21806532,
         "specific_required_shares": 14343,
-        "specific_required_capital_yen": 27409473
+        "specific_required_capital_yen": 27366444
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119702,
-        "upper_90_yen": 173823,
-        "lower_10_yen": 83483
+        "median_yen": 119578,
+        "upper_90_yen": 173630,
+        "lower_10_yen": 83402
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 238857,
-        "upper_90_yen": 401253,
-        "lower_10_yen": 146142
+        "median_yen": 238381,
+        "upper_90_yen": 400375,
+        "lower_10_yen": 145880
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 357466,
-        "upper_90_yen": 673570,
-        "lower_10_yen": 197918
+        "median_yen": 356413,
+        "upper_90_yen": 671352,
+        "lower_10_yen": 197408
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 475533,
-        "upper_90_yen": 988586,
-        "lower_10_yen": 242240
+        "median_yen": 473680,
+        "upper_90_yen": 984216,
+        "lower_10_yen": 241432
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 593059,
-        "upper_90_yen": 1345707,
-        "lower_10_yen": 280965
+        "median_yen": 590187,
+        "upper_90_yen": 1338216,
+        "lower_10_yen": 279823
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 710048,
-        "upper_90_yen": 1745040,
-        "lower_10_yen": 315273
+        "median_yen": 705938,
+        "upper_90_yen": 1733301,
+        "lower_10_yen": 313770
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 826501,
-        "upper_90_yen": 2187082,
-        "lower_10_yen": 345978
+        "median_yen": 820938,
+        "upper_90_yen": 2169800,
+        "lower_10_yen": 344094
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 942421,
-        "upper_90_yen": 2672568,
-        "lower_10_yen": 373677
+        "median_yen": 935193,
+        "upper_90_yen": 2648278,
+        "lower_10_yen": 371398
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1057811,
-        "upper_90_yen": 3202401,
-        "lower_10_yen": 398824
+        "median_yen": 1048707,
+        "upper_90_yen": 3169461,
+        "lower_10_yen": 396137
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1172673,
-        "upper_90_yen": 3777607,
-        "lower_10_yen": 421774
+        "median_yen": 1161485,
+        "upper_90_yen": 3734190,
+        "lower_10_yen": 418673
       }
     ]
   },
   "seo": {
     "seo_title": "内外テック(3374)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "内外テック(3374)を1株(1,911円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "内外テック(3374)を1株(1,908円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,911円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.69%、幾何成長率は-3.21%",
-      "新NISAで月1万円の配当金を得るには2,286株（約4,368,546円）が必要"
+      "最小1,908円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.69%、幾何成長率は-3.4%",
+      "新NISAで月1万円の配当金を得るには2,286株（約4,361,688円）が必要"
     ],
-    "accumulation_strategy_analysis": "内外テックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,911円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,172,673円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.5円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-16.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "内外テックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,908円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,161,485円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.5円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-16.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "内外テックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,911円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,908円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,286株（元本目安：約4,368,546円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,286株（元本目安：約4,361,688円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1911.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1908.0
   }
 }

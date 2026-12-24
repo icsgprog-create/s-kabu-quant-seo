@@ -3,152 +3,152 @@
     "code": "3416",
     "name": "ピクスタ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1028.0,
-    "min_s_kabu_yen": 1028,
-    "unit_lot_yen": 102800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1021.0,
+    "min_s_kabu_yen": 1021,
+    "unit_lot_yen": 102100,
     "dps_yen": 45.0,
-    "dividend_yield_pct": 4.38,
-    "raw_annual_return_pct": -0.96,
-    "capped_annual_return_pct": -0.96,
-    "geometric_growth_pct": -10.78,
+    "dividend_yield_pct": 4.41,
+    "raw_annual_return_pct": -1.15,
+    "capped_annual_return_pct": -1.15,
+    "geometric_growth_pct": -10.97,
     "annual_volatility_pct": 44.3,
     "max_drawdown_pct": -59.7,
     "monthly_var_95_pct": -16.26,
     "sharpe_ratio": -0.17,
-    "quant_score": 36.5,
+    "quant_score": 36.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 267,
-        "nisa_required_capital_yen": 274476,
+        "nisa_required_capital_yen": 272607,
         "specific_required_shares": 335,
-        "specific_required_capital_yen": 344380
+        "specific_required_capital_yen": 342035
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1334,
-        "nisa_required_capital_yen": 1371352,
+        "nisa_required_capital_yen": 1362014,
         "specific_required_shares": 1674,
-        "specific_required_capital_yen": 1720872
+        "specific_required_capital_yen": 1709154
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2667,
-        "nisa_required_capital_yen": 2741676,
+        "nisa_required_capital_yen": 2723007,
         "specific_required_shares": 3347,
-        "specific_required_capital_yen": 3440716
+        "specific_required_capital_yen": 3417287
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 8224000,
+        "nisa_required_capital_yen": 8168000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 10321120
+        "specific_required_capital_yen": 10250840
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 13707352,
+        "nisa_required_capital_yen": 13614014,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 17201524
+        "specific_required_capital_yen": 17084393
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115931,
-        "upper_90_yen": 173760,
-        "lower_10_yen": 78523
+        "median_yen": 115832,
+        "upper_90_yen": 173604,
+        "lower_10_yen": 78460
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 224676,
-        "upper_90_yen": 393363,
-        "lower_10_yen": 132610
+        "median_yen": 224312,
+        "upper_90_yen": 392667,
+        "lower_10_yen": 132415
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 326680,
-        "upper_90_yen": 645281,
-        "lower_10_yen": 174021
+        "median_yen": 325905,
+        "upper_90_yen": 643569,
+        "lower_10_yen": 173660
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 422361,
-        "upper_90_yen": 923605,
-        "lower_10_yen": 206976
+        "median_yen": 421049,
+        "upper_90_yen": 920332,
+        "lower_10_yen": 206430
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 512110,
-        "upper_90_yen": 1224402,
-        "lower_10_yen": 233794
+        "median_yen": 510153,
+        "upper_90_yen": 1218968,
+        "lower_10_yen": 233055
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 596296,
-        "upper_90_yen": 1544659,
-        "lower_10_yen": 255951
+        "median_yen": 593600,
+        "upper_90_yen": 1536419,
+        "lower_10_yen": 255017
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 675263,
-        "upper_90_yen": 1881894,
-        "lower_10_yen": 274461
+        "median_yen": 671751,
+        "upper_90_yen": 1870171,
+        "lower_10_yen": 273336
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 749336,
-        "upper_90_yen": 2233981,
-        "lower_10_yen": 290058
+        "median_yen": 744940,
+        "upper_90_yen": 2218066,
+        "lower_10_yen": 288747
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 818816,
-        "upper_90_yen": 2599043,
-        "lower_10_yen": 303292
+        "median_yen": 813483,
+        "upper_90_yen": 2578212,
+        "lower_10_yen": 301802
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 883990,
-        "upper_90_yen": 2975403,
-        "lower_10_yen": 314586
+        "median_yen": 877675,
+        "upper_90_yen": 2948912,
+        "lower_10_yen": 312926
       }
     ]
   },
   "seo": {
     "seo_title": "ピクスタ(3416)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ピクスタ(3416)を1株(1,028円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ピクスタ(3416)を1株(1,021円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,028円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.3%、幾何成長率は-10.78%",
-      "新NISAで月1万円の配当金を得るには2,667株（約2,741,676円）が必要"
+      "最小1,021円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.3%、幾何成長率は-10.97%",
+      "新NISAで月1万円の配当金を得るには2,667株（約2,723,007円）が必要"
     ],
-    "accumulation_strategy_analysis": "ピクスタは単元未満株（S株・かぶミニ等）を利用することで1株（約1,028円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は883,990円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり45.0円（利回り4.38%）です。月次95%VaR（最大想定損失率）は-16.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ピクスタは単元未満株（S株・かぶミニ等）を利用することで1株（約1,021円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は877,675円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり45.0円（利回り4.41%）です。月次95%VaR（最大想定損失率）は-16.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ピクスタは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,028円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,021円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,667株（元本目安：約2,741,676円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,667株（元本目安：約2,723,007円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1028.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1021.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6069",
     "name": "トレンダーズ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 608.0,
-    "min_s_kabu_yen": 608,
-    "unit_lot_yen": 60800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 603.0,
+    "min_s_kabu_yen": 603,
+    "unit_lot_yen": 60300,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 5.76,
-    "raw_annual_return_pct": -2.81,
-    "capped_annual_return_pct": -2.81,
-    "geometric_growth_pct": -13.53,
+    "dividend_yield_pct": 5.8,
+    "raw_annual_return_pct": -3.18,
+    "capped_annual_return_pct": -3.18,
+    "geometric_growth_pct": -13.9,
     "annual_volatility_pct": 46.3,
     "max_drawdown_pct": -70.06,
     "monthly_var_95_pct": -20.62,
-    "sharpe_ratio": -0.19,
-    "quant_score": 40.3,
+    "sharpe_ratio": -0.2,
+    "quant_score": 40.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 208544,
+        "nisa_required_capital_yen": 206829,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 262048
+        "specific_required_capital_yen": 259893
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1042720,
+        "nisa_required_capital_yen": 1034145,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 1308416
+        "specific_required_capital_yen": 1297656
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 2084832,
+        "nisa_required_capital_yen": 2067687,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 2616224
+        "specific_required_capital_yen": 2594709
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 6253888,
+        "nisa_required_capital_yen": 6202458,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 7848064
+        "specific_required_capital_yen": 7783524
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 10422944,
+        "nisa_required_capital_yen": 10337229,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 13080512
+        "specific_required_capital_yen": 12972942
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115081,
-        "upper_90_yen": 175631,
-        "lower_10_yen": 76658
+        "median_yen": 114885,
+        "upper_90_yen": 175312,
+        "lower_10_yen": 76537
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 221554,
-        "upper_90_yen": 397524,
-        "lower_10_yen": 127995
+        "median_yen": 220840,
+        "upper_90_yen": 396108,
+        "lower_10_yen": 127628
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 320064,
-        "upper_90_yen": 650885,
-        "lower_10_yen": 166407
+        "median_yen": 318560,
+        "upper_90_yen": 647420,
+        "lower_10_yen": 165735
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 411206,
-        "upper_90_yen": 929030,
-        "lower_10_yen": 196334
+        "median_yen": 408683,
+        "upper_90_yen": 922440,
+        "lower_10_yen": 195329
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 495531,
-        "upper_90_yen": 1227430,
-        "lower_10_yen": 220202
+        "median_yen": 491802,
+        "upper_90_yen": 1216553,
+        "lower_10_yen": 218857
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 573549,
-        "upper_90_yen": 1542593,
-        "lower_10_yen": 239540
+        "median_yen": 568459,
+        "upper_90_yen": 1526204,
+        "lower_10_yen": 237859
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 645732,
-        "upper_90_yen": 1871647,
-        "lower_10_yen": 255392
+        "median_yen": 639158,
+        "upper_90_yen": 1848476,
+        "lower_10_yen": 253386
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 712516,
-        "upper_90_yen": 2212142,
-        "lower_10_yen": 268504
+        "median_yen": 704362,
+        "upper_90_yen": 2180895,
+        "lower_10_yen": 266188
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 774305,
-        "upper_90_yen": 2561943,
-        "lower_10_yen": 279428
+        "median_yen": 764497,
+        "upper_90_yen": 2521316,
+        "lower_10_yen": 276820
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 831472,
-        "upper_90_yen": 2919164,
-        "lower_10_yen": 288583
+        "median_yen": 819959,
+        "upper_90_yen": 2867855,
+        "lower_10_yen": 285703
       }
     ]
   },
   "seo": {
     "seo_title": "トレンダーズ(6069)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トレンダーズ(6069)を1株(608円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トレンダーズ(6069)を1株(603円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小608円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.3%、幾何成長率は-13.53%",
-      "新NISAで月1万円の配当金を得るには3,429株（約2,084,832円）が必要"
+      "最小603円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは46.3%、幾何成長率は-13.9%",
+      "新NISAで月1万円の配当金を得るには3,429株（約2,067,687円）が必要"
     ],
-    "accumulation_strategy_analysis": "トレンダーズは単元未満株（S株・かぶミニ等）を利用することで1株（約608円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は831,472円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り5.76%）です。月次95%VaR（最大想定損失率）は-20.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トレンダーズは単元未満株（S株・かぶミニ等）を利用することで1株（約603円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は819,959円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り5.8%）です。月次95%VaR（最大想定損失率）は-20.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トレンダーズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約608円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約603円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約2,084,832円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約2,067,687円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 608.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 603.0
   }
 }

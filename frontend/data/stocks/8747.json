@@ -3,152 +3,153 @@
     "code": "8747",
     "name": "豊トラスティ証券",
     "sector": "証券、商品先物取引業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1546.0,
-    "min_s_kabu_yen": 1546,
-    "unit_lot_yen": 154600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1557.0,
+    "min_s_kabu_yen": 1557,
+    "unit_lot_yen": 155700,
     "dps_yen": 210.0,
-    "dividend_yield_pct": 13.58,
-    "raw_annual_return_pct": 18.84,
-    "capped_annual_return_pct": 18.84,
-    "geometric_growth_pct": 14.13,
+    "dividend_yield_pct": 13.49,
+    "raw_annual_return_pct": 18.73,
+    "capped_annual_return_pct": 18.73,
+    "geometric_growth_pct": 14.02,
     "annual_volatility_pct": 30.68,
     "max_drawdown_pct": -54.72,
     "monthly_var_95_pct": -12.75,
-    "sharpe_ratio": 0.87,
-    "quant_score": 81.1,
+    "sharpe_ratio": 0.86,
+    "quant_score": 80.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 58,
-        "nisa_required_capital_yen": 89668,
+        "nisa_required_capital_yen": 90306,
         "specific_required_shares": 72,
-        "specific_required_capital_yen": 111312
+        "specific_required_capital_yen": 112104
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 286,
-        "nisa_required_capital_yen": 442156,
+        "nisa_required_capital_yen": 445302,
         "specific_required_shares": 359,
-        "specific_required_capital_yen": 555014
+        "specific_required_capital_yen": 558963
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 572,
-        "nisa_required_capital_yen": 884312,
+        "nisa_required_capital_yen": 890604,
         "specific_required_shares": 718,
-        "specific_required_capital_yen": 1110028
+        "specific_required_capital_yen": 1117926
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2651390,
+        "nisa_required_capital_yen": 2670255,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 3326992
+        "specific_required_capital_yen": 3350664
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 4418468,
+        "nisa_required_capital_yen": 4449906,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 5543956
+        "specific_required_capital_yen": 5583402
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 139880,
-        "upper_90_yen": 186335,
-        "lower_10_yen": 105746
+        "median_yen": 139721,
+        "upper_90_yen": 186108,
+        "lower_10_yen": 105634
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 324431,
-        "upper_90_yen": 487800,
-        "lower_10_yen": 218961
+        "median_yen": 323689,
+        "upper_90_yen": 486599,
+        "lower_10_yen": 218500
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 567919,
-        "upper_90_yen": 944655,
-        "lower_10_yen": 348895
+        "median_yen": 565918,
+        "upper_90_yen": 941053,
+        "lower_10_yen": 347773
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 889165,
-        "upper_90_yen": 1619445,
-        "lower_10_yen": 501968
+        "median_yen": 884859,
+        "upper_90_yen": 1610937,
+        "lower_10_yen": 499762
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1313002,
-        "upper_90_yen": 2601190,
-        "lower_10_yen": 685074
+        "median_yen": 1304803,
+        "upper_90_yen": 2583569,
+        "lower_10_yen": 681205
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1872191,
-        "upper_90_yen": 4014913,
-        "lower_10_yen": 906385
+        "median_yen": 1857740,
+        "upper_90_yen": 3981331,
+        "lower_10_yen": 900065
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2609959,
-        "upper_90_yen": 6035304,
-        "lower_10_yen": 1175920
+        "median_yen": 2585785,
+        "upper_90_yen": 5974866,
+        "lower_10_yen": 1166079
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 3583334,
-        "upper_90_yen": 8905725,
-        "lower_10_yen": 1506137
+        "median_yen": 3544393,
+        "upper_90_yen": 8801393,
+        "lower_10_yen": 1491325
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 4867559,
-        "upper_90_yen": 12964453,
-        "lower_10_yen": 1912630
+        "median_yen": 4806582,
+        "upper_90_yen": 12789963,
+        "lower_10_yen": 1890896
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 6561903,
-        "upper_90_yen": 18680849,
-        "lower_10_yen": 2415003
+        "median_yen": 6468491,
+        "upper_90_yen": 18396172,
+        "lower_10_yen": 2383718
       }
     ]
   },
   "seo": {
-    "seo_title": "豊トラスティ証券(8747)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "豊トラスティ証券(8747)を1株(1,546円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8747",
+    "seo_title": "豊トラスティ証券(8747)の配当利回り13.49%と高ボラティリティ分析",
+    "meta_description": "豊トラスティ証券(8747)の配当利回り13.49%、配当金210.0円、最低投資額約1,557円。月次VaR-12.75%など高配当に伴うリスク要因を整理。",
     "summary_points": [
-      "最小1,546円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.68%、幾何成長率は14.13%",
-      "新NISAで月1万円の配当金を得るには572株（約884,312円）が必要"
+      "配当利回り13.49%という極めて高い水準",
+      "1株配当金210.0円、最低投資額約1,557円",
+      "月次VaR(95%)は-12.75%、年率ボラティリティ30.68%"
     ],
-    "accumulation_strategy_analysis": "豊トラスティ証券は単元未満株（S株・かぶミニ等）を利用することで1株（約1,546円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は6,561,903円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり210.0円（利回り13.58%）です。月次95%VaR（最大想定損失率）は-12.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低投資額は約1,557円と手頃で、配当利回りの高さから月1万円配当の達成に必要な株数は572株（約89万円）と低資本で到達可能な水準です。10年積立中央値も約647万円と試算上は大きな拡大を示しますが、収益基盤の変動幅が大きいため定額での慎重な積立が求められます。",
+    "dividend_and_risk_commentary": "13.49%という極めて高い配当利回りの反面、年率ボラティリティは30.68%、月次VaR(95%)は-12.75%と極めて高いリスク値を示しています。商品先物・証券市場の市況に業績が強く依存するため、減配リスクや株価下落リスクの管理が重要です。",
     "faqs": [
       {
-        "question": "豊トラスティ証券は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,546円から購入可能です。"
+        "question": "豊トラスティ証券の配当利回りが高い理由は？",
+        "answer": "市況動向による業績変動や特別な株主還元方針が背景にある場合があり、高利回りは変動リスクと表裏一体です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、572株（元本目安：約884,312円）が必要です。"
+        "question": "配当月1万円を目指す場合の必要資金は？",
+        "answer": "現行配当ベースでは572株、元本約890,604円で達成可能と試算されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1546.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1557.0
   }
 }

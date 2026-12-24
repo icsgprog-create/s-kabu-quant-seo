@@ -3,20 +3,20 @@
     "code": "5915",
     "name": "駒井ハルテック",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 2102.0,
     "min_s_kabu_yen": 2102,
     "unit_lot_yen": 210200,
     "dps_yen": 70.0,
     "dividend_yield_pct": 3.33,
-    "raw_annual_return_pct": 0.83,
-    "capped_annual_return_pct": 0.83,
-    "geometric_growth_pct": -3.35,
+    "raw_annual_return_pct": 0.62,
+    "capped_annual_return_pct": 0.62,
+    "geometric_growth_pct": -3.56,
     "annual_volatility_pct": 28.92,
     "max_drawdown_pct": -40.07,
     "monthly_var_95_pct": -11.98,
     "sharpe_ratio": -0.04,
-    "quant_score": 46.8,
+    "quant_score": 46.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119986,
-        "upper_90_yen": 156232,
-        "lower_10_yen": 92740
+        "median_yen": 119849,
+        "upper_90_yen": 156041,
+        "lower_10_yen": 92642
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 239945,
-        "upper_90_yen": 346091,
-        "lower_10_yen": 168677
+        "median_yen": 239419,
+        "upper_90_yen": 345268,
+        "lower_10_yen": 168339
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 359878,
-        "upper_90_yen": 562569,
-        "lower_10_yen": 235197
+        "median_yen": 358712,
+        "upper_90_yen": 560568,
+        "lower_10_yen": 234511
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 479785,
-        "upper_90_yen": 803404,
-        "lower_10_yen": 294944
+        "median_yen": 477727,
+        "upper_90_yen": 799587,
+        "lower_10_yen": 293820
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 599666,
-        "upper_90_yen": 1067511,
-        "lower_10_yen": 349393
+        "median_yen": 596466,
+        "upper_90_yen": 1061147,
+        "lower_10_yen": 347757
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 719520,
-        "upper_90_yen": 1354322,
-        "lower_10_yen": 399504
+        "median_yen": 714929,
+        "upper_90_yen": 1344591,
+        "lower_10_yen": 397293
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 839348,
-        "upper_90_yen": 1663555,
-        "lower_10_yen": 445958
+        "median_yen": 833117,
+        "upper_90_yen": 1649549,
+        "lower_10_yen": 443117
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 959149,
-        "upper_90_yen": 1995105,
-        "lower_10_yen": 489263
+        "median_yen": 951029,
+        "upper_90_yen": 1975824,
+        "lower_10_yen": 485746
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1078925,
-        "upper_90_yen": 2348984,
-        "lower_10_yen": 529816
+        "median_yen": 1068668,
+        "upper_90_yen": 2323337,
+        "lower_10_yen": 525581
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1198674,
-        "upper_90_yen": 2725290,
-        "lower_10_yen": 567935
+        "median_yen": 1186034,
+        "upper_90_yen": 2692093,
+        "lower_10_yen": 562947
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "駒井ハルテック(5915)を1株(2,102円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小2,102円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.92%、幾何成長率は-3.35%",
+      "過去5年の年率ボラティリティは28.92%、幾何成長率は-3.56%",
       "新NISAで月1万円の配当金を得るには1,715株（約3,604,930円）が必要"
     ],
-    "accumulation_strategy_analysis": "駒井ハルテックは単元未満株（S株・かぶミニ等）を利用することで1株（約2,102円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,198,674円となっています。",
+    "accumulation_strategy_analysis": "駒井ハルテックは単元未満株（S株・かぶミニ等）を利用することで1株（約2,102円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,186,034円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り3.33%）です。月次95%VaR（最大想定損失率）は-11.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 2102.0
   }
 }

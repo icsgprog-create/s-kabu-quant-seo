@@ -3,152 +3,153 @@
     "code": "9743",
     "name": "丹青社",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1509.0,
-    "min_s_kabu_yen": 1509,
-    "unit_lot_yen": 150900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1521.0,
+    "min_s_kabu_yen": 1521,
+    "unit_lot_yen": 152100,
     "dps_yen": 73.0,
-    "dividend_yield_pct": 4.84,
-    "raw_annual_return_pct": 17.53,
-    "capped_annual_return_pct": 17.53,
-    "geometric_growth_pct": 13.73,
+    "dividend_yield_pct": 4.8,
+    "raw_annual_return_pct": 17.66,
+    "capped_annual_return_pct": 17.66,
+    "geometric_growth_pct": 13.86,
     "annual_volatility_pct": 27.57,
     "max_drawdown_pct": -21.88,
     "monthly_var_95_pct": -9.15,
     "sharpe_ratio": 0.64,
-    "quant_score": 77.1,
+    "quant_score": 76.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 165,
-        "nisa_required_capital_yen": 248985,
+        "nisa_required_capital_yen": 250965,
         "specific_required_shares": 207,
-        "specific_required_capital_yen": 312363
+        "specific_required_capital_yen": 314847
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 822,
-        "nisa_required_capital_yen": 1240398,
+        "nisa_required_capital_yen": 1250262,
         "specific_required_shares": 1032,
-        "specific_required_capital_yen": 1557288
+        "specific_required_capital_yen": 1569672
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 2480796,
+        "nisa_required_capital_yen": 2500524,
         "specific_required_shares": 2063,
-        "specific_required_capital_yen": 3113067
+        "specific_required_capital_yen": 3137823
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4932,
-        "nisa_required_capital_yen": 7442388,
+        "nisa_required_capital_yen": 7501572,
         "specific_required_shares": 6189,
-        "specific_required_capital_yen": 9339201
+        "specific_required_capital_yen": 9413469
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8220,
-        "nisa_required_capital_yen": 12403980,
+        "nisa_required_capital_yen": 12502620,
         "specific_required_shares": 10315,
-        "specific_required_capital_yen": 15565335
+        "specific_required_capital_yen": 15689115
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132887,
-        "upper_90_yen": 171562,
-        "lower_10_yen": 103521
+        "median_yen": 132957,
+        "upper_90_yen": 171659,
+        "lower_10_yen": 103572
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292888,
-        "upper_90_yen": 419948,
-        "lower_10_yen": 206762
+        "median_yen": 293194,
+        "upper_90_yen": 420422,
+        "lower_10_yen": 206961
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485535,
-        "upper_90_yen": 758768,
-        "lower_10_yen": 316410
+        "median_yen": 486310,
+        "upper_90_yen": 760081,
+        "lower_10_yen": 316870
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 717491,
-        "upper_90_yen": 1210345,
-        "lower_10_yen": 435643
+        "median_yen": 719049,
+        "upper_90_yen": 1213208,
+        "lower_10_yen": 436499
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 996776,
-        "upper_90_yen": 1804059,
-        "lower_10_yen": 567094
+        "median_yen": 999543,
+        "upper_90_yen": 1809527,
+        "lower_10_yen": 568512
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1333045,
-        "upper_90_yen": 2577449,
-        "lower_10_yen": 713372
+        "median_yen": 1337589,
+        "upper_90_yen": 2587051,
+        "lower_10_yen": 715553
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1737928,
-        "upper_90_yen": 3578031,
-        "lower_10_yen": 877271
+        "median_yen": 1744997,
+        "upper_90_yen": 3593941,
+        "lower_10_yen": 880464
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2225424,
-        "upper_90_yen": 4865690,
-        "lower_10_yen": 1061895
+        "median_yen": 2235998,
+        "upper_90_yen": 4890952,
+        "lower_10_yen": 1066402
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2812388,
-        "upper_90_yen": 6515711,
-        "lower_10_yen": 1270760
+        "median_yen": 2827744,
+        "upper_90_yen": 6554540,
+        "lower_10_yen": 1276953
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3519118,
-        "upper_90_yen": 8622581,
-        "lower_10_yen": 1507890
+        "median_yen": 3540907,
+        "upper_90_yen": 8680756,
+        "lower_10_yen": 1516222
       }
     ]
   },
   "seo": {
-    "seo_title": "丹青社(9743)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "丹青社(9743)を1株(1,509円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9743",
+    "seo_title": "丹青社(9743)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "丹青社(9743)の単元未満株購入データ。配当利回り4.8%、成長率13.86%、10年シミュレーション中央値354万円を分析。",
     "summary_points": [
-      "最小1,509円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.57%、幾何成長率は13.73%",
-      "新NISAで月1万円の配当金を得るには1,644株（約2,480,796円）が必要"
+      "1株約1,521円からスタート可能な空間ディスプレイ大手",
+      "配当利回り4.8%、年間配当金73.0円の高水準インカム",
+      "幾何平均成長率13.86%と堅調な回復基調"
     ],
-    "accumulation_strategy_analysis": "丹青社は単元未満株（S株・かぶミニ等）を利用することで1株（約1,509円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,519,118円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り4.84%）です。月次95%VaR（最大想定損失率）は-9.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低投資金額は約1,521円で、新NISA成長投資枠での単元未満株積立に適した単価です。幾何平均成長率は13.86%、10年シミュレーション中央値は3,540,907円となっています。月1万円積立では想定株数1,644株、積立元本は約250万524円となり、商業施設や文化施設の空間デザイン需要を取り込む長期運用が可能です。",
+    "dividend_and_risk_commentary": "配当利回りは4.80%、年間配当金は73.0円です。年率ボラティリティは27.57%、月次VaR(95%)は-9.15%となっています。商業施設や展示会などのイベント動向に業績が左右される景気敏感セクターであるため、景気後退期の受注減少リスクを意識しておく必要があります。",
     "faqs": [
       {
-        "question": "丹青社は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,509円から購入可能です。"
+        "question": "丹青社の事業環境における主なリスクは何ですか？",
+        "answer": "民間企業の設備投資動向、資材価格の高騰、建設現場における人手不足が利益率に影響を与えるリスク要因です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約2,480,796円）が必要です。"
+        "question": "少額積立で配当金を再投資するメリットは何ですか？",
+        "answer": "配当金を受け取り次第、再び1株単位で買い増すことで、元本を雪だるま式に増やす複利運用が効率的に行えます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1509.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1521.0
   }
 }

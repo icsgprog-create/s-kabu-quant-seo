@@ -3,18 +3,18 @@
     "code": "477A",
     "name": "スタートライン",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 487.0,
-    "min_s_kabu_yen": 487,
-    "unit_lot_yen": 48700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 501.0,
+    "min_s_kabu_yen": 501,
+    "unit_lot_yen": 50100,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -80.77,
+    "raw_annual_return_pct": -77.59,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -30.46,
-    "annual_volatility_pct": 55.6,
+    "geometric_growth_pct": -30.44,
+    "annual_volatility_pct": 55.57,
     "max_drawdown_pct": -56.41,
-    "monthly_var_95_pct": -33.78,
+    "monthly_var_95_pct": -33.75,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102141,
-        "upper_90_yen": 168369,
-        "lower_10_yen": 63473
+        "median_yen": 102149,
+        "upper_90_yen": 168345,
+        "lower_10_yen": 63489
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 177466,
-        "upper_90_yen": 349414,
-        "lower_10_yen": 95030
+        "median_yen": 177488,
+        "upper_90_yen": 349357,
+        "lower_10_yen": 95065
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 233014,
-        "upper_90_yen": 521463,
-        "lower_10_yen": 113039
+        "median_yen": 233055,
+        "upper_90_yen": 521381,
+        "lower_10_yen": 113088
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 273978,
-        "upper_90_yen": 677360,
-        "lower_10_yen": 123835
+        "median_yen": 274038,
+        "upper_90_yen": 677261,
+        "lower_10_yen": 123895
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 304186,
-        "upper_90_yen": 814743,
-        "lower_10_yen": 130493
+        "median_yen": 304265,
+        "upper_90_yen": 814637,
+        "lower_10_yen": 130562
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 326464,
-        "upper_90_yen": 933545,
-        "lower_10_yen": 134678
+        "median_yen": 326559,
+        "upper_90_yen": 933441,
+        "lower_10_yen": 134753
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 342892,
-        "upper_90_yen": 1034861,
-        "lower_10_yen": 137346
+        "median_yen": 343002,
+        "upper_90_yen": 1034766,
+        "lower_10_yen": 137426
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 355008,
-        "upper_90_yen": 1120339,
-        "lower_10_yen": 139066
+        "median_yen": 355129,
+        "upper_90_yen": 1120257,
+        "lower_10_yen": 139148
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 363942,
-        "upper_90_yen": 1191829,
-        "lower_10_yen": 140184
+        "median_yen": 364073,
+        "upper_90_yen": 1191765,
+        "lower_10_yen": 140269
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 370531,
-        "upper_90_yen": 1251192,
-        "lower_10_yen": 140916
+        "median_yen": 370671,
+        "upper_90_yen": 1251147,
+        "lower_10_yen": 141002
       }
     ]
   },
   "seo": {
     "seo_title": "スタートライン(477A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スタートライン(477A)を1株(487円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スタートライン(477A)を1株(501円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小487円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは55.6%、幾何成長率は-30.46%",
+      "最小501円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは55.57%、幾何成長率は-30.44%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "スタートラインは単元未満株（S株・かぶミニ等）を利用することで1株（約487円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は370,531円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-33.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スタートラインは単元未満株（S株・かぶミニ等）を利用することで1株（約501円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は370,671円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-33.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スタートラインは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約487円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約501円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 487.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 501.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4240",
     "name": "クラスターテクノロジー",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 461.0,
-    "min_s_kabu_yen": 461,
-    "unit_lot_yen": 46100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 476.0,
+    "min_s_kabu_yen": 476,
+    "unit_lot_yen": 47600,
     "dps_yen": 6.0,
-    "dividend_yield_pct": 1.3,
-    "raw_annual_return_pct": 5.38,
-    "capped_annual_return_pct": 5.38,
-    "geometric_growth_pct": -10.82,
-    "annual_volatility_pct": 56.92,
+    "dividend_yield_pct": 1.26,
+    "raw_annual_return_pct": 6.19,
+    "capped_annual_return_pct": 6.19,
+    "geometric_growth_pct": -10.02,
+    "annual_volatility_pct": 56.93,
     "max_drawdown_pct": -64.69,
     "monthly_var_95_pct": -19.62,
-    "sharpe_ratio": -0.18,
+    "sharpe_ratio": -0.17,
     "quant_score": 10.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 922000,
+        "nisa_required_capital_yen": 952000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 1157110
+        "specific_required_capital_yen": 1194760
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 4610000,
+        "nisa_required_capital_yen": 4760000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 5785550
+        "specific_required_capital_yen": 5973800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 9220000,
+        "nisa_required_capital_yen": 9520000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 11570639
+        "specific_required_capital_yen": 11947124
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 27660000,
+        "nisa_required_capital_yen": 28560000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 34711917
+        "specific_required_capital_yen": 35841372
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 46100000,
+        "nisa_required_capital_yen": 47600000,
         "specific_required_shares": 125495,
-        "specific_required_capital_yen": 57853195
+        "specific_required_capital_yen": 59735620
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114013,
-        "upper_90_yen": 191998,
-        "lower_10_yen": 69412
+        "median_yen": 114476,
+        "upper_90_yen": 192871,
+        "lower_10_yen": 69660
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 217676,
-        "upper_90_yen": 447719,
-        "lower_10_yen": 111741
+        "median_yen": 219353,
+        "upper_90_yen": 451703,
+        "lower_10_yen": 112465
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 311928,
-        "upper_90_yen": 748790,
-        "lower_10_yen": 141376
+        "median_yen": 315435,
+        "upper_90_yen": 758767,
+        "lower_10_yen": 142661
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 397624,
-        "upper_90_yen": 1086573,
-        "lower_10_yen": 163185
+        "median_yen": 403460,
+        "upper_90_yen": 1105911,
+        "lower_10_yen": 165051
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 475540,
-        "upper_90_yen": 1454978,
-        "lower_10_yen": 179704
+        "median_yen": 484103,
+        "upper_90_yen": 1487425,
+        "lower_10_yen": 182139
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 546382,
-        "upper_90_yen": 1849135,
-        "lower_10_yen": 192462
+        "median_yen": 557984,
+        "upper_90_yen": 1898731,
+        "lower_10_yen": 195436
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 610794,
-        "upper_90_yen": 2264914,
-        "lower_10_yen": 202457
+        "median_yen": 625669,
+        "upper_90_yen": 2335921,
+        "lower_10_yen": 205933
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 669358,
-        "upper_90_yen": 2698705,
-        "lower_10_yen": 210375
+        "median_yen": 687678,
+        "upper_90_yen": 2795538,
+        "lower_10_yen": 214311
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 722605,
-        "upper_90_yen": 3147291,
-        "lower_10_yen": 216703
+        "median_yen": 744487,
+        "upper_90_yen": 3274468,
+        "lower_10_yen": 221058
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 771018,
-        "upper_90_yen": 3607783,
-        "lower_10_yen": 221799
+        "median_yen": 796533,
+        "upper_90_yen": 3769870,
+        "lower_10_yen": 226532
       }
     ]
   },
   "seo": {
     "seo_title": "クラスターテクノロジー(4240)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クラスターテクノロジー(4240)を1株(461円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クラスターテクノロジー(4240)を1株(476円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小461円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは56.92%、幾何成長率は-10.82%",
-      "新NISAで月1万円の配当金を得るには20,000株（約9,220,000円）が必要"
+      "最小476円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは56.93%、幾何成長率は-10.02%",
+      "新NISAで月1万円の配当金を得るには20,000株（約9,520,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "クラスターテクノロジーは単元未満株（S株・かぶミニ等）を利用することで1株（約461円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は771,018円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.3%）です。月次95%VaR（最大想定損失率）は-19.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クラスターテクノロジーは単元未満株（S株・かぶミニ等）を利用することで1株（約476円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は796,533円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.26%）です。月次95%VaR（最大想定損失率）は-19.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クラスターテクノロジーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約461円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約476円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約9,220,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約9,520,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 461.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 476.0
   }
 }

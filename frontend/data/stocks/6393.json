@@ -3,15 +3,15 @@
     "code": "6393",
     "name": "油研工業",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3030.0,
-    "min_s_kabu_yen": 3030,
-    "unit_lot_yen": 303000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3035.0,
+    "min_s_kabu_yen": 3035,
+    "unit_lot_yen": 303500,
     "dps_yen": 150.0,
-    "dividend_yield_pct": 4.95,
-    "raw_annual_return_pct": 17.29,
-    "capped_annual_return_pct": 17.29,
-    "geometric_growth_pct": 14.85,
+    "dividend_yield_pct": 4.94,
+    "raw_annual_return_pct": 17.36,
+    "capped_annual_return_pct": 17.36,
+    "geometric_growth_pct": 14.92,
     "annual_volatility_pct": 22.09,
     "max_drawdown_pct": -25.51,
     "monthly_var_95_pct": -6.05,
@@ -21,134 +21,135 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 80,
-        "nisa_required_capital_yen": 242400,
+        "nisa_required_capital_yen": 242800,
         "specific_required_shares": 101,
-        "specific_required_capital_yen": 306030
+        "specific_required_capital_yen": 306535
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 1212000,
+        "nisa_required_capital_yen": 1214000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 1521060
+        "specific_required_capital_yen": 1523570
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 2424000,
+        "nisa_required_capital_yen": 2428000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 3042120
+        "specific_required_capital_yen": 3047140
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 7272000,
+        "nisa_required_capital_yen": 7284000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 9126360
+        "specific_required_capital_yen": 9141420
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 12120000,
+        "nisa_required_capital_yen": 12140000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 15210600
+        "specific_required_capital_yen": 15235700
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133804,
-        "upper_90_yen": 164151,
-        "lower_10_yen": 109469
+        "median_yen": 133850,
+        "upper_90_yen": 164208,
+        "lower_10_yen": 109505
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 296911,
-        "upper_90_yen": 396148,
-        "lower_10_yen": 224267
+        "median_yen": 297111,
+        "upper_90_yen": 396426,
+        "lower_10_yen": 224412
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 495738,
-        "upper_90_yen": 708696,
-        "lower_10_yen": 350832
+        "median_yen": 496248,
+        "upper_90_yen": 709461,
+        "lower_10_yen": 351175
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 738106,
-        "upper_90_yen": 1122000,
-        "lower_10_yen": 493028
+        "median_yen": 739142,
+        "upper_90_yen": 1123660,
+        "lower_10_yen": 493679
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1033552,
-        "upper_90_yen": 1662604,
-        "lower_10_yen": 654551
+        "median_yen": 1035409,
+        "upper_90_yen": 1665765,
+        "lower_10_yen": 655652
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1393700,
-        "upper_90_yen": 2364487,
-        "lower_10_yen": 839404
+        "median_yen": 1396777,
+        "upper_90_yen": 2370023,
+        "lower_10_yen": 841132
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1832718,
-        "upper_90_yen": 3270787,
-        "lower_10_yen": 1052121
+        "median_yen": 1837552,
+        "upper_90_yen": 3279944,
+        "lower_10_yen": 1054701
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2367879,
-        "upper_90_yen": 4436072,
-        "lower_10_yen": 1297950
+        "median_yen": 2375181,
+        "upper_90_yen": 4450596,
+        "lower_10_yen": 1301665
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3020238,
-        "upper_90_yen": 5929218,
-        "lower_10_yen": 1583022
+        "median_yen": 3030947,
+        "upper_90_yen": 5951531,
+        "lower_10_yen": 1588228
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3815460,
-        "upper_90_yen": 7837043,
-        "lower_10_yen": 1914545
+        "median_yen": 3830810,
+        "upper_90_yen": 7870475,
+        "lower_10_yen": 1921689
       }
     ]
   },
   "seo": {
-    "seo_title": "油研工業(6393)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "油研工業(6393)を1株(3,030円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "6393",
+    "seo_title": "油研工業(6393)の配当利回りと新NISA1株積立シミュレーション",
+    "meta_description": "油研工業(6393)の単元未満株(S株)投資データ。配当利回り4.94%、年間配当150円。新NISAでの月1万円積立シナリオや幾何平均成長率14.92%などのリスクリターン指標を客観解説。",
     "summary_points": [
-      "最小3,030円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.09%、幾何成長率は14.85%",
-      "新NISAで月1万円の配当金を得るには800株（約2,424,000円）が必要"
+      "配当利回り約4.94%、年間配当金150円のインカム水準",
+      "単元未満株(S株)なら約3,035円から少額分散投資が可能",
+      "年率ボラティリティ22.09%、月次VaR(95%)は約-6.05%"
     ],
-    "accumulation_strategy_analysis": "油研工業は単元未満株（S株・かぶミニ等）を利用することで1株（約3,030円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,815,460円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり150.0円（利回り4.95%）です。月次95%VaR（最大想定損失率）は-6.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "油研工業は1株あたり約3,035円から投資可能であり、新NISAの成長投資枠を利用した単元未満株の定期買付に適した水準です。過去データに基づく幾何平均成長率は14.92%、10年間の積立シミュレーション中央値は383万810円となっています。月1万円相当の配当金受取を目指す場合、約800株（投資元本約242万8,000円）の保有が目安となります。",
+    "dividend_and_risk_commentary": "現在の配当利回りは4.94%と相対的に高い水準にありますが、年率ボラティリティは22.09%、月次VaR(95%信頼区間)は-6.05%と機械セクター特有の景気循環リスクが存在します。業績変動による減配リスクを考慮し、他のセクターと組み合わせた時間分散による積立が有効です。",
     "faqs": [
       {
-        "question": "油研工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,030円から購入可能です。"
+        "question": "油研工業の株は新NISAで1株から買えますか？",
+        "answer": "はい、主要な証券会社の新NISA成長投資枠を使えば、単元未満株(S株・ミニ株)として1株約3,035円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、800株（元本目安：約2,424,000円）が必要です。"
+        "question": "月1万円の配当を得るにはどのくらいの元本が必要ですか？",
+        "answer": "現在の予想配当水準(年150円/株)を基準にすると、約800株、元本にして約242万8,000円が目安となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3030.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3035.0
   }
 }

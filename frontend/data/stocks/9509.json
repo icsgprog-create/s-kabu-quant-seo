@@ -3,152 +3,152 @@
     "code": "9509",
     "name": "北海道電力",
     "sector": "電気・ガス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1133.5,
-    "min_s_kabu_yen": 1134,
-    "unit_lot_yen": 113350,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1146.5,
+    "min_s_kabu_yen": 1147,
+    "unit_lot_yen": 114650,
     "dps_yen": 33.5,
-    "dividend_yield_pct": 2.96,
-    "raw_annual_return_pct": 18.18,
-    "capped_annual_return_pct": 18.18,
-    "geometric_growth_pct": 11.2,
+    "dividend_yield_pct": 2.92,
+    "raw_annual_return_pct": 18.57,
+    "capped_annual_return_pct": 18.57,
+    "geometric_growth_pct": 11.59,
     "annual_volatility_pct": 37.37,
     "max_drawdown_pct": -62.41,
     "monthly_var_95_pct": -14.97,
-    "sharpe_ratio": 0.35,
-    "quant_score": 45.1,
+    "sharpe_ratio": 0.36,
+    "quant_score": 45.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 359,
-        "nisa_required_capital_yen": 406926,
+        "nisa_required_capital_yen": 411594,
         "specific_required_shares": 450,
-        "specific_required_capital_yen": 510075
+        "specific_required_capital_yen": 515925
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1792,
-        "nisa_required_capital_yen": 2031232,
+        "nisa_required_capital_yen": 2054528,
         "specific_required_shares": 2248,
-        "specific_required_capital_yen": 2548108
+        "specific_required_capital_yen": 2577332
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3583,
-        "nisa_required_capital_yen": 4061330,
+        "nisa_required_capital_yen": 4107910,
         "specific_required_shares": 4496,
-        "specific_required_capital_yen": 5096216
+        "specific_required_capital_yen": 5154664
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10747,
-        "nisa_required_capital_yen": 12181724,
+        "nisa_required_capital_yen": 12321436,
         "specific_required_shares": 13486,
-        "specific_required_capital_yen": 15286381
+        "specific_required_capital_yen": 15461699
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17911,
-        "nisa_required_capital_yen": 20302118,
+        "nisa_required_capital_yen": 20534962,
         "specific_required_shares": 22477,
-        "specific_required_capital_yen": 25477680
+        "specific_required_capital_yen": 25769880
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129671,
-        "upper_90_yen": 183331,
-        "lower_10_yen": 92689
+        "median_yen": 129924,
+        "upper_90_yen": 183709,
+        "lower_10_yen": 92860
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279059,
-        "upper_90_yen": 454394,
-        "lower_10_yen": 175278
+        "median_yen": 280133,
+        "upper_90_yen": 456282,
+        "lower_10_yen": 175896
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 451165,
-        "upper_90_yen": 824228,
-        "lower_10_yen": 255519
+        "median_yen": 453795,
+        "upper_90_yen": 829484,
+        "lower_10_yen": 256857
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 649442,
-        "upper_90_yen": 1313207,
-        "lower_10_yen": 336026
+        "median_yen": 654572,
+        "upper_90_yen": 1324660,
+        "lower_10_yen": 338375
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 877869,
-        "upper_90_yen": 1947886,
-        "lower_10_yen": 418326
+        "median_yen": 886697,
+        "upper_90_yen": 1969652,
+        "lower_10_yen": 422001
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1141033,
-        "upper_90_yen": 2761398,
-        "lower_10_yen": 503529
+        "median_yen": 1155065,
+        "upper_90_yen": 2799302,
+        "lower_10_yen": 508884
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1444214,
-        "upper_90_yen": 3794519,
-        "lower_10_yen": 592566
+        "median_yen": 1465334,
+        "upper_90_yen": 3856640,
+        "lower_10_yen": 599997
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1793499,
-        "upper_90_yen": 5097121,
-        "lower_10_yen": 686283
+        "median_yen": 1824046,
+        "upper_90_yen": 5194486,
+        "lower_10_yen": 696238
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2195897,
-        "upper_90_yen": 6729992,
-        "lower_10_yen": 785504
+        "median_yen": 2238766,
+        "upper_90_yen": 6877463,
+        "lower_10_yen": 798490
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2659486,
-        "upper_90_yen": 8767051,
-        "lower_10_yen": 891059
+        "median_yen": 2718237,
+        "upper_90_yen": 8984448,
+        "lower_10_yen": 907654
       }
     ]
   },
   "seo": {
     "seo_title": "北海道電力(9509)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "北海道電力(9509)を1株(1,134円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "北海道電力(9509)を1株(1,147円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,134円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.37%、幾何成長率は11.2%",
-      "新NISAで月1万円の配当金を得るには3,583株（約4,061,330円）が必要"
+      "最小1,147円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.37%、幾何成長率は11.59%",
+      "新NISAで月1万円の配当金を得るには3,583株（約4,107,910円）が必要"
     ],
-    "accumulation_strategy_analysis": "北海道電力は単元未満株（S株・かぶミニ等）を利用することで1株（約1,134円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,659,486円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり33.5円（利回り2.96%）です。月次95%VaR（最大想定損失率）は-14.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "北海道電力は単元未満株（S株・かぶミニ等）を利用することで1株（約1,147円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,718,237円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり33.5円（利回り2.92%）です。月次95%VaR（最大想定損失率）は-14.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "北海道電力は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,134円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,147円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,583株（元本目安：約4,061,330円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,583株（元本目安：約4,107,910円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1133.5
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1146.5
   }
 }

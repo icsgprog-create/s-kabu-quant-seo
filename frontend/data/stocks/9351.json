@@ -3,20 +3,20 @@
     "code": "9351",
     "name": "東洋埠頭",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1937.0,
     "min_s_kabu_yen": 1937,
     "unit_lot_yen": 193700,
     "dps_yen": 90.0,
     "dividend_yield_pct": 4.65,
-    "raw_annual_return_pct": 10.41,
-    "capped_annual_return_pct": 10.41,
-    "geometric_growth_pct": 8.76,
-    "annual_volatility_pct": 18.19,
+    "raw_annual_return_pct": 10.43,
+    "capped_annual_return_pct": 10.43,
+    "geometric_growth_pct": 8.77,
+    "annual_volatility_pct": 18.18,
     "max_drawdown_pct": -25.53,
     "monthly_var_95_pct": -6.47,
     "sharpe_ratio": 0.68,
-    "quant_score": 86.0,
+    "quant_score": 86.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,97 +58,99 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129134,
-        "upper_90_yen": 152625,
-        "lower_10_yen": 109532
+        "median_yen": 129144,
+        "upper_90_yen": 152637,
+        "lower_10_yen": 109541
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276794,
-        "upper_90_yen": 349862,
-        "lower_10_yen": 220158
+        "median_yen": 276836,
+        "upper_90_yen": 349918,
+        "lower_10_yen": 220191
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 445637,
-        "upper_90_yen": 594787,
-        "lower_10_yen": 336605
+        "median_yen": 445741,
+        "upper_90_yen": 594930,
+        "lower_10_yen": 336680
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 638703,
-        "upper_90_yen": 894282,
-        "lower_10_yen": 461102
+        "median_yen": 638904,
+        "upper_90_yen": 894576,
+        "lower_10_yen": 461240
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 859467,
-        "upper_90_yen": 1257220,
-        "lower_10_yen": 595419
+        "median_yen": 859809,
+        "upper_90_yen": 1257747,
+        "lower_10_yen": 595643
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1111901,
-        "upper_90_yen": 1694352,
-        "lower_10_yen": 741225
+        "median_yen": 1112442,
+        "upper_90_yen": 1695222,
+        "lower_10_yen": 741563
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1400551,
-        "upper_90_yen": 2218474,
-        "lower_10_yen": 900219
+        "median_yen": 1401359,
+        "upper_90_yen": 2219829,
+        "lower_10_yen": 900706
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1730610,
-        "upper_90_yen": 2844696,
-        "lower_10_yen": 1074208
+        "median_yen": 1731771,
+        "upper_90_yen": 2846719,
+        "lower_10_yen": 1074880
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2108020,
-        "upper_90_yen": 3590796,
-        "lower_10_yen": 1265144
+        "median_yen": 2109638,
+        "upper_90_yen": 3593721,
+        "lower_10_yen": 1266047
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2539575,
-        "upper_90_yen": 4477642,
-        "lower_10_yen": 1475170
+        "median_yen": 2541775,
+        "upper_90_yen": 4481763,
+        "lower_10_yen": 1476358
       }
     ]
   },
   "seo": {
-    "seo_title": "東洋埠頭(9351)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東洋埠頭(9351)を1株(1,937円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9351",
+    "seo_title": "東洋埠頭(9351)の配当利回りと新NISA積立シミュレーション",
+    "meta_description": "東洋埠頭(9351)の1株投資指標。配当利回り4.65%、年間配当90円。新NISAでのインカム狙い積立や10年保有シミュレーション数値を整理。",
     "summary_points": [
-      "最小1,937円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.19%、幾何成長率は8.76%",
-      "新NISAで月1万円の配当金を得るには1,334株（約2,583,958円）が必要"
+      "単元未満株（1株）の必要金額は約1,937円",
+      "配当利回りは約4.65%、年間配当金は1株90.0円",
+      "年率ボラティリティ18.18%、月次VaR（95%）-6.47%",
+      "月1万円の配当受取に必要な資金額は約258.4万円（1,334株）"
     ],
-    "accumulation_strategy_analysis": "東洋埠頭は単元未満株（S株・かぶミニ等）を利用することで1株（約1,937円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,539,575円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり90.0円（利回り4.65%）です。月次95%VaR（最大想定損失率）は-6.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "倉庫・運輸関連業である東洋埠頭は、物流インフラとしての安定性があり、幾何平均成長率は8.77%、年率ボラティリティは18.18%です。10年保有シミュレーション中央値は254万1,775円となっています。月次VaRは-6.47%となっており、景気後退期の荷動き鈍化リスクに配慮しつつ、インフラ需要を背景とした長期保有限定の積立が検討されます。",
+    "dividend_and_risk_commentary": "配当利回り4.65%と東証全体でも高めの水準に位置し、1株あたり90.0円の配当が設定されています。目標配当（月1万円＝年12万円）達成には1,334株（約258万3,958円）の資本投下が必要です。貿易量やエネルギーコストの変動による営業利益への影響が主なリスク要因となります。",
     "faqs": [
       {
-        "question": "東洋埠頭は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,937円から購入可能です。"
+        "question": "東洋埠頭の配当権利付き最終日はいつですか？",
+        "answer": "通常は決算月（3月末および中間期末など）の最終営業日から起算して2営業日前となります。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,334株（元本目安：約2,583,958円）が必要です。"
+        "question": "いくらから投資を始められますか？",
+        "answer": "単元未満株取引を活用すれば、1株あたり約1,937円から投資を開始できます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1937.0
   }
 }

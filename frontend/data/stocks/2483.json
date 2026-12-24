@@ -3,152 +3,153 @@
     "code": "2483",
     "name": "翻訳センター",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1949.0,
-    "min_s_kabu_yen": 1949,
-    "unit_lot_yen": 194900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2013.0,
+    "min_s_kabu_yen": 2013,
+    "unit_lot_yen": 201300,
     "dps_yen": 140.0,
-    "dividend_yield_pct": 7.18,
-    "raw_annual_return_pct": 11.05,
-    "capped_annual_return_pct": 11.05,
-    "geometric_growth_pct": 8.13,
-    "annual_volatility_pct": 24.2,
+    "dividend_yield_pct": 6.95,
+    "raw_annual_return_pct": 11.56,
+    "capped_annual_return_pct": 11.56,
+    "geometric_growth_pct": 8.62,
+    "annual_volatility_pct": 24.24,
     "max_drawdown_pct": -23.21,
     "monthly_var_95_pct": -7.58,
-    "sharpe_ratio": 0.59,
-    "quant_score": 80.6,
+    "sharpe_ratio": 0.6,
+    "quant_score": 80.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 86,
-        "nisa_required_capital_yen": 167614,
+        "nisa_required_capital_yen": 173118,
         "specific_required_shares": 108,
-        "specific_required_capital_yen": 210492
+        "specific_required_capital_yen": 217404
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 429,
-        "nisa_required_capital_yen": 836121,
+        "nisa_required_capital_yen": 863577,
         "specific_required_shares": 538,
-        "specific_required_capital_yen": 1048562
+        "specific_required_capital_yen": 1082994
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 1672242,
+        "nisa_required_capital_yen": 1727154,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 2097124
+        "specific_required_capital_yen": 2165988
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2572,
-        "nisa_required_capital_yen": 5012828,
+        "nisa_required_capital_yen": 5177436,
         "specific_required_shares": 3227,
-        "specific_required_capital_yen": 6289423
+        "specific_required_capital_yen": 6495951
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 8353414,
+        "nisa_required_capital_yen": 8627718,
         "specific_required_shares": 5379,
-        "specific_required_capital_yen": 10483671
+        "specific_required_capital_yen": 10827927
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130502,
-        "upper_90_yen": 163153,
-        "lower_10_yen": 104847
+        "median_yen": 130694,
+        "upper_90_yen": 163463,
+        "lower_10_yen": 104959
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282593,
-        "upper_90_yen": 386801,
-        "lower_10_yen": 208411
+        "median_yen": 283415,
+        "upper_90_yen": 388188,
+        "lower_10_yen": 208883
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 459844,
-        "upper_90_yen": 677654,
-        "lower_10_yen": 316517
+        "median_yen": 461876,
+        "upper_90_yen": 681272,
+        "lower_10_yen": 317634
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 666419,
-        "upper_90_yen": 1048258,
-        "lower_10_yen": 431726
+        "median_yen": 670413,
+        "upper_90_yen": 1055768,
+        "lower_10_yen": 433824
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 907168,
-        "upper_90_yen": 1514858,
-        "lower_10_yen": 555999
+        "median_yen": 914097,
+        "upper_90_yen": 1528584,
+        "lower_10_yen": 559471
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1187744,
-        "upper_90_yen": 2097555,
-        "lower_10_yen": 691148
+        "median_yen": 1198850,
+        "upper_90_yen": 2120682,
+        "lower_10_yen": 696464
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1514737,
-        "upper_90_yen": 2820880,
-        "lower_10_yen": 839017
+        "median_yen": 1531595,
+        "upper_90_yen": 2857713,
+        "lower_10_yen": 846733
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1895825,
-        "upper_90_yen": 3714594,
-        "lower_10_yen": 1001559
+        "median_yen": 1920420,
+        "upper_90_yen": 3770874,
+        "lower_10_yen": 1012339
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2339957,
-        "upper_90_yen": 4814690,
-        "lower_10_yen": 1180907
+        "median_yen": 2374776,
+        "upper_90_yen": 4898004,
+        "lower_10_yen": 1195537
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2857563,
-        "upper_90_yen": 6164613,
-        "lower_10_yen": 1379415
+        "median_yen": 2905708,
+        "upper_90_yen": 6284904,
+        "lower_10_yen": 1398830
       }
     ]
   },
   "seo": {
-    "seo_title": "翻訳センター(2483)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "翻訳センター(2483)を1株(1,949円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2483",
+    "seo_title": "翻訳センター(2483)の1株投資・配当利回り6.95%のシミュレーション",
+    "meta_description": "翻訳センター(2483)の配当利回り6.95%、1株投資約2,013円、年間配当140.0円。新NISA積立視点での成長率とリスク指標の客観分析。",
     "summary_points": [
-      "最小1,949円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.2%、幾何成長率は8.13%",
-      "新NISAで月1万円の配当金を得るには858株（約1,672,242円）が必要"
+      "配当利回り6.95%のインカムゲイン水準",
+      "1株投資は約2,013円から開始可能",
+      "年率ボラティリティ24.24%、幾何平均成長率8.62%"
     ],
-    "accumulation_strategy_analysis": "翻訳センターは単元未満株（S株・かぶミニ等）を利用することで1株（約1,949円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,857,563円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり140.0円（利回り7.18%）です。月次95%VaR（最大想定損失率）は-7.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株約2,013円で購入でき、月1万円の配当を得るための必要株数は858株（元本約173万円）です。幾何平均成長率8.62%、10年積立シミュレーション中央値約291万円となっており、配当収入を重視した積立戦略において検討対象となり得ます。",
+    "dividend_and_risk_commentary": "配当金140円で配当利回り6.95%と高い還元率を誇ります。月次VaR(95%)は-7.58%、ボラティリティは24.24%です。産業翻訳事業の受注環境やAI翻訳普及に伴う市場構造の変化が中長期的な業績推移に影響を与える可能性があります。",
     "faqs": [
       {
-        "question": "翻訳センターは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,949円から購入可能です。"
+        "question": "翻訳センターは1株いくらで購入できますか？",
+        "answer": "単元未満株取引を通じて約2,013円から購入することができます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、858株（元本目安：約1,672,242円）が必要です。"
+        "question": "月1万円の配当受取に必要な株数と元本は？",
+        "answer": "年間12万円の配当を得るには858株、金額にして約1,727,154円が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1949.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2013.0
   }
 }

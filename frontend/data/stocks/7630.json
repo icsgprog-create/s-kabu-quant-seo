@@ -3,20 +3,20 @@
     "code": "7630",
     "name": "壱番屋",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1240.0,
     "min_s_kabu_yen": 1240,
     "unit_lot_yen": 124000,
     "dps_yen": 16.0,
     "dividend_yield_pct": 1.29,
-    "raw_annual_return_pct": 7.93,
-    "capped_annual_return_pct": 7.93,
-    "geometric_growth_pct": 6.17,
+    "raw_annual_return_pct": 8.09,
+    "capped_annual_return_pct": 8.09,
+    "geometric_growth_pct": 6.33,
     "annual_volatility_pct": 18.78,
     "max_drawdown_pct": -34.22,
     "monthly_var_95_pct": -6.56,
-    "sharpe_ratio": 0.34,
-    "quant_score": 50.1,
+    "sharpe_ratio": 0.35,
+    "quant_score": 50.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124978,
-        "upper_90_yen": 148404,
-        "lower_10_yen": 105532
+        "median_yen": 125085,
+        "upper_90_yen": 148530,
+        "lower_10_yen": 105623
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 259636,
-        "upper_90_yen": 329912,
-        "lower_10_yen": 205513
+        "median_yen": 260070,
+        "upper_90_yen": 330470,
+        "lower_10_yen": 205851
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 404726,
-        "upper_90_yen": 542893,
-        "lower_10_yen": 304399
+        "median_yen": 405739,
+        "upper_90_yen": 544288,
+        "lower_10_yen": 305138
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 561055,
-        "upper_90_yen": 788852,
-        "lower_10_yen": 403794
+        "median_yen": 562937,
+        "upper_90_yen": 791597,
+        "lower_10_yen": 405093
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 729493,
-        "upper_90_yen": 1070255,
-        "lower_10_yen": 504642
+        "median_yen": 732578,
+        "upper_90_yen": 1074984,
+        "lower_10_yen": 506670
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 910978,
-        "upper_90_yen": 1390177,
-        "lower_10_yen": 607617
+        "median_yen": 915646,
+        "upper_90_yen": 1397663,
+        "lower_10_yen": 610554
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1106522,
-        "upper_90_yen": 1752194,
-        "lower_10_yen": 713260
+        "median_yen": 1113203,
+        "upper_90_yen": 1763368,
+        "lower_10_yen": 717295
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1317214,
-        "upper_90_yen": 2160364,
-        "lower_10_yen": 822033
+        "median_yen": 1326396,
+        "upper_90_yen": 2176337,
+        "lower_10_yen": 827373
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1544225,
-        "upper_90_yen": 2619227,
-        "lower_10_yen": 934358
+        "median_yen": 1556463,
+        "upper_90_yen": 2641317,
+        "lower_10_yen": 941224
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1788822,
-        "upper_90_yen": 3133829,
-        "lower_10_yen": 1050632
+        "median_yen": 1804740,
+        "upper_90_yen": 3163594,
+        "lower_10_yen": 1059263
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "壱番屋(7630)を1株(1,240円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,240円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.78%、幾何成長率は6.17%",
+      "過去5年の年率ボラティリティは18.78%、幾何成長率は6.33%",
       "新NISAで月1万円の配当金を得るには7,500株（約9,300,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "壱番屋は単元未満株（S株・かぶミニ等）を利用することで1株（約1,240円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,788,822円となっています。",
+    "accumulation_strategy_analysis": "壱番屋は単元未満株（S株・かぶミニ等）を利用することで1株（約1,240円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,804,740円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り1.29%）です。月次95%VaR（最大想定損失率）は-6.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1240.0
   }
 }

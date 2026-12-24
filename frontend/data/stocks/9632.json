@@ -3,13 +3,13 @@
     "code": "9632",
     "name": "スバル興業",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 7790.0,
     "min_s_kabu_yen": 7790,
     "unit_lot_yen": 779000,
     "dps_yen": 80.0,
     "dividend_yield_pct": 1.03,
-    "raw_annual_return_pct": 33.68,
+    "raw_annual_return_pct": 33.83,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.54,
     "annual_volatility_pct": 29.87,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131414,
-        "upper_90_yen": 173282,
-        "lower_10_yen": 100335
+        "median_yen": 131415,
+        "upper_90_yen": 173279,
+        "lower_10_yen": 100338
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286504,
-        "upper_90_yen": 423005,
-        "lower_10_yen": 196846
+        "median_yen": 286507,
+        "upper_90_yen": 422996,
+        "lower_10_yen": 196853
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 469536,
-        "upper_90_yen": 760399,
-        "lower_10_yen": 296256
+        "median_yen": 469541,
+        "upper_90_yen": 760380,
+        "lower_10_yen": 296270
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 685542,
-        "upper_90_yen": 1204920,
-        "lower_10_yen": 401311
+        "median_yen": 685553,
+        "upper_90_yen": 1204886,
+        "lower_10_yen": 401332
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 940465,
-        "upper_90_yen": 1781995,
-        "lower_10_yen": 513998
+        "median_yen": 940484,
+        "upper_90_yen": 1781943,
+        "lower_10_yen": 514030
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1241315,
-        "upper_90_yen": 2523666,
-        "lower_10_yen": 636101
+        "median_yen": 1241345,
+        "upper_90_yen": 2523592,
+        "lower_10_yen": 636146
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1596367,
-        "upper_90_yen": 3469850,
-        "lower_10_yen": 769394
+        "median_yen": 1596412,
+        "upper_90_yen": 3469747,
+        "lower_10_yen": 769456
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2015385,
-        "upper_90_yen": 4670011,
-        "lower_10_yen": 915747
+        "median_yen": 2015452,
+        "upper_90_yen": 4669874,
+        "lower_10_yen": 915827
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2509894,
-        "upper_90_yen": 6185279,
-        "lower_10_yen": 1077188
+        "median_yen": 2509991,
+        "upper_90_yen": 6185099,
+        "lower_10_yen": 1077292
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3093495,
-        "upper_90_yen": 8091042,
-        "lower_10_yen": 1255960
+        "median_yen": 3093630,
+        "upper_90_yen": 8090815,
+        "lower_10_yen": 1256092
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは29.87%、幾何成長率は15.54%",
       "新NISAで月1万円の配当金を得るには1,500株（約11,685,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "スバル興業は単元未満株（S株・かぶミニ等）を利用することで1株（約7,790円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,093,495円となっています。",
+    "accumulation_strategy_analysis": "スバル興業は単元未満株（S株・かぶミニ等）を利用することで1株（約7,790円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,093,630円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り1.03%）です。月次95%VaR（最大想定損失率）は-9.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 7790.0
   }
 }

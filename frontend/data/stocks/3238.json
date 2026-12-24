@@ -3,152 +3,152 @@
     "code": "3238",
     "name": "セントラル総合開発",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 314.0,
-    "min_s_kabu_yen": 314,
-    "unit_lot_yen": 31400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 315.0,
+    "min_s_kabu_yen": 315,
+    "unit_lot_yen": 31500,
     "dps_yen": 5.0,
     "dividend_yield_pct": 1.59,
-    "raw_annual_return_pct": 2.47,
-    "capped_annual_return_pct": 2.47,
-    "geometric_growth_pct": -2.68,
+    "raw_annual_return_pct": 2.66,
+    "capped_annual_return_pct": 2.66,
+    "geometric_growth_pct": -2.49,
     "annual_volatility_pct": 32.11,
     "max_drawdown_pct": -55.99,
     "monthly_var_95_pct": -11.81,
-    "sharpe_ratio": -0.07,
-    "quant_score": 29.0,
+    "sharpe_ratio": -0.06,
+    "quant_score": 29.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 753600,
+        "nisa_required_capital_yen": 756000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 945768
+        "specific_required_capital_yen": 948780
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3768000,
+        "nisa_required_capital_yen": 3780000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 4728840
+        "specific_required_capital_yen": 4743900
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 7536000,
+        "nisa_required_capital_yen": 7560000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 9457366
+        "specific_required_capital_yen": 9487485
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 22608000,
+        "nisa_required_capital_yen": 22680000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 28371784
+        "specific_required_capital_yen": 28462140
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 37680000,
+        "nisa_required_capital_yen": 37800000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 47286202
+        "specific_required_capital_yen": 47436795
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119295,
-        "upper_90_yen": 159929,
-        "lower_10_yen": 89690
+        "median_yen": 119415,
+        "upper_90_yen": 160096,
+        "lower_10_yen": 89776
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237299,
-        "upper_90_yen": 356364,
-        "lower_10_yen": 160742
+        "median_yen": 237756,
+        "upper_90_yen": 357094,
+        "lower_10_yen": 161031
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354025,
-        "upper_90_yen": 581188,
-        "lower_10_yen": 221429
+        "median_yen": 355033,
+        "upper_90_yen": 582980,
+        "lower_10_yen": 222004
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 469487,
-        "upper_90_yen": 831581,
-        "lower_10_yen": 274724
+        "median_yen": 471256,
+        "upper_90_yen": 835021,
+        "lower_10_yen": 275651
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 583699,
-        "upper_90_yen": 1106034,
-        "lower_10_yen": 322289
+        "median_yen": 586434,
+        "upper_90_yen": 1111791,
+        "lower_10_yen": 323619
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 696675,
-        "upper_90_yen": 1403614,
-        "lower_10_yen": 365208
+        "median_yen": 700576,
+        "upper_90_yen": 1412439,
+        "lower_10_yen": 366981
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 808427,
-        "upper_90_yen": 1723702,
-        "lower_10_yen": 404245
+        "median_yen": 813692,
+        "upper_90_yen": 1736427,
+        "lower_10_yen": 406496
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 918970,
-        "upper_90_yen": 2065872,
-        "lower_10_yen": 439974
+        "median_yen": 925791,
+        "upper_90_yen": 2083406,
+        "lower_10_yen": 442728
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1028316,
-        "upper_90_yen": 2429822,
-        "lower_10_yen": 472839
+        "median_yen": 1036883,
+        "upper_90_yen": 2453156,
+        "lower_10_yen": 476120
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1136478,
-        "upper_90_yen": 2815337,
-        "lower_10_yen": 503197
+        "median_yen": 1146975,
+        "upper_90_yen": 2845541,
+        "lower_10_yen": 507020
       }
     ]
   },
   "seo": {
     "seo_title": "セントラル総合開発(3238)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セントラル総合開発(3238)を1株(314円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セントラル総合開発(3238)を1株(315円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小314円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.11%、幾何成長率は-2.68%",
-      "新NISAで月1万円の配当金を得るには24,000株（約7,536,000円）が必要"
+      "最小315円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.11%、幾何成長率は-2.49%",
+      "新NISAで月1万円の配当金を得るには24,000株（約7,560,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "セントラル総合開発は単元未満株（S株・かぶミニ等）を利用することで1株（約314円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,136,478円となっています。",
+    "accumulation_strategy_analysis": "セントラル総合開発は単元未満株（S株・かぶミニ等）を利用することで1株（約315円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,146,975円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.59%）です。月次95%VaR（最大想定損失率）は-11.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セントラル総合開発は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約314円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約315円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約7,536,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約7,560,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 314.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 315.0
   }
 }

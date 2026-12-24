@@ -3,152 +3,152 @@
     "code": "300A",
     "name": "ＭＩＣ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2531.0,
-    "min_s_kabu_yen": 2531,
-    "unit_lot_yen": 253100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2530.0,
+    "min_s_kabu_yen": 2530,
+    "unit_lot_yen": 253000,
     "dps_yen": 70.0,
     "dividend_yield_pct": 2.77,
-    "raw_annual_return_pct": 50.77,
+    "raw_annual_return_pct": 50.64,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 8.84,
-    "annual_volatility_pct": 47.25,
+    "geometric_growth_pct": 8.86,
+    "annual_volatility_pct": 47.2,
     "max_drawdown_pct": -31.42,
     "monthly_var_95_pct": -14.59,
-    "sharpe_ratio": 0.22,
-    "quant_score": 32.7,
+    "sharpe_ratio": 0.23,
+    "quant_score": 32.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 435332,
+        "nisa_required_capital_yen": 435160,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 546696
+        "specific_required_capital_yen": 546480
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 2171598,
+        "nisa_required_capital_yen": 2170740,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 2723356
+        "specific_required_capital_yen": 2722280
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 4340665,
+        "nisa_required_capital_yen": 4338950,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 5446712
+        "specific_required_capital_yen": 5444560
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 13016933,
+        "nisa_required_capital_yen": 13011790,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 16335074
+        "specific_required_capital_yen": 16328620
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 21695732,
+        "nisa_required_capital_yen": 21687160,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 27225967
+        "specific_required_capital_yen": 27215210
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127854,
-        "upper_90_yen": 198257,
-        "lower_10_yen": 83857
+        "median_yen": 127871,
+        "upper_90_yen": 198194,
+        "lower_10_yen": 83903
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 271436,
-        "upper_90_yen": 503258,
-        "lower_10_yen": 151787
+        "median_yen": 271506,
+        "upper_90_yen": 503073,
+        "lower_10_yen": 151911
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 432679,
-        "upper_90_yen": 927423,
-        "lower_10_yen": 213267
+        "median_yen": 432849,
+        "upper_90_yen": 927078,
+        "lower_10_yen": 213489
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 613758,
-        "upper_90_yen": 1494363,
-        "lower_10_yen": 271227
+        "median_yen": 614082,
+        "upper_90_yen": 1493837,
+        "lower_10_yen": 271566
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 817112,
-        "upper_90_yen": 2234654,
-        "lower_10_yen": 327181
+        "median_yen": 817659,
+        "upper_90_yen": 2233956,
+        "lower_10_yen": 327655
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1045480,
-        "upper_90_yen": 3186079,
-        "lower_10_yen": 382070
+        "median_yen": 1046332,
+        "upper_90_yen": 3185256,
+        "lower_10_yen": 382699
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1301940,
-        "upper_90_yen": 4394620,
-        "lower_10_yen": 436556
+        "median_yen": 1303197,
+        "upper_90_yen": 4393776,
+        "lower_10_yen": 437357
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1589948,
-        "upper_90_yen": 5915852,
-        "lower_10_yen": 491138
+        "median_yen": 1591728,
+        "upper_90_yen": 5915169,
+        "lower_10_yen": 492132
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1913384,
-        "upper_90_yen": 7816677,
-        "lower_10_yen": 546221
+        "median_yen": 1915830,
+        "upper_90_yen": 7816444,
+        "lower_10_yen": 547429
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2276606,
-        "upper_90_yen": 10177418,
-        "lower_10_yen": 602151
+        "median_yen": 2279888,
+        "upper_90_yen": 10178066,
+        "lower_10_yen": 603595
       }
     ]
   },
   "seo": {
     "seo_title": "ＭＩＣ(300A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＭＩＣ(300A)を1株(2,531円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＭＩＣ(300A)を1株(2,530円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,531円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.25%、幾何成長率は8.84%",
-      "新NISAで月1万円の配当金を得るには1,715株（約4,340,665円）が必要"
+      "最小2,530円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは47.2%、幾何成長率は8.86%",
+      "新NISAで月1万円の配当金を得るには1,715株（約4,338,950円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＭＩＣは単元未満株（S株・かぶミニ等）を利用することで1株（約2,531円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,276,606円となっています。",
+    "accumulation_strategy_analysis": "ＭＩＣは単元未満株（S株・かぶミニ等）を利用することで1株（約2,530円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,279,888円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り2.77%）です。月次95%VaR（最大想定損失率）は-14.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＭＩＣは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,531円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,530円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約4,340,665円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約4,338,950円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2531.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2530.0
   }
 }

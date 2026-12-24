@@ -3,152 +3,153 @@
     "code": "3597",
     "name": "自重堂",
     "sector": "繊維製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 7800.0,
-    "min_s_kabu_yen": 7800,
-    "unit_lot_yen": 780000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 8040.0,
+    "min_s_kabu_yen": 8040,
+    "unit_lot_yen": 804000,
     "dps_yen": 500.0,
-    "dividend_yield_pct": 6.41,
-    "raw_annual_return_pct": 8.51,
-    "capped_annual_return_pct": 8.51,
-    "geometric_growth_pct": 6.82,
-    "annual_volatility_pct": 18.38,
+    "dividend_yield_pct": 6.22,
+    "raw_annual_return_pct": 8.97,
+    "capped_annual_return_pct": 8.97,
+    "geometric_growth_pct": 7.27,
+    "annual_volatility_pct": 18.42,
     "max_drawdown_pct": -35.75,
     "monthly_var_95_pct": -7.77,
-    "sharpe_ratio": 0.67,
-    "quant_score": 88.3,
+    "sharpe_ratio": 0.68,
+    "quant_score": 88.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 24,
-        "nisa_required_capital_yen": 187200,
+        "nisa_required_capital_yen": 192960,
         "specific_required_shares": 31,
-        "specific_required_capital_yen": 241800
+        "specific_required_capital_yen": 249240
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 936000,
+        "nisa_required_capital_yen": 964800,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 1177800
+        "specific_required_capital_yen": 1214040
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 1872000,
+        "nisa_required_capital_yen": 1929600,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 2355600
+        "specific_required_capital_yen": 2428080
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 720,
-        "nisa_required_capital_yen": 5616000,
+        "nisa_required_capital_yen": 5788800,
         "specific_required_shares": 904,
-        "specific_required_capital_yen": 7051200
+        "specific_required_capital_yen": 7268160
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 9360000,
+        "nisa_required_capital_yen": 9648000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 11746800
+        "specific_required_capital_yen": 12108240
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129010,
-        "upper_90_yen": 152745,
-        "lower_10_yen": 109243
+        "median_yen": 129193,
+        "upper_90_yen": 153031,
+        "lower_10_yen": 109348
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276273,
-        "upper_90_yen": 350048,
-        "lower_10_yen": 219240
+        "median_yen": 277041,
+        "upper_90_yen": 351269,
+        "lower_10_yen": 219699
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 444371,
-        "upper_90_yen": 594843,
-        "lower_10_yen": 334723
+        "median_yen": 446240,
+        "upper_90_yen": 597902,
+        "lower_10_yen": 335827
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 636252,
-        "upper_90_yen": 893871,
-        "lower_10_yen": 457889
+        "median_yen": 639870,
+        "upper_90_yen": 899999,
+        "lower_10_yen": 459977
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 855280,
-        "upper_90_yen": 1255836,
-        "lower_10_yen": 590458
+        "median_yen": 861462,
+        "upper_90_yen": 1266666,
+        "lower_10_yen": 593927
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1105296,
-        "upper_90_yen": 1691280,
-        "lower_10_yen": 734039
+        "median_yen": 1115052,
+        "upper_90_yen": 1708953,
+        "lower_10_yen": 739356
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1390686,
-        "upper_90_yen": 2212732,
-        "lower_10_yen": 890258
+        "median_yen": 1405261,
+        "upper_90_yen": 2240020,
+        "lower_10_yen": 897973
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1716452,
-        "upper_90_yen": 2834973,
-        "lower_10_yen": 1060835
+        "median_yen": 1737376,
+        "upper_90_yen": 2875425,
+        "lower_10_yen": 1071590
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2088308,
-        "upper_90_yen": 3575364,
-        "lower_10_yen": 1247622
+        "median_yen": 2117450,
+        "upper_90_yen": 3633494,
+        "lower_10_yen": 1262174
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2512775,
-        "upper_90_yen": 4454257,
-        "lower_10_yen": 1452646
+        "median_yen": 2552408,
+        "upper_90_yen": 4535762,
+        "lower_10_yen": 1471880
       }
     ]
   },
   "seo": {
-    "seo_title": "自重堂(3597)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "自重堂(3597)を1株(7,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3597",
+    "seo_title": "自重堂(3597)の超高配当6.22%と新NISA長期投資分析",
+    "meta_description": "自重堂(3597)の投資データ。年間配当500円、利回り6.22%の高配当銘柄。最低投資金額約8,040円での1株積立シミュレーションとリスクを検証。",
     "summary_points": [
-      "最小7,800円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.38%、幾何成長率は6.82%",
-      "新NISAで月1万円の配当金を得るには240株（約1,872,000円）が必要"
+      "配当利回り6.22%、年間配当500円の圧倒的インカム水準",
+      "1株約8,040円と単価は高めだがS株なら1株単位で積立可能",
+      "年率ボラティリティ18.42%、月次VaR(95%)は-7.77%"
     ],
-    "accumulation_strategy_analysis": "自重堂は単元未満株（S株・かぶミニ等）を利用することで1株（約7,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,512,775円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり500.0円（利回り6.41%）です。月次95%VaR（最大想定損失率）は-7.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株の投資金額が約8,040円と高めなため、単元未満株（1株単位）での分割投資が有効です。幾何平均成長率は7.27%、10年積立中央値は255万2,408円です。月1万円の配当金を得るために必要な株数は240株（必要元本約192万9,600円）と、今回対象の中で最も少ない株数・元本で到達可能です。",
+    "dividend_and_risk_commentary": "6.22%という非常に高い配当利回りを誇り、年率ボラティリティは18.42%に抑えられています。ただし月次VaR(95%)は-7.77%であり、流動性リスクや衣料関連の需要変動による業績悪化・減配リスクには注意を要します。",
     "faqs": [
       {
-        "question": "自重堂は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約7,800円から購入可能です。"
+        "question": "自重堂の株は単元未満株で買うメリットは何ですか？",
+        "answer": "1単元（100株）だと80万円以上の初期資金が必要ですが、単元未満株なら約8,000円台から高配当株投資を始められます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、240株（元本目安：約1,872,000円）が必要です。"
+        "question": "業績の特徴はどうなっていますか？",
+        "answer": "作業服・ユニフォームの製造販売大手であり、堅実な財務体質と高水準な配当還元方針が特徴です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 7800.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 8040.0
   }
 }

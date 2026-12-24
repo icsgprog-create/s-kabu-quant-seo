@@ -3,152 +3,153 @@
     "code": "7164",
     "name": "全国保証",
     "sector": "その他金融業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3281.0,
-    "min_s_kabu_yen": 3281,
-    "unit_lot_yen": 328100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3278.0,
+    "min_s_kabu_yen": 3278,
+    "unit_lot_yen": 327800,
     "dps_yen": 125.0,
     "dividend_yield_pct": 3.81,
-    "raw_annual_return_pct": 9.09,
-    "capped_annual_return_pct": 9.09,
-    "geometric_growth_pct": 7.51,
+    "raw_annual_return_pct": 9.21,
+    "capped_annual_return_pct": 9.21,
+    "geometric_growth_pct": 7.63,
     "annual_volatility_pct": 17.78,
     "max_drawdown_pct": -19.08,
     "monthly_var_95_pct": -6.32,
-    "sharpe_ratio": 0.58,
-    "quant_score": 77.2,
+    "sharpe_ratio": 0.59,
+    "quant_score": 77.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 96,
-        "nisa_required_capital_yen": 314976,
+        "nisa_required_capital_yen": 314688,
         "specific_required_shares": 121,
-        "specific_required_capital_yen": 397001
+        "specific_required_capital_yen": 396638
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 1574880,
+        "nisa_required_capital_yen": 1573440,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 1978443
+        "specific_required_capital_yen": 1976634
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 960,
-        "nisa_required_capital_yen": 3149760,
+        "nisa_required_capital_yen": 3146880,
         "specific_required_shares": 1205,
-        "specific_required_capital_yen": 3953605
+        "specific_required_capital_yen": 3949990
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2880,
-        "nisa_required_capital_yen": 9449280,
+        "nisa_required_capital_yen": 9440640,
         "specific_required_shares": 3615,
-        "specific_required_capital_yen": 11860815
+        "specific_required_capital_yen": 11849970
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 15748800,
+        "nisa_required_capital_yen": 15734400,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 19764744
+        "specific_required_capital_yen": 19746672
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127653,
-        "upper_90_yen": 150272,
-        "lower_10_yen": 108699
+        "median_yen": 127743,
+        "upper_90_yen": 150376,
+        "lower_10_yen": 108776
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270600,
-        "upper_90_yen": 339969,
-        "lower_10_yen": 216494
+        "median_yen": 270973,
+        "upper_90_yen": 340441,
+        "lower_10_yen": 216788
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 430674,
-        "upper_90_yen": 570246,
-        "lower_10_yen": 327813
+        "median_yen": 431568,
+        "upper_90_yen": 571456,
+        "lower_10_yen": 328477
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 609926,
-        "upper_90_yen": 845606,
-        "lower_10_yen": 444537
+        "median_yen": 611633,
+        "upper_90_yen": 848046,
+        "lower_10_yen": 445738
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 810654,
-        "upper_90_yen": 1171978,
-        "lower_10_yen": 568020
+        "median_yen": 813528,
+        "upper_90_yen": 1176291,
+        "lower_10_yen": 569948
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1035431,
-        "upper_90_yen": 1556503,
-        "lower_10_yen": 699441
+        "median_yen": 1039901,
+        "upper_90_yen": 1563512,
+        "lower_10_yen": 702314
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1287139,
-        "upper_90_yen": 2007544,
-        "lower_10_yen": 839932
+        "median_yen": 1293719,
+        "upper_90_yen": 2018291,
+        "lower_10_yen": 843996
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1569004,
-        "upper_90_yen": 2534794,
-        "lower_10_yen": 990637
+        "median_yen": 1578310,
+        "upper_90_yen": 2550585,
+        "lower_10_yen": 996174
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1884639,
-        "upper_90_yen": 3149428,
-        "lower_10_yen": 1152747
+        "median_yen": 1897403,
+        "upper_90_yen": 3171885,
+        "lower_10_yen": 1160078
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2238090,
-        "upper_90_yen": 3864287,
-        "lower_10_yen": 1327525
+        "median_yen": 2255183,
+        "upper_90_yen": 3895415,
+        "lower_10_yen": 1337017
       }
     ]
   },
   "seo": {
-    "seo_title": "全国保証(7164)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "全国保証(7164)を1株(3,281円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7164",
+    "seo_title": "全国保証(7164)の1株投資・新NISA積立シミュレーションと配当利回り解説",
+    "meta_description": "全国保証(7164)の単元未満株(S株)投資データを分析。配当利回り3.81%、年率ボラティリティ17.78%、10年積立シミュレーション中央値約225万円など、新NISAでの活用に向けた客観的数値を解説。",
     "summary_points": [
-      "最小3,281円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.78%、幾何成長率は7.51%",
-      "新NISAで月1万円の配当金を得るには960株（約3,149,760円）が必要"
+      "最低投資金額は約3,278円（1株単位）から投資可能",
+      "配当利回り3.81%（1株あたり年間配当予定125.0円）",
+      "年率ボラティリティは17.78%、月次VaR(95%)は-6.32%と比較的安定したリスク水準"
     ],
-    "accumulation_strategy_analysis": "全国保証は単元未満株（S株・かぶミニ等）を利用することで1株（約3,281円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,238,090円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり125.0円（利回り3.81%）です。月次95%VaR（最大想定損失率）は-6.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率は年率7.63%となっており、月1万円ベースの新NISA積立シミュレーションでは10年間で累積960株（元本約314.7万円）、資産中央値は約225.5万円が試算されます。単元未満株を活用することで、3,000円台の手頃な資金から時間分散を図りながらポートフォリオに組み入れることが可能です。",
+    "dividend_and_risk_commentary": "配当利回りは3.81%と東証プライム平均を上回る水準です。住宅ローン保証事業の安定した収益基盤を背景に、年率ボラティリティ17.78%、月次VaR-6.32%と価格変動リスクは抑制されていますが、金利環境や住宅着工件数の動向には注視が必要です。",
     "faqs": [
       {
         "question": "全国保証は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,281円から購入可能です。"
+        "answer": "最新のデータでは1株あたり約3,278円から購入可能です。単元未満株（S株・ミニ株）対応の証券会社を利用すれば少額投資ができます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、960株（元本目安：約3,149,760円）が必要です。"
+        "question": "新NISAで全国保証を保有するメリットは何ですか？",
+        "answer": "配当利回り3.81%（1株125.0円）の配当金が非課税となる点が大きな特徴です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3281.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3278.0
   }
 }

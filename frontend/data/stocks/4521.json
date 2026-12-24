@@ -3,152 +3,153 @@
     "code": "4521",
     "name": "科研製薬",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3820.0,
-    "min_s_kabu_yen": 3820,
-    "unit_lot_yen": 382000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3845.0,
+    "min_s_kabu_yen": 3845,
+    "unit_lot_yen": 384500,
     "dps_yen": 190.0,
-    "dividend_yield_pct": 4.97,
-    "raw_annual_return_pct": 2.41,
-    "capped_annual_return_pct": 2.41,
-    "geometric_growth_pct": 0.62,
+    "dividend_yield_pct": 4.94,
+    "raw_annual_return_pct": 2.54,
+    "capped_annual_return_pct": 2.54,
+    "geometric_growth_pct": 0.75,
     "annual_volatility_pct": 18.88,
     "max_drawdown_pct": -22.63,
     "monthly_var_95_pct": -6.75,
-    "sharpe_ratio": 0.24,
-    "quant_score": 77.0,
+    "sharpe_ratio": 0.25,
+    "quant_score": 76.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 64,
-        "nisa_required_capital_yen": 244480,
+        "nisa_required_capital_yen": 246080,
         "specific_required_shares": 80,
-        "specific_required_capital_yen": 305600
+        "specific_required_capital_yen": 307600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 316,
-        "nisa_required_capital_yen": 1207120,
+        "nisa_required_capital_yen": 1215020,
         "specific_required_shares": 397,
-        "specific_required_capital_yen": 1516540
+        "specific_required_capital_yen": 1526465
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 632,
-        "nisa_required_capital_yen": 2414240,
+        "nisa_required_capital_yen": 2430040,
         "specific_required_shares": 793,
-        "specific_required_capital_yen": 3029260
+        "specific_required_capital_yen": 3049085
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1895,
-        "nisa_required_capital_yen": 7238900,
+        "nisa_required_capital_yen": 7286275,
         "specific_required_shares": 2378,
-        "specific_required_capital_yen": 9083960
+        "specific_required_capital_yen": 9143410
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3158,
-        "nisa_required_capital_yen": 12063560,
+        "nisa_required_capital_yen": 12142510,
         "specific_required_shares": 3963,
-        "specific_required_capital_yen": 15138660
+        "specific_required_capital_yen": 15237735
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123709,
-        "upper_90_yen": 146990,
-        "lower_10_yen": 104399
+        "median_yen": 123776,
+        "upper_90_yen": 147074,
+        "lower_10_yen": 104452
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254540,
-        "upper_90_yen": 323583,
-        "lower_10_yen": 201403
+        "median_yen": 254805,
+        "upper_90_yen": 323943,
+        "lower_10_yen": 201599
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 392901,
-        "upper_90_yen": 527067,
-        "lower_10_yen": 295528
+        "median_yen": 393512,
+        "upper_90_yen": 527947,
+        "lower_10_yen": 295955
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 539226,
-        "upper_90_yen": 757805,
-        "lower_10_yen": 388354
+        "median_yen": 540348,
+        "upper_90_yen": 759504,
+        "lower_10_yen": 389099
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 693973,
-        "upper_90_yen": 1017000,
-        "lower_10_yen": 480767
+        "median_yen": 695788,
+        "upper_90_yen": 1019877,
+        "lower_10_yen": 481920
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 857628,
-        "upper_90_yen": 1306315,
-        "lower_10_yen": 573361
+        "median_yen": 860338,
+        "upper_90_yen": 1310792,
+        "lower_10_yen": 575013
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1030703,
-        "upper_90_yen": 1627735,
-        "lower_10_yen": 666574
+        "median_yen": 1034529,
+        "upper_90_yen": 1634310,
+        "lower_10_yen": 668821
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1213740,
-        "upper_90_yen": 1983522,
-        "lower_10_yen": 760754
+        "median_yen": 1218928,
+        "upper_90_yen": 1992775,
+        "lower_10_yen": 763694
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1407313,
-        "upper_90_yen": 2376197,
-        "lower_10_yen": 856191
+        "median_yen": 1414134,
+        "upper_90_yen": 2388794,
+        "lower_10_yen": 859928
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1612028,
-        "upper_90_yen": 2808528,
-        "lower_10_yen": 953139
+        "median_yen": 1620778,
+        "upper_90_yen": 2825238,
+        "lower_10_yen": 957780
       }
     ]
   },
   "seo": {
-    "seo_title": "科研製薬(4521)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "科研製薬(4521)を1株(3,820円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4521",
+    "seo_title": "科研製薬(4521)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "科研製薬(4521)の単元未満株投資データ、配当利回り4.94%、年率ボラティリティ18.88%のディフェンシブ特性を徹底検証。",
     "summary_points": [
-      "最小3,820円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.88%、幾何成長率は0.62%",
-      "新NISAで月1万円の配当金を得るには632株（約2,414,240円）が必要"
+      "1株投資は約3,845円から開始可能",
+      "配当利回り4.94%、年間配当金190.0円と高水準の還元",
+      "年率ボラティリティ18.88%と医薬品セクターらしい低ボラティリティ"
     ],
-    "accumulation_strategy_analysis": "科研製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約3,820円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,612,028円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり190.0円（利回り4.97%）です。月次95%VaR（最大想定損失率）は-6.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低投資金額が約3,845円とやや高めですが、単元未満株制度を活用すれば1株単位でポートフォリオに組み込めます。幾何平均成長率は0.75%と緩やかですが、年率ボラティリティは18.88%、月次VaR(95%)は-6.75%に抑えられており、ディフェンシブな積立対象としての性質を持ちます。月1万円積立シナリオでは想定株数632株、投資元本約243万40円となります。",
+    "dividend_and_risk_commentary": "年間配当金190.0円、利回り4.94%と安定した配当水準を誇ります。10年シミュレーション中央値は1,620,778円です。医薬品業界特有のパテントクリフや研究開発パイプラインの成否が業績に大きく影響するため、新薬動向や利益率の推移を注視する必要があります。",
     "faqs": [
       {
-        "question": "科研製薬は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,820円から購入可能です。"
+        "question": "科研製薬を新NISAで運用する際の利点は何ですか？",
+        "answer": "年利4%後半の配当金が非課税となるため、インカムゲインを再投資に回すことで複利効果を効率的に享受できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、632株（元本目安：約2,414,240円）が必要です。"
+        "question": "値動きの安定性は他の銘柄と比べてどうですか？",
+        "answer": "年率ボラティリティが18.88%と20%を下回っており、医薬品セクターの特徴として市場平均に比べ値動きが比較的落ち着いています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3820.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3845.0
   }
 }

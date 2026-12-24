@@ -3,152 +3,152 @@
     "code": "4577",
     "name": "ダイト",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1343.0,
-    "min_s_kabu_yen": 1343,
-    "unit_lot_yen": 134300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1347.0,
+    "min_s_kabu_yen": 1347,
+    "unit_lot_yen": 134700,
     "dps_yen": 42.5,
     "dividend_yield_pct": 3.16,
-    "raw_annual_return_pct": 3.19,
-    "capped_annual_return_pct": 3.19,
-    "geometric_growth_pct": 0.44,
+    "raw_annual_return_pct": 3.11,
+    "capped_annual_return_pct": 3.11,
+    "geometric_growth_pct": 0.37,
     "annual_volatility_pct": 23.41,
     "max_drawdown_pct": -31.78,
     "monthly_var_95_pct": -10.03,
     "sharpe_ratio": 0.11,
-    "quant_score": 54.7,
+    "quant_score": 54.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 283,
-        "nisa_required_capital_yen": 380069,
+        "nisa_required_capital_yen": 381201,
         "specific_required_shares": 355,
-        "specific_required_capital_yen": 476765
+        "specific_required_capital_yen": 478185
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1412,
-        "nisa_required_capital_yen": 1896316,
+        "nisa_required_capital_yen": 1901964,
         "specific_required_shares": 1772,
-        "specific_required_capital_yen": 2379796
+        "specific_required_capital_yen": 2386884
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2824,
-        "nisa_required_capital_yen": 3792632,
+        "nisa_required_capital_yen": 3803928,
         "specific_required_shares": 3544,
-        "specific_required_capital_yen": 4759592
+        "specific_required_capital_yen": 4773768
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8471,
-        "nisa_required_capital_yen": 11376553,
+        "nisa_required_capital_yen": 11410437,
         "specific_required_shares": 10631,
-        "specific_required_capital_yen": 14277433
+        "specific_required_capital_yen": 14319957
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14118,
-        "nisa_required_capital_yen": 18960474,
+        "nisa_required_capital_yen": 19016946,
         "specific_required_shares": 17717,
-        "specific_required_capital_yen": 23793931
+        "specific_required_capital_yen": 23864799
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122375,
-        "upper_90_yen": 151558,
-        "lower_10_yen": 99226
+        "median_yen": 122318,
+        "upper_90_yen": 151482,
+        "lower_10_yen": 99182
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249248,
-        "upper_90_yen": 335586,
-        "lower_10_yen": 186802
+        "median_yen": 249021,
+        "upper_90_yen": 335258,
+        "lower_10_yen": 186645
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 380782,
-        "upper_90_yen": 547789,
-        "lower_10_yen": 268394
+        "median_yen": 380267,
+        "upper_90_yen": 546987,
+        "lower_10_yen": 268061
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 517151,
-        "upper_90_yen": 787662,
-        "lower_10_yen": 345961
+        "median_yen": 516218,
+        "upper_90_yen": 786116,
+        "lower_10_yen": 345393
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 658530,
-        "upper_90_yen": 1055674,
-        "lower_10_yen": 420571
+        "median_yen": 657044,
+        "upper_90_yen": 1053065,
+        "lower_10_yen": 419714
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 805105,
-        "upper_90_yen": 1352768,
-        "lower_10_yen": 492909
+        "median_yen": 802918,
+        "upper_90_yen": 1348724,
+        "lower_10_yen": 491711
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 957066,
-        "upper_90_yen": 1680188,
-        "lower_10_yen": 563457
+        "median_yen": 954022,
+        "upper_90_yen": 1674280,
+        "lower_10_yen": 561865
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1114611,
-        "upper_90_yen": 2039399,
-        "lower_10_yen": 632571
+        "median_yen": 1110544,
+        "upper_90_yen": 2031137,
+        "lower_10_yen": 630534
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1277945,
-        "upper_90_yen": 2432056,
-        "lower_10_yen": 700528
+        "median_yen": 1272677,
+        "upper_90_yen": 2420881,
+        "lower_10_yen": 697996
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1447282,
-        "upper_90_yen": 2859977,
-        "lower_10_yen": 767551
+        "median_yen": 1440623,
+        "upper_90_yen": 2845260,
+        "lower_10_yen": 764473
       }
     ]
   },
   "seo": {
     "seo_title": "ダイト(4577)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ダイト(4577)を1株(1,343円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ダイト(4577)を1株(1,347円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,343円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.41%、幾何成長率は0.44%",
-      "新NISAで月1万円の配当金を得るには2,824株（約3,792,632円）が必要"
+      "最小1,347円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.41%、幾何成長率は0.37%",
+      "新NISAで月1万円の配当金を得るには2,824株（約3,803,928円）が必要"
     ],
-    "accumulation_strategy_analysis": "ダイトは単元未満株（S株・かぶミニ等）を利用することで1株（約1,343円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,447,282円となっています。",
+    "accumulation_strategy_analysis": "ダイトは単元未満株（S株・かぶミニ等）を利用することで1株（約1,347円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,440,623円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.5円（利回り3.16%）です。月次95%VaR（最大想定損失率）は-10.03%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ダイトは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,343円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,347円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,824株（元本目安：約3,792,632円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,824株（元本目安：約3,803,928円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1343.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1347.0
   }
 }

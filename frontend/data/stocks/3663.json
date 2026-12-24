@@ -3,152 +3,152 @@
     "code": "3663",
     "name": "セルシス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1506.0,
-    "min_s_kabu_yen": 1506,
-    "unit_lot_yen": 150600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1538.0,
+    "min_s_kabu_yen": 1538,
+    "unit_lot_yen": 153800,
     "dps_yen": 34.0,
-    "dividend_yield_pct": 2.26,
-    "raw_annual_return_pct": 10.17,
-    "capped_annual_return_pct": 10.17,
-    "geometric_growth_pct": -0.03,
-    "annual_volatility_pct": 45.16,
+    "dividend_yield_pct": 2.21,
+    "raw_annual_return_pct": 11.21,
+    "capped_annual_return_pct": 11.21,
+    "geometric_growth_pct": 1.02,
+    "annual_volatility_pct": 45.15,
     "max_drawdown_pct": -42.13,
-    "monthly_var_95_pct": -15.62,
-    "sharpe_ratio": 0.03,
-    "quant_score": 23.7,
+    "monthly_var_95_pct": -15.56,
+    "sharpe_ratio": 0.05,
+    "quant_score": 23.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 353,
-        "nisa_required_capital_yen": 531618,
+        "nisa_required_capital_yen": 542914,
         "specific_required_shares": 443,
-        "specific_required_capital_yen": 667158
+        "specific_required_capital_yen": 681334
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 2658090,
+        "nisa_required_capital_yen": 2714570,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 3335790
+        "specific_required_capital_yen": 3406670
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 5316180,
+        "nisa_required_capital_yen": 5429140,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 6671580
+        "specific_required_capital_yen": 6813340
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10589,
-        "nisa_required_capital_yen": 15947034,
+        "nisa_required_capital_yen": 16285882,
         "specific_required_shares": 13288,
-        "specific_required_capital_yen": 20011728
+        "specific_required_capital_yen": 20436944
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17648,
-        "nisa_required_capital_yen": 26577888,
+        "nisa_required_capital_yen": 27142624,
         "specific_required_shares": 22147,
-        "specific_required_capital_yen": 33353382
+        "specific_required_capital_yen": 34062086
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121462,
-        "upper_90_yen": 184056,
-        "lower_10_yen": 81412
+        "median_yen": 122123,
+        "upper_90_yen": 185101,
+        "lower_10_yen": 81834
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245667,
-        "upper_90_yen": 438739,
-        "lower_10_yen": 142262
+        "median_yen": 248255,
+        "upper_90_yen": 443736,
+        "lower_10_yen": 143628
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 372674,
-        "upper_90_yen": 758351,
-        "lower_10_yen": 192871
+        "median_yen": 378527,
+        "upper_90_yen": 771529,
+        "lower_10_yen": 195543
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 502550,
-        "upper_90_yen": 1144437,
-        "lower_10_yen": 236645
+        "median_yen": 513075,
+        "upper_90_yen": 1171440,
+        "lower_10_yen": 240900
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 635356,
-        "upper_90_yen": 1600498,
-        "lower_10_yen": 275378
+        "median_yen": 652039,
+        "upper_90_yen": 1648541,
+        "lower_10_yen": 281438
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 771161,
-        "upper_90_yen": 2131081,
-        "lower_10_yen": 310182
+        "median_yen": 795565,
+        "upper_90_yen": 2209142,
+        "lower_10_yen": 318229
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 910032,
-        "upper_90_yen": 2741480,
-        "lower_10_yen": 341809
+        "median_yen": 943803,
+        "upper_90_yen": 2860513,
+        "lower_10_yen": 352001
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1052037,
-        "upper_90_yen": 3437608,
-        "lower_10_yen": 370804
+        "median_yen": 1096906,
+        "upper_90_yen": 3610788,
+        "lower_10_yen": 383272
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1197248,
-        "upper_90_yen": 4225949,
-        "lower_10_yen": 397573
+        "median_yen": 1255034,
+        "upper_90_yen": 4468936,
+        "lower_10_yen": 412433
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1345737,
-        "upper_90_yen": 5113535,
-        "lower_10_yen": 422433
+        "median_yen": 1418354,
+        "upper_90_yen": 5444775,
+        "lower_10_yen": 439787
       }
     ]
   },
   "seo": {
     "seo_title": "セルシス(3663)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セルシス(3663)を1株(1,506円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セルシス(3663)を1株(1,538円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,506円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.16%、幾何成長率は-0.03%",
-      "新NISAで月1万円の配当金を得るには3,530株（約5,316,180円）が必要"
+      "最小1,538円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.15%、幾何成長率は1.02%",
+      "新NISAで月1万円の配当金を得るには3,530株（約5,429,140円）が必要"
     ],
-    "accumulation_strategy_analysis": "セルシスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,506円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,345,737円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.26%）です。月次95%VaR（最大想定損失率）は-15.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セルシスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,538円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,418,354円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.21%）です。月次95%VaR（最大想定損失率）は-15.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セルシスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,506円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,538円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約5,316,180円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約5,429,140円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1506.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1538.0
   }
 }

@@ -3,13 +3,13 @@
     "code": "5195",
     "name": "バンドー化学",
     "sector": "ゴム製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2371.0,
-    "min_s_kabu_yen": 2371,
-    "unit_lot_yen": 237100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2377.0,
+    "min_s_kabu_yen": 2377,
+    "unit_lot_yen": 237700,
     "dps_yen": 130.0,
-    "dividend_yield_pct": 5.48,
-    "raw_annual_return_pct": 24.6,
+    "dividend_yield_pct": 5.47,
+    "raw_annual_return_pct": 24.81,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.78,
     "annual_volatility_pct": 25.37,
@@ -21,134 +21,136 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 93,
-        "nisa_required_capital_yen": 220503,
+        "nisa_required_capital_yen": 221061,
         "specific_required_shares": 116,
-        "specific_required_capital_yen": 275036
+        "specific_required_capital_yen": 275732
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 1095402,
+        "nisa_required_capital_yen": 1098174,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 1375180
+        "specific_required_capital_yen": 1378660
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 2190804,
+        "nisa_required_capital_yen": 2196348,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 2747989
+        "specific_required_capital_yen": 2754943
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 6567670,
+        "nisa_required_capital_yen": 6584290,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 8241596
+        "specific_required_capital_yen": 8262452
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 10944536,
+        "nisa_required_capital_yen": 10972232,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 13735203
+        "specific_required_capital_yen": 13769961
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135659,
-        "upper_90_yen": 171695,
-        "lower_10_yen": 107705
+        "median_yen": 135649,
+        "upper_90_yen": 171677,
+        "lower_10_yen": 107700
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 305148,
-        "upper_90_yen": 425822,
-        "lower_10_yen": 220907
+        "median_yen": 305103,
+        "upper_90_yen": 425740,
+        "lower_10_yen": 220885
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 516904,
-        "upper_90_yen": 781939,
-        "lower_10_yen": 346931
+        "median_yen": 516789,
+        "upper_90_yen": 781714,
+        "lower_10_yen": 346875
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 781468,
-        "upper_90_yen": 1270445,
-        "lower_10_yen": 490301
+        "median_yen": 781230,
+        "upper_90_yen": 1269957,
+        "lower_10_yen": 490189
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1112008,
-        "upper_90_yen": 1932218,
-        "lower_10_yen": 655478
+        "median_yen": 1111573,
+        "upper_90_yen": 1931279,
+        "lower_10_yen": 655282
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1524978,
-        "upper_90_yen": 2821108,
-        "lower_10_yen": 847415
+        "median_yen": 1524244,
+        "upper_90_yen": 2819440,
+        "lower_10_yen": 847098
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2040934,
-        "upper_90_yen": 4007580,
-        "lower_10_yen": 1071862
+        "median_yen": 2039758,
+        "upper_90_yen": 4004776,
+        "lower_10_yen": 1071375
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2685559,
-        "upper_90_yen": 5583546,
-        "lower_10_yen": 1335612
+        "median_yen": 2683747,
+        "upper_90_yen": 5579015,
+        "lower_10_yen": 1334894
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3490940,
-        "upper_90_yen": 7668642,
-        "lower_10_yen": 1646774
+        "median_yen": 3488228,
+        "upper_90_yen": 7661538,
+        "lower_10_yen": 1645745
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4497165,
-        "upper_90_yen": 10418358,
-        "lower_10_yen": 2015075
+        "median_yen": 4493198,
+        "upper_90_yen": 10407487,
+        "lower_10_yen": 2013632
       }
     ]
   },
   "seo": {
-    "seo_title": "バンドー化学(5195)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "バンドー化学(5195)を1株(2,371円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5195",
+    "seo_title": "バンドー化学(5195)の利回りとリスク解説 | 新NISA単元未満株",
+    "meta_description": "バンドー化学(5195)の配当金・新NISA積立データ。配当利回り5.47%、年間配当130円。月1万円配当の達成条件と10年パフォーマンス中央値を整理。",
     "summary_points": [
-      "最小2,371円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.37%、幾何成長率は16.78%",
-      "新NISAで月1万円の配当金を得るには924株（約2,190,804円）が必要"
+      "最低投資金額は約2,377円（1株単位）",
+      "配当利回りは約5.47%、年間配当金は130.0円",
+      "幾何平均成長率16.78%、年率ボラティリティ25.37%",
+      "配当月1万円の達成には約219.6万円（924株）の投資が必要"
     ],
-    "accumulation_strategy_analysis": "バンドー化学は単元未満株（S株・かぶミニ等）を利用することで1株（約2,371円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,497,165円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り5.48%）です。月次95%VaR（最大想定損失率）は-8.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "伝動ベルト大手のバンドー化学は、幾何平均成長率16.78%を誇る一方、年率ボラティリティは25.37%、月次VaR（95%）は-8.93%と下振れリスクも大きめです。10年シミュレーション中央値は449万3,198円と高く、長期的な成長余力を備えています。株価の波が大きいため、定期的な積立によるリスク低減が効果を発揮します。",
+    "dividend_and_risk_commentary": "配当利回りは5.47%と魅力的な水準にあり、年間配当は130.0円です。月1万円（年間12万円）の配当達成には924株が必要で、投資元本は約219万6,348円と計算されます。グローバルな自動車・産業機械の需要変化や為替変動リスクへの留意が必要です。",
     "faqs": [
       {
-        "question": "バンドー化学は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,371円から購入可能です。"
+        "question": "1株から新NISAで積立可能ですか？",
+        "answer": "対応している証券会社であれば、単元未満株（S株・プチ株など）を利用して新NISA口座での積立が可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約2,190,804円）が必要です。"
+        "question": "配当金受取時に税金はかかりますか？",
+        "answer": "新NISA口座で保有している場合、配当金は非課税となります（課税口座では20.315%が源泉徴収されます）。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2371.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2377.0
   }
 }

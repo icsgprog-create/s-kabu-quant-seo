@@ -3,13 +3,13 @@
     "code": "4059",
     "name": "まぐまぐ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 247.0,
     "min_s_kabu_yen": 247,
     "unit_lot_yen": 24700,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -19.74,
+    "raw_annual_return_pct": -19.55,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -26.96,
     "annual_volatility_pct": 48.91,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104007,
-        "upper_90_yen": 161456,
-        "lower_10_yen": 68257
+        "median_yen": 104008,
+        "upper_90_yen": 161455,
+        "lower_10_yen": 68258
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 183436,
-        "upper_90_yen": 333313,
-        "lower_10_yen": 105165
+        "median_yen": 183437,
+        "upper_90_yen": 333309,
+        "lower_10_yen": 105167
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 244094,
-        "upper_90_yen": 497355,
-        "lower_10_yen": 127667
+        "median_yen": 244097,
+        "upper_90_yen": 497349,
+        "lower_10_yen": 127671
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 290418,
-        "upper_90_yen": 647512,
-        "lower_10_yen": 141991
+        "median_yen": 290421,
+        "upper_90_yen": 647505,
+        "lower_10_yen": 141995
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 325795,
-        "upper_90_yen": 781635,
-        "lower_10_yen": 151339
+        "median_yen": 325799,
+        "upper_90_yen": 781627,
+        "lower_10_yen": 151344
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 352811,
-        "upper_90_yen": 899462,
-        "lower_10_yen": 157542
+        "median_yen": 352817,
+        "upper_90_yen": 899454,
+        "lower_10_yen": 157548
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 373443,
-        "upper_90_yen": 1001717,
-        "lower_10_yen": 161711
+        "median_yen": 373449,
+        "upper_90_yen": 1001708,
+        "lower_10_yen": 161716
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 389199,
-        "upper_90_yen": 1089618,
-        "lower_10_yen": 164538
+        "median_yen": 389207,
+        "upper_90_yen": 1089610,
+        "lower_10_yen": 164544
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 401232,
-        "upper_90_yen": 1164606,
-        "lower_10_yen": 166471
+        "median_yen": 401240,
+        "upper_90_yen": 1164598,
+        "lower_10_yen": 166477
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 410421,
-        "upper_90_yen": 1228174,
-        "lower_10_yen": 167800
+        "median_yen": 410430,
+        "upper_90_yen": 1228167,
+        "lower_10_yen": 167806
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは48.91%、幾何成長率は-26.96%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "まぐまぐは単元未満株（S株・かぶミニ等）を利用することで1株（約247円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は410,421円となっています。",
+    "accumulation_strategy_analysis": "まぐまぐは単元未満株（S株・かぶミニ等）を利用することで1株（約247円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は410,430円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 247.0
   }
 }

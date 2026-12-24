@@ -3,152 +3,153 @@
     "code": "4404",
     "name": "ミヨシ油脂",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2047.0,
-    "min_s_kabu_yen": 2047,
-    "unit_lot_yen": 204700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2051.0,
+    "min_s_kabu_yen": 2051,
+    "unit_lot_yen": 205100,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 4.89,
-    "raw_annual_return_pct": 13.0,
-    "capped_annual_return_pct": 13.0,
-    "geometric_growth_pct": 9.65,
+    "dividend_yield_pct": 4.88,
+    "raw_annual_return_pct": 13.29,
+    "capped_annual_return_pct": 13.29,
+    "geometric_growth_pct": 9.95,
     "annual_volatility_pct": 25.85,
     "max_drawdown_pct": -33.73,
     "monthly_var_95_pct": -9.86,
-    "sharpe_ratio": 0.52,
-    "quant_score": 76.3,
+    "sharpe_ratio": 0.53,
+    "quant_score": 76.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 245640,
+        "nisa_required_capital_yen": 246120,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 309097
+        "specific_required_capital_yen": 309701
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1228200,
+        "nisa_required_capital_yen": 1230600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1541391
+        "specific_required_capital_yen": 1544403
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2456400,
+        "nisa_required_capital_yen": 2461200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3082782
+        "specific_required_capital_yen": 3088806
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 7369200,
+        "nisa_required_capital_yen": 7383600,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 9248346
+        "specific_required_capital_yen": 9266418
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 12282000,
+        "nisa_required_capital_yen": 12306000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 15413910
+        "specific_required_capital_yen": 15444030
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129946,
-        "upper_90_yen": 164959,
-        "lower_10_yen": 102883
+        "median_yen": 130149,
+        "upper_90_yen": 165217,
+        "lower_10_yen": 103044
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280226,
-        "upper_90_yen": 391843,
-        "lower_10_yen": 202572
+        "median_yen": 281092,
+        "upper_90_yen": 393083,
+        "lower_10_yen": 203180
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 454024,
-        "upper_90_yen": 686842,
-        "lower_10_yen": 305056
+        "median_yen": 456149,
+        "upper_90_yen": 690188,
+        "lower_10_yen": 306418
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 655018,
-        "upper_90_yen": 1062130,
-        "lower_10_yen": 412773
+        "median_yen": 659173,
+        "upper_90_yen": 1069214,
+        "lower_10_yen": 415237
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 887465,
-        "upper_90_yen": 1533484,
-        "lower_10_yen": 527461
+        "median_yen": 894633,
+        "upper_90_yen": 1546601,
+        "lower_10_yen": 531430
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1156288,
-        "upper_90_yen": 2120368,
-        "lower_10_yen": 650645
+        "median_yen": 1167711,
+        "upper_90_yen": 2142667,
+        "lower_10_yen": 656587
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1467177,
-        "upper_90_yen": 2846427,
-        "lower_10_yen": 783810
+        "median_yen": 1484416,
+        "upper_90_yen": 2882160,
+        "lower_10_yen": 792271
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1826716,
-        "upper_90_yen": 3740199,
-        "lower_10_yen": 928486
+        "median_yen": 1851718,
+        "upper_90_yen": 3795033,
+        "lower_10_yen": 940102
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2242518,
-        "upper_90_yen": 4836014,
-        "lower_10_yen": 1086302
+        "median_yen": 2277701,
+        "upper_90_yen": 4917417,
+        "lower_10_yen": 1101820
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2723388,
-        "upper_90_yen": 6175078,
-        "lower_10_yen": 1259028
+        "median_yen": 2771739,
+        "upper_90_yen": 6292813,
+        "lower_10_yen": 1279320
       }
     ]
   },
   "seo": {
-    "seo_title": "ミヨシ油脂(4404)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ミヨシ油脂(4404)を1株(2,047円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4404",
+    "seo_title": "ミヨシ油脂(4404)の配当利回り4.88%・新NISA1株投資データ",
+    "meta_description": "ミヨシ油脂(4404)の利回り4.88%、DPS100.0円。1株2,051円から始める少額積立シミュレーションと食料品株としてのリスク・リターン分析。",
     "summary_points": [
-      "最小2,047円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.85%、幾何成長率は9.65%",
-      "新NISAで月1万円の配当金を得るには1,200株（約2,456,400円）が必要"
+      "1株2,051円から投資可能な食用油脂・化成品メーカー",
+      "配当利回り4.88%、年間配当100.0円のインカム水準",
+      "10年積立シミュレーション中央値は2,771,739円"
     ],
-    "accumulation_strategy_analysis": "ミヨシ油脂は単元未満株（S株・かぶミニ等）を利用することで1株（約2,047円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,723,388円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り4.89%）です。月次95%VaR（最大想定損失率）は-9.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ミヨシ油脂は1株2,051円から売買可能です。月1万円積立を継続した場合、投下元本2,461,200円で約1,200株を積み上げることができます。幾何平均成長率は9.95%、10年積立中央値は2,771,739円です。原材料コストの影響を受けやすい業種特性がありますが、定額積立によって購入単価の平準化が期待できます。",
+    "dividend_and_risk_commentary": "配当利回りは4.88%と、食料品セクターの中では極めて高いインカム水準を提供しています。年率ボラティリティは25.85%、月次VaR（95%）は-9.86%となっており、相場調整時の価格変動幅はやや大きめである点に留意が必要です。",
     "faqs": [
       {
-        "question": "ミヨシ油脂は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,047円から購入可能です。"
+        "question": "ミヨシ油脂の年間配当金と利回りは？",
+        "answer": "年間配当は1株あたり100.0円、配当利回りは約4.88%です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約2,456,400円）が必要です。"
+        "question": "新NISAで1株積立を行う場合の想定元本は？",
+        "answer": "毎月約1万円の積立プランでは、累計投資元本は約2,461,200円（1,200株）となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2047.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2051.0
   }
 }

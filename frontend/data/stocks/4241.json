@@ -3,152 +3,152 @@
     "code": "4241",
     "name": "アテクト",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 539.0,
-    "min_s_kabu_yen": 539,
-    "unit_lot_yen": 53900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 537.0,
+    "min_s_kabu_yen": 537,
+    "unit_lot_yen": 53700,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.86,
-    "raw_annual_return_pct": -8.43,
-    "capped_annual_return_pct": -8.43,
-    "geometric_growth_pct": -22.36,
+    "raw_annual_return_pct": -8.49,
+    "capped_annual_return_pct": -8.49,
+    "geometric_growth_pct": -22.41,
     "annual_volatility_pct": 52.77,
     "max_drawdown_pct": -72.34,
     "monthly_var_95_pct": -19.3,
     "sharpe_ratio": -0.41,
-    "quant_score": 14.8,
+    "quant_score": 14.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 646800,
+        "nisa_required_capital_yen": 644400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 811734
+        "specific_required_capital_yen": 808722
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3234000,
+        "nisa_required_capital_yen": 3222000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 4058670
+        "specific_required_capital_yen": 4043610
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 6468000,
+        "nisa_required_capital_yen": 6444000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 8117340
+        "specific_required_capital_yen": 8087220
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 19404000,
+        "nisa_required_capital_yen": 19332000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 24350942
+        "specific_required_capital_yen": 24260586
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 32340000,
+        "nisa_required_capital_yen": 32220000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 40585083
+        "specific_required_capital_yen": 40434489
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107572,
-        "upper_90_yen": 173488,
-        "lower_10_yen": 68155
+        "median_yen": 107547,
+        "upper_90_yen": 173443,
+        "lower_10_yen": 68140
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 195201,
-        "upper_90_yen": 375354,
-        "lower_10_yen": 106433
+        "median_yen": 195115,
+        "upper_90_yen": 375169,
+        "lower_10_yen": 106392
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 266585,
-        "upper_90_yen": 584459,
-        "lower_10_yen": 130893
+        "median_yen": 266417,
+        "upper_90_yen": 584034,
+        "lower_10_yen": 130824
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 324734,
-        "upper_90_yen": 791528,
-        "lower_10_yen": 147267
+        "median_yen": 324474,
+        "upper_90_yen": 790773,
+        "lower_10_yen": 147172
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 372103,
-        "upper_90_yen": 991251,
-        "lower_10_yen": 158525
+        "median_yen": 371746,
+        "upper_90_yen": 990087,
+        "lower_10_yen": 158407
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 410690,
-        "upper_90_yen": 1180473,
-        "lower_10_yen": 166407
+        "median_yen": 410237,
+        "upper_90_yen": 1178838,
+        "lower_10_yen": 166269
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 442124,
-        "upper_90_yen": 1357404,
-        "lower_10_yen": 172000
+        "median_yen": 441578,
+        "upper_90_yen": 1355247,
+        "lower_10_yen": 171845
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 467730,
-        "upper_90_yen": 1521157,
-        "lower_10_yen": 176009
+        "median_yen": 467096,
+        "upper_90_yen": 1518444,
+        "lower_10_yen": 175841
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 488588,
-        "upper_90_yen": 1671471,
-        "lower_10_yen": 178906
+        "median_yen": 487875,
+        "upper_90_yen": 1668180,
+        "lower_10_yen": 178727
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 505580,
-        "upper_90_yen": 1808512,
-        "lower_10_yen": 181015
+        "median_yen": 504794,
+        "upper_90_yen": 1804632,
+        "lower_10_yen": 180827
       }
     ]
   },
   "seo": {
     "seo_title": "アテクト(4241)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アテクト(4241)を1株(539円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アテクト(4241)を1株(537円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小539円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.77%、幾何成長率は-22.36%",
-      "新NISAで月1万円の配当金を得るには12,000株（約6,468,000円）が必要"
+      "最小537円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.77%、幾何成長率は-22.41%",
+      "新NISAで月1万円の配当金を得るには12,000株（約6,444,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アテクトは単元未満株（S株・かぶミニ等）を利用することで1株（約539円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は505,580円となっています。",
+    "accumulation_strategy_analysis": "アテクトは単元未満株（S株・かぶミニ等）を利用することで1株（約537円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は504,794円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.86%）です。月次95%VaR（最大想定損失率）は-19.3%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アテクトは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約539円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約537円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,468,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,444,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 539.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 537.0
   }
 }

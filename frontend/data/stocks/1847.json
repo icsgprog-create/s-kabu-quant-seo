@@ -3,12 +3,12 @@
     "code": "1847",
     "name": "イチケン",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3300.0,
-    "min_s_kabu_yen": 3300,
-    "unit_lot_yen": 330000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3310.0,
+    "min_s_kabu_yen": 3310,
+    "unit_lot_yen": 331000,
     "dps_yen": 147.5,
-    "dividend_yield_pct": 4.47,
+    "dividend_yield_pct": 4.46,
     "raw_annual_return_pct": 30.96,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.12,
@@ -16,139 +16,140 @@
     "max_drawdown_pct": -24.55,
     "monthly_var_95_pct": -5.62,
     "sharpe_ratio": 0.86,
-    "quant_score": 83.2,
+    "quant_score": 83.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 82,
-        "nisa_required_capital_yen": 270600,
+        "nisa_required_capital_yen": 271420,
         "specific_required_shares": 103,
-        "specific_required_capital_yen": 339900
+        "specific_required_capital_yen": 340930
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 407,
-        "nisa_required_capital_yen": 1343100,
+        "nisa_required_capital_yen": 1347170,
         "specific_required_shares": 511,
-        "specific_required_capital_yen": 1686300
+        "specific_required_capital_yen": 1691410
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 814,
-        "nisa_required_capital_yen": 2686200,
+        "nisa_required_capital_yen": 2694340,
         "specific_required_shares": 1021,
-        "specific_required_capital_yen": 3369300
+        "specific_required_capital_yen": 3379510
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2441,
-        "nisa_required_capital_yen": 8055300,
+        "nisa_required_capital_yen": 8079710,
         "specific_required_shares": 3063,
-        "specific_required_capital_yen": 10107900
+        "specific_required_capital_yen": 10138530
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4068,
-        "nisa_required_capital_yen": 13424400,
+        "nisa_required_capital_yen": 13465080,
         "specific_required_shares": 5105,
-        "specific_required_capital_yen": 16846500
+        "specific_required_capital_yen": 16897550
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135146,
-        "upper_90_yen": 168850,
-        "lower_10_yen": 108639
+        "median_yen": 135136,
+        "upper_90_yen": 168837,
+        "lower_10_yen": 108631
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 302857,
-        "upper_90_yen": 414864,
-        "lower_10_yen": 223116
+        "median_yen": 302812,
+        "upper_90_yen": 414799,
+        "lower_10_yen": 223084
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 510979,
-        "upper_90_yen": 755190,
-        "lower_10_yen": 350489
+        "median_yen": 510862,
+        "upper_90_yen": 755006,
+        "lower_10_yen": 350414
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 769251,
-        "upper_90_yen": 1216570,
-        "lower_10_yen": 495144
+        "median_yen": 769009,
+        "upper_90_yen": 1216164,
+        "lower_10_yen": 494999
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1089755,
-        "upper_90_yen": 1834690,
-        "lower_10_yen": 661401
+        "median_yen": 1089316,
+        "upper_90_yen": 1833903,
+        "lower_10_yen": 661155
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1487487,
-        "upper_90_yen": 2656149,
-        "lower_10_yen": 854043
+        "median_yen": 1486750,
+        "upper_90_yen": 2654745,
+        "lower_10_yen": 853652
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1981057,
-        "upper_90_yen": 3741365,
-        "lower_10_yen": 1078591
+        "median_yen": 1979883,
+        "upper_90_yen": 3738998,
+        "lower_10_yen": 1078002
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2593556,
-        "upper_90_yen": 5168413,
-        "lower_10_yen": 1341549
+        "median_yen": 2591758,
+        "upper_90_yen": 5164589,
+        "lower_10_yen": 1340692
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3353644,
-        "upper_90_yen": 7037990,
-        "lower_10_yen": 1650637
+        "median_yen": 3350968,
+        "upper_90_yen": 7032004,
+        "lower_10_yen": 1649424
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4296881,
-        "upper_90_yen": 9479772,
-        "lower_10_yen": 2015075
+        "median_yen": 4292988,
+        "upper_90_yen": 9470634,
+        "lower_10_yen": 2013392
       }
     ]
   },
   "seo": {
-    "seo_title": "イチケン(1847)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "イチケン(1847)を1株(3,300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1847",
+    "seo_title": "イチケン(1847)の配当利回り4.46%と1株積立シミュレーション【新NISA】",
+    "meta_description": "建設業のイチケン(1847)に関する定量投資データ。配当利回り4.46%、DPS147.5円、10年積立シミュレーション中央値約429万円。S株での分散積立を分析。",
     "summary_points": [
-      "最小3,300円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.01%、幾何成長率は17.12%",
-      "新NISAで月1万円の配当金を得るには814株（約2,686,200円）が必要"
+      "1株3,310円から購入可能、配当利回りは4.46%",
+      "幾何平均成長率17.12%、10年積立中央値は4,292,988円",
+      "月1万円配当に必要な株数は814株（元本約269.4万円）"
     ],
-    "accumulation_strategy_analysis": "イチケンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,296,881円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり147.5円（利回り4.47%）です。月次95%VaR（最大想定損失率）は-5.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "商業施設建築に強みを持つイチケンは、最低投資額3,310円から1株投資が可能です。年率幾何平均成長率は17.12%と力強い実績があり、10年間の積立シミュレーション中央値は4,292,988円に達します。月1万円の配当受取を目指す場合、必要株数は814株（約2,694,340円）であり、資本効率の高い配当再投資戦略が想定されます。",
+    "dividend_and_risk_commentary": "配当利回りは4.46%（1株配当147.5円）と高利回り水準にあります。年率ボラティリティは24.01%、月次VaR(95%)は-5.62%です。建設セクター特有の受注動向や資材価格の高騰が利益率に影響を与える可能性があるため、分散投資を通じた積立が合理的です。",
     "faqs": [
       {
-        "question": "イチケンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,300円から購入可能です。"
+        "question": "イチケンの単元未満株投資の最低資金はいくらですか？",
+        "answer": "1株あたり約3,310円から新NISAなどの単元未満株サービスで投資が可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、814株（元本目安：約2,686,200円）が必要です。"
+        "question": "配当利回りと月1万円配当の目安は？",
+        "answer": "配当利回りは4.46%です。月1万円（年間12万円）の配当を得るには814株（約269.4万円）が目安となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3300.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3310.0
   }
 }

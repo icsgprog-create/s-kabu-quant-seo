@@ -3,152 +3,152 @@
     "code": "9867",
     "name": "ソレキア",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 7720.0,
-    "min_s_kabu_yen": 7720,
-    "unit_lot_yen": 772000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 7760.0,
+    "min_s_kabu_yen": 7760,
+    "unit_lot_yen": 776000,
     "dps_yen": 70.0,
-    "dividend_yield_pct": 0.91,
-    "raw_annual_return_pct": 8.65,
-    "capped_annual_return_pct": 8.65,
-    "geometric_growth_pct": -1.36,
-    "annual_volatility_pct": 44.75,
+    "dividend_yield_pct": 0.9,
+    "raw_annual_return_pct": 8.95,
+    "capped_annual_return_pct": 8.95,
+    "geometric_growth_pct": -1.06,
+    "annual_volatility_pct": 44.74,
     "max_drawdown_pct": -60.08,
     "monthly_var_95_pct": -15.18,
     "sharpe_ratio": -0.03,
-    "quant_score": 11.7,
+    "quant_score": 11.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 1327840,
+        "nisa_required_capital_yen": 1334720,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 1667520
+        "specific_required_capital_yen": 1676160
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 6623760,
+        "nisa_required_capital_yen": 6658080,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 8306720
+        "specific_required_capital_yen": 8349760
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 13239800,
+        "nisa_required_capital_yen": 13308400,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 16613440
+        "specific_required_capital_yen": 16699520
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 39703960,
+        "nisa_required_capital_yen": 39909680,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 49824880
+        "specific_required_capital_yen": 50083040
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 66175840,
+        "nisa_required_capital_yen": 66518720,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 83044040
+        "specific_required_capital_yen": 83474320
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119706,
-        "upper_90_yen": 180527,
-        "lower_10_yen": 80600
+        "median_yen": 119894,
+        "upper_90_yen": 180827,
+        "lower_10_yen": 80720
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 238869,
-        "upper_90_yen": 423145,
-        "lower_10_yen": 139392
+        "median_yen": 239594,
+        "upper_90_yen": 424542,
+        "lower_10_yen": 139774
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 357494,
-        "upper_90_yen": 719029,
-        "lower_10_yen": 187078
+        "median_yen": 359099,
+        "upper_90_yen": 722625,
+        "lower_10_yen": 187814
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 475582,
-        "upper_90_yen": 1066473,
-        "lower_10_yen": 227291
+        "median_yen": 478409,
+        "upper_90_yen": 1073666,
+        "lower_10_yen": 228443
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 593135,
-        "upper_90_yen": 1465502,
-        "lower_10_yen": 261974
+        "median_yen": 597526,
+        "upper_90_yen": 1477997,
+        "lower_10_yen": 263588
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 710156,
-        "upper_90_yen": 1916912,
-        "lower_10_yen": 292347
+        "median_yen": 716449,
+        "upper_90_yen": 1936733,
+        "lower_10_yen": 294456
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 826648,
-        "upper_90_yen": 2421931,
-        "lower_10_yen": 319246
+        "median_yen": 835179,
+        "upper_90_yen": 2451441,
+        "lower_10_yen": 321872
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 942612,
-        "upper_90_yen": 2982067,
-        "lower_10_yen": 343276
+        "median_yen": 953716,
+        "upper_90_yen": 3023983,
+        "lower_10_yen": 346435
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1058052,
-        "upper_90_yen": 3599022,
-        "lower_10_yen": 364893
+        "median_yen": 1072060,
+        "upper_90_yen": 3656438,
+        "lower_10_yen": 368598
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1172969,
-        "upper_90_yen": 4274653,
-        "lower_10_yen": 384453
+        "median_yen": 1190212,
+        "upper_90_yen": 4351055,
+        "lower_10_yen": 388709
       }
     ]
   },
   "seo": {
     "seo_title": "ソレキア(9867)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ソレキア(9867)を1株(7,720円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ソレキア(9867)を1株(7,760円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小7,720円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.75%、幾何成長率は-1.36%",
-      "新NISAで月1万円の配当金を得るには1,715株（約13,239,800円）が必要"
+      "最小7,760円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.74%、幾何成長率は-1.06%",
+      "新NISAで月1万円の配当金を得るには1,715株（約13,308,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソレキアは単元未満株（S株・かぶミニ等）を利用することで1株（約7,720円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,172,969円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り0.91%）です。月次95%VaR（最大想定損失率）は-15.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ソレキアは単元未満株（S株・かぶミニ等）を利用することで1株（約7,760円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,190,212円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り0.9%）です。月次95%VaR（最大想定損失率）は-15.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ソレキアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約7,720円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約7,760円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約13,239,800円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約13,308,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 7720.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 7760.0
   }
 }

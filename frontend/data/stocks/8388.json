@@ -3,152 +3,153 @@
     "code": "8388",
     "name": "阿波銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1431.0,
-    "min_s_kabu_yen": 1431,
-    "unit_lot_yen": 143100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1463.0,
+    "min_s_kabu_yen": 1463,
+    "unit_lot_yen": 146300,
     "dps_yen": 116.5,
-    "dividend_yield_pct": 8.14,
-    "raw_annual_return_pct": 27.7,
+    "dividend_yield_pct": 7.96,
+    "raw_annual_return_pct": 28.32,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.23,
-    "annual_volatility_pct": 30.9,
+    "geometric_growth_pct": 15.22,
+    "annual_volatility_pct": 30.91,
     "max_drawdown_pct": -38.19,
     "monthly_var_95_pct": -10.98,
     "sharpe_ratio": 0.72,
-    "quant_score": 77.2,
+    "quant_score": 77.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 104,
-        "nisa_required_capital_yen": 148824,
+        "nisa_required_capital_yen": 152152,
         "specific_required_shares": 130,
-        "specific_required_capital_yen": 186030
+        "specific_required_capital_yen": 190190
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 516,
-        "nisa_required_capital_yen": 738396,
+        "nisa_required_capital_yen": 754908,
         "specific_required_shares": 647,
-        "specific_required_capital_yen": 925857
+        "specific_required_capital_yen": 946561
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1031,
-        "nisa_required_capital_yen": 1475361,
+        "nisa_required_capital_yen": 1508353,
         "specific_required_shares": 1293,
-        "specific_required_capital_yen": 1850283
+        "specific_required_capital_yen": 1891659
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3091,
-        "nisa_required_capital_yen": 4423221,
+        "nisa_required_capital_yen": 4522133,
         "specific_required_shares": 3878,
-        "specific_required_capital_yen": 5549418
+        "specific_required_capital_yen": 5673514
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5151,
-        "nisa_required_capital_yen": 7371081,
+        "nisa_required_capital_yen": 7535913,
         "specific_required_shares": 6464,
-        "specific_required_capital_yen": 9249984
+        "specific_required_capital_yen": 9456832
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 136499,
-        "upper_90_yen": 182026,
-        "lower_10_yen": 103094
+        "median_yen": 136360,
+        "upper_90_yen": 181852,
+        "lower_10_yen": 102983
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 308927,
-        "upper_90_yen": 464528,
-        "lower_10_yen": 208561
+        "median_yen": 308300,
+        "upper_90_yen": 463598,
+        "lower_10_yen": 208136
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 526742,
-        "upper_90_yen": 874893,
-        "lower_10_yen": 324321
+        "median_yen": 525105,
+        "upper_90_yen": 872145,
+        "lower_10_yen": 323335
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 801889,
-        "upper_90_yen": 1455740,
-        "lower_10_yen": 454777
+        "median_yen": 798480,
+        "upper_90_yen": 1449395,
+        "lower_10_yen": 452919
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1149460,
-        "upper_90_yen": 2265460,
-        "lower_10_yen": 604078
+        "median_yen": 1143186,
+        "upper_90_yen": 2252672,
+        "lower_10_yen": 600947
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1588518,
-        "upper_90_yen": 3382598,
-        "lower_10_yen": 776738
+        "median_yen": 1577836,
+        "upper_90_yen": 3358947,
+        "lower_10_yen": 771818
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2143145,
-        "upper_90_yen": 4912123,
-        "lower_10_yen": 977953
+        "median_yen": 2125898,
+        "upper_90_yen": 4870899,
+        "lower_10_yen": 970582
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2843760,
-        "upper_90_yen": 6993856,
-        "lower_10_yen": 1213848
+        "median_yen": 2816965,
+        "upper_90_yen": 6925039,
+        "lower_10_yen": 1203175
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3728790,
-        "upper_90_yen": 9813610,
-        "lower_10_yen": 1491736
+        "median_yen": 3688352,
+        "upper_90_yen": 9702443,
+        "lower_10_yen": 1476668
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4846777,
-        "upper_90_yen": 13617887,
-        "lower_10_yen": 1820397
+        "median_yen": 4787107,
+        "upper_90_yen": 13442880,
+        "lower_10_yen": 1799538
       }
     ]
   },
   "seo": {
-    "seo_title": "阿波銀行(8388)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "阿波銀行(8388)を1株(1,431円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8388",
+    "seo_title": "阿波銀行(8388)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "阿波銀行(8388)の単元未満株(S株)投資、新NISA積立データ、配当利回り7.96%の数値分析やボラティリティ、月次VaRを客観的に解説します。",
     "summary_points": [
-      "最小1,431円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.9%、幾何成長率は15.23%",
-      "新NISAで月1万円の配当金を得るには1,031株（約1,475,361円）が必要"
+      "最低投資金額は約1,463円で1株からの少額積立が可能",
+      "配当利回り7.96%・年間1株配当金116.5円の高いインカム水準",
+      "年率ボラティリティ30.91%、月次VaR(95%)-10.98%と価格変動リスクは高め"
     ],
-    "accumulation_strategy_analysis": "阿波銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,431円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,846,777円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり116.5円（利回り8.14%）です。月次95%VaR（最大想定損失率）は-10.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "阿波銀行は1株あたり約1,463円から購入可能で、少額からの定期積立に適した価格帯です。幾何平均成長率は15.22%を示しており、10年間のシミュレーションにおける資産中央値は4,787,107円となっています。月1万円積立シナリオでは想定保有株数が1,031株、投資元本が約150万8,353円となる計算であり、ドルコスト平均法を活用することで価格変動の影響を緩和しながら数量を積み上げるアプローチが検討されます。",
+    "dividend_and_risk_commentary": "配当利回りは7.96%、1株あたり配当金は116.5円と高水準ですが、年率ボラティリティは30.91%、月次VaR(95%)は-10.98%と、地方銀行セクター特有の金利感応度や市場変動リスクを内包しています。配当利回りの高さだけでなく、業績推移や減配リスク、信用コストの動向を定期的に確認することが重要です。",
     "faqs": [
       {
-        "question": "阿波銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,431円から購入可能です。"
+        "question": "阿波銀行は新NISAの成長投資枠で1株から買えますか？",
+        "answer": "多くの主要ネット証券において、新NISA成長投資枠を利用した単元未満株(S株・プチ株など)での買付に対応しており、約1,463円から投資可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,031株（元本目安：約1,475,361円）が必要です。"
+        "question": "配当金の受け取り頻度と権利確定月はいつですか？",
+        "answer": "通常は中間配当と期末配当の年2回実施され、基準日は9月末および3月末となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1431.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1463.0
   }
 }

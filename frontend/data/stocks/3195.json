@@ -3,15 +3,15 @@
     "code": "3195",
     "name": "ジェネレーションパス",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 403.0,
     "min_s_kabu_yen": 403,
     "unit_lot_yen": 40300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 1.89,
-    "capped_annual_return_pct": 1.89,
-    "geometric_growth_pct": -14.37,
+    "raw_annual_return_pct": 1.84,
+    "capped_annual_return_pct": 1.84,
+    "geometric_growth_pct": -14.42,
     "annual_volatility_pct": 57.03,
     "max_drawdown_pct": -69.52,
     "monthly_var_95_pct": -25.08,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111108,
-        "upper_90_yen": 186896,
-        "lower_10_yen": 67730
+        "median_yen": 111077,
+        "upper_90_yen": 186839,
+        "lower_10_yen": 67713
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 207343,
-        "upper_90_yen": 424424,
-        "lower_10_yen": 107006
+        "median_yen": 207233,
+        "upper_90_yen": 424169,
+        "lower_10_yen": 106957
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 290697,
-        "upper_90_yen": 691026,
-        "lower_10_yen": 133181
+        "median_yen": 290474,
+        "upper_90_yen": 690408,
+        "lower_10_yen": 133097
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 362892,
-        "upper_90_yen": 976121,
-        "lower_10_yen": 151521
+        "median_yen": 362534,
+        "upper_90_yen": 974963,
+        "lower_10_yen": 151402
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 425424,
-        "upper_90_yen": 1272460,
-        "lower_10_yen": 164748
+        "median_yen": 424914,
+        "upper_90_yen": 1270582,
+        "lower_10_yen": 164598
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 479585,
-        "upper_90_yen": 1574605,
-        "lower_10_yen": 174476
+        "median_yen": 478915,
+        "upper_90_yen": 1571833,
+        "lower_10_yen": 174297
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 526496,
-        "upper_90_yen": 1878327,
-        "lower_10_yen": 181734
+        "median_yen": 525663,
+        "upper_90_yen": 1874494,
+        "lower_10_yen": 181530
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 567127,
-        "upper_90_yen": 2180282,
-        "lower_10_yen": 187209
+        "median_yen": 566131,
+        "upper_90_yen": 2175235,
+        "lower_10_yen": 186983
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 602320,
-        "upper_90_yen": 2477826,
-        "lower_10_yen": 191377
+        "median_yen": 601164,
+        "upper_90_yen": 2471423,
+        "lower_10_yen": 191132
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 632801,
-        "upper_90_yen": 2768871,
-        "lower_10_yen": 194573
+        "median_yen": 631491,
+        "upper_90_yen": 2760987,
+        "lower_10_yen": 194312
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ジェネレーションパス(3195)を1株(403円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小403円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは57.03%、幾何成長率は-14.37%",
+      "過去5年の年率ボラティリティは57.03%、幾何成長率は-14.42%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ジェネレーションパスは単元未満株（S株・かぶミニ等）を利用することで1株（約403円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は632,801円となっています。",
+    "accumulation_strategy_analysis": "ジェネレーションパスは単元未満株（S株・かぶミニ等）を利用することで1株（約403円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は631,491円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 403.0
   }
 }

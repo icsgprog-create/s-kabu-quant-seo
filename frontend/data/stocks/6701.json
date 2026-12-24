@@ -3,152 +3,152 @@
     "code": "6701",
     "name": "日本電気",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 5711.0,
-    "min_s_kabu_yen": 5711,
-    "unit_lot_yen": 571100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 5875.0,
+    "min_s_kabu_yen": 5875,
+    "unit_lot_yen": 587500,
     "dps_yen": 42.0,
-    "dividend_yield_pct": 0.74,
-    "raw_annual_return_pct": 35.3,
+    "dividend_yield_pct": 0.71,
+    "raw_annual_return_pct": 35.9,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 12.78,
-    "annual_volatility_pct": 37.99,
+    "annual_volatility_pct": 38.01,
     "max_drawdown_pct": -39.53,
     "monthly_var_95_pct": -10.81,
     "sharpe_ratio": 0.33,
-    "quant_score": 26.1,
+    "quant_score": 25.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 286,
-        "nisa_required_capital_yen": 1633346,
+        "nisa_required_capital_yen": 1680250,
         "specific_required_shares": 359,
-        "specific_required_capital_yen": 2050249
+        "specific_required_capital_yen": 2109125
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1429,
-        "nisa_required_capital_yen": 8161019,
+        "nisa_required_capital_yen": 8395375,
         "specific_required_shares": 1793,
-        "specific_required_capital_yen": 10239823
+        "specific_required_capital_yen": 10533875
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 16322038,
+        "nisa_required_capital_yen": 16790750,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 20479646
+        "specific_required_capital_yen": 21067750
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 48954692,
+        "nisa_required_capital_yen": 50360500,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 61433227
+        "specific_required_capital_yen": 63197375
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14286,
-        "nisa_required_capital_yen": 81587346,
+        "nisa_required_capital_yen": 83930250,
         "specific_required_shares": 17928,
-        "specific_required_capital_yen": 102386808
+        "specific_required_capital_yen": 105327000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129215,
-        "upper_90_yen": 183722,
-        "lower_10_yen": 91877
+        "median_yen": 129196,
+        "upper_90_yen": 183725,
+        "lower_10_yen": 91848
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277137,
-        "upper_90_yen": 454768,
-        "lower_10_yen": 172864
+        "median_yen": 277053,
+        "upper_90_yen": 454734,
+        "lower_10_yen": 172777
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 446472,
-        "upper_90_yen": 823272,
-        "lower_10_yen": 250828
+        "median_yen": 446269,
+        "upper_90_yen": 823119,
+        "lower_10_yen": 250656
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 640321,
-        "upper_90_yen": 1308517,
-        "lower_10_yen": 328375
+        "median_yen": 639927,
+        "upper_90_yen": 1308106,
+        "lower_10_yen": 328093
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 862232,
-        "upper_90_yen": 1935602,
-        "lower_10_yen": 406990
+        "median_yen": 861559,
+        "upper_90_yen": 1934722,
+        "lower_10_yen": 406568
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1116268,
-        "upper_90_yen": 2735705,
-        "lower_10_yen": 487719
+        "median_yen": 1115205,
+        "upper_90_yen": 2734048,
+        "lower_10_yen": 487127
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1407080,
-        "upper_90_yen": 3746995,
-        "lower_10_yen": 571409
+        "median_yen": 1405490,
+        "upper_90_yen": 3744127,
+        "lower_10_yen": 570615
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1739991,
-        "upper_90_yen": 5015894,
-        "lower_10_yen": 658809
+        "median_yen": 1737707,
+        "upper_90_yen": 5011213,
+        "lower_10_yen": 657775
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2121096,
-        "upper_90_yen": 6598658,
-        "lower_10_yen": 750625
+        "median_yen": 2117911,
+        "upper_90_yen": 6591346,
+        "lower_10_yen": 749310
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2557372,
-        "upper_90_yen": 8563292,
-        "lower_10_yen": 847557
+        "median_yen": 2553035,
+        "upper_90_yen": 8552249,
+        "lower_10_yen": 845914
       }
     ]
   },
   "seo": {
     "seo_title": "日本電気(6701)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本電気(6701)を1株(5,711円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本電気(6701)を1株(5,875円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小5,711円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.99%、幾何成長率は12.78%",
-      "新NISAで月1万円の配当金を得るには2,858株（約16,322,038円）が必要"
+      "最小5,875円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは38.01%、幾何成長率は12.78%",
+      "新NISAで月1万円の配当金を得るには2,858株（約16,790,750円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本電気は単元未満株（S株・かぶミニ等）を利用することで1株（約5,711円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,557,372円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り0.74%）です。月次95%VaR（最大想定損失率）は-10.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本電気は単元未満株（S株・かぶミニ等）を利用することで1株（約5,875円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,553,035円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り0.71%）です。月次95%VaR（最大想定損失率）は-10.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本電気は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約5,711円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約5,875円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約16,322,038円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約16,790,750円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 5711.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 5875.0
   }
 }

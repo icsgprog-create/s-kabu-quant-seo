@@ -3,152 +3,153 @@
     "code": "6306",
     "name": "日工",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1025.0,
-    "min_s_kabu_yen": 1025,
-    "unit_lot_yen": 102500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1035.0,
+    "min_s_kabu_yen": 1035,
+    "unit_lot_yen": 103500,
     "dps_yen": 44.0,
-    "dividend_yield_pct": 4.29,
-    "raw_annual_return_pct": 15.17,
-    "capped_annual_return_pct": 15.17,
-    "geometric_growth_pct": 13.85,
+    "dividend_yield_pct": 4.25,
+    "raw_annual_return_pct": 15.3,
+    "capped_annual_return_pct": 15.3,
+    "geometric_growth_pct": 13.98,
     "annual_volatility_pct": 16.26,
     "max_drawdown_pct": -20.79,
     "monthly_var_95_pct": -4.8,
-    "sharpe_ratio": 1.05,
-    "quant_score": 93.1,
+    "sharpe_ratio": 1.06,
+    "quant_score": 92.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 273,
-        "nisa_required_capital_yen": 279825,
+        "nisa_required_capital_yen": 282555,
         "specific_required_shares": 343,
-        "specific_required_capital_yen": 351575
+        "specific_required_capital_yen": 355005
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1364,
-        "nisa_required_capital_yen": 1398100,
+        "nisa_required_capital_yen": 1411740,
         "specific_required_shares": 1712,
-        "specific_required_capital_yen": 1754800
+        "specific_required_capital_yen": 1771920
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 2796200,
+        "nisa_required_capital_yen": 2823480,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 3508575
+        "specific_required_capital_yen": 3542805
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8182,
-        "nisa_required_capital_yen": 8386550,
+        "nisa_required_capital_yen": 8468370,
         "specific_required_shares": 10268,
-        "specific_required_capital_yen": 10524700
+        "specific_required_capital_yen": 10627380
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13637,
-        "nisa_required_capital_yen": 13977925,
+        "nisa_required_capital_yen": 14114295,
         "specific_required_shares": 17113,
-        "specific_required_capital_yen": 17540825
+        "specific_required_capital_yen": 17711955
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132571,
-        "upper_90_yen": 154009,
-        "lower_10_yen": 114344
+        "median_yen": 132635,
+        "upper_90_yen": 154092,
+        "lower_10_yen": 114393
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 291511,
-        "upper_90_yen": 359959,
-        "lower_10_yen": 237078
+        "median_yen": 291790,
+        "upper_90_yen": 360336,
+        "lower_10_yen": 237282
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 482067,
-        "upper_90_yen": 625754,
-        "lower_10_yen": 373740
+        "median_yen": 482767,
+        "upper_90_yen": 626747,
+        "lower_10_yen": 374234
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 710525,
-        "upper_90_yen": 964104,
-        "lower_10_yen": 528037
+        "median_yen": 711930,
+        "upper_90_yen": 966180,
+        "lower_10_yen": 528989
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 984426,
-        "upper_90_yen": 1391361,
-        "lower_10_yen": 703661
+        "median_yen": 986913,
+        "upper_90_yen": 1395182,
+        "lower_10_yen": 705283
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1312808,
-        "upper_90_yen": 1927944,
-        "lower_10_yen": 904659
+        "median_yen": 1316879,
+        "upper_90_yen": 1934430,
+        "lower_10_yen": 907222
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1706508,
-        "upper_90_yen": 2599113,
-        "lower_10_yen": 1135631
+        "median_yen": 1712820,
+        "upper_90_yen": 2609525,
+        "lower_10_yen": 1139472
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2178519,
-        "upper_90_yen": 3436000,
-        "lower_10_yen": 1401880
+        "median_yen": 2187929,
+        "upper_90_yen": 3452046,
+        "lower_10_yen": 1407424
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2744417,
-        "upper_90_yen": 4476890,
-        "lower_10_yen": 1709573
+        "median_yen": 2758034,
+        "upper_90_yen": 4500860,
+        "lower_10_yen": 1717350
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3422877,
-        "upper_90_yen": 5768802,
-        "lower_10_yen": 2065906
+        "median_yen": 3442131,
+        "upper_90_yen": 5803749,
+        "lower_10_yen": 2076576
       }
     ]
   },
   "seo": {
-    "seo_title": "日工(6306)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日工(6306)を1株(1,025円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "6306",
+    "seo_title": "日工(6306)の配当と成長率分析・新NISA単元未満株積立",
+    "meta_description": "日工(6306)の定量投資データ。配当利回り4.25%、幾何成長率13.98%、10年積立シミュレーション中央値344万円の解説。",
     "summary_points": [
-      "最小1,025円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.26%、幾何成長率は13.85%",
-      "新NISAで月1万円の配当金を得るには2,728株（約2,796,200円）が必要"
+      "単元未満株で約1,035円から少額投資が可能",
+      "配当利回り4.25%、年間配当金44.0円",
+      "幾何成長率13.98%、年率ボラティリティ16.26%"
     ],
-    "accumulation_strategy_analysis": "日工は単元未満株（S株・かぶミニ等）を利用することで1株（約1,025円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,422,877円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり44.0円（利回り4.29%）です。月次95%VaR（最大想定損失率）は-4.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株約1,035円で購入可能。月1万円を10年間積み立てた場合、2,728株(元本約282.3万円)が積み上がり、中央値試算は約344.2万円となります。幾何成長率13.98%を維持しており、着実な資産蓄積が期待されます。",
+    "dividend_and_risk_commentary": "年率ボラティリティ16.26%、月次VaR(95%)は-4.80%と機械セクターとしては中程度のリスクプロファイルです。配当利回り4.25%と適度なインカムを提供し、バランスの取れた積立対象と言えます。",
     "faqs": [
       {
-        "question": "日工は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,025円から購入可能です。"
+        "question": "単元未満株の購入額はいくらですか？",
+        "answer": "約1,035円から1株の購入が可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,728株（元本目安：約2,796,200円）が必要です。"
+        "question": "10年間積立シミュレーションの試算額は？",
+        "answer": "月1万円の積立で元本約282.3万円に対し、中央値で約344.2万円と試算されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1025.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1035.0
   }
 }

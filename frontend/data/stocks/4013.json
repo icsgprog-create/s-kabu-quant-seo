@@ -3,20 +3,20 @@
     "code": "4013",
     "name": "勤次郎",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 603.0,
     "min_s_kabu_yen": 603,
     "unit_lot_yen": 60300,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.66,
-    "raw_annual_return_pct": 5.75,
-    "capped_annual_return_pct": 5.75,
-    "geometric_growth_pct": -5.43,
+    "raw_annual_return_pct": 6.06,
+    "capped_annual_return_pct": 6.06,
+    "geometric_growth_pct": -5.12,
     "annual_volatility_pct": 47.29,
     "max_drawdown_pct": -63.23,
     "monthly_var_95_pct": -20.0,
-    "sharpe_ratio": -0.1,
-    "quant_score": 15.7,
+    "sharpe_ratio": -0.09,
+    "quant_score": 15.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117578,
-        "upper_90_yen": 181373,
-        "lower_10_yen": 77539
+        "median_yen": 117775,
+        "upper_90_yen": 181689,
+        "lower_10_yen": 77664
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 230800,
-        "upper_90_yen": 421283,
-        "lower_10_yen": 131242
+        "median_yen": 231541,
+        "upper_90_yen": 422746,
+        "lower_10_yen": 131625
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 339828,
-        "upper_90_yen": 707623,
-        "lower_10_yen": 172881
+        "median_yen": 341434,
+        "upper_90_yen": 711341,
+        "lower_10_yen": 173597
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 444817,
-        "upper_90_yen": 1035966,
-        "lower_10_yen": 206524
+        "median_yen": 447586,
+        "upper_90_yen": 1043293,
+        "lower_10_yen": 207615
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 545917,
-        "upper_90_yen": 1403732,
-        "lower_10_yen": 234363
+        "median_yen": 550123,
+        "upper_90_yen": 1416252,
+        "lower_10_yen": 235853
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 643271,
-        "upper_90_yen": 1809135,
-        "lower_10_yen": 257774
+        "median_yen": 649170,
+        "upper_90_yen": 1828654,
+        "lower_10_yen": 259674
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 737018,
-        "upper_90_yen": 2250803,
-        "lower_10_yen": 277696
+        "median_yen": 744845,
+        "upper_90_yen": 2279339,
+        "lower_10_yen": 280008
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 827293,
-        "upper_90_yen": 2727603,
-        "lower_10_yen": 294805
+        "median_yen": 837263,
+        "upper_90_yen": 2767384,
+        "lower_10_yen": 297527
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 914223,
-        "upper_90_yen": 3238553,
-        "lower_10_yen": 309608
+        "median_yen": 926535,
+        "upper_90_yen": 3292008,
+        "lower_10_yen": 312731
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 997933,
-        "upper_90_yen": 3782771,
-        "lower_10_yen": 322494
+        "median_yen": 1012767,
+        "upper_90_yen": 3852525,
+        "lower_10_yen": 326008
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "勤次郎(4013)を1株(603円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小603円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.29%、幾何成長率は-5.43%",
+      "過去5年の年率ボラティリティは47.29%、幾何成長率は-5.12%",
       "新NISAで月1万円の配当金を得るには12,000株（約7,236,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "勤次郎は単元未満株（S株・かぶミニ等）を利用することで1株（約603円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は997,933円となっています。",
+    "accumulation_strategy_analysis": "勤次郎は単元未満株（S株・かぶミニ等）を利用することで1株（約603円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,012,767円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.66%）です。月次95%VaR（最大想定損失率）は-20.0%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 603.0
   }
 }

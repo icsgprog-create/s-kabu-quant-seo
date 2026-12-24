@@ -3,13 +3,13 @@
     "code": "8165",
     "name": "千趣会",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 60.0,
     "min_s_kabu_yen": 60,
     "unit_lot_yen": 6000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -38.0,
+    "raw_annual_return_pct": -38.05,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -18.57,
     "annual_volatility_pct": 26.72,
@@ -59,71 +59,71 @@
         "year": 1,
         "principal_yen": 120000,
         "median_yen": 108672,
-        "upper_90_yen": 138114,
+        "upper_90_yen": 138113,
         "lower_10_yen": 85981
       },
       {
         "year": 2,
         "principal_yen": 240000,
         "median_yen": 198928,
-        "upper_90_yen": 275741,
-        "lower_10_yen": 145265
+        "upper_90_yen": 275739,
+        "lower_10_yen": 145267
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 273888,
-        "upper_90_yen": 404863,
-        "lower_10_yen": 188824
+        "median_yen": 273889,
+        "upper_90_yen": 404861,
+        "lower_10_yen": 188826
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 336145,
-        "upper_90_yen": 523259,
-        "lower_10_yen": 221584
+        "median_yen": 336146,
+        "upper_90_yen": 523256,
+        "lower_10_yen": 221586
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 387851,
-        "upper_90_yen": 630375,
-        "lower_10_yen": 246556
+        "median_yen": 387852,
+        "upper_90_yen": 630371,
+        "lower_10_yen": 246559
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 430795,
-        "upper_90_yen": 726412,
-        "lower_10_yen": 265767
+        "median_yen": 430796,
+        "upper_90_yen": 726407,
+        "lower_10_yen": 265771
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 466461,
-        "upper_90_yen": 811941,
-        "lower_10_yen": 280646
+        "median_yen": 466463,
+        "upper_90_yen": 811936,
+        "lower_10_yen": 280649
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 496083,
-        "upper_90_yen": 887720,
-        "lower_10_yen": 292229
+        "median_yen": 496085,
+        "upper_90_yen": 887714,
+        "lower_10_yen": 292233
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 520685,
-        "upper_90_yen": 954579,
-        "lower_10_yen": 301284
+        "median_yen": 520687,
+        "upper_90_yen": 954573,
+        "lower_10_yen": 301288
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 541117,
-        "upper_90_yen": 1013366,
-        "lower_10_yen": 308387
+        "median_yen": 541120,
+        "upper_90_yen": 1013359,
+        "lower_10_yen": 308392
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは26.72%、幾何成長率は-18.57%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "千趣会は単元未満株（S株・かぶミニ等）を利用することで1株（約60円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は541,117円となっています。",
+    "accumulation_strategy_analysis": "千趣会は単元未満株（S株・かぶミニ等）を利用することで1株（約60円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は541,120円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-22.12%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 60.0
   }
 }

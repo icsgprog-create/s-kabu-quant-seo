@@ -3,152 +3,153 @@
     "code": "8425",
     "name": "みずほリース",
     "sector": "その他金融業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1410.0,
-    "min_s_kabu_yen": 1410,
-    "unit_lot_yen": 141000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1418.0,
+    "min_s_kabu_yen": 1418,
+    "unit_lot_yen": 141800,
     "dps_yen": 55.0,
-    "dividend_yield_pct": 3.9,
-    "raw_annual_return_pct": 20.41,
+    "dividend_yield_pct": 3.88,
+    "raw_annual_return_pct": 20.46,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.53,
     "annual_volatility_pct": 22.24,
     "max_drawdown_pct": -25.42,
     "monthly_var_95_pct": -6.8,
     "sharpe_ratio": 0.92,
-    "quant_score": 81.9,
+    "quant_score": 81.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 308790,
+        "nisa_required_capital_yen": 310542,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 386340
+        "specific_required_capital_yen": 388532
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 1538310,
+        "nisa_required_capital_yen": 1547038,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 1931700
+        "specific_required_capital_yen": 1942660
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 3076620,
+        "nisa_required_capital_yen": 3094076,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 3861990
+        "specific_required_capital_yen": 3883902
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 9229860,
+        "nisa_required_capital_yen": 9282228,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 11583150
+        "specific_required_capital_yen": 11648870
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 15383100,
+        "nisa_required_capital_yen": 15470380,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 19304310
+        "specific_required_capital_yen": 19413838
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135025,
-        "upper_90_yen": 165924,
-        "lower_10_yen": 110289
+        "median_yen": 135009,
+        "upper_90_yen": 165904,
+        "lower_10_yen": 110275
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 302319,
-        "upper_90_yen": 404476,
-        "lower_10_yen": 227739
+        "median_yen": 302244,
+        "upper_90_yen": 404376,
+        "lower_10_yen": 227683
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 509592,
-        "upper_90_yen": 731331,
-        "lower_10_yen": 359267
+        "median_yen": 509399,
+        "upper_90_yen": 731051,
+        "lower_10_yen": 359134
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 766398,
-        "upper_90_yen": 1170871,
-        "lower_10_yen": 509380
+        "median_yen": 766003,
+        "upper_90_yen": 1170251,
+        "lower_10_yen": 509127
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1084576,
-        "upper_90_yen": 1755484,
-        "lower_10_yen": 682613
+        "median_yen": 1083859,
+        "upper_90_yen": 1754285,
+        "lower_10_yen": 682181
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1478790,
-        "upper_90_yen": 2527267,
-        "lower_10_yen": 884033
+        "median_yen": 1477588,
+        "upper_90_yen": 2525135,
+        "lower_10_yen": 883348
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1967214,
-        "upper_90_yen": 3540546,
-        "lower_10_yen": 1119525
+        "median_yen": 1965301,
+        "upper_90_yen": 3536965,
+        "lower_10_yen": 1118491
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2572359,
-        "upper_90_yen": 4865202,
-        "lower_10_yen": 1396036
+        "median_yen": 2569433,
+        "upper_90_yen": 4859438,
+        "lower_10_yen": 1394532
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3322121,
-        "upper_90_yen": 6590954,
-        "lower_10_yen": 1721838
+        "median_yen": 3317773,
+        "upper_90_yen": 6581966,
+        "lower_10_yen": 1719706
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4251060,
-        "upper_90_yen": 8832828,
-        "lower_10_yen": 2106819
+        "median_yen": 4244743,
+        "upper_90_yen": 8819159,
+        "lower_10_yen": 2103860
       }
     ]
   },
   "seo": {
-    "seo_title": "みずほリース(8425)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "みずほリース(8425)を1株(1,410円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8425",
+    "seo_title": "みずほリース(8425)の新NISA・1株投資シミュレーションと配当成長分析",
+    "meta_description": "みずほリース(8425)の定量データを解説。1株1,418円、配当利回り3.88%、幾何成長率17.53%。10年積立中央値424万円超のパフォーマンス指標。",
     "summary_points": [
-      "最小1,410円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.24%、幾何成長率は17.53%",
-      "新NISAで月1万円の配当金を得るには2,182株（約3,076,620円）が必要"
+      "1株1,418円から新NISA枠で積立可能",
+      "配当利回り3.88%、1株配当金55.0円",
+      "幾何平均成長率は17.53%、10年評価額中央値は424万円超と好調"
     ],
-    "accumulation_strategy_analysis": "みずほリースは単元未満株（S株・かぶミニ等）を利用することで1株（約1,410円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,251,060円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り3.9%）です。月次95%VaR（最大想定損失率）は-6.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低購入金額は1,418円で、1株単位での積立分散に適しています。月1万円積立モデルでは元本約309.4万円に対し2,182株を取得、10年後の中央値評価額は424万4,743円に達する試算です。幾何平均成長率17.53%と力強い拡大傾向が確認できます。",
+    "dividend_and_risk_commentary": "配当利回りは3.88%と堅実な水準です。年率ボラティリティは22.24%、月次VaR(95%)は-6.80%と下値抵抗力が見られます。リース・総合金融事業を展開しており、金利動向や信用コストの増減が業績および株価に影響を与える可能性があります。",
     "faqs": [
       {
-        "question": "みずほリースは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,410円から購入可能です。"
+        "question": "みずほリースの10年積立シミュレーション結果は？",
+        "answer": "積立元本約309.4万円に対し、中央値で424万4,743円の資産規模になる試算結果となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約3,076,620円）が必要です。"
+        "question": "配当利回りと下落リスクのバランスは？",
+        "answer": "配当利回りは3.88%、月次VaR(95%)は-6.80%と、下振れリスクを抑えつつ安定したリターンを狙う指標バランスです。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1410.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1418.0
   }
 }

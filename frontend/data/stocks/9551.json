@@ -3,152 +3,152 @@
     "code": "9551",
     "name": "メタウォーター",
     "sector": "電気・ガス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3935.0,
-    "min_s_kabu_yen": 3935,
-    "unit_lot_yen": 393500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3980.0,
+    "min_s_kabu_yen": 3980,
+    "unit_lot_yen": 398000,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 2.03,
-    "raw_annual_return_pct": 16.44,
-    "capped_annual_return_pct": 16.44,
-    "geometric_growth_pct": 12.12,
-    "annual_volatility_pct": 29.37,
+    "dividend_yield_pct": 2.01,
+    "raw_annual_return_pct": 16.78,
+    "capped_annual_return_pct": 16.78,
+    "geometric_growth_pct": 12.46,
+    "annual_volatility_pct": 29.38,
     "max_drawdown_pct": -33.95,
     "monthly_var_95_pct": -9.73,
-    "sharpe_ratio": 0.45,
-    "quant_score": 48.1,
+    "sharpe_ratio": 0.46,
+    "quant_score": 48.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 590250,
+        "nisa_required_capital_yen": 597000,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 743715
+        "specific_required_capital_yen": 752220
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 2951250,
+        "nisa_required_capital_yen": 2985000,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 3706770
+        "specific_required_capital_yen": 3749160
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 5902500,
+        "nisa_required_capital_yen": 5970000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 7409605
+        "specific_required_capital_yen": 7494340
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 17707500,
+        "nisa_required_capital_yen": 17910000,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 22224880
+        "specific_required_capital_yen": 22479040
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 29512500,
+        "nisa_required_capital_yen": 29850000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 37040155
+        "specific_required_capital_yen": 37463740
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129671,
-        "upper_90_yen": 170091,
-        "lower_10_yen": 99502
+        "median_yen": 129899,
+        "upper_90_yen": 170407,
+        "lower_10_yen": 99668
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279060,
-        "upper_90_yen": 408649,
-        "lower_10_yen": 193233
+        "median_yen": 280029,
+        "upper_90_yen": 410166,
+        "lower_10_yen": 193856
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 451167,
-        "upper_90_yen": 722597,
-        "lower_10_yen": 287692
+        "median_yen": 453539,
+        "upper_90_yen": 726701,
+        "lower_10_yen": 289077
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 649446,
-        "upper_90_yen": 1125653,
-        "lower_10_yen": 385313
+        "median_yen": 654072,
+        "upper_90_yen": 1134375,
+        "lower_10_yen": 387799
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 877876,
-        "upper_90_yen": 1635641,
-        "lower_10_yen": 487696
+        "median_yen": 885835,
+        "upper_90_yen": 1651852,
+        "lower_10_yen": 491667
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1141043,
-        "upper_90_yen": 2274587,
-        "lower_10_yen": 596146
+        "median_yen": 1153693,
+        "upper_90_yen": 2302249,
+        "lower_10_yen": 602039
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1444230,
-        "upper_90_yen": 3069288,
-        "lower_10_yen": 711867
+        "median_yen": 1463266,
+        "upper_90_yen": 3113774,
+        "lower_10_yen": 720185
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1793521,
-        "upper_90_yen": 4052133,
-        "lower_10_yen": 836049
+        "median_yen": 1821052,
+        "upper_90_yen": 4120629,
+        "lower_10_yen": 847374
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2195929,
-        "upper_90_yen": 5262129,
-        "lower_10_yen": 969923
+        "median_yen": 2234559,
+        "upper_90_yen": 5364139,
+        "lower_10_yen": 984925
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2659529,
-        "upper_90_yen": 6746154,
-        "lower_10_yen": 1114794
+        "median_yen": 2712464,
+        "upper_90_yen": 6894134,
+        "lower_10_yen": 1134248
       }
     ]
   },
   "seo": {
     "seo_title": "メタウォーター(9551)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "メタウォーター(9551)を1株(3,935円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "メタウォーター(9551)を1株(3,980円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,935円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.37%、幾何成長率は12.12%",
-      "新NISAで月1万円の配当金を得るには1,500株（約5,902,500円）が必要"
+      "最小3,980円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.38%、幾何成長率は12.46%",
+      "新NISAで月1万円の配当金を得るには1,500株（約5,970,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "メタウォーターは単元未満株（S株・かぶミニ等）を利用することで1株（約3,935円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,659,529円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り2.03%）です。月次95%VaR（最大想定損失率）は-9.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "メタウォーターは単元未満株（S株・かぶミニ等）を利用することで1株（約3,980円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,712,464円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り2.01%）です。月次95%VaR（最大想定損失率）は-9.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "メタウォーターは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,935円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,980円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約5,902,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約5,970,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3935.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3980.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3064",
     "name": "ＭｏｎｏｔａＲＯ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2303.0,
-    "min_s_kabu_yen": 2303,
-    "unit_lot_yen": 230300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2317.0,
+    "min_s_kabu_yen": 2317,
+    "unit_lot_yen": 231700,
     "dps_yen": 36.0,
-    "dividend_yield_pct": 1.56,
-    "raw_annual_return_pct": 3.29,
-    "capped_annual_return_pct": 3.29,
-    "geometric_growth_pct": -4.47,
+    "dividend_yield_pct": 1.55,
+    "raw_annual_return_pct": 3.44,
+    "capped_annual_return_pct": 3.44,
+    "geometric_growth_pct": -4.32,
     "annual_volatility_pct": 39.39,
     "max_drawdown_pct": -58.96,
     "monthly_var_95_pct": -18.65,
     "sharpe_ratio": -0.1,
-    "quant_score": 20.6,
+    "quant_score": 20.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 334,
-        "nisa_required_capital_yen": 769202,
+        "nisa_required_capital_yen": 773878,
         "specific_required_shares": 419,
-        "specific_required_capital_yen": 964957
+        "specific_required_capital_yen": 970823
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1667,
-        "nisa_required_capital_yen": 3839101,
+        "nisa_required_capital_yen": 3862439,
         "specific_required_shares": 2092,
-        "specific_required_capital_yen": 4817876
+        "specific_required_capital_yen": 4847164
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 7678202,
+        "nisa_required_capital_yen": 7724878,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 9635752
+        "specific_required_capital_yen": 9694328
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 23030000,
+        "nisa_required_capital_yen": 23170000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 28902650
+        "specific_required_capital_yen": 29078350
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16667,
-        "nisa_required_capital_yen": 38384101,
+        "nisa_required_capital_yen": 38617439,
         "specific_required_shares": 20916,
-        "specific_required_capital_yen": 48169548
+        "specific_required_capital_yen": 48462372
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118130,
-        "upper_90_yen": 169341,
-        "lower_10_yen": 83392
+        "median_yen": 118220,
+        "upper_90_yen": 169478,
+        "lower_10_yen": 83451
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232878,
-        "upper_90_yen": 383762,
-        "lower_10_yen": 145013
+        "median_yen": 233218,
+        "upper_90_yen": 384374,
+        "lower_10_yen": 145204
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 344339,
-        "upper_90_yen": 632844,
-        "lower_10_yen": 194995
+        "median_yen": 345080,
+        "upper_90_yen": 634361,
+        "lower_10_yen": 195364
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 452609,
-        "upper_90_yen": 912683,
-        "lower_10_yen": 236947
+        "median_yen": 453892,
+        "upper_90_yen": 915612,
+        "lower_10_yen": 237525
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 557778,
-        "upper_90_yen": 1220978,
-        "lower_10_yen": 272866
+        "median_yen": 559738,
+        "upper_90_yen": 1225902,
+        "lower_10_yen": 273673
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 659936,
-        "upper_90_yen": 1556138,
-        "lower_10_yen": 304033
+        "median_yen": 662698,
+        "upper_90_yen": 1563708,
+        "lower_10_yen": 305084
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 759168,
-        "upper_90_yen": 1916951,
-        "lower_10_yen": 331346
+        "median_yen": 762851,
+        "upper_90_yen": 1927883,
+        "lower_10_yen": 332650
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 855558,
-        "upper_90_yen": 2302434,
-        "lower_10_yen": 355466
+        "median_yen": 860274,
+        "upper_90_yen": 2317509,
+        "lower_10_yen": 357026
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 949189,
-        "upper_90_yen": 2711756,
-        "lower_10_yen": 376896
+        "median_yen": 955040,
+        "upper_90_yen": 2731816,
+        "lower_10_yen": 378716
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1040138,
-        "upper_90_yen": 3144189,
-        "lower_10_yen": 396035
+        "median_yen": 1047223,
+        "upper_90_yen": 3170133,
+        "lower_10_yen": 398114
       }
     ]
   },
   "seo": {
     "seo_title": "ＭｏｎｏｔａＲＯ(3064)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＭｏｎｏｔａＲＯ(3064)を1株(2,303円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＭｏｎｏｔａＲＯ(3064)を1株(2,317円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,303円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.39%、幾何成長率は-4.47%",
-      "新NISAで月1万円の配当金を得るには3,334株（約7,678,202円）が必要"
+      "最小2,317円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.39%、幾何成長率は-4.32%",
+      "新NISAで月1万円の配当金を得るには3,334株（約7,724,878円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＭｏｎｏｔａＲＯは単元未満株（S株・かぶミニ等）を利用することで1株（約2,303円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,040,138円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り1.56%）です。月次95%VaR（最大想定損失率）は-18.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＭｏｎｏｔａＲＯは単元未満株（S株・かぶミニ等）を利用することで1株（約2,317円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,047,223円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り1.55%）です。月次95%VaR（最大想定損失率）は-18.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＭｏｎｏｔａＲＯは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,303円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,317円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,334株（元本目安：約7,678,202円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,334株（元本目安：約7,724,878円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2303.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2317.0
   }
 }

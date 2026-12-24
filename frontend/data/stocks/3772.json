@@ -3,152 +3,152 @@
     "code": "3772",
     "name": "ウェルス・マネジメント",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1069.0,
-    "min_s_kabu_yen": 1069,
-    "unit_lot_yen": 106900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1071.0,
+    "min_s_kabu_yen": 1071,
+    "unit_lot_yen": 107100,
     "dps_yen": 20.0,
     "dividend_yield_pct": 1.87,
-    "raw_annual_return_pct": -2.66,
-    "capped_annual_return_pct": -2.66,
-    "geometric_growth_pct": -8.43,
-    "annual_volatility_pct": 33.99,
+    "raw_annual_return_pct": -2.13,
+    "capped_annual_return_pct": -2.13,
+    "geometric_growth_pct": -7.9,
+    "annual_volatility_pct": 33.97,
     "max_drawdown_pct": -58.23,
     "monthly_var_95_pct": -16.26,
-    "sharpe_ratio": -0.22,
+    "sharpe_ratio": -0.21,
     "quant_score": 26.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 641400,
+        "nisa_required_capital_yen": 642600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 804957
+        "specific_required_capital_yen": 806463
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 3207000,
+        "nisa_required_capital_yen": 3213000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 4024785
+        "specific_required_capital_yen": 4032315
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6414000,
+        "nisa_required_capital_yen": 6426000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 8049570
+        "specific_required_capital_yen": 8064630
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 19242000,
+        "nisa_required_capital_yen": 19278000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 24147641
+        "specific_required_capital_yen": 24192819
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 32070000,
+        "nisa_required_capital_yen": 32130000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 40246781
+        "specific_required_capital_yen": 40322079
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115830,
-        "upper_90_yen": 157790,
-        "lower_10_yen": 85786
+        "median_yen": 116160,
+        "upper_90_yen": 158236,
+        "lower_10_yen": 86031
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 224302,
-        "upper_90_yen": 343710,
-        "lower_10_yen": 149237
+        "median_yen": 225520,
+        "upper_90_yen": 345640,
+        "lower_10_yen": 150014
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 325884,
-        "upper_90_yen": 546927,
-        "lower_10_yen": 200094
+        "median_yen": 328477,
+        "upper_90_yen": 551549,
+        "lower_10_yen": 201574
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 421014,
-        "upper_90_yen": 762717,
-        "lower_10_yen": 242078
+        "median_yen": 425408,
+        "upper_90_yen": 771343,
+        "lower_10_yen": 244369
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 510101,
-        "upper_90_yen": 988007,
-        "lower_10_yen": 277336
+        "median_yen": 516664,
+        "upper_90_yen": 1002020,
+        "lower_10_yen": 280501
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 593529,
-        "upper_90_yen": 1220529,
-        "lower_10_yen": 307291
+        "median_yen": 602578,
+        "upper_90_yen": 1241355,
+        "lower_10_yen": 311364
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 671658,
-        "upper_90_yen": 1458490,
-        "lower_10_yen": 332958
+        "median_yen": 683463,
+        "upper_90_yen": 1487579,
+        "lower_10_yen": 337951
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 744824,
-        "upper_90_yen": 1700423,
-        "lower_10_yen": 355097
+        "median_yen": 759613,
+        "upper_90_yen": 1739231,
+        "lower_10_yen": 361005
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 813342,
-        "upper_90_yen": 1945093,
-        "lower_10_yen": 374294
+        "median_yen": 831304,
+        "upper_90_yen": 1995074,
+        "lower_10_yen": 381104
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 877509,
-        "upper_90_yen": 2191447,
-        "lower_10_yen": 391014
+        "median_yen": 898799,
+        "upper_90_yen": 2254038,
+        "lower_10_yen": 398703
       }
     ]
   },
   "seo": {
     "seo_title": "ウェルス・マネジメント(3772)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ウェルス・マネジメント(3772)を1株(1,069円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ウェルス・マネジメント(3772)を1株(1,071円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,069円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.99%、幾何成長率は-8.43%",
-      "新NISAで月1万円の配当金を得るには6,000株（約6,414,000円）が必要"
+      "最小1,071円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.97%、幾何成長率は-7.9%",
+      "新NISAで月1万円の配当金を得るには6,000株（約6,426,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ウェルス・マネジメントは単元未満株（S株・かぶミニ等）を利用することで1株（約1,069円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は877,509円となっています。",
+    "accumulation_strategy_analysis": "ウェルス・マネジメントは単元未満株（S株・かぶミニ等）を利用することで1株（約1,071円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は898,799円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.87%）です。月次95%VaR（最大想定損失率）は-16.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ウェルス・マネジメントは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,069円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,071円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,414,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,426,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1069.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1071.0
   }
 }

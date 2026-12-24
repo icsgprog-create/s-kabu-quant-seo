@@ -3,152 +3,152 @@
     "code": "5101",
     "name": "横浜ゴム",
     "sector": "ゴム製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 7575.0,
-    "min_s_kabu_yen": 7575,
-    "unit_lot_yen": 757500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 7700.0,
+    "min_s_kabu_yen": 7700,
+    "unit_lot_yen": 770000,
     "dps_yen": 173.0,
-    "dividend_yield_pct": 2.28,
-    "raw_annual_return_pct": 31.43,
+    "dividend_yield_pct": 2.25,
+    "raw_annual_return_pct": 31.71,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 13.68,
-    "annual_volatility_pct": 35.55,
+    "annual_volatility_pct": 35.56,
     "max_drawdown_pct": -36.05,
     "monthly_var_95_pct": -11.21,
     "sharpe_ratio": 0.42,
-    "quant_score": 43.2,
+    "quant_score": 42.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 70,
-        "nisa_required_capital_yen": 530250,
+        "nisa_required_capital_yen": 539000,
         "specific_required_shares": 88,
-        "specific_required_capital_yen": 666600
+        "specific_required_capital_yen": 677600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 347,
-        "nisa_required_capital_yen": 2628525,
+        "nisa_required_capital_yen": 2671900,
         "specific_required_shares": 436,
-        "specific_required_capital_yen": 3302700
+        "specific_required_capital_yen": 3357200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 694,
-        "nisa_required_capital_yen": 5257050,
+        "nisa_required_capital_yen": 5343800,
         "specific_required_shares": 871,
-        "specific_required_capital_yen": 6597825
+        "specific_required_capital_yen": 6706700
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2081,
-        "nisa_required_capital_yen": 15763575,
+        "nisa_required_capital_yen": 16023700,
         "specific_required_shares": 2612,
-        "specific_required_capital_yen": 19785900
+        "specific_required_capital_yen": 20112400
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3469,
-        "nisa_required_capital_yen": 26277675,
+        "nisa_required_capital_yen": 26711300,
         "specific_required_shares": 4353,
-        "specific_required_capital_yen": 32973975
+        "specific_required_capital_yen": 33518100
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130977,
-        "upper_90_yen": 182133,
-        "lower_10_yen": 95091
+        "median_yen": 130948,
+        "upper_90_yen": 182102,
+        "lower_10_yen": 95066
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 284624,
-        "upper_90_yen": 453019,
-        "lower_10_yen": 182487
+        "median_yen": 284502,
+        "upper_90_yen": 452849,
+        "lower_10_yen": 182400
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 464867,
-        "upper_90_yen": 826263,
-        "lower_10_yen": 269676
+        "median_yen": 464564,
+        "upper_90_yen": 825764,
+        "lower_10_yen": 269490
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 676309,
-        "upper_90_yen": 1325395,
-        "lower_10_yen": 359355
+        "median_yen": 675710,
+        "upper_90_yen": 1324273,
+        "lower_10_yen": 359031
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 924350,
-        "upper_90_yen": 1981253,
-        "lower_10_yen": 453251
+        "median_yen": 923306,
+        "upper_90_yen": 1979070,
+        "lower_10_yen": 452743
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1215324,
-        "upper_90_yen": 2832819,
-        "lower_10_yen": 552752
+        "median_yen": 1213646,
+        "upper_90_yen": 2828937,
+        "lower_10_yen": 552008
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1556664,
-        "upper_90_yen": 3928791,
-        "lower_10_yen": 659131
+        "median_yen": 1554106,
+        "upper_90_yen": 3922312,
+        "lower_10_yen": 658092
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1957087,
-        "upper_90_yen": 5329693,
-        "lower_10_yen": 773650
+        "median_yen": 1953341,
+        "upper_90_yen": 5319367,
+        "lower_10_yen": 772245
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2426820,
-        "upper_90_yen": 7110506,
-        "lower_10_yen": 897616
+        "median_yen": 2421496,
+        "upper_90_yen": 7094615,
+        "lower_10_yen": 895766
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2977860,
-        "upper_90_yen": 9363925,
-        "lower_10_yen": 1032426
+        "median_yen": 2970469,
+        "upper_90_yen": 9340142,
+        "lower_10_yen": 1030036
       }
     ]
   },
   "seo": {
     "seo_title": "横浜ゴム(5101)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "横浜ゴム(5101)を1株(7,575円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "横浜ゴム(5101)を1株(7,700円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小7,575円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.55%、幾何成長率は13.68%",
-      "新NISAで月1万円の配当金を得るには694株（約5,257,050円）が必要"
+      "最小7,700円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.56%、幾何成長率は13.68%",
+      "新NISAで月1万円の配当金を得るには694株（約5,343,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "横浜ゴムは単元未満株（S株・かぶミニ等）を利用することで1株（約7,575円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,977,860円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり173.0円（利回り2.28%）です。月次95%VaR（最大想定損失率）は-11.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "横浜ゴムは単元未満株（S株・かぶミニ等）を利用することで1株（約7,700円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,970,469円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり173.0円（利回り2.25%）です。月次95%VaR（最大想定損失率）は-11.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "横浜ゴムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約7,575円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約7,700円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、694株（元本目安：約5,257,050円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、694株（元本目安：約5,343,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 7575.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 7700.0
   }
 }

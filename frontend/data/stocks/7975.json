@@ -3,20 +3,20 @@
     "code": "7975",
     "name": "リヒトラブ",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1108.0,
     "min_s_kabu_yen": 1108,
     "unit_lot_yen": 110800,
     "dps_yen": 25.0,
     "dividend_yield_pct": 2.26,
-    "raw_annual_return_pct": 8.22,
-    "capped_annual_return_pct": 8.22,
-    "geometric_growth_pct": 5.84,
-    "annual_volatility_pct": 21.84,
+    "raw_annual_return_pct": 8.51,
+    "capped_annual_return_pct": 8.51,
+    "geometric_growth_pct": 6.13,
+    "annual_volatility_pct": 21.83,
     "max_drawdown_pct": -22.42,
     "monthly_var_95_pct": -6.32,
-    "sharpe_ratio": 0.32,
-    "quant_score": 54.3,
+    "sharpe_ratio": 0.34,
+    "quant_score": 54.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125410,
-        "upper_90_yen": 153196,
-        "lower_10_yen": 103038
+        "median_yen": 125613,
+        "upper_90_yen": 153436,
+        "lower_10_yen": 103208
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261391,
-        "upper_90_yen": 345636,
-        "lower_10_yen": 199225
+        "median_yen": 262213,
+        "upper_90_yen": 346729,
+        "lower_10_yen": 199847
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 408831,
-        "upper_90_yen": 576041,
-        "lower_10_yen": 293635
+        "median_yen": 410762,
+        "upper_90_yen": 578823,
+        "lower_10_yen": 294985
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 568698,
-        "upper_90_yen": 846840,
-        "lower_10_yen": 388056
+        "median_yen": 572306,
+        "upper_90_yen": 852399,
+        "lower_10_yen": 390418
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 742038,
-        "upper_90_yen": 1161680,
-        "lower_10_yen": 483525
+        "median_yen": 747979,
+        "upper_90_yen": 1171394,
+        "lower_10_yen": 487197
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 929987,
-        "upper_90_yen": 1525038,
-        "lower_10_yen": 580772
+        "median_yen": 939019,
+        "upper_90_yen": 1540619,
+        "lower_10_yen": 586072
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1133777,
-        "upper_90_yen": 1942121,
-        "lower_10_yen": 680370
+        "median_yen": 1146770,
+        "upper_90_yen": 1965672,
+        "lower_10_yen": 687638
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1354742,
-        "upper_90_yen": 2418857,
-        "lower_10_yen": 782808
+        "median_yen": 1372693,
+        "upper_90_yen": 2452938,
+        "lower_10_yen": 792411
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1594330,
-        "upper_90_yen": 2961931,
-        "lower_10_yen": 888527
+        "median_yen": 1618378,
+        "upper_90_yen": 3009626,
+        "lower_10_yen": 900861
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1854110,
-        "upper_90_yen": 3578833,
-        "lower_10_yen": 997940
+        "median_yen": 1885554,
+        "upper_90_yen": 3643842,
+        "lower_10_yen": 1013433
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "リヒトラブ(7975)を1株(1,108円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,108円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.84%、幾何成長率は5.84%",
+      "過去5年の年率ボラティリティは21.83%、幾何成長率は6.13%",
       "新NISAで月1万円の配当金を得るには4,800株（約5,318,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "リヒトラブは単元未満株（S株・かぶミニ等）を利用することで1株（約1,108円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,854,110円となっています。",
+    "accumulation_strategy_analysis": "リヒトラブは単元未満株（S株・かぶミニ等）を利用することで1株（約1,108円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,885,554円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り2.26%）です。月次95%VaR（最大想定損失率）は-6.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1108.0
   }
 }

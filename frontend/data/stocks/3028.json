@@ -3,152 +3,152 @@
     "code": "3028",
     "name": "アルペン",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2651.0,
-    "min_s_kabu_yen": 2651,
-    "unit_lot_yen": 265100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2663.0,
+    "min_s_kabu_yen": 2663,
+    "unit_lot_yen": 266300,
     "dps_yen": 55.0,
     "dividend_yield_pct": 2.07,
-    "raw_annual_return_pct": 6.33,
-    "capped_annual_return_pct": 6.33,
-    "geometric_growth_pct": 4.66,
+    "raw_annual_return_pct": 6.4,
+    "capped_annual_return_pct": 6.4,
+    "geometric_growth_pct": 4.73,
     "annual_volatility_pct": 18.27,
     "max_drawdown_pct": -23.48,
-    "monthly_var_95_pct": -5.63,
-    "sharpe_ratio": 0.31,
+    "monthly_var_95_pct": -5.6,
+    "sharpe_ratio": 0.32,
     "quant_score": 56.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 580569,
+        "nisa_required_capital_yen": 583197,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 726374
+        "specific_required_capital_yen": 729662
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 2892241,
+        "nisa_required_capital_yen": 2905333,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 3631870
+        "specific_required_capital_yen": 3648310
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 5784482,
+        "nisa_required_capital_yen": 5810666,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 7261089
+        "specific_required_capital_yen": 7293957
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 17353446,
+        "nisa_required_capital_yen": 17431998,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 21777965
+        "specific_required_capital_yen": 21876545
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 28922410,
+        "nisa_required_capital_yen": 29053330,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 36294841
+        "specific_required_capital_yen": 36459133
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124483,
-        "upper_90_yen": 147099,
-        "lower_10_yen": 105612
+        "median_yen": 124526,
+        "upper_90_yen": 147152,
+        "lower_10_yen": 105646
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257641,
-        "upper_90_yen": 325102,
-        "lower_10_yen": 205297
+        "median_yen": 257813,
+        "upper_90_yen": 325332,
+        "lower_10_yen": 205426
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 400078,
-        "upper_90_yen": 531981,
-        "lower_10_yen": 303410
+        "median_yen": 400478,
+        "upper_90_yen": 532547,
+        "lower_10_yen": 303694
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 552441,
-        "upper_90_yen": 768719,
-        "lower_10_yen": 401501
+        "median_yen": 553181,
+        "upper_90_yen": 769819,
+        "lower_10_yen": 402001
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 715422,
-        "upper_90_yen": 1037175,
-        "lower_10_yen": 500473
+        "median_yen": 716628,
+        "upper_90_yen": 1039050,
+        "lower_10_yen": 501253
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 889761,
-        "upper_90_yen": 1339728,
-        "lower_10_yen": 600951
+        "median_yen": 891575,
+        "upper_90_yen": 1342669,
+        "lower_10_yen": 602079
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1076248,
-        "upper_90_yen": 1679164,
-        "lower_10_yen": 703426
+        "median_yen": 1078830,
+        "upper_90_yen": 1683514,
+        "lower_10_yen": 704972
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1275732,
-        "upper_90_yen": 2058638,
-        "lower_10_yen": 808307
+        "median_yen": 1279261,
+        "upper_90_yen": 2064805,
+        "lower_10_yen": 810347
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1489116,
-        "upper_90_yen": 2481669,
-        "lower_10_yen": 915957
+        "median_yen": 1493794,
+        "upper_90_yen": 2490127,
+        "lower_10_yen": 918572
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1717371,
-        "upper_90_yen": 2952145,
-        "lower_10_yen": 1026709
+        "median_yen": 1723421,
+        "upper_90_yen": 2963451,
+        "lower_10_yen": 1029986
       }
     ]
   },
   "seo": {
     "seo_title": "アルペン(3028)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アルペン(3028)を1株(2,651円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アルペン(3028)を1株(2,663円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,651円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.27%、幾何成長率は4.66%",
-      "新NISAで月1万円の配当金を得るには2,182株（約5,784,482円）が必要"
+      "最小2,663円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは18.27%、幾何成長率は4.73%",
+      "新NISAで月1万円の配当金を得るには2,182株（約5,810,666円）が必要"
     ],
-    "accumulation_strategy_analysis": "アルペンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,651円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,717,371円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.07%）です。月次95%VaR（最大想定損失率）は-5.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アルペンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,663円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,723,421円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.07%）です。月次95%VaR（最大想定損失率）は-5.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アルペンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,651円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,663円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約5,784,482円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約5,810,666円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2651.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2663.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "2117",
     "name": "ウェルネオシュガー",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2923.0,
-    "min_s_kabu_yen": 2923,
-    "unit_lot_yen": 292300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2930.0,
+    "min_s_kabu_yen": 2930,
+    "unit_lot_yen": 293000,
     "dps_yen": 125.0,
-    "dividend_yield_pct": 4.28,
-    "raw_annual_return_pct": 15.24,
-    "capped_annual_return_pct": 15.24,
-    "geometric_growth_pct": 13.54,
+    "dividend_yield_pct": 4.27,
+    "raw_annual_return_pct": 15.42,
+    "capped_annual_return_pct": 15.42,
+    "geometric_growth_pct": 13.72,
     "annual_volatility_pct": 18.43,
     "max_drawdown_pct": -16.97,
     "monthly_var_95_pct": -6.03,
-    "sharpe_ratio": 0.91,
-    "quant_score": 88.6,
+    "sharpe_ratio": 0.92,
+    "quant_score": 88.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 96,
-        "nisa_required_capital_yen": 280608,
+        "nisa_required_capital_yen": 281280,
         "specific_required_shares": 121,
-        "specific_required_capital_yen": 353683
+        "specific_required_capital_yen": 354530
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 1403040,
+        "nisa_required_capital_yen": 1406400,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 1762569
+        "specific_required_capital_yen": 1766790
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 960,
-        "nisa_required_capital_yen": 2806080,
+        "nisa_required_capital_yen": 2812800,
         "specific_required_shares": 1205,
-        "specific_required_capital_yen": 3522215
+        "specific_required_capital_yen": 3530650
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2880,
-        "nisa_required_capital_yen": 8418240,
+        "nisa_required_capital_yen": 8438400,
         "specific_required_shares": 3615,
-        "specific_required_capital_yen": 10566645
+        "specific_required_capital_yen": 10591950
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 14030400,
+        "nisa_required_capital_yen": 14064000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 17608152
+        "specific_required_capital_yen": 17650320
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132331,
-        "upper_90_yen": 156860,
-        "lower_10_yen": 111924
+        "median_yen": 132456,
+        "upper_90_yen": 157007,
+        "lower_10_yen": 112029
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 290468,
-        "upper_90_yen": 368999,
-        "lower_10_yen": 229896
+        "median_yen": 291009,
+        "upper_90_yen": 369699,
+        "lower_10_yen": 230315
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 479445,
-        "upper_90_yen": 644591,
-        "lower_10_yen": 359538
+        "median_yen": 480804,
+        "upper_90_yen": 646473,
+        "lower_10_yen": 360524
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 705274,
-        "upper_90_yen": 997087,
-        "lower_10_yen": 504264
+        "median_yen": 707994,
+        "upper_90_yen": 1001074,
+        "lower_10_yen": 506131
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 975144,
-        "upper_90_yen": 1443849,
-        "lower_10_yen": 667322
+        "median_yen": 979949,
+        "upper_90_yen": 1451260,
+        "lower_10_yen": 670459
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1297641,
-        "upper_90_yen": 2006588,
-        "lower_10_yen": 852179
+        "median_yen": 1305489,
+        "upper_90_yen": 2019266,
+        "lower_10_yen": 857073
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1683030,
-        "upper_90_yen": 2712175,
-        "lower_10_yen": 1062714
+        "median_yen": 1695171,
+        "upper_90_yen": 2732658,
+        "lower_10_yen": 1069970
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2143575,
-        "upper_90_yen": 3593735,
-        "lower_10_yen": 1303349
+        "median_yen": 2161634,
+        "upper_90_yen": 3625470,
+        "lower_10_yen": 1313718
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2693932,
-        "upper_90_yen": 4692007,
-        "lower_10_yen": 1579177
+        "median_yen": 2720007,
+        "upper_90_yen": 4739633,
+        "lower_10_yen": 1593589
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3351617,
-        "upper_90_yen": 6057021,
-        "lower_10_yen": 1896098
+        "median_yen": 3388398,
+        "upper_90_yen": 6126732,
+        "lower_10_yen": 1915700
       }
     ]
   },
   "seo": {
-    "seo_title": "ウェルネオシュガー(2117)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ウェルネオシュガー(2117)を1株(2,923円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2117",
+    "seo_title": "ウェルネオシュガー(2117)の配当利回りと1株積立データ",
+    "meta_description": "ウェルネオシュガー(2117)の新NISA投資データ。配当利回り4.27%、年間配当125円。年率ボラティリティ18.43%と安定感のある食料品株の積立シミュレーション。",
     "summary_points": [
-      "最小2,923円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.43%、幾何成長率は13.54%",
-      "新NISAで月1万円の配当金を得るには960株（約2,806,080円）が必要"
+      "配当利回り4.27%、年間配当125円",
+      "年率ボラティリティ18.43%とディフェンシブな値動き",
+      "新NISAで月1万円の配当を狙う目安元本は約281万円"
     ],
-    "accumulation_strategy_analysis": "ウェルネオシュガーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,923円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,351,617円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり125.0円（利回り4.28%）です。月次95%VaR（最大想定損失率）は-6.03%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低取得価格約2,930円で1株から購入が可能です。幾何平均成長率は13.72%、10年間の積立シミュレーション中央値は338万8,398円を示しています。月1万円の配当金を得るには960株（必要元本約281万2,800円）の保有がひとつの算出基準となります。",
+    "dividend_and_risk_commentary": "食料品セクター特有の安定感があり、年率ボラティリティは18.43%と全体の中でも低水準です。月次VaR(95%)は-6.03%です。業績や原料価格の影響を受けつつも、4%台の安定した配当利回りが特徴的です。",
     "faqs": [
       {
-        "question": "ウェルネオシュガーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,923円から購入可能です。"
+        "question": "ウェルネオシュガーは単元未満株でも株主優待はもらえますか？",
+        "answer": "単元未満株では原則として優待対象外となる場合が多く、優待獲得には所定の単元数（100株等）が必要となるため確認が必要です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、960株（元本目安：約2,806,080円）が必要です。"
+        "question": "新NISAでの積立に向いている理由は？",
+        "answer": "食料品株ならではの低ボラティリティ特性と4%を超える配当利回りを併せ持っており、ポートフォリオの守りの基盤として活用しやすい点です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2923.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2930.0
   }
 }

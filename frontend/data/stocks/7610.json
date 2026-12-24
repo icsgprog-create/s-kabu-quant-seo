@@ -3,152 +3,152 @@
     "code": "7610",
     "name": "テイツー",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 121.0,
-    "min_s_kabu_yen": 121,
-    "unit_lot_yen": 12100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 123.0,
+    "min_s_kabu_yen": 123,
+    "unit_lot_yen": 12300,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 4.13,
-    "raw_annual_return_pct": 12.19,
-    "capped_annual_return_pct": 12.19,
-    "geometric_growth_pct": 1.74,
+    "dividend_yield_pct": 4.07,
+    "raw_annual_return_pct": 12.79,
+    "capped_annual_return_pct": 12.79,
+    "geometric_growth_pct": 2.34,
     "annual_volatility_pct": 45.7,
     "max_drawdown_pct": -68.59,
     "monthly_var_95_pct": -14.23,
-    "sharpe_ratio": 0.11,
-    "quant_score": 40.7,
+    "sharpe_ratio": 0.12,
+    "quant_score": 40.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 290400,
+        "nisa_required_capital_yen": 295200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 364452
+        "specific_required_capital_yen": 370476
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 1452000,
+        "nisa_required_capital_yen": 1476000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 1822260
+        "specific_required_capital_yen": 1852380
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 2904000,
+        "nisa_required_capital_yen": 2952000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 3644399
+        "specific_required_capital_yen": 3704637
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 8712000,
+        "nisa_required_capital_yen": 8856000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 10933076
+        "specific_required_capital_yen": 11113788
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 14520000,
+        "nisa_required_capital_yen": 14760000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 18221753
+        "specific_required_capital_yen": 18522939
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123899,
-        "upper_90_yen": 188951,
-        "lower_10_yen": 82544
+        "median_yen": 124259,
+        "upper_90_yen": 189538,
+        "lower_10_yen": 82767
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 255298,
-        "upper_90_yen": 460932,
-        "lower_10_yen": 146323
+        "median_yen": 256742,
+        "upper_90_yen": 463796,
+        "lower_10_yen": 147064
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 394651,
-        "upper_90_yen": 815736,
-        "lower_10_yen": 201209
+        "median_yen": 397992,
+        "upper_90_yen": 823469,
+        "lower_10_yen": 202692
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 542439,
-        "upper_90_yen": 1261096,
-        "lower_10_yen": 250350
+        "median_yen": 548590,
+        "upper_90_yen": 1277341,
+        "lower_10_yen": 252761
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 699173,
-        "upper_90_yen": 1807619,
-        "lower_10_yen": 295369
+        "median_yen": 709154,
+        "upper_90_yen": 1837274,
+        "lower_10_yen": 298876
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 865394,
-        "upper_90_yen": 2468049,
-        "lower_10_yen": 337258
+        "median_yen": 880343,
+        "upper_90_yen": 2517508,
+        "lower_10_yen": 342013
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1041676,
-        "upper_90_yen": 3257125,
-        "lower_10_yen": 376683
+        "median_yen": 1062862,
+        "upper_90_yen": 3334573,
+        "lower_10_yen": 382829
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1228629,
-        "upper_90_yen": 4191635,
-        "lower_10_yen": 414119
+        "median_yen": 1257459,
+        "upper_90_yen": 4307382,
+        "lower_10_yen": 421792
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1426899,
-        "upper_90_yen": 5290547,
-        "lower_10_yen": 449921
+        "median_yen": 1464934,
+        "upper_90_yen": 5457421,
+        "lower_10_yen": 459253
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1637170,
-        "upper_90_yen": 6575198,
-        "lower_10_yen": 484364
+        "median_yen": 1686139,
+        "upper_90_yen": 6808999,
+        "lower_10_yen": 495484
       }
     ]
   },
   "seo": {
     "seo_title": "テイツー(7610)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テイツー(7610)を1株(121円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "テイツー(7610)を1株(123円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小121円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.7%、幾何成長率は1.74%",
-      "新NISAで月1万円の配当金を得るには24,000株（約2,904,000円）が必要"
+      "最小123円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.7%、幾何成長率は2.34%",
+      "新NISAで月1万円の配当金を得るには24,000株（約2,952,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "テイツーは単元未満株（S株・かぶミニ等）を利用することで1株（約121円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,637,170円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り4.13%）です。月次95%VaR（最大想定損失率）は-14.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テイツーは単元未満株（S株・かぶミニ等）を利用することで1株（約123円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,686,139円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り4.07%）です。月次95%VaR（最大想定損失率）は-14.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "テイツーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約121円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約123円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約2,904,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約2,952,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 121.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 123.0
   }
 }

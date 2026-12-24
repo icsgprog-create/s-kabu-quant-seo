@@ -3,152 +3,152 @@
     "code": "4005",
     "name": "住友化学",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 474.8,
-    "min_s_kabu_yen": 475,
-    "unit_lot_yen": 47480,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 481.6,
+    "min_s_kabu_yen": 482,
+    "unit_lot_yen": 48160,
     "dps_yen": 15.5,
-    "dividend_yield_pct": 3.26,
-    "raw_annual_return_pct": 0.31,
-    "capped_annual_return_pct": 0.31,
-    "geometric_growth_pct": -4.71,
+    "dividend_yield_pct": 3.22,
+    "raw_annual_return_pct": 0.55,
+    "capped_annual_return_pct": 0.55,
+    "geometric_growth_pct": -4.47,
     "annual_volatility_pct": 31.68,
     "max_drawdown_pct": -45.63,
     "monthly_var_95_pct": -13.05,
-    "sharpe_ratio": -0.08,
-    "quant_score": 42.5,
+    "sharpe_ratio": -0.07,
+    "quant_score": 42.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 775,
-        "nisa_required_capital_yen": 367970,
+        "nisa_required_capital_yen": 373240,
         "specific_required_shares": 972,
-        "specific_required_capital_yen": 461506
+        "specific_required_capital_yen": 468115
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 1837951,
+        "nisa_required_capital_yen": 1864274,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 2306578
+        "specific_required_capital_yen": 2339613
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7742,
-        "nisa_required_capital_yen": 3675902,
+        "nisa_required_capital_yen": 3728547,
         "specific_required_shares": 9716,
-        "specific_required_capital_yen": 4613157
+        "specific_required_capital_yen": 4679226
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 23226,
-        "nisa_required_capital_yen": 11027705,
+        "nisa_required_capital_yen": 11185642,
         "specific_required_shares": 29148,
-        "specific_required_capital_yen": 13839470
+        "specific_required_capital_yen": 14037677
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 38710,
-        "nisa_required_capital_yen": 18379508,
+        "nisa_required_capital_yen": 18642736,
         "specific_required_shares": 48579,
-        "specific_required_capital_yen": 23065309
+        "specific_required_capital_yen": 23395647
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119064,
-        "upper_90_yen": 158975,
-        "lower_10_yen": 89860
+        "median_yen": 119193,
+        "upper_90_yen": 159165,
+        "lower_10_yen": 89948
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 236417,
-        "upper_90_yen": 352993,
-        "lower_10_yen": 161003
+        "median_yen": 236910,
+        "upper_90_yen": 353808,
+        "lower_10_yen": 161302
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 352085,
-        "upper_90_yen": 573830,
-        "lower_10_yen": 221667
+        "median_yen": 353168,
+        "upper_90_yen": 575806,
+        "lower_10_yen": 222267
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 466090,
-        "upper_90_yen": 818517,
-        "lower_10_yen": 274836
+        "median_yen": 467986,
+        "upper_90_yen": 822279,
+        "lower_10_yen": 275806
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 578458,
-        "upper_90_yen": 1085392,
-        "lower_10_yen": 322184
+        "median_yen": 581381,
+        "upper_90_yen": 1091645,
+        "lower_10_yen": 323578
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 689211,
-        "upper_90_yen": 1373368,
-        "lower_10_yen": 364805
+        "median_yen": 693371,
+        "upper_90_yen": 1382898,
+        "lower_10_yen": 366666
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 798372,
-        "upper_90_yen": 1681674,
-        "lower_10_yen": 403476
+        "median_yen": 803974,
+        "upper_90_yen": 1695343,
+        "lower_10_yen": 405839
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 905966,
-        "upper_90_yen": 2009729,
-        "lower_10_yen": 438780
+        "median_yen": 913207,
+        "upper_90_yen": 2028474,
+        "lower_10_yen": 441672
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1012013,
-        "upper_90_yen": 2357082,
-        "lower_10_yen": 471169
+        "median_yen": 1021086,
+        "upper_90_yen": 2381914,
+        "lower_10_yen": 474613
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1116537,
-        "upper_90_yen": 2723366,
-        "lower_10_yen": 501007
+        "median_yen": 1127629,
+        "upper_90_yen": 2755371,
+        "lower_10_yen": 505020
       }
     ]
   },
   "seo": {
     "seo_title": "住友化学(4005)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "住友化学(4005)を1株(475円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "住友化学(4005)を1株(482円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小475円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.68%、幾何成長率は-4.71%",
-      "新NISAで月1万円の配当金を得るには7,742株（約3,675,902円）が必要"
+      "最小482円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.68%、幾何成長率は-4.47%",
+      "新NISAで月1万円の配当金を得るには7,742株（約3,728,547円）が必要"
     ],
-    "accumulation_strategy_analysis": "住友化学は単元未満株（S株・かぶミニ等）を利用することで1株（約475円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,116,537円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.5円（利回り3.26%）です。月次95%VaR（最大想定損失率）は-13.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "住友化学は単元未満株（S株・かぶミニ等）を利用することで1株（約482円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,127,629円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.5円（利回り3.22%）です。月次95%VaR（最大想定損失率）は-13.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "住友化学は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約475円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約482円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,742株（元本目安：約3,675,902円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,742株（元本目安：約3,728,547円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 474.8
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 481.6
   }
 }

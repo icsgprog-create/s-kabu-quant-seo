@@ -3,152 +3,152 @@
     "code": "7299",
     "name": "フジオーゼックス",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1914.0,
-    "min_s_kabu_yen": 1914,
-    "unit_lot_yen": 191400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1945.0,
+    "min_s_kabu_yen": 1945,
+    "unit_lot_yen": 194500,
     "dps_yen": 62.0,
-    "dividend_yield_pct": 3.24,
-    "raw_annual_return_pct": 25.23,
+    "dividend_yield_pct": 3.19,
+    "raw_annual_return_pct": 25.7,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.27,
-    "annual_volatility_pct": 30.77,
+    "geometric_growth_pct": 15.26,
+    "annual_volatility_pct": 30.78,
     "max_drawdown_pct": -39.9,
     "monthly_var_95_pct": -10.38,
     "sharpe_ratio": 0.57,
-    "quant_score": 59.4,
+    "quant_score": 58.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 194,
-        "nisa_required_capital_yen": 371316,
+        "nisa_required_capital_yen": 377330,
         "specific_required_shares": 243,
-        "specific_required_capital_yen": 465102
+        "specific_required_capital_yen": 472635
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 968,
-        "nisa_required_capital_yen": 1852752,
+        "nisa_required_capital_yen": 1882760,
         "specific_required_shares": 1215,
-        "specific_required_capital_yen": 2325510
+        "specific_required_capital_yen": 2363175
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1936,
-        "nisa_required_capital_yen": 3705504,
+        "nisa_required_capital_yen": 3765520,
         "specific_required_shares": 2429,
-        "specific_required_capital_yen": 4649106
+        "specific_required_capital_yen": 4724405
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5807,
-        "nisa_required_capital_yen": 11114598,
+        "nisa_required_capital_yen": 11294615,
         "specific_required_shares": 7287,
-        "specific_required_capital_yen": 13947318
+        "specific_required_capital_yen": 14173215
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9678,
-        "nisa_required_capital_yen": 18523692,
+        "nisa_required_capital_yen": 18823710,
         "specific_required_shares": 12145,
-        "specific_required_capital_yen": 23245530
+        "specific_required_capital_yen": 23622025
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132839,
-        "upper_90_yen": 176726,
-        "lower_10_yen": 100566
+        "median_yen": 132800,
+        "upper_90_yen": 176679,
+        "lower_10_yen": 100533
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292682,
-        "upper_90_yen": 437896,
-        "lower_10_yen": 198600
+        "median_yen": 292510,
+        "upper_90_yen": 437652,
+        "lower_10_yen": 198479
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485015,
-        "upper_90_yen": 799109,
-        "lower_10_yen": 301141
+        "median_yen": 484583,
+        "upper_90_yen": 798409,
+        "lower_10_yen": 300871
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 716446,
-        "upper_90_yen": 1285927,
-        "lower_10_yen": 411261
+        "median_yen": 715576,
+        "upper_90_yen": 1284363,
+        "lower_10_yen": 410771
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 994920,
-        "upper_90_yen": 1932127,
-        "lower_10_yen": 531352
+        "median_yen": 993376,
+        "upper_90_yen": 1929085,
+        "lower_10_yen": 530556
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1330000,
-        "upper_90_yen": 2781069,
-        "lower_10_yen": 663686
+        "median_yen": 1327468,
+        "upper_90_yen": 2775647,
+        "lower_10_yen": 662480
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1733193,
-        "upper_90_yen": 3887894,
-        "lower_10_yen": 810633
+        "median_yen": 1729259,
+        "upper_90_yen": 3878795,
+        "lower_10_yen": 808893
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2218344,
-        "upper_90_yen": 5322410,
-        "lower_10_yen": 974780
+        "median_yen": 2212466,
+        "upper_90_yen": 5307805,
+        "lower_10_yen": 972354
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2802114,
-        "upper_90_yen": 7172775,
-        "lower_10_yen": 1159023
+        "median_yen": 2793587,
+        "upper_90_yen": 7150110,
+        "lower_10_yen": 1155728
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3504549,
-        "upper_90_yen": 9550108,
-        "lower_10_yen": 1366642
+        "median_yen": 3492463,
+        "upper_90_yen": 9515854,
+        "lower_10_yen": 1362256
       }
     ]
   },
   "seo": {
     "seo_title": "フジオーゼックス(7299)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フジオーゼックス(7299)を1株(1,914円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フジオーゼックス(7299)を1株(1,945円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,914円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.77%、幾何成長率は15.27%",
-      "新NISAで月1万円の配当金を得るには1,936株（約3,705,504円）が必要"
+      "最小1,945円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.78%、幾何成長率は15.26%",
+      "新NISAで月1万円の配当金を得るには1,936株（約3,765,520円）が必要"
     ],
-    "accumulation_strategy_analysis": "フジオーゼックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,914円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,504,549円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり62.0円（利回り3.24%）です。月次95%VaR（最大想定損失率）は-10.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フジオーゼックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,945円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,492,463円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり62.0円（利回り3.19%）です。月次95%VaR（最大想定損失率）は-10.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フジオーゼックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,914円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,945円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,936株（元本目安：約3,705,504円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,936株（元本目安：約3,765,520円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1914.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1945.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "1972",
     "name": "三晃金属工業",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1238.0,
-    "min_s_kabu_yen": 1238,
-    "unit_lot_yen": 123800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1257.0,
+    "min_s_kabu_yen": 1257,
+    "unit_lot_yen": 125700,
     "dps_yen": 66.0,
-    "dividend_yield_pct": 5.33,
-    "raw_annual_return_pct": 25.54,
+    "dividend_yield_pct": 5.25,
+    "raw_annual_return_pct": 25.66,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.37,
-    "annual_volatility_pct": 26.93,
+    "annual_volatility_pct": 26.94,
     "max_drawdown_pct": -28.33,
     "monthly_var_95_pct": -7.69,
     "sharpe_ratio": 0.77,
-    "quant_score": 82.3,
+    "quant_score": 82.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 182,
-        "nisa_required_capital_yen": 225316,
+        "nisa_required_capital_yen": 228774,
         "specific_required_shares": 229,
-        "specific_required_capital_yen": 283502
+        "specific_required_capital_yen": 287853
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 910,
-        "nisa_required_capital_yen": 1126580,
+        "nisa_required_capital_yen": 1143870,
         "specific_required_shares": 1141,
-        "specific_required_capital_yen": 1412558
+        "specific_required_capital_yen": 1434237
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1819,
-        "nisa_required_capital_yen": 2251922,
+        "nisa_required_capital_yen": 2286483,
         "specific_required_shares": 2282,
-        "specific_required_capital_yen": 2825116
+        "specific_required_capital_yen": 2868474
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 6753290,
+        "nisa_required_capital_yen": 6856935,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 8475348
+        "specific_required_capital_yen": 8605422
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9091,
-        "nisa_required_capital_yen": 11254658,
+        "nisa_required_capital_yen": 11427387,
         "specific_required_shares": 11409,
-        "specific_required_capital_yen": 14124342
+        "specific_required_capital_yen": 14341113
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135234,
-        "upper_90_yen": 173663,
-        "lower_10_yen": 105883
+        "median_yen": 135172,
+        "upper_90_yen": 173589,
+        "lower_10_yen": 105832
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 303249,
-        "upper_90_yen": 431934,
-        "lower_10_yen": 215360
+        "median_yen": 302973,
+        "upper_90_yen": 431548,
+        "lower_10_yen": 215161
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 511991,
-        "upper_90_yen": 794384,
-        "lower_10_yen": 335696
+        "median_yen": 511277,
+        "upper_90_yen": 793274,
+        "lower_10_yen": 335233
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 771333,
-        "upper_90_yen": 1291655,
-        "lower_10_yen": 471045
+        "median_yen": 769864,
+        "upper_90_yen": 1289154,
+        "lower_10_yen": 470172
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1093540,
-        "upper_90_yen": 1964883,
-        "lower_10_yen": 625336
+        "median_yen": 1090869,
+        "upper_90_yen": 1959961,
+        "lower_10_yen": 623867
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1493850,
-        "upper_90_yen": 2868124,
-        "lower_10_yen": 802829
+        "median_yen": 1489359,
+        "upper_90_yen": 2859230,
+        "lower_10_yen": 800528
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1991196,
-        "upper_90_yen": 4071910,
-        "lower_10_yen": 1008386
+        "median_yen": 1984039,
+        "upper_90_yen": 4056756,
+        "lower_10_yen": 1004949
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2609100,
-        "upper_90_yen": 5667948,
-        "lower_10_yen": 1247685
+        "median_yen": 2598127,
+        "upper_90_yen": 5643213,
+        "lower_10_yen": 1242728
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3376785,
-        "upper_90_yen": 7775225,
-        "lower_10_yen": 1527434
+        "median_yen": 3360445,
+        "upper_90_yen": 7736151,
+        "lower_10_yen": 1520471
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4330558,
-        "upper_90_yen": 10547881,
-        "lower_10_yen": 1855609
+        "median_yen": 4306776,
+        "upper_90_yen": 10487714,
+        "lower_10_yen": 1846021
       }
     ]
   },
   "seo": {
-    "seo_title": "三晃金属工業(1972)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三晃金属工業(1972)を1株(1,238円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1972",
+    "seo_title": "三晃金属工業(1972)の1株投資・配当利回り5.25%とリスク指標【新NISA】",
+    "meta_description": "三晃金属工業(1972)の定量的投資データ。配当利回り5.25%、最低投資額1,257円、幾何成長率16.37%。新NISAでの長期積立と必要元本シミュレーション。",
     "summary_points": [
-      "最小1,238円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.93%、幾何成長率は16.37%",
-      "新NISAで月1万円の配当金を得るには1,819株（約2,251,922円）が必要"
+      "最低投資金額1,257円、配当利回り5.25%の高配当株",
+      "幾何平均成長率16.37%、10年積立中央値4,306,776円",
+      "月1万円配当に必要な保有株数は1,819株（約228.6万円）"
     ],
-    "accumulation_strategy_analysis": "三晃金属工業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,238円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,330,558円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり66.0円（利回り5.33%）です。月次95%VaR（最大想定損失率）は-7.69%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "金属屋根大手の三晃金属工業は、1株1,257円から投資を開始できます。幾何平均成長率は16.37%、10年積立シミュレーション中央値は4,306,776円です。月1万円の配当を目指す場合の投資規模は1,819株（元本約2,286,483円）となります。中小型建設関連株としての成長性と配当を狙った積立に向いています。",
+    "dividend_and_risk_commentary": "配当利回りは5.25%（1株配当66.0円）と魅力的な水準です。リスク指標としては年率ボラティリティが26.94%、月次VaR(95%)が-7.69%となっています。民間設備投資や建設プロジェクトの遅延、鋼材価格の乱高下が業績および株価に与える影響を想定する必要があります。",
     "faqs": [
       {
-        "question": "三晃金属工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,238円から購入可能です。"
+        "question": "三晃金属工業は少額積立に向いていますか？",
+        "answer": "1株約1,257円から購入可能なため、毎月少額ずつ買い増す積立投資に適しています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,819株（元本目安：約2,251,922円）が必要です。"
+        "question": "配当利回りとDPSはいくらですか？",
+        "answer": "配当利回りは5.25%、1株あたり年間配当金（DPS）は66.0円です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1238.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1257.0
   }
 }

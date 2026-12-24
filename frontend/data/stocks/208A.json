@@ -3,152 +3,154 @@
     "code": "208A",
     "name": "構造計画研究所ホールディングス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2693.0,
-    "min_s_kabu_yen": 2693,
-    "unit_lot_yen": 269300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2682.0,
+    "min_s_kabu_yen": 2682,
+    "unit_lot_yen": 268200,
     "dps_yen": 107.0,
-    "dividend_yield_pct": 3.97,
-    "raw_annual_return_pct": 18.81,
-    "capped_annual_return_pct": 18.81,
-    "geometric_growth_pct": 16.77,
-    "annual_volatility_pct": 20.21,
+    "dividend_yield_pct": 3.99,
+    "raw_annual_return_pct": 18.83,
+    "capped_annual_return_pct": 18.83,
+    "geometric_growth_pct": 16.79,
+    "annual_volatility_pct": 20.2,
     "max_drawdown_pct": -25.32,
     "monthly_var_95_pct": -5.6,
     "sharpe_ratio": 0.98,
-    "quant_score": 86.0,
+    "quant_score": 86.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 113,
-        "nisa_required_capital_yen": 304309,
+        "nisa_required_capital_yen": 303066,
         "specific_required_shares": 141,
-        "specific_required_capital_yen": 379713
+        "specific_required_capital_yen": 378162
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 561,
-        "nisa_required_capital_yen": 1510773,
+        "nisa_required_capital_yen": 1504602,
         "specific_required_shares": 704,
-        "specific_required_capital_yen": 1895872
+        "specific_required_capital_yen": 1888128
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1122,
-        "nisa_required_capital_yen": 3021546,
+        "nisa_required_capital_yen": 3009204,
         "specific_required_shares": 1408,
-        "specific_required_capital_yen": 3791744
+        "specific_required_capital_yen": 3776256
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3365,
-        "nisa_required_capital_yen": 9061945,
+        "nisa_required_capital_yen": 9024930,
         "specific_required_shares": 4223,
-        "specific_required_capital_yen": 11372539
+        "specific_required_capital_yen": 11326086
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5608,
-        "nisa_required_capital_yen": 15102344,
+        "nisa_required_capital_yen": 15040656,
         "specific_required_shares": 7038,
-        "specific_required_capital_yen": 18953334
+        "specific_required_capital_yen": 18875916
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134510,
-        "upper_90_yen": 162168,
-        "lower_10_yen": 111911
+        "median_yen": 134536,
+        "upper_90_yen": 162200,
+        "lower_10_yen": 111933
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300027,
-        "upper_90_yen": 390641,
-        "lower_10_yen": 231930
+        "median_yen": 300145,
+        "upper_90_yen": 390797,
+        "lower_10_yen": 232019
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 503701,
-        "upper_90_yen": 698715,
-        "lower_10_yen": 366656
+        "median_yen": 504003,
+        "upper_90_yen": 699148,
+        "lower_10_yen": 366868
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 754327,
-        "upper_90_yen": 1107114,
-        "lower_10_yen": 520520
+        "median_yen": 754944,
+        "upper_90_yen": 1108057,
+        "lower_10_yen": 520927
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1062728,
-        "upper_90_yen": 1643125,
-        "lower_10_yen": 698018
+        "median_yen": 1063843,
+        "upper_90_yen": 1644925,
+        "lower_10_yen": 698712
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1442225,
-        "upper_90_yen": 2341862,
-        "lower_10_yen": 904180
+        "median_yen": 1444085,
+        "upper_90_yen": 2345026,
+        "lower_10_yen": 905283
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1909205,
-        "upper_90_yen": 3248176,
-        "lower_10_yen": 1144843
+        "median_yen": 1912148,
+        "upper_90_yen": 3253429,
+        "lower_10_yen": 1146508
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2483836,
-        "upper_90_yen": 4419167,
-        "lower_10_yen": 1426879
+        "median_yen": 2488316,
+        "upper_90_yen": 4427532,
+        "lower_10_yen": 1429303
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3190934,
-        "upper_90_yen": 5927390,
-        "lower_10_yen": 1758441
+        "median_yen": 3197555,
+        "upper_90_yen": 5940297,
+        "lower_10_yen": 1761874
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4061037,
-        "upper_90_yen": 7864923,
-        "lower_10_yen": 2149242
+        "median_yen": 4070602,
+        "upper_90_yen": 7884347,
+        "lower_10_yen": 2154004
       }
     ]
   },
   "seo": {
-    "seo_title": "構造計画研究所ホールディングス(208A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "構造計画研究所ホールディングス(208A)を1株(2,693円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "208A",
+    "seo_title": "構造計画研究所HD(208A)の配当金と新NISA長期積立データ分析",
+    "meta_description": "構造計画研究所ホールディングス(208A)の単元未満株投資シミュレーション。配当利回り3.99%、年間配当107円。新NISAを活用した月1万円配当の必要株数やボラティリティを検証。",
     "summary_points": [
-      "最小2,693円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.21%、幾何成長率は16.77%",
-      "新NISAで月1万円の配当金を得るには1,122株（約3,021,546円）が必要"
+      "1株あたりの最低投資金額は約2,682円",
+      "配当利回りは約3.99%、1株あたりの年間配当金は107.0円",
+      "幾何平均成長率16.79%、年率ボラティリティ20.20%",
+      "月1万円の配当金を目指すための投資目安は約300.9万円（1,122株）"
     ],
-    "accumulation_strategy_analysis": "構造計画研究所ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,693円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,061,037円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり107.0円（利回り3.97%）です。月次95%VaR（最大想定損失率）は-5.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "情報・通信業に属する構造計画研究所ホールディングスは、幾何平均成長率が16.79%と堅調な伸びを示す一方、年率ボラティリティは20.20%となっています。10年シミュレーション中央値は約407.1万円と高いリターン推移が示唆されています。月次VaR（95%）は-5.60%であり、情報技術分野の成長性を享受しながら単元未満株で積立を行う戦略に適した特性を持ちます。",
+    "dividend_and_risk_commentary": "配当利回り3.99%、1株あたり107.0円の配当水準です。新NISA口座等で月1万円相当の配当収入を狙う場合、1,122株（約300万9,204円）が試算上の目標となります。ハイテク関連の市況変動やIT投資動向に業績が左右されやすいため、ダウンサイドリスクを抑える分散投資が推奨されます。",
     "faqs": [
       {
-        "question": "構造計画研究所ホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,693円から購入可能です。"
+        "question": "1株あたりの年間配当額はいくらですか？",
+        "answer": "1株あたり年間107.0円の配当が予定されており、利回りは約3.99%です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,122株（元本目安：約3,021,546円）が必要です。"
+        "question": "単元未満株で新NISA成長投資枠を利用できますか？",
+        "answer": "多くの証券会社で単元未満株の買付に新NISA（成長投資枠）を適用することが可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2693.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2682.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6652",
     "name": "ＩＤＥＣ",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3465.0,
-    "min_s_kabu_yen": 3465,
-    "unit_lot_yen": 346500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3520.0,
+    "min_s_kabu_yen": 3520,
+    "unit_lot_yen": 352000,
     "dps_yen": 130.0,
-    "dividend_yield_pct": 3.75,
-    "raw_annual_return_pct": 9.62,
-    "capped_annual_return_pct": 9.62,
-    "geometric_growth_pct": 5.16,
-    "annual_volatility_pct": 29.85,
+    "dividend_yield_pct": 3.69,
+    "raw_annual_return_pct": 9.97,
+    "capped_annual_return_pct": 9.97,
+    "geometric_growth_pct": 5.51,
+    "annual_volatility_pct": 29.86,
     "max_drawdown_pct": -36.22,
-    "monthly_var_95_pct": -12.57,
+    "monthly_var_95_pct": -12.47,
     "sharpe_ratio": 0.27,
-    "quant_score": 56.8,
+    "quant_score": 56.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 93,
-        "nisa_required_capital_yen": 322245,
+        "nisa_required_capital_yen": 327360,
         "specific_required_shares": 116,
-        "specific_required_capital_yen": 401940
+        "specific_required_capital_yen": 408320
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 1600830,
+        "nisa_required_capital_yen": 1626240,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 2009700
+        "specific_required_capital_yen": 2041600
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 3201660,
+        "nisa_required_capital_yen": 3252480,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 4015935
+        "specific_required_capital_yen": 4079680
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 9598050,
+        "nisa_required_capital_yen": 9750400,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 12044340
+        "specific_required_capital_yen": 12235520
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 15994440,
+        "nisa_required_capital_yen": 16248320,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 20072745
+        "specific_required_capital_yen": 20391360
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125979,
-        "upper_90_yen": 165795,
-        "lower_10_yen": 96375
+        "median_yen": 126176,
+        "upper_90_yen": 166078,
+        "lower_10_yen": 96513
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263706,
-        "upper_90_yen": 387280,
-        "lower_10_yen": 182189
+        "median_yen": 264513,
+        "upper_90_yen": 388580,
+        "lower_10_yen": 182693
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 414275,
-        "upper_90_yen": 664523,
-        "lower_10_yen": 264061
+        "median_yen": 416182,
+        "upper_90_yen": 667899,
+        "lower_10_yen": 265147
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 578886,
-        "upper_90_yen": 1002913,
-        "lower_10_yen": 344205
+        "median_yen": 582468,
+        "upper_90_yen": 1009805,
+        "lower_10_yen": 346089
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 758848,
-        "upper_90_yen": 1409866,
-        "lower_10_yen": 423840
+        "median_yen": 764780,
+        "upper_90_yen": 1422170,
+        "lower_10_yen": 426746
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 955591,
-        "upper_90_yen": 1894377,
-        "lower_10_yen": 503774
+        "median_yen": 964662,
+        "upper_90_yen": 1914537,
+        "lower_10_yen": 507935
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1170681,
-        "upper_90_yen": 2466968,
-        "lower_10_yen": 584609
+        "median_yen": 1183808,
+        "upper_90_yen": 2498085,
+        "lower_10_yen": 590271
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1405828,
-        "upper_90_yen": 3139763,
-        "lower_10_yen": 666828
+        "median_yen": 1424074,
+        "upper_90_yen": 3185725,
+        "lower_10_yen": 674255
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1662904,
-        "upper_90_yen": 3926636,
-        "lower_10_yen": 750845
+        "median_yen": 1687496,
+        "upper_90_yen": 3992273,
+        "lower_10_yen": 760321
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1943952,
-        "upper_90_yen": 4843399,
-        "lower_10_yen": 837033
+        "median_yen": 1976306,
+        "upper_90_yen": 4934656,
+        "lower_10_yen": 848859
       }
     ]
   },
   "seo": {
     "seo_title": "ＩＤＥＣ(6652)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＩＤＥＣ(6652)を1株(3,465円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＩＤＥＣ(6652)を1株(3,520円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,465円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.85%、幾何成長率は5.16%",
-      "新NISAで月1万円の配当金を得るには924株（約3,201,660円）が必要"
+      "最小3,520円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.86%、幾何成長率は5.51%",
+      "新NISAで月1万円の配当金を得るには924株（約3,252,480円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＩＤＥＣは単元未満株（S株・かぶミニ等）を利用することで1株（約3,465円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,943,952円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り3.75%）です。月次95%VaR（最大想定損失率）は-12.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＩＤＥＣは単元未満株（S株・かぶミニ等）を利用することで1株（約3,520円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,976,306円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り3.69%）です。月次95%VaR（最大想定損失率）は-12.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＩＤＥＣは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,465円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,520円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約3,201,660円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約3,252,480円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3465.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3520.0
   }
 }

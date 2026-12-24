@@ -3,152 +3,153 @@
     "code": "9233",
     "name": "アジア航測",
     "sector": "空運業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1082.0,
-    "min_s_kabu_yen": 1082,
-    "unit_lot_yen": 108200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1092.0,
+    "min_s_kabu_yen": 1092,
+    "unit_lot_yen": 109200,
     "dps_yen": 44.0,
-    "dividend_yield_pct": 4.07,
-    "raw_annual_return_pct": 10.17,
-    "capped_annual_return_pct": 10.17,
-    "geometric_growth_pct": 8.23,
+    "dividend_yield_pct": 4.03,
+    "raw_annual_return_pct": 10.35,
+    "capped_annual_return_pct": 10.35,
+    "geometric_growth_pct": 8.42,
     "annual_volatility_pct": 19.68,
     "max_drawdown_pct": -20.51,
     "monthly_var_95_pct": -6.84,
-    "sharpe_ratio": 0.57,
-    "quant_score": 77.2,
+    "sharpe_ratio": 0.58,
+    "quant_score": 77.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 273,
-        "nisa_required_capital_yen": 295386,
+        "nisa_required_capital_yen": 298116,
         "specific_required_shares": 343,
-        "specific_required_capital_yen": 371126
+        "specific_required_capital_yen": 374556
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1364,
-        "nisa_required_capital_yen": 1475848,
+        "nisa_required_capital_yen": 1489488,
         "specific_required_shares": 1712,
-        "specific_required_capital_yen": 1852384
+        "specific_required_capital_yen": 1869504
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 2951696,
+        "nisa_required_capital_yen": 2978976,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 3703686
+        "specific_required_capital_yen": 3737916
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8182,
-        "nisa_required_capital_yen": 8852924,
+        "nisa_required_capital_yen": 8934744,
         "specific_required_shares": 10268,
-        "specific_required_capital_yen": 11109976
+        "specific_required_capital_yen": 11212656
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13637,
-        "nisa_required_capital_yen": 14755234,
+        "nisa_required_capital_yen": 14891604,
         "specific_required_shares": 17113,
-        "specific_required_capital_yen": 18516266
+        "specific_required_capital_yen": 18687396
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128347,
-        "upper_90_yen": 153783,
-        "lower_10_yen": 107432
+        "median_yen": 128451,
+        "upper_90_yen": 153916,
+        "lower_10_yen": 107513
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 273489,
-        "upper_90_yen": 352314,
-        "lower_10_yen": 213636
+        "median_yen": 273924,
+        "upper_90_yen": 352915,
+        "lower_10_yen": 213951
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 437627,
-        "upper_90_yen": 597789,
-        "lower_10_yen": 323444
+        "median_yen": 438677,
+        "upper_90_yen": 599333,
+        "lower_10_yen": 324161
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 623244,
-        "upper_90_yen": 896295,
-        "lower_10_yen": 438908
+        "median_yen": 625265,
+        "upper_90_yen": 899429,
+        "lower_10_yen": 440216
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 833153,
-        "upper_90_yen": 1255761,
-        "lower_10_yen": 561518
+        "median_yen": 836580,
+        "upper_90_yen": 1261346,
+        "lower_10_yen": 563634
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1070532,
-        "upper_90_yen": 1685777,
-        "lower_10_yen": 692588
+        "median_yen": 1075901,
+        "upper_90_yen": 1694934,
+        "lower_10_yen": 695760
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1338976,
-        "upper_90_yen": 2197680,
-        "lower_10_yen": 833389
+        "median_yen": 1346938,
+        "upper_90_yen": 2211851,
+        "lower_10_yen": 837902
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1642550,
-        "upper_90_yen": 2804755,
-        "lower_10_yen": 985221
+        "median_yen": 1653895,
+        "upper_90_yen": 2825779,
+        "lower_10_yen": 991404
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1985852,
-        "upper_90_yen": 3522496,
-        "lower_10_yen": 1149451
+        "median_yen": 2001532,
+        "upper_90_yen": 3552695,
+        "lower_10_yen": 1157682
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2374081,
-        "upper_90_yen": 4368929,
-        "lower_10_yen": 1327543
+        "median_yen": 2395241,
+        "upper_90_yen": 4411212,
+        "lower_10_yen": 1338258
       }
     ]
   },
   "seo": {
-    "seo_title": "アジア航測(9233)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アジア航測(9233)を1株(1,082円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9233",
+    "seo_title": "アジア航測(9233)の新NISA積立・1株投資データと配当利回り4.03%",
+    "meta_description": "アジア航測(9233)の客観データを解説。1株約1,092円、配当利回り4.03%、年率ボラティリティ19.68%、10年積立試算中央値約239.5万円。",
     "summary_points": [
-      "最小1,082円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.68%、幾何成長率は8.23%",
-      "新NISAで月1万円の配当金を得るには2,728株（約2,951,696円）が必要"
+      "1株あたり約1,092円と極めて少額から参入可能",
+      "配当利回り4.03%（年間配当44.0円）",
+      "年率ボラティリティ19.68%、月次VaR(95%)は-6.84%"
     ],
-    "accumulation_strategy_analysis": "アジア航測は単元未満株（S株・かぶミニ等）を利用することで1株（約1,082円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,374,081円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり44.0円（利回り4.07%）です。月次95%VaR（最大想定損失率）は-6.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "月1万円積立の10年シミュレーションでは、累積2,728株（元本約297.9万円）に対して中央値約239.5万円となっています。幾何平均成長率は8.42%と堅調で、1,000円前後の低単価であるため毎月の株数積み上げが容易です。",
+    "dividend_and_risk_commentary": "配当利回りは4.03%を維持しており、年率ボラティリティ19.68%、月次VaR-6.84%とリスク指標は落ち着いています。空間情報コンサルティングの公共需要が主軸であり、官公庁の予算執行状況が主な業績要因となります。",
     "faqs": [
       {
-        "question": "アジア航測は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,082円から購入可能です。"
+        "question": "アジア航測は新NISAで少額投資できますか？",
+        "answer": "1株約1,092円から投資可能なため、新NISAの成長投資枠で数百円〜数千円単位の積立が容易です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,728株（元本目安：約2,951,696円）が必要です。"
+        "question": "アジア航測の配当実績は？",
+        "answer": "年間配当は1株あたり44.0円、配当利回りは約4.03%となっています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1082.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1092.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7282",
     "name": "豊田合成",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1077.5,
-    "min_s_kabu_yen": 1078,
-    "unit_lot_yen": 107750,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1078.5,
+    "min_s_kabu_yen": 1079,
+    "unit_lot_yen": 107850,
     "dps_yen": 34.6,
     "dividend_yield_pct": 3.21,
-    "raw_annual_return_pct": 19.29,
-    "capped_annual_return_pct": 19.29,
-    "geometric_growth_pct": 14.14,
-    "annual_volatility_pct": 32.1,
+    "raw_annual_return_pct": 18.91,
+    "capped_annual_return_pct": 18.91,
+    "geometric_growth_pct": 13.76,
+    "annual_volatility_pct": 32.09,
     "max_drawdown_pct": -37.16,
     "monthly_var_95_pct": -12.89,
-    "sharpe_ratio": 0.51,
-    "quant_score": 56.3,
+    "sharpe_ratio": 0.5,
+    "quant_score": 56.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 347,
-        "nisa_required_capital_yen": 373892,
+        "nisa_required_capital_yen": 374240,
         "specific_required_shares": 436,
-        "specific_required_capital_yen": 469790
+        "specific_required_capital_yen": 470226
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1735,
-        "nisa_required_capital_yen": 1869462,
+        "nisa_required_capital_yen": 1871198,
         "specific_required_shares": 2177,
-        "specific_required_capital_yen": 2345718
+        "specific_required_capital_yen": 2347894
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3469,
-        "nisa_required_capital_yen": 3737848,
+        "nisa_required_capital_yen": 3741316,
         "specific_required_shares": 4353,
-        "specific_required_capital_yen": 4690358
+        "specific_required_capital_yen": 4694710
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10405,
-        "nisa_required_capital_yen": 11211388,
+        "nisa_required_capital_yen": 11221792,
         "specific_required_shares": 13058,
-        "specific_required_capital_yen": 14069995
+        "specific_required_capital_yen": 14083053
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17342,
-        "nisa_required_capital_yen": 18686005,
+        "nisa_required_capital_yen": 18703347,
         "specific_required_shares": 21762,
-        "specific_required_capital_yen": 23448555
+        "specific_required_capital_yen": 23470317
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131986,
-        "upper_90_yen": 177742,
-        "lower_10_yen": 98773
+        "median_yen": 131710,
+        "upper_90_yen": 177335,
+        "lower_10_yen": 98586
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288974,
-        "upper_90_yen": 439705,
-        "lower_10_yen": 193068
+        "median_yen": 287781,
+        "upper_90_yen": 437709,
+        "lower_10_yen": 192352
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 475698,
-        "upper_90_yen": 800006,
-        "lower_10_yen": 289971
+        "median_yen": 472718,
+        "upper_90_yen": 794465,
+        "lower_10_yen": 288353
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 697792,
-        "upper_90_yen": 1282362,
-        "lower_10_yen": 392332
+        "median_yen": 691860,
+        "upper_90_yen": 1270264,
+        "lower_10_yen": 389384
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 961955,
-        "upper_90_yen": 1917957,
-        "lower_10_yen": 502207
+        "median_yen": 951533,
+        "upper_90_yen": 1894846,
+        "lower_10_yen": 497428
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1276157,
-        "upper_90_yen": 2746492,
-        "lower_10_yen": 621435
+        "median_yen": 1259234,
+        "upper_90_yen": 2705942,
+        "lower_10_yen": 614232
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1649875,
-        "upper_90_yen": 3817978,
-        "lower_10_yen": 751852
+        "median_yen": 1623846,
+        "upper_90_yen": 3750907,
+        "lower_10_yen": 741521
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2094384,
-        "upper_90_yen": 5195114,
-        "lower_10_yen": 895396
+        "median_yen": 2055893,
+        "upper_90_yen": 5088879,
+        "lower_10_yen": 881099
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2623092,
-        "upper_90_yen": 6956293,
-        "lower_10_yen": 1054181
+        "median_yen": 2567850,
+        "upper_90_yen": 6793504,
+        "lower_10_yen": 1034920
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3251950,
-        "upper_90_yen": 9199327,
-        "lower_10_yen": 1230552
+        "median_yen": 3174496,
+        "upper_90_yen": 8956308,
+        "lower_10_yen": 1205141
       }
     ]
   },
   "seo": {
     "seo_title": "豊田合成(7282)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "豊田合成(7282)を1株(1,078円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "豊田合成(7282)を1株(1,079円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,078円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.1%、幾何成長率は14.14%",
-      "新NISAで月1万円の配当金を得るには3,469株（約3,737,848円）が必要"
+      "最小1,079円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.09%、幾何成長率は13.76%",
+      "新NISAで月1万円の配当金を得るには3,469株（約3,741,316円）が必要"
     ],
-    "accumulation_strategy_analysis": "豊田合成は単元未満株（S株・かぶミニ等）を利用することで1株（約1,078円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,251,950円となっています。",
+    "accumulation_strategy_analysis": "豊田合成は単元未満株（S株・かぶミニ等）を利用することで1株（約1,079円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,174,496円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.6円（利回り3.21%）です。月次95%VaR（最大想定損失率）は-12.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "豊田合成は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,078円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,079円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,469株（元本目安：約3,737,848円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,469株（元本目安：約3,741,316円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1077.5
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1078.5
   }
 }

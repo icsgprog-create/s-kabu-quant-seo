@@ -3,152 +3,152 @@
     "code": "2983",
     "name": "アールプランナー",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1110.0,
-    "min_s_kabu_yen": 1110,
-    "unit_lot_yen": 111000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1116.0,
+    "min_s_kabu_yen": 1116,
+    "unit_lot_yen": 111600,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 4.5,
-    "raw_annual_return_pct": 1.28,
-    "capped_annual_return_pct": 1.28,
-    "geometric_growth_pct": -10.82,
+    "dividend_yield_pct": 4.48,
+    "raw_annual_return_pct": 1.67,
+    "capped_annual_return_pct": 1.67,
+    "geometric_growth_pct": -10.43,
     "annual_volatility_pct": 49.2,
     "max_drawdown_pct": -75.21,
     "monthly_var_95_pct": -26.68,
-    "sharpe_ratio": -0.15,
+    "sharpe_ratio": -0.14,
     "quant_score": 37.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 266400,
+        "nisa_required_capital_yen": 267840,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 335220
+        "specific_required_capital_yen": 337032
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1332000,
+        "nisa_required_capital_yen": 1339200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1671660
+        "specific_required_capital_yen": 1680696
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2664000,
+        "nisa_required_capital_yen": 2678400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3343320
+        "specific_required_capital_yen": 3361392
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 7992000,
+        "nisa_required_capital_yen": 8035200,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 10029960
+        "specific_required_capital_yen": 10084176
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 13320000,
+        "nisa_required_capital_yen": 13392000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 16716600
+        "specific_required_capital_yen": 16806960
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115983,
-        "upper_90_yen": 181961,
-        "lower_10_yen": 75315
+        "median_yen": 116210,
+        "upper_90_yen": 182336,
+        "lower_10_yen": 75454
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 224866,
-        "upper_90_yen": 419681,
-        "lower_10_yen": 125459
+        "median_yen": 225705,
+        "upper_90_yen": 421397,
+        "lower_10_yen": 125878
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 327085,
-        "upper_90_yen": 698718,
-        "lower_10_yen": 163026
+        "median_yen": 328873,
+        "upper_90_yen": 703024,
+        "lower_10_yen": 163794
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 423046,
-        "upper_90_yen": 1012881,
-        "lower_10_yen": 192406
+        "median_yen": 426079,
+        "upper_90_yen": 1021252,
+        "lower_10_yen": 193556
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 513134,
-        "upper_90_yen": 1358046,
-        "lower_10_yen": 215961
+        "median_yen": 517669,
+        "upper_90_yen": 1372155,
+        "lower_10_yen": 217506
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 597707,
-        "upper_90_yen": 1731027,
-        "lower_10_yen": 235167
+        "median_yen": 603966,
+        "upper_90_yen": 1752716,
+        "lower_10_yen": 237104
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 677103,
-        "upper_90_yen": 2129162,
-        "lower_10_yen": 251020
+        "median_yen": 685276,
+        "upper_90_yen": 2160420,
+        "lower_10_yen": 253341
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 751639,
-        "upper_90_yen": 2550126,
-        "lower_10_yen": 264232
+        "median_yen": 761889,
+        "upper_90_yen": 2593071,
+        "lower_10_yen": 266922
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 821613,
-        "upper_90_yen": 2991830,
-        "lower_10_yen": 275328
+        "median_yen": 834074,
+        "upper_90_yen": 3048692,
+        "lower_10_yen": 278369
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 887304,
-        "upper_90_yen": 3452364,
-        "lower_10_yen": 284706
+        "median_yen": 902088,
+        "upper_90_yen": 3525465,
+        "lower_10_yen": 288080
       }
     ]
   },
   "seo": {
     "seo_title": "アールプランナー(2983)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アールプランナー(2983)を1株(1,110円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アールプランナー(2983)を1株(1,116円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,110円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは49.2%、幾何成長率は-10.82%",
-      "新NISAで月1万円の配当金を得るには2,400株（約2,664,000円）が必要"
+      "最小1,116円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは49.2%、幾何成長率は-10.43%",
+      "新NISAで月1万円の配当金を得るには2,400株（約2,678,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "アールプランナーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,110円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は887,304円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り4.5%）です。月次95%VaR（最大想定損失率）は-26.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アールプランナーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,116円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は902,088円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り4.48%）です。月次95%VaR（最大想定損失率）は-26.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アールプランナーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,110円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,116円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約2,664,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約2,678,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1110.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1116.0
   }
 }

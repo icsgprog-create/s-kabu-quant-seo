@@ -3,18 +3,18 @@
     "code": "4892",
     "name": "サイフューズ",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 484.0,
-    "min_s_kabu_yen": 484,
-    "unit_lot_yen": 48400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 488.0,
+    "min_s_kabu_yen": 488,
+    "unit_lot_yen": 48800,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -32.63,
+    "raw_annual_return_pct": -32.39,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -33.29,
-    "annual_volatility_pct": 60.48,
+    "geometric_growth_pct": -33.27,
+    "annual_volatility_pct": 60.45,
     "max_drawdown_pct": -80.22,
-    "monthly_var_95_pct": -24.1,
+    "monthly_var_95_pct": -24.09,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100660,
-        "upper_90_yen": 173336,
-        "lower_10_yen": 60145
+        "median_yen": 100669,
+        "upper_90_yen": 173308,
+        "lower_10_yen": 60164
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 172817,
-        "upper_90_yen": 360582,
-        "lower_10_yen": 88180
+        "median_yen": 172845,
+        "upper_90_yen": 360518,
+        "lower_10_yen": 88219
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 224542,
-        "upper_90_yen": 537453,
-        "lower_10_yen": 103382
+        "median_yen": 224592,
+        "upper_90_yen": 537364,
+        "lower_10_yen": 103436
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 261620,
-        "upper_90_yen": 696089,
-        "lower_10_yen": 112078
+        "median_yen": 261693,
+        "upper_90_yen": 695988,
+        "lower_10_yen": 112144
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 288199,
-        "upper_90_yen": 834125,
-        "lower_10_yen": 117210
+        "median_yen": 288293,
+        "upper_90_yen": 834024,
+        "lower_10_yen": 117284
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 307252,
-        "upper_90_yen": 951792,
-        "lower_10_yen": 120302
+        "median_yen": 307364,
+        "upper_90_yen": 951702,
+        "lower_10_yen": 120381
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 320910,
-        "upper_90_yen": 1050592,
-        "lower_10_yen": 122194
+        "median_yen": 321037,
+        "upper_90_yen": 1050521,
+        "lower_10_yen": 122277
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 330700,
-        "upper_90_yen": 1132580,
-        "lower_10_yen": 123365
+        "median_yen": 330840,
+        "upper_90_yen": 1132533,
+        "lower_10_yen": 123450
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 337718,
-        "upper_90_yen": 1199978,
-        "lower_10_yen": 124097
+        "median_yen": 337869,
+        "upper_90_yen": 1199958,
+        "lower_10_yen": 124184
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 342749,
-        "upper_90_yen": 1254949,
-        "lower_10_yen": 124558
+        "median_yen": 342908,
+        "upper_90_yen": 1254958,
+        "lower_10_yen": 124646
       }
     ]
   },
   "seo": {
     "seo_title": "サイフューズ(4892)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サイフューズ(4892)を1株(484円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サイフューズ(4892)を1株(488円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小484円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.48%、幾何成長率は-33.29%",
+      "最小488円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.45%、幾何成長率は-33.27%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "サイフューズは単元未満株（S株・かぶミニ等）を利用することで1株（約484円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は342,749円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サイフューズは単元未満株（S株・かぶミニ等）を利用することで1株（約488円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は342,908円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サイフューズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約484円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約488円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 484.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 488.0
   }
 }

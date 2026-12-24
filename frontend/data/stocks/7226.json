@@ -3,152 +3,153 @@
     "code": "7226",
     "name": "極東開発工業",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2103.0,
-    "min_s_kabu_yen": 2103,
-    "unit_lot_yen": 210300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2130.0,
+    "min_s_kabu_yen": 2130,
+    "unit_lot_yen": 213000,
     "dps_yen": 130.0,
-    "dividend_yield_pct": 6.18,
-    "raw_annual_return_pct": 11.36,
-    "capped_annual_return_pct": 11.36,
-    "geometric_growth_pct": 8.0,
-    "annual_volatility_pct": 25.9,
+    "dividend_yield_pct": 6.1,
+    "raw_annual_return_pct": 11.55,
+    "capped_annual_return_pct": 11.55,
+    "geometric_growth_pct": 8.19,
+    "annual_volatility_pct": 25.91,
     "max_drawdown_pct": -40.68,
     "monthly_var_95_pct": -9.55,
     "sharpe_ratio": 0.51,
-    "quant_score": 76.8,
+    "quant_score": 76.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 93,
-        "nisa_required_capital_yen": 195579,
+        "nisa_required_capital_yen": 198090,
         "specific_required_shares": 116,
-        "specific_required_capital_yen": 243948
+        "specific_required_capital_yen": 247080
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 971586,
+        "nisa_required_capital_yen": 984060,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 1219740
+        "specific_required_capital_yen": 1235400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 1943172,
+        "nisa_required_capital_yen": 1968120,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 2437377
+        "specific_required_capital_yen": 2468670
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 5825310,
+        "nisa_required_capital_yen": 5900100,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 7310028
+        "specific_required_capital_yen": 7403880
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 9707448,
+        "nisa_required_capital_yen": 9832080,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 12182679
+        "specific_required_capital_yen": 12339090
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129692,
-        "upper_90_yen": 164700,
-        "lower_10_yen": 102644
+        "median_yen": 129771,
+        "upper_90_yen": 164812,
+        "lower_10_yen": 102699
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279149,
-        "upper_90_yen": 390509,
-        "lower_10_yen": 201715
+        "median_yen": 279484,
+        "upper_90_yen": 391030,
+        "lower_10_yen": 201929
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 451385,
-        "upper_90_yen": 683142,
-        "lower_10_yen": 303179
+        "median_yen": 452204,
+        "upper_90_yen": 684524,
+        "lower_10_yen": 303667
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 649870,
-        "upper_90_yen": 1054175,
-        "lower_10_yen": 409428
+        "median_yen": 651467,
+        "upper_90_yen": 1057063,
+        "lower_10_yen": 410317
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 878606,
-        "upper_90_yen": 1518614,
-        "lower_10_yen": 522137
+        "median_yen": 881352,
+        "upper_90_yen": 1523909,
+        "lower_10_yen": 523574
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1142202,
-        "upper_90_yen": 2094929,
-        "lower_10_yen": 642750
+        "median_yen": 1146564,
+        "upper_90_yen": 2103858,
+        "lower_10_yen": 644906
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1445972,
-        "upper_90_yen": 2805489,
-        "lower_10_yen": 772659
+        "median_yen": 1452533,
+        "upper_90_yen": 2819696,
+        "lower_10_yen": 775730
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1796038,
-        "upper_90_yen": 3677200,
-        "lower_10_yen": 913283
+        "median_yen": 1805520,
+        "upper_90_yen": 3698860,
+        "lower_10_yen": 917499
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2199456,
-        "upper_90_yen": 4742313,
-        "lower_10_yen": 1066121
+        "median_yen": 2212754,
+        "upper_90_yen": 4774276,
+        "lower_10_yen": 1071750
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2664357,
-        "upper_90_yen": 6039405,
-        "lower_10_yen": 1232789
+        "median_yen": 2682568,
+        "upper_90_yen": 6085371,
+        "lower_10_yen": 1240142
       }
     ]
   },
   "seo": {
-    "seo_title": "極東開発工業(7226)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "極東開発工業(7226)を1株(2,103円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7226",
+    "seo_title": "極東開発工業(7226)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "極東開発工業(7226)の単元未満株(S株)購入、配当利回り6.1%、10年シミュレーション中央値268万円などの定量指標を分析。",
     "summary_points": [
-      "最小2,103円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.9%、幾何成長率は8.0%",
-      "新NISAで月1万円の配当金を得るには924株（約1,943,172円）が必要"
+      "最低投資金額は約2,130円で1株から少額エントリー可能",
+      "配当利回り6.1%、1株配当金130.0円と高還元姿勢",
+      "幾何平均成長率8.19%、年率ボラティリティ25.91%の中位水準"
     ],
-    "accumulation_strategy_analysis": "極東開発工業は単元未満株（S株・かぶミニ等）を利用することで1株（約2,103円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,664,357円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り6.18%）です。月次95%VaR（最大想定損失率）は-9.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株あたり約2,130円から投資可能であり、新NISAを活用した毎月の定期買付に適しています。幾何平均成長率は8.19%、10年積立シミュレーションの中央値は2,682,568円です。月1万円積立の場合、累計元本は約196万8,120円、保有株数は924株が見込まれ、資本財・輸送用機器分野のインカム源として機能します。",
+    "dividend_and_risk_commentary": "配当利回りは6.10%と高く、年間130.0円の配当が予定されています。一方で月次VaR(95%)は-9.55%、年率ボラティリティは25.91%であり、公共投資や物流需要、景気循環に伴う設備投資意欲の変動を受けやすいリスクプロファイルとなっています。",
     "faqs": [
       {
-        "question": "極東開発工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,103円から購入可能です。"
+        "question": "極東開発工業の事業内容は株価にどのように影響しますか？",
+        "answer": "特装車や環境関連プラントを手掛けているため、建設・物流需要や自治体の設備投資予算のサイクルが収益に影響を与えます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約1,943,172円）が必要です。"
+        "question": "1株単位で配当控除やNISA非課税枠は適用されますか？",
+        "answer": "新NISA口座であれば単元未満株であっても配当金は全額非課税となります。課税口座の場合は通常の配当課税が適用されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2103.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2130.0
   }
 }

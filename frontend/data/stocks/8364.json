@@ -3,152 +3,152 @@
     "code": "8364",
     "name": "清水銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2274.0,
-    "min_s_kabu_yen": 2274,
-    "unit_lot_yen": 227400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2311.0,
+    "min_s_kabu_yen": 2311,
+    "unit_lot_yen": 231100,
     "dps_yen": 65.0,
-    "dividend_yield_pct": 2.86,
-    "raw_annual_return_pct": 10.61,
-    "capped_annual_return_pct": 10.61,
-    "geometric_growth_pct": 6.77,
+    "dividend_yield_pct": 2.81,
+    "raw_annual_return_pct": 11.26,
+    "capped_annual_return_pct": 11.26,
+    "geometric_growth_pct": 7.41,
     "annual_volatility_pct": 27.73,
     "max_drawdown_pct": -32.53,
     "monthly_var_95_pct": -9.65,
-    "sharpe_ratio": 0.31,
-    "quant_score": 52.9,
+    "sharpe_ratio": 0.33,
+    "quant_score": 53.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 185,
-        "nisa_required_capital_yen": 420690,
+        "nisa_required_capital_yen": 427535,
         "specific_required_shares": 232,
-        "specific_required_capital_yen": 527568
+        "specific_required_capital_yen": 536152
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 2101176,
+        "nisa_required_capital_yen": 2135364,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 2635566
+        "specific_required_capital_yen": 2678449
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1847,
-        "nisa_required_capital_yen": 4200078,
+        "nisa_required_capital_yen": 4268417,
         "specific_required_shares": 2317,
-        "specific_required_capital_yen": 5268858
+        "specific_required_capital_yen": 5354587
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5539,
-        "nisa_required_capital_yen": 12595686,
+        "nisa_required_capital_yen": 12800629,
         "specific_required_shares": 6951,
-        "specific_required_capital_yen": 15806574
+        "specific_required_capital_yen": 16063761
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 20991294,
+        "nisa_required_capital_yen": 21332841,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 26344290
+        "specific_required_capital_yen": 26772935
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126472,
-        "upper_90_yen": 163206,
-        "lower_10_yen": 98580
+        "median_yen": 126889,
+        "upper_90_yen": 163763,
+        "lower_10_yen": 98892
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 265726,
-        "upper_90_yen": 379693,
-        "lower_10_yen": 188308
+        "median_yen": 267438,
+        "upper_90_yen": 382277,
+        "lower_10_yen": 189450
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 419054,
-        "upper_90_yen": 649996,
-        "lower_10_yen": 275372
+        "median_yen": 423119,
+        "upper_90_yen": 656740,
+        "lower_10_yen": 277846
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 587877,
-        "upper_90_yen": 979672,
-        "lower_10_yen": 361888
+        "median_yen": 595560,
+        "upper_90_yen": 993493,
+        "lower_10_yen": 366214
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 773761,
-        "upper_90_yen": 1376273,
-        "lower_10_yen": 449061
+        "median_yen": 786567,
+        "upper_90_yen": 1401031,
+        "lower_10_yen": 455787
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 978431,
-        "upper_90_yen": 1848950,
-        "lower_10_yen": 537726
+        "median_yen": 998137,
+        "upper_90_yen": 1889650,
+        "lower_10_yen": 547440
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1203786,
-        "upper_90_yen": 2408429,
-        "lower_10_yen": 628533
+        "median_yen": 1232485,
+        "upper_90_yen": 2471462,
+        "lower_10_yen": 641870
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1451916,
-        "upper_90_yen": 3067118,
-        "lower_10_yen": 722037
+        "median_yen": 1492063,
+        "upper_90_yen": 3160546,
+        "lower_10_yen": 739687
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1725122,
-        "upper_90_yen": 3839274,
-        "lower_10_yen": 818733
+        "median_yen": 1779587,
+        "upper_90_yen": 3973170,
+        "lower_10_yen": 841450
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2025939,
-        "upper_90_yen": 4741214,
-        "lower_10_yen": 919089
+        "median_yen": 2098066,
+        "upper_90_yen": 4928066,
+        "lower_10_yen": 947699
       }
     ]
   },
   "seo": {
     "seo_title": "清水銀行(8364)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "清水銀行(8364)を1株(2,274円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "清水銀行(8364)を1株(2,311円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,274円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.73%、幾何成長率は6.77%",
-      "新NISAで月1万円の配当金を得るには1,847株（約4,200,078円）が必要"
+      "最小2,311円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.73%、幾何成長率は7.41%",
+      "新NISAで月1万円の配当金を得るには1,847株（約4,268,417円）が必要"
     ],
-    "accumulation_strategy_analysis": "清水銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,274円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,025,939円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り2.86%）です。月次95%VaR（最大想定損失率）は-9.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "清水銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,311円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,098,066円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り2.81%）です。月次95%VaR（最大想定損失率）は-9.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "清水銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,274円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,311円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約4,200,078円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約4,268,417円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2274.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2311.0
   }
 }

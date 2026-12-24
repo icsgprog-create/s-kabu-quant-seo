@@ -3,152 +3,152 @@
     "code": "8769",
     "name": "アドバンテッジリスクマネジメント",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 615.0,
-    "min_s_kabu_yen": 615,
-    "unit_lot_yen": 61500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 611.0,
+    "min_s_kabu_yen": 611,
+    "unit_lot_yen": 61100,
     "dps_yen": 17.0,
-    "dividend_yield_pct": 2.76,
-    "raw_annual_return_pct": -1.12,
-    "capped_annual_return_pct": -1.12,
-    "geometric_growth_pct": -9.78,
+    "dividend_yield_pct": 2.78,
+    "raw_annual_return_pct": -1.0,
+    "capped_annual_return_pct": -1.0,
+    "geometric_growth_pct": -9.66,
     "annual_volatility_pct": 41.63,
     "max_drawdown_pct": -58.14,
     "monthly_var_95_pct": -18.2,
     "sharpe_ratio": -0.19,
-    "quant_score": 25.7,
+    "quant_score": 25.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 434190,
+        "nisa_required_capital_yen": 431366,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 544890
+        "specific_required_capital_yen": 541346
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 2170950,
+        "nisa_required_capital_yen": 2156830,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 2724450
+        "specific_required_capital_yen": 2706730
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 4341285,
+        "nisa_required_capital_yen": 4313049,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 5448285
+        "specific_required_capital_yen": 5412849
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 21177,
-        "nisa_required_capital_yen": 13023855,
+        "nisa_required_capital_yen": 12939147,
         "specific_required_shares": 26576,
-        "specific_required_capital_yen": 16344240
+        "specific_required_capital_yen": 16237936
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 35295,
-        "nisa_required_capital_yen": 21706425,
+        "nisa_required_capital_yen": 21565245,
         "specific_required_shares": 44293,
-        "specific_required_capital_yen": 27240195
+        "specific_required_capital_yen": 27063023
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115548,
-        "upper_90_yen": 168903,
-        "lower_10_yen": 80107
+        "median_yen": 115632,
+        "upper_90_yen": 169028,
+        "lower_10_yen": 80163
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 223265,
-        "upper_90_yen": 377346,
-        "lower_10_yen": 135989
+        "median_yen": 223573,
+        "upper_90_yen": 377901,
+        "lower_10_yen": 136162
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323683,
-        "upper_90_yen": 612136,
-        "lower_10_yen": 179037
+        "median_yen": 324335,
+        "upper_90_yen": 613490,
+        "lower_10_yen": 179360
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 417295,
-        "upper_90_yen": 867413,
-        "lower_10_yen": 213423
+        "median_yen": 418396,
+        "upper_90_yen": 869978,
+        "lower_10_yen": 213912
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 504563,
-        "upper_90_yen": 1139273,
-        "lower_10_yen": 241473
+        "median_yen": 506201,
+        "upper_90_yen": 1143495,
+        "lower_10_yen": 242136
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 585917,
-        "upper_90_yen": 1424749,
-        "lower_10_yen": 264681
+        "median_yen": 588167,
+        "upper_90_yen": 1431098,
+        "lower_10_yen": 265521
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 661759,
-        "upper_90_yen": 1721433,
-        "lower_10_yen": 284086
+        "median_yen": 664681,
+        "upper_90_yen": 1730393,
+        "lower_10_yen": 285099
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 732460,
-        "upper_90_yen": 2027293,
-        "lower_10_yen": 300442
+        "median_yen": 736107,
+        "upper_90_yen": 2039360,
+        "lower_10_yen": 301624
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 798370,
-        "upper_90_yen": 2340572,
-        "lower_10_yen": 314318
+        "median_yen": 802782,
+        "upper_90_yen": 2356249,
+        "lower_10_yen": 315662
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 859813,
-        "upper_90_yen": 2659732,
-        "lower_10_yen": 326154
+        "median_yen": 865023,
+        "upper_90_yen": 2679521,
+        "lower_10_yen": 327653
       }
     ]
   },
   "seo": {
     "seo_title": "アドバンテッジリスクマネジメント(8769)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アドバンテッジリスクマネジメント(8769)を1株(615円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アドバンテッジリスクマネジメント(8769)を1株(611円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小615円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.63%、幾何成長率は-9.78%",
-      "新NISAで月1万円の配当金を得るには7,059株（約4,341,285円）が必要"
+      "最小611円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.63%、幾何成長率は-9.66%",
+      "新NISAで月1万円の配当金を得るには7,059株（約4,313,049円）が必要"
     ],
-    "accumulation_strategy_analysis": "アドバンテッジリスクマネジメントは単元未満株（S株・かぶミニ等）を利用することで1株（約615円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は859,813円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り2.76%）です。月次95%VaR（最大想定損失率）は-18.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アドバンテッジリスクマネジメントは単元未満株（S株・かぶミニ等）を利用することで1株（約611円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は865,023円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り2.78%）です。月次95%VaR（最大想定損失率）は-18.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アドバンテッジリスクマネジメントは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約615円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約611円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約4,341,285円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約4,313,049円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 615.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 611.0
   }
 }

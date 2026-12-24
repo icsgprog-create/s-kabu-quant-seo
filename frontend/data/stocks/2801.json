@@ -3,12 +3,12 @@
     "code": "2801",
     "name": "キッコーマン",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1787.5,
-    "min_s_kabu_yen": 1788,
-    "unit_lot_yen": 178750,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1794.5,
+    "min_s_kabu_yen": 1795,
+    "unit_lot_yen": 179450,
     "dps_yen": 25.0,
-    "dividend_yield_pct": 1.4,
+    "dividend_yield_pct": 1.39,
     "raw_annual_return_pct": 0.2,
     "capped_annual_return_pct": 0.2,
     "geometric_growth_pct": -4.91,
@@ -16,139 +16,139 @@
     "max_drawdown_pct": -38.18,
     "monthly_var_95_pct": -11.76,
     "sharpe_ratio": -0.14,
-    "quant_score": 25.7,
+    "quant_score": 25.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 858000,
+        "nisa_required_capital_yen": 861360,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 1077862
+        "specific_required_capital_yen": 1082084
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 4290000,
+        "nisa_required_capital_yen": 4306800,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 5383950
+        "specific_required_capital_yen": 5405034
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 8580000,
+        "nisa_required_capital_yen": 8613600,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 10767900
+        "specific_required_capital_yen": 10810068
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 25740000,
+        "nisa_required_capital_yen": 25840800,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 32303700
+        "specific_required_capital_yen": 32430204
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 42900000,
+        "nisa_required_capital_yen": 43068000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 53837712
+        "specific_required_capital_yen": 54048546
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117747,
-        "upper_90_yen": 157560,
-        "lower_10_yen": 88686
+        "median_yen": 117739,
+        "upper_90_yen": 157549,
+        "lower_10_yen": 88681
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 231433,
-        "upper_90_yen": 346336,
-        "lower_10_yen": 157309
+        "median_yen": 231406,
+        "upper_90_yen": 346291,
+        "lower_10_yen": 157291
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 341200,
-        "upper_90_yen": 557113,
-        "lower_10_yen": 214551
+        "median_yen": 341140,
+        "upper_90_yen": 557005,
+        "lower_10_yen": 214516
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 447182,
-        "upper_90_yen": 786142,
-        "lower_10_yen": 263641
+        "median_yen": 447078,
+        "upper_90_yen": 785939,
+        "lower_10_yen": 263587
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 549509,
-        "upper_90_yen": 1031075,
-        "lower_10_yen": 306424
+        "median_yen": 549351,
+        "upper_90_yen": 1030741,
+        "lower_10_yen": 306347
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 648308,
-        "upper_90_yen": 1290200,
-        "lower_10_yen": 344118
+        "median_yen": 648086,
+        "upper_90_yen": 1289698,
+        "lower_10_yen": 344017
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 743700,
-        "upper_90_yen": 1562167,
-        "lower_10_yen": 377594
+        "median_yen": 743405,
+        "upper_90_yen": 1561456,
+        "lower_10_yen": 377468
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 835803,
-        "upper_90_yen": 1845853,
-        "lower_10_yen": 407511
+        "median_yen": 835427,
+        "upper_90_yen": 1844892,
+        "lower_10_yen": 407358
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 924730,
-        "upper_90_yen": 2140292,
-        "lower_10_yen": 434379
+        "median_yen": 924266,
+        "upper_90_yen": 2139036,
+        "lower_10_yen": 434200
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1010591,
-        "upper_90_yen": 2444634,
-        "lower_10_yen": 458611
+        "median_yen": 1010031,
+        "upper_90_yen": 2443039,
+        "lower_10_yen": 458405
       }
     ]
   },
   "seo": {
     "seo_title": "キッコーマン(2801)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "キッコーマン(2801)を1株(1,788円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "キッコーマン(2801)を1株(1,795円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,788円（1株）から単元未満株で購入可能",
+      "最小1,795円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは31.97%、幾何成長率は-4.91%",
-      "新NISAで月1万円の配当金を得るには4,800株（約8,580,000円）が必要"
+      "新NISAで月1万円の配当金を得るには4,800株（約8,613,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "キッコーマンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,788円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,010,591円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り1.4%）です。月次95%VaR（最大想定損失率）は-11.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "キッコーマンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,795円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,010,031円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り1.39%）です。月次95%VaR（最大想定損失率）は-11.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "キッコーマンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,788円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,795円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約8,580,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約8,613,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1787.5
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1794.5
   }
 }

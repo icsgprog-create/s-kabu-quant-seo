@@ -3,7 +3,7 @@
     "code": "228A",
     "name": "オプロ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1610.0,
     "min_s_kabu_yen": 1610,
     "unit_lot_yen": 161000,
@@ -11,10 +11,10 @@
     "dividend_yield_pct": 0.0,
     "raw_annual_return_pct": 0.24,
     "capped_annual_return_pct": 0.24,
-    "geometric_growth_pct": -10.0,
-    "annual_volatility_pct": 45.25,
+    "geometric_growth_pct": -9.98,
+    "annual_volatility_pct": 45.21,
     "max_drawdown_pct": -47.32,
-    "monthly_var_95_pct": -19.63,
+    "monthly_var_95_pct": -19.62,
     "sharpe_ratio": -0.24,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113722,
-        "upper_90_yen": 171741,
-        "lower_10_yen": 76499
+        "median_yen": 113732,
+        "upper_90_yen": 171695,
+        "lower_10_yen": 76532
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 216625,
-        "upper_90_yen": 382556,
-        "lower_10_yen": 126960
+        "median_yen": 216663,
+        "upper_90_yen": 382434,
+        "lower_10_yen": 127038
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 309738,
-        "upper_90_yen": 616886,
-        "lower_10_yen": 164062
+        "median_yen": 309818,
+        "upper_90_yen": 616678,
+        "lower_10_yen": 164186
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 393993,
-        "upper_90_yen": 867524,
-        "lower_10_yen": 192441
+        "median_yen": 394125,
+        "upper_90_yen": 867233,
+        "lower_10_yen": 192610
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 470232,
-        "upper_90_yen": 1129635,
-        "lower_10_yen": 214650
+        "median_yen": 470425,
+        "upper_90_yen": 1129268,
+        "lower_10_yen": 214861
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 539219,
-        "upper_90_yen": 1399580,
-        "lower_10_yen": 232302
+        "median_yen": 539479,
+        "upper_90_yen": 1399152,
+        "lower_10_yen": 232551
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 601642,
-        "upper_90_yen": 1674480,
-        "lower_10_yen": 246493
+        "median_yen": 601974,
+        "upper_90_yen": 1674009,
+        "lower_10_yen": 246776
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 658127,
-        "upper_90_yen": 1951984,
-        "lower_10_yen": 258000
+        "median_yen": 658534,
+        "upper_90_yen": 1951493,
+        "lower_10_yen": 258315
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 709238,
-        "upper_90_yen": 2230149,
-        "lower_10_yen": 267399
+        "median_yen": 709721,
+        "upper_90_yen": 2229661,
+        "lower_10_yen": 267743
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 755487,
-        "upper_90_yen": 2507352,
-        "lower_10_yen": 275121
+        "median_yen": 756048,
+        "upper_90_yen": 2506892,
+        "lower_10_yen": 275489
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "オプロ(228A)を1株(1,610円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,610円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.25%、幾何成長率は-10.0%",
+      "過去5年の年率ボラティリティは45.21%、幾何成長率は-9.98%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "オプロは単元未満株（S株・かぶミニ等）を利用することで1株（約1,610円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は755,487円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オプロは単元未満株（S株・かぶミニ等）を利用することで1株（約1,610円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は756,048円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オプロは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1610.0
   }
 }

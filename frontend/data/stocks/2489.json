@@ -3,152 +3,152 @@
     "code": "2489",
     "name": "アドウェイズ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 327.0,
-    "min_s_kabu_yen": 327,
-    "unit_lot_yen": 32700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 330.0,
+    "min_s_kabu_yen": 330,
+    "unit_lot_yen": 33000,
     "dps_yen": 6.42,
-    "dividend_yield_pct": 1.96,
-    "raw_annual_return_pct": -18.42,
+    "dividend_yield_pct": 1.95,
+    "raw_annual_return_pct": -17.54,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -23.6,
-    "annual_volatility_pct": 41.47,
+    "geometric_growth_pct": -23.59,
+    "annual_volatility_pct": 41.44,
     "max_drawdown_pct": -72.22,
-    "monthly_var_95_pct": -18.85,
+    "monthly_var_95_pct": -18.75,
     "sharpe_ratio": -0.55,
-    "quant_score": 19.2,
+    "quant_score": 19.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1870,
-        "nisa_required_capital_yen": 611490,
+        "nisa_required_capital_yen": 617100,
         "specific_required_shares": 2346,
-        "specific_required_capital_yen": 767142
+        "specific_required_capital_yen": 774180
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 9346,
-        "nisa_required_capital_yen": 3056142,
+        "nisa_required_capital_yen": 3084180,
         "specific_required_shares": 11729,
-        "specific_required_capital_yen": 3835383
+        "specific_required_capital_yen": 3870570
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 18692,
-        "nisa_required_capital_yen": 6112284,
+        "nisa_required_capital_yen": 6168360,
         "specific_required_shares": 23457,
-        "specific_required_capital_yen": 7670439
+        "specific_required_capital_yen": 7740810
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 56075,
-        "nisa_required_capital_yen": 18336525,
+        "nisa_required_capital_yen": 18504750,
         "specific_required_shares": 70371,
-        "specific_required_capital_yen": 23011317
+        "specific_required_capital_yen": 23222430
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 93458,
-        "nisa_required_capital_yen": 30560766,
+        "nisa_required_capital_yen": 30841140,
         "specific_required_shares": 117285,
-        "specific_required_capital_yen": 38352195
+        "specific_required_capital_yen": 38704050
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106937,
-        "upper_90_yen": 155350,
-        "lower_10_yen": 74599
+        "median_yen": 106932,
+        "upper_90_yen": 155308,
+        "lower_10_yen": 74612
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 193069,
-        "upper_90_yen": 321169,
-        "lower_10_yen": 119512
+        "median_yen": 193055,
+        "upper_90_yen": 321042,
+        "lower_10_yen": 119538
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 262444,
-        "upper_90_yen": 482524,
-        "lower_10_yen": 149409
+        "median_yen": 262417,
+        "upper_90_yen": 482284,
+        "lower_10_yen": 149445
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 318322,
-        "upper_90_yen": 634057,
-        "lower_10_yen": 170048
+        "median_yen": 318280,
+        "upper_90_yen": 633686,
+        "lower_10_yen": 170091
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 363329,
-        "upper_90_yen": 773445,
-        "lower_10_yen": 184599
+        "median_yen": 363272,
+        "upper_90_yen": 772931,
+        "lower_10_yen": 184647
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 399580,
-        "upper_90_yen": 899868,
-        "lower_10_yen": 195005
+        "median_yen": 399508,
+        "upper_90_yen": 899207,
+        "lower_10_yen": 195056
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 428778,
-        "upper_90_yen": 1013352,
-        "lower_10_yen": 202524
+        "median_yen": 428692,
+        "upper_90_yen": 1012542,
+        "lower_10_yen": 202578
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 452296,
-        "upper_90_yen": 1114404,
-        "lower_10_yen": 208002
+        "median_yen": 452197,
+        "upper_90_yen": 1113448,
+        "lower_10_yen": 208057
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 471238,
-        "upper_90_yen": 1203806,
-        "lower_10_yen": 212018
+        "median_yen": 471127,
+        "upper_90_yen": 1202709,
+        "lower_10_yen": 212075
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 486495,
-        "upper_90_yen": 1282477,
-        "lower_10_yen": 214979
+        "median_yen": 486373,
+        "upper_90_yen": 1281246,
+        "lower_10_yen": 215036
       }
     ]
   },
   "seo": {
     "seo_title": "アドウェイズ(2489)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アドウェイズ(2489)を1株(327円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アドウェイズ(2489)を1株(330円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小327円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.47%、幾何成長率は-23.6%",
-      "新NISAで月1万円の配当金を得るには18,692株（約6,112,284円）が必要"
+      "最小330円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.44%、幾何成長率は-23.59%",
+      "新NISAで月1万円の配当金を得るには18,692株（約6,168,360円）が必要"
     ],
-    "accumulation_strategy_analysis": "アドウェイズは単元未満株（S株・かぶミニ等）を利用することで1株（約327円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は486,495円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.42円（利回り1.96%）です。月次95%VaR（最大想定損失率）は-18.85%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アドウェイズは単元未満株（S株・かぶミニ等）を利用することで1株（約330円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は486,373円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.42円（利回り1.95%）です。月次95%VaR（最大想定損失率）は-18.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アドウェイズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約327円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約330円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、18,692株（元本目安：約6,112,284円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、18,692株（元本目安：約6,168,360円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 327.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 330.0
   }
 }

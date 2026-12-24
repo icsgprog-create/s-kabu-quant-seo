@@ -3,152 +3,153 @@
     "code": "8624",
     "name": "いちよし証券",
     "sector": "証券、商品先物取引業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1402.0,
-    "min_s_kabu_yen": 1402,
-    "unit_lot_yen": 140200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1410.0,
+    "min_s_kabu_yen": 1410,
+    "unit_lot_yen": 141000,
     "dps_yen": 101.0,
-    "dividend_yield_pct": 7.2,
-    "raw_annual_return_pct": 20.76,
+    "dividend_yield_pct": 7.16,
+    "raw_annual_return_pct": 20.96,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.53,
     "annual_volatility_pct": 29.9,
     "max_drawdown_pct": -40.19,
     "monthly_var_95_pct": -12.44,
     "sharpe_ratio": 0.73,
-    "quant_score": 78.3,
+    "quant_score": 78.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 119,
-        "nisa_required_capital_yen": 166838,
+        "nisa_required_capital_yen": 167790,
         "specific_required_shares": 150,
-        "specific_required_capital_yen": 210300
+        "specific_required_capital_yen": 211500
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 595,
-        "nisa_required_capital_yen": 834190,
+        "nisa_required_capital_yen": 838950,
         "specific_required_shares": 746,
-        "specific_required_capital_yen": 1045892
+        "specific_required_capital_yen": 1051860
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1189,
-        "nisa_required_capital_yen": 1666978,
+        "nisa_required_capital_yen": 1676490,
         "specific_required_shares": 1492,
-        "specific_required_capital_yen": 2091784
+        "specific_required_capital_yen": 2103720
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3565,
-        "nisa_required_capital_yen": 4998130,
+        "nisa_required_capital_yen": 5026650,
         "specific_required_shares": 4474,
-        "specific_required_capital_yen": 6272548
+        "specific_required_capital_yen": 6308340
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5941,
-        "nisa_required_capital_yen": 8329282,
+        "nisa_required_capital_yen": 8376810,
         "specific_required_shares": 7456,
-        "specific_required_capital_yen": 10453312
+        "specific_required_capital_yen": 10512960
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 136016,
-        "upper_90_yen": 179650,
-        "lower_10_yen": 103672
+        "median_yen": 135985,
+        "upper_90_yen": 179607,
+        "lower_10_yen": 103649
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 306750,
-        "upper_90_yen": 454903,
-        "lower_10_yen": 209786
+        "median_yen": 306610,
+        "upper_90_yen": 454683,
+        "lower_10_yen": 209697
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 521065,
-        "upper_90_yen": 850433,
-        "lower_10_yen": 326051
+        "median_yen": 520702,
+        "upper_90_yen": 849795,
+        "lower_10_yen": 325841
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 790086,
-        "upper_90_yen": 1404710,
-        "lower_10_yen": 456732
+        "median_yen": 789331,
+        "upper_90_yen": 1403264,
+        "lower_10_yen": 456334
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1127774,
-        "upper_90_yen": 2170078,
-        "lower_10_yen": 605824
+        "median_yen": 1126392,
+        "upper_90_yen": 2167202,
+        "lower_10_yen": 605149
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1551660,
-        "upper_90_yen": 3216378,
-        "lower_10_yen": 777645
+        "median_yen": 1549317,
+        "upper_90_yen": 3211120,
+        "lower_10_yen": 776583
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2083744,
-        "upper_90_yen": 4636178,
-        "lower_10_yen": 977141
+        "median_yen": 2079978,
+        "upper_90_yen": 4627111,
+        "lower_10_yen": 975548
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2751645,
-        "upper_90_yen": 6551756,
-        "lower_10_yen": 1210111
+        "median_yen": 2745821,
+        "upper_90_yen": 6536769,
+        "lower_10_yen": 1207801
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3590030,
-        "upper_90_yen": 9124269,
-        "lower_10_yen": 1483439
+        "median_yen": 3581283,
+        "upper_90_yen": 9100285,
+        "lower_10_yen": 1480179
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4642418,
-        "upper_90_yen": 12565754,
-        "lower_10_yen": 1805355
+        "median_yen": 4629572,
+        "upper_90_yen": 12528333,
+        "lower_10_yen": 1800845
       }
     ]
   },
   "seo": {
-    "seo_title": "いちよし証券(8624)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "いちよし証券(8624)を1株(1,402円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8624",
+    "seo_title": "いちよし証券(8624)の配当利回り7.16%！高配当×ハイボラティリティの定量的検証",
+    "meta_description": "いちよし証券(8624)の配当利回り7.16%、DPS101.0円、ボラティリティ29.90%、月次VaR-12.44%を徹底分析。新NISAでのハイリスク・ハイリターン積立の考え方。",
     "summary_points": [
-      "最小1,402円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.9%、幾何成長率は15.53%",
-      "新NISAで月1万円の配当金を得るには1,189株（約1,666,978円）が必要"
+      "配当利回り7.16%（DPS 101.0円）という突出した高利回り水準",
+      "年率ボラティリティ29.90%、月次VaR-12.44%と市場リスクは非常に高い",
+      "幾何平均成長率15.53%で10年中央値は4,629,572円と高水準"
     ],
-    "accumulation_strategy_analysis": "いちよし証券は単元未満株（S株・かぶミニ等）を利用することで1株（約1,402円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,642,418円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり101.0円（利回り7.2%）です。月次95%VaR（最大想定損失率）は-12.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "いちよし証券は1株約1,410円と購入しやすい価格ですが、月次VaRが-12.44%、年率ボラティリティが29.90%と非常に高い価格変動性を持ちます。幾何平均成長率は15.53%と高いものの相場環境に大きく左右されるため、一括投資ではなく単元未満株による積立で価格変動を平準化することがリスク管理上不可欠です。",
+    "dividend_and_risk_commentary": "7.16%という極めて高水準な利回りが最大の特色ですが、証券業の収益構造上、市況悪化時には大幅な減配リスクが存在します。配当金月1万円の達成目安資金は約1,676,490円と少額で済みますが、元本変動リスクも相応に高いハイリスク・ハイリターン型の銘柄です。",
     "faqs": [
       {
-        "question": "いちよし証券は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,402円から購入可能です。"
+        "question": "いちよし証券の1株投資に必要な資金は？",
+        "answer": "1株あたり約1,410円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,189株（元本目安：約1,666,978円）が必要です。"
+        "question": "月1万円の配当金を得るための条件は？",
+        "answer": "年間12万円の配当金獲得には約1,189株が必要で、投資元本は約1,676,490円が目安です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1402.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1410.0
   }
 }

@@ -3,13 +3,13 @@
     "code": "3133",
     "name": "海帆",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 29.0,
     "min_s_kabu_yen": 29,
     "unit_lot_yen": 2900,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -38.78,
+    "raw_annual_return_pct": -38.37,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -53.72,
     "annual_volatility_pct": 88.0,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 90776,
-        "upper_90_yen": 199196,
-        "lower_10_yen": 43951
+        "median_yen": 90778,
+        "upper_90_yen": 199192,
+        "lower_10_yen": 43953
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 143822,
-        "upper_90_yen": 410575,
-        "lower_10_yen": 57495
+        "median_yen": 143827,
+        "upper_90_yen": 410569,
+        "lower_10_yen": 57499
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 174820,
-        "upper_90_yen": 595236,
-        "lower_10_yen": 62753
+        "median_yen": 174827,
+        "upper_90_yen": 595233,
+        "lower_10_yen": 62757
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 192934,
-        "upper_90_yen": 744814,
-        "lower_10_yen": 64963
+        "median_yen": 192943,
+        "upper_90_yen": 744815,
+        "lower_10_yen": 64968
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 203519,
-        "upper_90_yen": 860735,
-        "lower_10_yen": 65935
+        "median_yen": 203530,
+        "upper_90_yen": 860741,
+        "lower_10_yen": 65940
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 209704,
-        "upper_90_yen": 947919,
-        "lower_10_yen": 66376
+        "median_yen": 209716,
+        "upper_90_yen": 947932,
+        "lower_10_yen": 66381
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 213319,
-        "upper_90_yen": 1012060,
-        "lower_10_yen": 66580
+        "median_yen": 213332,
+        "upper_90_yen": 1012079,
+        "lower_10_yen": 66585
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 215431,
-        "upper_90_yen": 1058447,
-        "lower_10_yen": 66677
+        "median_yen": 215444,
+        "upper_90_yen": 1058472,
+        "lower_10_yen": 66682
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 216665,
-        "upper_90_yen": 1091536,
-        "lower_10_yen": 66723
+        "median_yen": 216679,
+        "upper_90_yen": 1091565,
+        "lower_10_yen": 66728
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 217387,
-        "upper_90_yen": 1114870,
-        "lower_10_yen": 66745
+        "median_yen": 217401,
+        "upper_90_yen": 1114903,
+        "lower_10_yen": 66751
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは88.0%、幾何成長率は-53.72%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "海帆は単元未満株（S株・かぶミニ等）を利用することで1株（約29円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は217,387円となっています。",
+    "accumulation_strategy_analysis": "海帆は単元未満株（S株・かぶミニ等）を利用することで1株（約29円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は217,401円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-41.71%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 29.0
   }
 }

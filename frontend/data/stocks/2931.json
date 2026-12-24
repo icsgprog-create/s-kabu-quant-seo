@@ -3,152 +3,152 @@
     "code": "2931",
     "name": "ユーグレナ",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 301.0,
-    "min_s_kabu_yen": 301,
-    "unit_lot_yen": 30100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 306.0,
+    "min_s_kabu_yen": 306,
+    "unit_lot_yen": 30600,
     "dps_yen": 2.0,
-    "dividend_yield_pct": 0.66,
-    "raw_annual_return_pct": -17.69,
+    "dividend_yield_pct": 0.65,
+    "raw_annual_return_pct": -17.17,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -21.02,
     "annual_volatility_pct": 34.7,
     "max_drawdown_pct": -72.0,
     "monthly_var_95_pct": -12.96,
     "sharpe_ratio": -0.62,
-    "quant_score": 15.6,
+    "quant_score": 15.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 1806000,
+        "nisa_required_capital_yen": 1836000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 2266530
+        "specific_required_capital_yen": 2304180
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 9030000,
+        "nisa_required_capital_yen": 9180000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 11332349
+        "specific_required_capital_yen": 11520594
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 18060000,
+        "nisa_required_capital_yen": 18360000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 22664397
+        "specific_required_capital_yen": 23040882
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 180000,
-        "nisa_required_capital_yen": 54180000,
+        "nisa_required_capital_yen": 55080000,
         "specific_required_shares": 225890,
-        "specific_required_capital_yen": 67992890
+        "specific_required_capital_yen": 69122340
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 300000,
-        "nisa_required_capital_yen": 90300000,
+        "nisa_required_capital_yen": 91800000,
         "specific_required_shares": 376483,
-        "specific_required_capital_yen": 113321383
+        "specific_required_capital_yen": 115203798
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107657,
-        "upper_90_yen": 147063,
-        "lower_10_yen": 79549
+        "median_yen": 107650,
+        "upper_90_yen": 147061,
+        "lower_10_yen": 79539
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 195487,
-        "upper_90_yen": 298985,
-        "lower_10_yen": 130463
+        "median_yen": 195462,
+        "upper_90_yen": 298967,
+        "lower_10_yen": 130438
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 267141,
-        "upper_90_yen": 444177,
-        "lower_10_yen": 165882
+        "median_yen": 267093,
+        "upper_90_yen": 444130,
+        "lower_10_yen": 165842
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 325599,
-        "upper_90_yen": 578872,
-        "lower_10_yen": 191282
+        "median_yen": 325523,
+        "upper_90_yen": 578783,
+        "lower_10_yen": 191226
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 373290,
-        "upper_90_yen": 701676,
-        "lower_10_yen": 209820
+        "median_yen": 373187,
+        "upper_90_yen": 701536,
+        "lower_10_yen": 209750
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 412198,
-        "upper_90_yen": 812328,
-        "lower_10_yen": 223512
+        "median_yen": 412067,
+        "upper_90_yen": 812128,
+        "lower_10_yen": 223429
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 443941,
-        "upper_90_yen": 911169,
-        "lower_10_yen": 233712
+        "median_yen": 443783,
+        "upper_90_yen": 910906,
+        "lower_10_yen": 233619
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 469837,
-        "upper_90_yen": 998868,
-        "lower_10_yen": 241363
+        "median_yen": 469654,
+        "upper_90_yen": 998538,
+        "lower_10_yen": 241261
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 490964,
-        "upper_90_yen": 1076261,
-        "lower_10_yen": 247133
+        "median_yen": 490757,
+        "upper_90_yen": 1075863,
+        "lower_10_yen": 247023
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 508201,
-        "upper_90_yen": 1144252,
-        "lower_10_yen": 251505
+        "median_yen": 507972,
+        "upper_90_yen": 1143787,
+        "lower_10_yen": 251388
       }
     ]
   },
   "seo": {
     "seo_title": "ユーグレナ(2931)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ユーグレナ(2931)を1株(301円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ユーグレナ(2931)を1株(306円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小301円（1株）から単元未満株で購入可能",
+      "最小306円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは34.7%、幾何成長率は-21.02%",
-      "新NISAで月1万円の配当金を得るには60,000株（約18,060,000円）が必要"
+      "新NISAで月1万円の配当金を得るには60,000株（約18,360,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユーグレナは単元未満株（S株・かぶミニ等）を利用することで1株（約301円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は508,201円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り0.66%）です。月次95%VaR（最大想定損失率）は-12.96%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ユーグレナは単元未満株（S株・かぶミニ等）を利用することで1株（約306円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は507,972円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り0.65%）です。月次95%VaR（最大想定損失率）は-12.96%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ユーグレナは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約301円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約306円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約18,060,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約18,360,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 301.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 306.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "6540",
     "name": "船場",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1437.0,
-    "min_s_kabu_yen": 1437,
-    "unit_lot_yen": 143700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1439.0,
+    "min_s_kabu_yen": 1439,
+    "unit_lot_yen": 143900,
     "dps_yen": 76.0,
-    "dividend_yield_pct": 5.29,
-    "raw_annual_return_pct": 17.21,
-    "capped_annual_return_pct": 17.21,
-    "geometric_growth_pct": 13.73,
+    "dividend_yield_pct": 5.28,
+    "raw_annual_return_pct": 17.29,
+    "capped_annual_return_pct": 17.29,
+    "geometric_growth_pct": 13.81,
     "annual_volatility_pct": 26.38,
     "max_drawdown_pct": -30.55,
     "monthly_var_95_pct": -7.96,
-    "sharpe_ratio": 0.68,
-    "quant_score": 80.7,
+    "sharpe_ratio": 0.69,
+    "quant_score": 80.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 158,
-        "nisa_required_capital_yen": 227046,
+        "nisa_required_capital_yen": 227362,
         "specific_required_shares": 199,
-        "specific_required_capital_yen": 285963
+        "specific_required_capital_yen": 286361
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 790,
-        "nisa_required_capital_yen": 1135230,
+        "nisa_required_capital_yen": 1136810,
         "specific_required_shares": 991,
-        "specific_required_capital_yen": 1424067
+        "specific_required_capital_yen": 1426049
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1579,
-        "nisa_required_capital_yen": 2269023,
+        "nisa_required_capital_yen": 2272181,
         "specific_required_shares": 1982,
-        "specific_required_capital_yen": 2848134
+        "specific_required_capital_yen": 2852098
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4737,
-        "nisa_required_capital_yen": 6807069,
+        "nisa_required_capital_yen": 6816543,
         "specific_required_shares": 5945,
-        "specific_required_capital_yen": 8542965
+        "specific_required_capital_yen": 8554855
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7895,
-        "nisa_required_capital_yen": 11345115,
+        "nisa_required_capital_yen": 11360905,
         "specific_required_shares": 9908,
-        "specific_required_capital_yen": 14237796
+        "specific_required_capital_yen": 14257612
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133218,
-        "upper_90_yen": 170102,
-        "lower_10_yen": 104880
+        "median_yen": 133272,
+        "upper_90_yen": 170173,
+        "lower_10_yen": 104921
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 294337,
-        "upper_90_yen": 415529,
-        "lower_10_yen": 210815
+        "median_yen": 294574,
+        "upper_90_yen": 415880,
+        "lower_10_yen": 210977
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 489199,
-        "upper_90_yen": 750010,
-        "lower_10_yen": 324445
+        "median_yen": 489801,
+        "upper_90_yen": 750986,
+        "lower_10_yen": 324819
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 724873,
-        "upper_90_yen": 1195844,
-        "lower_10_yen": 449108
+        "median_yen": 726088,
+        "upper_90_yen": 1197977,
+        "lower_10_yen": 449807
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1009905,
-        "upper_90_yen": 1782403,
-        "lower_10_yen": 587688
+        "median_yen": 1012070,
+        "upper_90_yen": 1786489,
+        "lower_10_yen": 588850
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1354632,
-        "upper_90_yen": 2547297,
-        "lower_10_yen": 743119
+        "median_yen": 1358200,
+        "upper_90_yen": 2554488,
+        "lower_10_yen": 744914
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1771558,
-        "upper_90_yen": 3538244,
-        "lower_10_yen": 918597
+        "median_yen": 1777128,
+        "upper_90_yen": 3550185,
+        "lower_10_yen": 921237
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2275802,
-        "upper_90_yen": 4815546,
-        "lower_10_yen": 1117721
+        "median_yen": 2284164,
+        "upper_90_yen": 4834544,
+        "lower_10_yen": 1121466
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2885654,
-        "upper_90_yen": 6455220,
-        "lower_10_yen": 1344609
+        "median_yen": 2897839,
+        "upper_90_yen": 6484481,
+        "lower_10_yen": 1349778
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3623229,
-        "upper_90_yen": 8552937,
-        "lower_10_yen": 1604011
+        "median_yen": 3640582,
+        "upper_90_yen": 8596868,
+        "lower_10_yen": 1611001
       }
     ]
   },
   "seo": {
-    "seo_title": "船場(6540)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "船場(6540)を1株(1,437円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "6540",
+    "seo_title": "船場(6540)の配当利回り5.28%・新NISA1株積立データの詳細解説",
+    "meta_description": "船場(6540)の配当利回り5.28%、年間配当76.0円、最低投資額約1,439円。幾何平均成長率13.81%とリスク指標を定量的に解説。",
     "summary_points": [
-      "最小1,437円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.38%、幾何成長率は13.73%",
-      "新NISAで月1万円の配当金を得るには1,579株（約2,269,023円）が必要"
+      "1株約1,439円から分散投資が可能",
+      "配当利回り5.28%、年間配当76.0円",
+      "幾何平均成長率13.81%、10年積立中央値約364万円"
     ],
-    "accumulation_strategy_analysis": "船場は単元未満株（S株・かぶミニ等）を利用することで1株（約1,437円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,623,229円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり76.0円（利回り5.29%）です。月次95%VaR（最大想定損失率）は-7.96%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "単元未満株で約1,439円から積立が可能です。月1万円の配当受取には1,579株（元本約227万円）の保有が目安となります。幾何平均成長率13.81%と一定の事業拡大基調を示しており、10年積立資産中央値は約364万円と推計されます。",
+    "dividend_and_risk_commentary": "商業施設等の空間デザイン・内装事業を展開しており、配当利回りは5.28%です。年率ボラティリティは26.38%、月次VaR(95%)は-7.96%となっており、商業開発の投資動向や建設コストの上昇に伴う業績変動がリスク要因となります。",
     "faqs": [
       {
-        "question": "船場は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,437円から購入可能です。"
+        "question": "船場株は何円から積立できますか？",
+        "answer": "単元未満株取引を利用することで、1株約1,439円から積立投資が可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,579株（元本目安：約2,269,023円）が必要です。"
+        "question": "配当金月1万円の達成基準は？",
+        "answer": "年間12万円相当の配当を得るには、1,579株（想定元本約2,272,181円）の保有が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1437.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1439.0
   }
 }

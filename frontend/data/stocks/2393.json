@@ -3,152 +3,152 @@
     "code": "2393",
     "name": "日本ケアサプライ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4095.0,
-    "min_s_kabu_yen": 4095,
-    "unit_lot_yen": 409500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4055.0,
+    "min_s_kabu_yen": 4055,
+    "unit_lot_yen": 405500,
     "dps_yen": 72.0,
-    "dividend_yield_pct": 1.76,
-    "raw_annual_return_pct": 24.87,
+    "dividend_yield_pct": 1.78,
+    "raw_annual_return_pct": 24.48,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.44,
     "annual_volatility_pct": 22.61,
     "max_drawdown_pct": -15.21,
     "monthly_var_95_pct": -5.15,
-    "sharpe_ratio": 0.8,
-    "quant_score": 61.6,
+    "sharpe_ratio": 0.81,
+    "quant_score": 61.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 167,
-        "nisa_required_capital_yen": 683865,
+        "nisa_required_capital_yen": 677185,
         "specific_required_shares": 210,
-        "specific_required_capital_yen": 859950
+        "specific_required_capital_yen": 851550
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 834,
-        "nisa_required_capital_yen": 3415230,
+        "nisa_required_capital_yen": 3381870,
         "specific_required_shares": 1046,
-        "specific_required_capital_yen": 4283370
+        "specific_required_capital_yen": 4241530
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1667,
-        "nisa_required_capital_yen": 6826365,
+        "nisa_required_capital_yen": 6759685,
         "specific_required_shares": 2092,
-        "specific_required_capital_yen": 8566740
+        "specific_required_capital_yen": 8483060
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 20475000,
+        "nisa_required_capital_yen": 20275000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 25696125
+        "specific_required_capital_yen": 25445125
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8334,
-        "nisa_required_capital_yen": 34127730,
+        "nisa_required_capital_yen": 33794370,
         "specific_required_shares": 10458,
-        "specific_required_capital_yen": 42825510
+        "specific_required_capital_yen": 42407190
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133356,
-        "upper_90_yen": 164389,
-        "lower_10_yen": 108599
+        "median_yen": 133369,
+        "upper_90_yen": 164407,
+        "lower_10_yen": 108607
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 294943,
-        "upper_90_yen": 396147,
-        "lower_10_yen": 221389
+        "median_yen": 294998,
+        "upper_90_yen": 396234,
+        "lower_10_yen": 221424
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 490736,
-        "upper_90_yen": 707244,
-        "lower_10_yen": 344699
+        "median_yen": 490876,
+        "upper_90_yen": 707477,
+        "lower_10_yen": 344782
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 727976,
-        "upper_90_yen": 1116957,
-        "lower_10_yen": 482137
+        "median_yen": 728259,
+        "upper_90_yen": 1117456,
+        "lower_10_yen": 482297
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1015438,
-        "upper_90_yen": 1650549,
-        "lower_10_yen": 637061
+        "median_yen": 1015943,
+        "upper_90_yen": 1651486,
+        "lower_10_yen": 637333
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1363752,
-        "upper_90_yen": 2340210,
-        "lower_10_yen": 813033
+        "median_yen": 1364585,
+        "upper_90_yen": 2341835,
+        "lower_10_yen": 813461
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1785801,
-        "upper_90_yen": 3226606,
-        "lower_10_yen": 1014041
+        "median_yen": 1787104,
+        "upper_90_yen": 3229270,
+        "lower_10_yen": 1014680
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2297194,
-        "upper_90_yen": 4360909,
-        "lower_10_yen": 1244651
+        "median_yen": 2299151,
+        "upper_90_yen": 4365098,
+        "lower_10_yen": 1245571
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2916843,
-        "upper_90_yen": 5807363,
-        "lower_10_yen": 1510158
+        "median_yen": 2919699,
+        "upper_90_yen": 5813748,
+        "lower_10_yen": 1511445
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3667666,
-        "upper_90_yen": 7646510,
-        "lower_10_yen": 1816733
+        "median_yen": 3671738,
+        "upper_90_yen": 7656008,
+        "lower_10_yen": 1818495
       }
     ]
   },
   "seo": {
     "seo_title": "日本ケアサプライ(2393)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本ケアサプライ(2393)を1株(4,095円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本ケアサプライ(2393)を1株(4,055円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,095円（1株）から単元未満株で購入可能",
+      "最小4,055円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは22.61%、幾何成長率は17.44%",
-      "新NISAで月1万円の配当金を得るには1,667株（約6,826,365円）が必要"
+      "新NISAで月1万円の配当金を得るには1,667株（約6,759,685円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本ケアサプライは単元未満株（S株・かぶミニ等）を利用することで1株（約4,095円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,667,666円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり72.0円（利回り1.76%）です。月次95%VaR（最大想定損失率）は-5.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本ケアサプライは単元未満株（S株・かぶミニ等）を利用することで1株（約4,055円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,671,738円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり72.0円（利回り1.78%）です。月次95%VaR（最大想定損失率）は-5.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本ケアサプライは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,095円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,055円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,667株（元本目安：約6,826,365円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,667株（元本目安：約6,759,685円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4095.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4055.0
   }
 }

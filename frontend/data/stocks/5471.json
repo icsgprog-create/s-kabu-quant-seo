@@ -3,152 +3,152 @@
     "code": "5471",
     "name": "大同特殊鋼",
     "sector": "鉄鋼",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1930.0,
-    "min_s_kabu_yen": 1930,
-    "unit_lot_yen": 193000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2029.0,
+    "min_s_kabu_yen": 2029,
+    "unit_lot_yen": 202900,
     "dps_yen": 55.0,
-    "dividend_yield_pct": 2.85,
-    "raw_annual_return_pct": 20.88,
+    "dividend_yield_pct": 2.71,
+    "raw_annual_return_pct": 21.88,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 13.55,
-    "annual_volatility_pct": 35.93,
+    "geometric_growth_pct": 13.52,
+    "annual_volatility_pct": 36.0,
     "max_drawdown_pct": -48.25,
     "monthly_var_95_pct": -15.7,
-    "sharpe_ratio": 0.43,
-    "quant_score": 47.6,
+    "sharpe_ratio": 0.42,
+    "quant_score": 46.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 422670,
+        "nisa_required_capital_yen": 444351,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 528820
+        "specific_required_capital_yen": 555946
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 2105630,
+        "nisa_required_capital_yen": 2213639,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 2644100
+        "specific_required_capital_yen": 2779730
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 4211260,
+        "nisa_required_capital_yen": 4427278,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 5286270
+        "specific_required_capital_yen": 5557431
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 12633780,
+        "nisa_required_capital_yen": 13281834,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 15854950
+        "specific_required_capital_yen": 16668235
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 21056300,
+        "nisa_required_capital_yen": 22136390,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 26423630
+        "specific_required_capital_yen": 27779039
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131290,
-        "upper_90_yen": 183241,
-        "lower_10_yen": 94988
+        "median_yen": 131171,
+        "upper_90_yen": 183183,
+        "lower_10_yen": 94850
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285971,
-        "upper_90_yen": 457620,
-        "lower_10_yen": 182441
+        "median_yen": 285459,
+        "upper_90_yen": 457154,
+        "lower_10_yen": 181989
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 468209,
-        "upper_90_yen": 837950,
-        "lower_10_yen": 269912
+        "median_yen": 466938,
+        "upper_90_yen": 836418,
+        "lower_10_yen": 268979
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 682913,
-        "upper_90_yen": 1349461,
-        "lower_10_yen": 360145
+        "median_yen": 680400,
+        "upper_90_yen": 1345790,
+        "lower_10_yen": 358545
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 935869,
-        "upper_90_yen": 2025298,
-        "lower_10_yen": 454914
+        "median_yen": 931481,
+        "upper_90_yen": 2017848,
+        "lower_10_yen": 452440
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1233891,
-        "upper_90_yen": 2907539,
-        "lower_10_yen": 555666
+        "median_yen": 1226811,
+        "upper_90_yen": 2893894,
+        "lower_10_yen": 552080
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1585007,
-        "upper_90_yen": 4049014,
-        "lower_10_yen": 663741
+        "median_yen": 1574188,
+        "upper_90_yen": 4025705,
+        "lower_10_yen": 658769
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1998676,
-        "upper_90_yen": 5515712,
-        "lower_10_yen": 780481
+        "median_yen": 1982785,
+        "upper_90_yen": 5477849,
+        "lower_10_yen": 773805
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2486044,
-        "upper_90_yen": 7389809,
-        "lower_10_yen": 907288
+        "median_yen": 2463391,
+        "upper_90_yen": 7330605,
+        "lower_10_yen": 898538
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3060239,
-        "upper_90_yen": 9773421,
-        "lower_10_yen": 1045671
+        "median_yen": 3028695,
+        "upper_90_yen": 9683570,
+        "lower_10_yen": 1034416
       }
     ]
   },
   "seo": {
     "seo_title": "大同特殊鋼(5471)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大同特殊鋼(5471)を1株(1,930円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大同特殊鋼(5471)を1株(2,029円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,930円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.93%、幾何成長率は13.55%",
-      "新NISAで月1万円の配当金を得るには2,182株（約4,211,260円）が必要"
+      "最小2,029円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.0%、幾何成長率は13.52%",
+      "新NISAで月1万円の配当金を得るには2,182株（約4,427,278円）が必要"
     ],
-    "accumulation_strategy_analysis": "大同特殊鋼は単元未満株（S株・かぶミニ等）を利用することで1株（約1,930円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,060,239円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.85%）です。月次95%VaR（最大想定損失率）は-15.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大同特殊鋼は単元未満株（S株・かぶミニ等）を利用することで1株（約2,029円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,028,695円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.71%）です。月次95%VaR（最大想定損失率）は-15.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大同特殊鋼は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,930円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,029円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約4,211,260円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約4,427,278円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1930.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2029.0
   }
 }

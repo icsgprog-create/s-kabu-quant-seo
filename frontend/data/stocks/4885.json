@@ -3,152 +3,152 @@
     "code": "4885",
     "name": "室町ケミカル",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 777.0,
-    "min_s_kabu_yen": 777,
-    "unit_lot_yen": 77700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 790.0,
+    "min_s_kabu_yen": 790,
+    "unit_lot_yen": 79000,
     "dps_yen": 29.0,
-    "dividend_yield_pct": 3.73,
-    "raw_annual_return_pct": -2.56,
-    "capped_annual_return_pct": -2.56,
-    "geometric_growth_pct": -10.76,
-    "annual_volatility_pct": 40.48,
+    "dividend_yield_pct": 3.67,
+    "raw_annual_return_pct": -2.73,
+    "capped_annual_return_pct": -2.73,
+    "geometric_growth_pct": -10.92,
+    "annual_volatility_pct": 40.47,
     "max_drawdown_pct": -47.87,
-    "monthly_var_95_pct": -14.93,
+    "monthly_var_95_pct": -14.92,
     "sharpe_ratio": -0.2,
-    "quant_score": 34.4,
+    "quant_score": 33.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 414,
-        "nisa_required_capital_yen": 321678,
+        "nisa_required_capital_yen": 327060,
         "specific_required_shares": 520,
-        "specific_required_capital_yen": 404040
+        "specific_required_capital_yen": 410800
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2069,
-        "nisa_required_capital_yen": 1607613,
+        "nisa_required_capital_yen": 1634510,
         "specific_required_shares": 2597,
-        "specific_required_capital_yen": 2017869
+        "specific_required_capital_yen": 2051630
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4138,
-        "nisa_required_capital_yen": 3215226,
+        "nisa_required_capital_yen": 3269020,
         "specific_required_shares": 5193,
-        "specific_required_capital_yen": 4034961
+        "specific_required_capital_yen": 4102470
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12414,
-        "nisa_required_capital_yen": 9645678,
+        "nisa_required_capital_yen": 9807060,
         "specific_required_shares": 15579,
-        "specific_required_capital_yen": 12104883
+        "specific_required_capital_yen": 12307410
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20690,
-        "nisa_required_capital_yen": 16076130,
+        "nisa_required_capital_yen": 16345100,
         "specific_required_shares": 25965,
-        "specific_required_capital_yen": 20174805
+        "specific_required_capital_yen": 20512350
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115544,
-        "upper_90_yen": 167102,
-        "lower_10_yen": 80906
+        "median_yen": 115404,
+        "upper_90_yen": 166874,
+        "lower_10_yen": 80820
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 223251,
-        "upper_90_yen": 371739,
-        "lower_10_yen": 137804
+        "median_yen": 222737,
+        "upper_90_yen": 370765,
+        "lower_10_yen": 137531
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323652,
-        "upper_90_yen": 601028,
-        "lower_10_yen": 181865
+        "median_yen": 322564,
+        "upper_90_yen": 598695,
+        "lower_10_yen": 181349
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 417244,
-        "upper_90_yen": 849252,
-        "lower_10_yen": 217209
+        "median_yen": 415410,
+        "upper_90_yen": 844882,
+        "lower_10_yen": 216419
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 504487,
-        "upper_90_yen": 1112612,
-        "lower_10_yen": 246146
+        "median_yen": 501762,
+        "upper_90_yen": 1105486,
+        "lower_10_yen": 245068
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 585813,
-        "upper_90_yen": 1388237,
-        "lower_10_yen": 270166
+        "median_yen": 582076,
+        "upper_90_yen": 1377603,
+        "lower_10_yen": 268796
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 661623,
-        "upper_90_yen": 1673805,
-        "lower_10_yen": 290308
+        "median_yen": 656773,
+        "upper_90_yen": 1658893,
+        "lower_10_yen": 288648
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 732290,
-        "upper_90_yen": 1967367,
-        "lower_10_yen": 307332
+        "median_yen": 726246,
+        "upper_90_yen": 1947398,
+        "lower_10_yen": 305390
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 798165,
-        "upper_90_yen": 2267249,
-        "lower_10_yen": 321812
+        "median_yen": 790860,
+        "upper_90_yen": 2241443,
+        "lower_10_yen": 319598
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 859571,
-        "upper_90_yen": 2571992,
-        "lower_10_yen": 334193
+        "median_yen": 850956,
+        "upper_90_yen": 2539574,
+        "lower_10_yen": 331719
       }
     ]
   },
   "seo": {
     "seo_title": "室町ケミカル(4885)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "室町ケミカル(4885)を1株(777円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "室町ケミカル(4885)を1株(790円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小777円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.48%、幾何成長率は-10.76%",
-      "新NISAで月1万円の配当金を得るには4,138株（約3,215,226円）が必要"
+      "最小790円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.47%、幾何成長率は-10.92%",
+      "新NISAで月1万円の配当金を得るには4,138株（約3,269,020円）が必要"
     ],
-    "accumulation_strategy_analysis": "室町ケミカルは単元未満株（S株・かぶミニ等）を利用することで1株（約777円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は859,571円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り3.73%）です。月次95%VaR（最大想定損失率）は-14.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "室町ケミカルは単元未満株（S株・かぶミニ等）を利用することで1株（約790円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は850,956円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り3.67%）です。月次95%VaR（最大想定損失率）は-14.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "室町ケミカルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約777円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約790円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,138株（元本目安：約3,215,226円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,138株（元本目安：約3,269,020円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 777.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 790.0
   }
 }

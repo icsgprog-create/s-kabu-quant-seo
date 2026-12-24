@@ -3,152 +3,152 @@
     "code": "6629",
     "name": "テクノホライゾン",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1087.0,
-    "min_s_kabu_yen": 1087,
-    "unit_lot_yen": 108700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1152.0,
+    "min_s_kabu_yen": 1152,
+    "unit_lot_yen": 115200,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 2.76,
-    "raw_annual_return_pct": 8.27,
-    "capped_annual_return_pct": 8.27,
-    "geometric_growth_pct": -5.9,
-    "annual_volatility_pct": 53.22,
+    "dividend_yield_pct": 2.6,
+    "raw_annual_return_pct": 9.51,
+    "capped_annual_return_pct": 9.51,
+    "geometric_growth_pct": -4.69,
+    "annual_volatility_pct": 53.28,
     "max_drawdown_pct": -61.04,
     "monthly_var_95_pct": -17.51,
-    "sharpe_ratio": -0.08,
-    "quant_score": 25.1,
+    "sharpe_ratio": -0.06,
+    "quant_score": 24.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 434800,
+        "nisa_required_capital_yen": 460800,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 545674
+        "specific_required_capital_yen": 578304
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 2174000,
+        "nisa_required_capital_yen": 2304000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 2728370
+        "specific_required_capital_yen": 2891520
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 4348000,
+        "nisa_required_capital_yen": 4608000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 5456740
+        "specific_required_capital_yen": 5783040
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 13044000,
+        "nisa_required_capital_yen": 13824000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 16370220
+        "specific_required_capital_yen": 17349120
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 21740000,
+        "nisa_required_capital_yen": 23040000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 27282613
+        "specific_required_capital_yen": 28914048
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117983,
-        "upper_90_yen": 192436,
-        "lower_10_yen": 73921
+        "median_yen": 118655,
+        "upper_90_yen": 193729,
+        "lower_10_yen": 74269
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232322,
-        "upper_90_yen": 458765,
-        "lower_10_yen": 123321
+        "median_yen": 234861,
+        "upper_90_yen": 464744,
+        "lower_10_yen": 124415
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 343129,
-        "upper_90_yen": 787342,
-        "lower_10_yen": 160832
+        "median_yen": 348670,
+        "upper_90_yen": 802716,
+        "lower_10_yen": 162885
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 450514,
-        "upper_90_yen": 1174892,
-        "lower_10_yen": 190668
+        "median_yen": 460131,
+        "upper_90_yen": 1205647,
+        "lower_10_yen": 193803
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 554583,
-        "upper_90_yen": 1620090,
-        "lower_10_yen": 215047
+        "median_yen": 569292,
+        "upper_90_yen": 1673496,
+        "lower_10_yen": 219327
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 655437,
-        "upper_90_yen": 2122418,
-        "lower_10_yen": 235331
+        "median_yen": 676201,
+        "upper_90_yen": 2207054,
+        "lower_10_yen": 240786
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 753176,
-        "upper_90_yen": 2681760,
-        "lower_10_yen": 252435
+        "median_yen": 780904,
+        "upper_90_yen": 2807548,
+        "lower_10_yen": 259069
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 847897,
-        "upper_90_yen": 3298219,
-        "lower_10_yen": 267008
+        "median_yen": 883447,
+        "upper_90_yen": 3476460,
+        "lower_10_yen": 274809
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 939692,
-        "upper_90_yen": 3972024,
-        "lower_10_yen": 279527
+        "median_yen": 983874,
+        "upper_90_yen": 4215433,
+        "lower_10_yen": 288472
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1028652,
-        "upper_90_yen": 4703473,
-        "lower_10_yen": 290358
+        "median_yen": 1082230,
+        "upper_90_yen": 5026215,
+        "lower_10_yen": 300416
       }
     ]
   },
   "seo": {
     "seo_title": "テクノホライゾン(6629)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テクノホライゾン(6629)を1株(1,087円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "テクノホライゾン(6629)を1株(1,152円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,087円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.22%、幾何成長率は-5.9%",
-      "新NISAで月1万円の配当金を得るには4,000株（約4,348,000円）が必要"
+      "最小1,152円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.28%、幾何成長率は-4.69%",
+      "新NISAで月1万円の配当金を得るには4,000株（約4,608,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "テクノホライゾンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,087円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,028,652円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り2.76%）です。月次95%VaR（最大想定損失率）は-17.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テクノホライゾンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,152円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,082,230円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り2.6%）です。月次95%VaR（最大想定損失率）は-17.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "テクノホライゾンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,087円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,152円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約4,348,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約4,608,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1087.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1152.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4343",
     "name": "イオンファンタジー",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3690.0,
-    "min_s_kabu_yen": 3690,
-    "unit_lot_yen": 369000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3670.0,
+    "min_s_kabu_yen": 3670,
+    "unit_lot_yen": 367000,
     "dps_yen": 25.0,
     "dividend_yield_pct": 0.68,
-    "raw_annual_return_pct": 14.29,
-    "capped_annual_return_pct": 14.29,
-    "geometric_growth_pct": 7.62,
+    "raw_annual_return_pct": 13.85,
+    "capped_annual_return_pct": 13.85,
+    "geometric_growth_pct": 7.18,
     "annual_volatility_pct": 36.51,
     "max_drawdown_pct": -46.98,
     "monthly_var_95_pct": -15.6,
-    "sharpe_ratio": 0.2,
-    "quant_score": 23.9,
+    "sharpe_ratio": 0.19,
+    "quant_score": 23.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 1771200,
+        "nisa_required_capital_yen": 1761600,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 2225070
+        "specific_required_capital_yen": 2213010
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 8856000,
+        "nisa_required_capital_yen": 8808000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 11114280
+        "specific_required_capital_yen": 11054040
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 17712000,
+        "nisa_required_capital_yen": 17616000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 22228560
+        "specific_required_capital_yen": 22108080
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 53136000,
+        "nisa_required_capital_yen": 52848000,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 66685680
+        "specific_required_capital_yen": 66324240
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 88560000,
+        "nisa_required_capital_yen": 88080000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 111139110
+        "specific_required_capital_yen": 110536730
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125554,
-        "upper_90_yen": 175799,
-        "lower_10_yen": 90582
+        "median_yen": 125253,
+        "upper_90_yen": 175346,
+        "lower_10_yen": 90381
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261974,
-        "upper_90_yen": 419743,
-        "lower_10_yen": 167099
+        "median_yen": 260753,
+        "upper_90_yen": 417605,
+        "lower_10_yen": 166395
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 410200,
-        "upper_90_yen": 732501,
-        "lower_10_yen": 237474
+        "median_yen": 407337,
+        "upper_90_yen": 726843,
+        "lower_10_yen": 236003
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 571253,
-        "upper_90_yen": 1121315,
-        "lower_10_yen": 304271
+        "median_yen": 565912,
+        "upper_90_yen": 1109600,
+        "lower_10_yen": 301784
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 746245,
-        "upper_90_yen": 1596018,
-        "lower_10_yen": 368843
+        "median_yen": 737459,
+        "upper_90_yen": 1574862,
+        "lower_10_yen": 365098
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 936381,
-        "upper_90_yen": 2168502,
-        "lower_10_yen": 432044
+        "median_yen": 923039,
+        "upper_90_yen": 2133505,
+        "lower_10_yen": 426798
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1142972,
-        "upper_90_yen": 2852678,
-        "lower_10_yen": 494468
+        "median_yen": 1123800,
+        "upper_90_yen": 2798220,
+        "lower_10_yen": 487475
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1367442,
-        "upper_90_yen": 3664601,
-        "lower_10_yen": 556564
+        "median_yen": 1340984,
+        "upper_90_yen": 3583598,
+        "lower_10_yen": 547570
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1611338,
-        "upper_90_yen": 4622670,
-        "lower_10_yen": 618686
+        "median_yen": 1575935,
+        "upper_90_yen": 4506289,
+        "lower_10_yen": 607429
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1876342,
-        "upper_90_yen": 5747884,
-        "lower_10_yen": 681127
+        "median_yen": 1830105,
+        "upper_90_yen": 5585216,
+        "lower_10_yen": 667334
       }
     ]
   },
   "seo": {
     "seo_title": "イオンファンタジー(4343)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "イオンファンタジー(4343)を1株(3,690円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "イオンファンタジー(4343)を1株(3,670円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,690円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.51%、幾何成長率は7.62%",
-      "新NISAで月1万円の配当金を得るには4,800株（約17,712,000円）が必要"
+      "最小3,670円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.51%、幾何成長率は7.18%",
+      "新NISAで月1万円の配当金を得るには4,800株（約17,616,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "イオンファンタジーは単元未満株（S株・かぶミニ等）を利用することで1株（約3,690円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,876,342円となっています。",
+    "accumulation_strategy_analysis": "イオンファンタジーは単元未満株（S株・かぶミニ等）を利用することで1株（約3,670円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,830,105円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り0.68%）です。月次95%VaR（最大想定損失率）は-15.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "イオンファンタジーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,690円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,670円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約17,712,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約17,616,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3690.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3670.0
   }
 }

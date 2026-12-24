@@ -3,152 +3,152 @@
     "code": "7983",
     "name": "ミロク",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1055.0,
-    "min_s_kabu_yen": 1055,
-    "unit_lot_yen": 105500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1053.0,
+    "min_s_kabu_yen": 1053,
+    "unit_lot_yen": 105300,
     "dps_yen": 10.0,
     "dividend_yield_pct": 0.95,
-    "raw_annual_return_pct": -6.93,
-    "capped_annual_return_pct": -6.93,
-    "geometric_growth_pct": -10.65,
-    "annual_volatility_pct": 27.26,
+    "raw_annual_return_pct": -7.05,
+    "capped_annual_return_pct": -7.05,
+    "geometric_growth_pct": -10.76,
+    "annual_volatility_pct": 27.25,
     "max_drawdown_pct": -44.67,
     "monthly_var_95_pct": -10.7,
-    "sharpe_ratio": -0.39,
+    "sharpe_ratio": -0.4,
     "quant_score": 25.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1266000,
+        "nisa_required_capital_yen": 1263600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1588830
+        "specific_required_capital_yen": 1585818
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6330000,
+        "nisa_required_capital_yen": 6318000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 7944150
+        "specific_required_capital_yen": 7929090
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 12660000,
+        "nisa_required_capital_yen": 12636000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 15888300
+        "specific_required_capital_yen": 15858180
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 37980000,
+        "nisa_required_capital_yen": 37908000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 47662790
+        "specific_required_capital_yen": 47572434
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 63300000,
+        "nisa_required_capital_yen": 63180000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 79438335
+        "specific_required_capital_yen": 79287741
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113901,
-        "upper_90_yen": 145744,
-        "lower_10_yen": 89527
+        "median_yen": 113834,
+        "upper_90_yen": 145654,
+        "lower_10_yen": 89476
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 217272,
-        "upper_90_yen": 304883,
-        "lower_10_yen": 156784
+        "median_yen": 217030,
+        "upper_90_yen": 304520,
+        "lower_10_yen": 156621
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 311086,
-        "upper_90_yen": 468395,
-        "lower_10_yen": 210663
+        "median_yen": 310580,
+        "upper_90_yen": 467570,
+        "lower_10_yen": 210350
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 396226,
-        "upper_90_yen": 632532,
-        "lower_10_yen": 254858
+        "median_yen": 395388,
+        "upper_90_yen": 631063,
+        "lower_10_yen": 254374
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 473494,
-        "upper_90_yen": 795069,
-        "lower_10_yen": 291611
+        "median_yen": 472270,
+        "upper_90_yen": 792783,
+        "lower_10_yen": 290944
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 543619,
-        "upper_90_yen": 954542,
-        "lower_10_yen": 322461
+        "median_yen": 541966,
+        "upper_90_yen": 951280,
+        "lower_10_yen": 321606
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 607260,
-        "upper_90_yen": 1109950,
-        "lower_10_yen": 348533
+        "median_yen": 605149,
+        "upper_90_yen": 1105564,
+        "lower_10_yen": 347490
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 665018,
-        "upper_90_yen": 1260599,
-        "lower_10_yen": 370684
+        "median_yen": 662427,
+        "upper_90_yen": 1254958,
+        "lower_10_yen": 369458
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 717435,
-        "upper_90_yen": 1406015,
-        "lower_10_yen": 389584
+        "median_yen": 714352,
+        "upper_90_yen": 1399004,
+        "lower_10_yen": 388181
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 765006,
-        "upper_90_yen": 1545885,
-        "lower_10_yen": 405768
+        "median_yen": 761424,
+        "upper_90_yen": 1537403,
+        "lower_10_yen": 404195
       }
     ]
   },
   "seo": {
     "seo_title": "ミロク(7983)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ミロク(7983)を1株(1,055円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ミロク(7983)を1株(1,053円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,055円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.26%、幾何成長率は-10.65%",
-      "新NISAで月1万円の配当金を得るには12,000株（約12,660,000円）が必要"
+      "最小1,053円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.25%、幾何成長率は-10.76%",
+      "新NISAで月1万円の配当金を得るには12,000株（約12,636,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ミロクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,055円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は765,006円となっています。",
+    "accumulation_strategy_analysis": "ミロクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,053円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は761,424円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.95%）です。月次95%VaR（最大想定損失率）は-10.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ミロクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,055円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,053円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約12,660,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約12,636,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1055.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1053.0
   }
 }

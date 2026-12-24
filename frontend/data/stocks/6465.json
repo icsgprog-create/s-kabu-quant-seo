@@ -3,152 +3,152 @@
     "code": "6465",
     "name": "ホシザキ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 5416.0,
-    "min_s_kabu_yen": 5416,
-    "unit_lot_yen": 541600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 5460.0,
+    "min_s_kabu_yen": 5460,
+    "unit_lot_yen": 546000,
     "dps_yen": 120.0,
-    "dividend_yield_pct": 2.22,
-    "raw_annual_return_pct": 6.42,
-    "capped_annual_return_pct": 6.42,
-    "geometric_growth_pct": 2.53,
+    "dividend_yield_pct": 2.2,
+    "raw_annual_return_pct": 6.65,
+    "capped_annual_return_pct": 6.65,
+    "geometric_growth_pct": 2.76,
     "annual_volatility_pct": 27.9,
     "max_drawdown_pct": -34.8,
     "monthly_var_95_pct": -10.8,
-    "sharpe_ratio": 0.13,
+    "sharpe_ratio": 0.14,
     "quant_score": 43.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 100,
-        "nisa_required_capital_yen": 541600,
+        "nisa_required_capital_yen": 546000,
         "specific_required_shares": 126,
-        "specific_required_capital_yen": 682416
+        "specific_required_capital_yen": 687960
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 2708000,
+        "nisa_required_capital_yen": 2730000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 3401248
+        "specific_required_capital_yen": 3428880
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 5416000,
+        "nisa_required_capital_yen": 5460000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 6797080
+        "specific_required_capital_yen": 6852300
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 16248000,
+        "nisa_required_capital_yen": 16380000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 20391240
+        "specific_required_capital_yen": 20556900
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 27080000,
+        "nisa_required_capital_yen": 27300000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 33985400
+        "specific_required_capital_yen": 34261500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123137,
-        "upper_90_yen": 158984,
-        "lower_10_yen": 95939
+        "median_yen": 123280,
+        "upper_90_yen": 159180,
+        "lower_10_yen": 96045
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252258,
-        "upper_90_yen": 360146,
-        "lower_10_yen": 178965
+        "median_yen": 252829,
+        "upper_90_yen": 361017,
+        "lower_10_yen": 179341
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 387657,
-        "upper_90_yen": 599562,
-        "lower_10_yen": 255617
+        "median_yen": 388966,
+        "upper_90_yen": 601753,
+        "lower_10_yen": 256407
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 529636,
-        "upper_90_yen": 877850,
-        "lower_10_yen": 328108
+        "median_yen": 532025,
+        "upper_90_yen": 882173,
+        "lower_10_yen": 329445
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 678517,
-        "upper_90_yen": 1196868,
-        "lower_10_yen": 397628
+        "median_yen": 682359,
+        "upper_90_yen": 1204325,
+        "lower_10_yen": 399640
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 834634,
-        "upper_90_yen": 1559153,
-        "lower_10_yen": 464935
+        "median_yen": 840338,
+        "upper_90_yen": 1570953,
+        "lower_10_yen": 467745
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 998340,
-        "upper_90_yen": 1967731,
-        "lower_10_yen": 530554
+        "median_yen": 1006350,
+        "upper_90_yen": 1985313,
+        "lower_10_yen": 534284
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1170003,
-        "upper_90_yen": 2426039,
-        "lower_10_yen": 594875
+        "median_yen": 1180803,
+        "upper_90_yen": 2451105,
+        "lower_10_yen": 599645
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1350011,
-        "upper_90_yen": 2937906,
-        "lower_10_yen": 658197
+        "median_yen": 1364128,
+        "upper_90_yen": 2972444,
+        "lower_10_yen": 664129
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1538768,
-        "upper_90_yen": 3507537,
-        "lower_10_yen": 720762
+        "median_yen": 1556774,
+        "upper_90_yen": 3553858,
+        "lower_10_yen": 727979
       }
     ]
   },
   "seo": {
     "seo_title": "ホシザキ(6465)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ホシザキ(6465)を1株(5,416円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ホシザキ(6465)を1株(5,460円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小5,416円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.9%、幾何成長率は2.53%",
-      "新NISAで月1万円の配当金を得るには1,000株（約5,416,000円）が必要"
+      "最小5,460円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.9%、幾何成長率は2.76%",
+      "新NISAで月1万円の配当金を得るには1,000株（約5,460,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ホシザキは単元未満株（S株・かぶミニ等）を利用することで1株（約5,416円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,538,768円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り2.22%）です。月次95%VaR（最大想定損失率）は-10.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ホシザキは単元未満株（S株・かぶミニ等）を利用することで1株（約5,460円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,556,774円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り2.2%）です。月次95%VaR（最大想定損失率）は-10.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ホシザキは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約5,416円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約5,460円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約5,416,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約5,460,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 5416.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 5460.0
   }
 }

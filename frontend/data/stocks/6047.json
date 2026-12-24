@@ -3,13 +3,13 @@
     "code": "6047",
     "name": "Ｇｕｎｏｓｙ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 300.0,
-    "min_s_kabu_yen": 300,
-    "unit_lot_yen": 30000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 305.0,
+    "min_s_kabu_yen": 305,
+    "unit_lot_yen": 30500,
     "dps_yen": 22.0,
-    "dividend_yield_pct": 7.33,
-    "raw_annual_return_pct": -19.65,
+    "dividend_yield_pct": 7.21,
+    "raw_annual_return_pct": -19.74,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -26.95,
     "annual_volatility_pct": 48.89,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 163800,
+        "nisa_required_capital_yen": 166530,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 205500
+        "specific_required_capital_yen": 208925
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 818400,
+        "nisa_required_capital_yen": 832040,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 1026900
+        "specific_required_capital_yen": 1044015
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 1636500,
+        "nisa_required_capital_yen": 1663775,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 2053800
+        "specific_required_capital_yen": 2088030
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 16364,
-        "nisa_required_capital_yen": 4909200,
+        "nisa_required_capital_yen": 4991020,
         "specific_required_shares": 20536,
-        "specific_required_capital_yen": 6160800
+        "specific_required_capital_yen": 6263480
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 27273,
-        "nisa_required_capital_yen": 8181900,
+        "nisa_required_capital_yen": 8318265,
         "specific_required_shares": 34226,
-        "specific_required_capital_yen": 10267800
+        "specific_required_capital_yen": 10438930
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 108075,
-        "upper_90_yen": 168210,
-        "lower_10_yen": 70734
+        "median_yen": 108007,
+        "upper_90_yen": 168092,
+        "lower_10_yen": 70696
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 196898,
-        "upper_90_yen": 360631,
-        "lower_10_yen": 111957
+        "median_yen": 196670,
+        "upper_90_yen": 360150,
+        "lower_10_yen": 111847
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 269898,
-        "upper_90_yen": 558211,
-        "lower_10_yen": 139015
+        "median_yen": 269452,
+        "upper_90_yen": 557122,
+        "lower_10_yen": 138827
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 329895,
-        "upper_90_yen": 752797,
-        "lower_10_yen": 157557
+        "median_yen": 329199,
+        "upper_90_yen": 750878,
+        "lower_10_yen": 157293
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 379205,
-        "upper_90_yen": 939813,
-        "lower_10_yen": 170581
+        "median_yen": 378244,
+        "upper_90_yen": 936873,
+        "lower_10_yen": 170249
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 419730,
-        "upper_90_yen": 1116600,
-        "lower_10_yen": 179885
+        "median_yen": 418505,
+        "upper_90_yen": 1112486,
+        "lower_10_yen": 179493
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 453037,
-        "upper_90_yen": 1281692,
-        "lower_10_yen": 186613
+        "median_yen": 451556,
+        "upper_90_yen": 1276285,
+        "lower_10_yen": 186170
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 480411,
-        "upper_90_yen": 1434408,
-        "lower_10_yen": 191525
+        "median_yen": 478686,
+        "upper_90_yen": 1427625,
+        "lower_10_yen": 191039
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 502909,
-        "upper_90_yen": 1574603,
-        "lower_10_yen": 195138
+        "median_yen": 500958,
+        "upper_90_yen": 1566391,
+        "lower_10_yen": 194616
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 521399,
-        "upper_90_yen": 1702493,
-        "lower_10_yen": 197814
+        "median_yen": 519240,
+        "upper_90_yen": 1692826,
+        "lower_10_yen": 197262
       }
     ]
   },
   "seo": {
     "seo_title": "Ｇｕｎｏｓｙ(6047)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "Ｇｕｎｏｓｙ(6047)を1株(300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "Ｇｕｎｏｓｙ(6047)を1株(305円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小300円（1株）から単元未満株で購入可能",
+      "最小305円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは48.89%、幾何成長率は-26.95%",
-      "新NISAで月1万円の配当金を得るには5,455株（約1,636,500円）が必要"
+      "新NISAで月1万円の配当金を得るには5,455株（約1,663,775円）が必要"
     ],
-    "accumulation_strategy_analysis": "Ｇｕｎｏｓｙは単元未満株（S株・かぶミニ等）を利用することで1株（約300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は521,399円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り7.33%）です。月次95%VaR（最大想定損失率）は-19.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "Ｇｕｎｏｓｙは単元未満株（S株・かぶミニ等）を利用することで1株（約305円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は519,240円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り7.21%）です。月次95%VaR（最大想定損失率）は-19.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "Ｇｕｎｏｓｙは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約300円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約305円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約1,636,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約1,663,775円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 300.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 305.0
   }
 }

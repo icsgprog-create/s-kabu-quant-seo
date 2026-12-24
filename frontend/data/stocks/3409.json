@@ -3,13 +3,13 @@
     "code": "3409",
     "name": "北紡",
     "sector": "繊維製品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 67.0,
     "min_s_kabu_yen": 67,
     "unit_lot_yen": 6700,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -15.5,
+    "raw_annual_return_pct": -15.78,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -27.8,
     "annual_volatility_pct": 50.6,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103553,
-        "upper_90_yen": 163218,
-        "lower_10_yen": 67020
+        "median_yen": 103554,
+        "upper_90_yen": 163213,
+        "lower_10_yen": 67023
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 181971,
-        "upper_90_yen": 337470,
-        "lower_10_yen": 102514
+        "median_yen": 181975,
+        "upper_90_yen": 337460,
+        "lower_10_yen": 102520
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 241355,
-        "upper_90_yen": 503683,
-        "lower_10_yen": 123803
+        "median_yen": 241361,
+        "upper_90_yen": 503668,
+        "lower_10_yen": 123812
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 286324,
-        "upper_90_yen": 655501,
-        "lower_10_yen": 137156
+        "median_yen": 286334,
+        "upper_90_yen": 655482,
+        "lower_10_yen": 137168
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 320378,
-        "upper_90_yen": 790701,
-        "lower_10_yen": 145750
+        "median_yen": 320391,
+        "upper_90_yen": 790679,
+        "lower_10_yen": 145763
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 346166,
-        "upper_90_yen": 909051,
-        "lower_10_yen": 151378
+        "median_yen": 346182,
+        "upper_90_yen": 909028,
+        "lower_10_yen": 151393
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 365695,
-        "upper_90_yen": 1011349,
-        "lower_10_yen": 155111
+        "median_yen": 365713,
+        "upper_90_yen": 1011326,
+        "lower_10_yen": 155127
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 380483,
-        "upper_90_yen": 1098908,
-        "lower_10_yen": 157612
+        "median_yen": 380504,
+        "upper_90_yen": 1098887,
+        "lower_10_yen": 157628
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 391682,
-        "upper_90_yen": 1173261,
-        "lower_10_yen": 159300
+        "median_yen": 391705,
+        "upper_90_yen": 1173242,
+        "lower_10_yen": 159317
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 400163,
-        "upper_90_yen": 1235989,
-        "lower_10_yen": 160448
+        "median_yen": 400187,
+        "upper_90_yen": 1235972,
+        "lower_10_yen": 160465
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは50.6%、幾何成長率は-27.8%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "北紡は単元未満株（S株・かぶミニ等）を利用することで1株（約67円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は400,163円となっています。",
+    "accumulation_strategy_analysis": "北紡は単元未満株（S株・かぶミニ等）を利用することで1株（約67円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は400,187円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 67.0
   }
 }

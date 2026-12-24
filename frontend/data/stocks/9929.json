@@ -3,20 +3,20 @@
     "code": "9929",
     "name": "平和紙業",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 474.0,
     "min_s_kabu_yen": 474,
     "unit_lot_yen": 47400,
     "dps_yen": 12.0,
     "dividend_yield_pct": 2.53,
-    "raw_annual_return_pct": 5.23,
-    "capped_annual_return_pct": 5.23,
-    "geometric_growth_pct": 4.16,
-    "annual_volatility_pct": 14.6,
+    "raw_annual_return_pct": 5.52,
+    "capped_annual_return_pct": 5.52,
+    "geometric_growth_pct": 4.46,
+    "annual_volatility_pct": 14.58,
     "max_drawdown_pct": -13.47,
     "monthly_var_95_pct": -3.68,
-    "sharpe_ratio": 0.39,
-    "quant_score": 65.0,
+    "sharpe_ratio": 0.41,
+    "quant_score": 65.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124455,
-        "upper_90_yen": 142186,
-        "lower_10_yen": 109111
+        "median_yen": 124655,
+        "upper_90_yen": 142400,
+        "lower_10_yen": 109298
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257526,
-        "upper_90_yen": 309988,
-        "lower_10_yen": 214691
+        "median_yen": 258333,
+        "upper_90_yen": 310930,
+        "lower_10_yen": 215383
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 399812,
-        "upper_90_yen": 501712,
-        "lower_10_yen": 320317
+        "median_yen": 401689,
+        "upper_90_yen": 504038,
+        "lower_10_yen": 321833
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 551950,
-        "upper_90_yen": 718065,
-        "lower_10_yen": 427321
+        "median_yen": 555421,
+        "upper_90_yen": 722583,
+        "lower_10_yen": 429996
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 714621,
-        "upper_90_yen": 960447,
-        "lower_10_yen": 536513
+        "median_yen": 720281,
+        "upper_90_yen": 968128,
+        "lower_10_yen": 540702
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 888556,
-        "upper_90_yen": 1230653,
-        "lower_10_yen": 648492
+        "median_yen": 897076,
+        "upper_90_yen": 1242654,
+        "lower_10_yen": 654572
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1074535,
-        "upper_90_yen": 1530785,
-        "lower_10_yen": 763748
+        "median_yen": 1086668,
+        "upper_90_yen": 1548471,
+        "lower_10_yen": 772124
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1273390,
-        "upper_90_yen": 1863218,
-        "lower_10_yen": 882711
+        "median_yen": 1289984,
+        "upper_90_yen": 1888185,
+        "lower_10_yen": 893819
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1486015,
-        "upper_90_yen": 2230594,
-        "lower_10_yen": 1005780
+        "median_yen": 1508018,
+        "upper_90_yen": 2264700,
+        "lower_10_yen": 1020089
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1713361,
-        "upper_90_yen": 2635823,
-        "lower_10_yen": 1133339
+        "median_yen": 1741835,
+        "upper_90_yen": 2681217,
+        "lower_10_yen": 1151355
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "平和紙業(9929)を1株(474円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小474円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは14.6%、幾何成長率は4.16%",
+      "過去5年の年率ボラティリティは14.58%、幾何成長率は4.46%",
       "新NISAで月1万円の配当金を得るには10,000株（約4,740,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "平和紙業は単元未満株（S株・かぶミニ等）を利用することで1株（約474円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,713,361円となっています。",
+    "accumulation_strategy_analysis": "平和紙業は単元未満株（S株・かぶミニ等）を利用することで1株（約474円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,741,835円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.0円（利回り2.53%）です。月次95%VaR（最大想定損失率）は-3.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 474.0
   }
 }

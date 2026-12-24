@@ -3,152 +3,153 @@
     "code": "8125",
     "name": "ワキタ",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1967.0,
-    "min_s_kabu_yen": 1967,
-    "unit_lot_yen": 196700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1986.0,
+    "min_s_kabu_yen": 1986,
+    "unit_lot_yen": 198600,
     "dps_yen": 150.0,
-    "dividend_yield_pct": 7.63,
-    "raw_annual_return_pct": 17.43,
-    "capped_annual_return_pct": 17.43,
-    "geometric_growth_pct": 15.16,
+    "dividend_yield_pct": 7.55,
+    "raw_annual_return_pct": 17.62,
+    "capped_annual_return_pct": 17.62,
+    "geometric_growth_pct": 15.35,
     "annual_volatility_pct": 21.31,
     "max_drawdown_pct": -20.61,
     "monthly_var_95_pct": -7.23,
-    "sharpe_ratio": 1.02,
+    "sharpe_ratio": 1.03,
     "quant_score": 93.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 80,
-        "nisa_required_capital_yen": 157360,
+        "nisa_required_capital_yen": 158880,
         "specific_required_shares": 101,
-        "specific_required_capital_yen": 198667
+        "specific_required_capital_yen": 200586
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 786800,
+        "nisa_required_capital_yen": 794400,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 987434
+        "specific_required_capital_yen": 996972
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 1573600,
+        "nisa_required_capital_yen": 1588800,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 1974868
+        "specific_required_capital_yen": 1993944
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 4720800,
+        "nisa_required_capital_yen": 4766400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 5924604
+        "specific_required_capital_yen": 5981832
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 7868000,
+        "nisa_required_capital_yen": 7944000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 9874340
+        "specific_required_capital_yen": 9969720
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 136053,
-        "upper_90_yen": 165786,
-        "lower_10_yen": 112034
+        "median_yen": 136144,
+        "upper_90_yen": 165906,
+        "lower_10_yen": 112103
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 306919,
-        "upper_90_yen": 405888,
-        "lower_10_yen": 233752
+        "median_yen": 307329,
+        "upper_90_yen": 406472,
+        "lower_10_yen": 234039
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 521506,
-        "upper_90_yen": 737954,
-        "lower_10_yen": 372505
+        "median_yen": 522572,
+        "upper_90_yen": 739583,
+        "lower_10_yen": 373205
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 790999,
-        "upper_90_yen": 1189048,
-        "lower_10_yen": 533577
+        "median_yen": 793212,
+        "upper_90_yen": 1192640,
+        "lower_10_yen": 534947
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1129449,
-        "upper_90_yen": 1795415,
-        "lower_10_yen": 722550
+        "median_yen": 1133509,
+        "upper_90_yen": 1802381,
+        "lower_10_yen": 724931
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1554500,
-        "upper_90_yen": 2604690,
-        "lower_10_yen": 945859
+        "median_yen": 1561389,
+        "upper_90_yen": 2617138,
+        "lower_10_yen": 949699
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2088310,
-        "upper_90_yen": 3679085,
-        "lower_10_yen": 1211144
+        "median_yen": 2099393,
+        "upper_90_yen": 3700114,
+        "lower_10_yen": 1217035
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2758709,
-        "upper_90_yen": 5099615,
-        "lower_10_yen": 1527593
+        "median_yen": 2775866,
+        "upper_90_yen": 5133709,
+        "lower_10_yen": 1536308
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3600646,
-        "upper_90_yen": 6971591,
-        "lower_10_yen": 1906330
+        "median_yen": 3626446,
+        "upper_90_yen": 7025173,
+        "lower_10_yen": 1918877
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4658013,
-        "upper_90_yen": 9431728,
-        "lower_10_yen": 2360859
+        "median_yen": 4695942,
+        "upper_90_yen": 9513908,
+        "lower_10_yen": 2378551
       }
     ]
   },
   "seo": {
-    "seo_title": "ワキタ(8125)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ワキタ(8125)を1株(1,967円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8125",
+    "seo_title": "ワキタ(8125)の超高配当7.55%と単元未満株・新NISA積立分析",
+    "meta_description": "ワキタ(8125)の定量データ詳細。配当利回り7.55%、年間配当150円の魅力と年率ボラティリティ21.31%のリスク指標を検証。",
     "summary_points": [
-      "最小1,967円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.31%、幾何成長率は15.16%",
-      "新NISAで月1万円の配当金を得るには800株（約1,573,600円）が必要"
+      "単元未満株で1株約1,986円から投資可能",
+      "配当利回り7.55%、年間配当金150.0円の高水準",
+      "10年積立中央値約469.6万円、幾何成長率15.35%"
     ],
-    "accumulation_strategy_analysis": "ワキタは単元未満株（S株・かぶミニ等）を利用することで1株（約1,967円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,658,013円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり150.0円（利回り7.63%）です。月次95%VaR（最大想定損失率）は-7.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株約1,986円から購入可能です。月1万円積立シミュレーションでは、10年間で元本約158.9万円(800株)の投資に対し、中央値資産額は約469.6万円と推計されます。成長性とインカムが組み合わさった推移を示しています。",
+    "dividend_and_risk_commentary": "配当利回り7.55%は極めて高い水準ですが、年率ボラティリティ21.31%、月次VaR(95%)は-7.23%と変動幅が大きいです。業績サイクルの影響を受けやすいため、減配リスクへの備えが不可欠です。",
     "faqs": [
       {
-        "question": "ワキタは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,967円から購入可能です。"
+        "question": "配当金は1株あたりいくらですか？",
+        "answer": "年間配当金は150.0円、配当利回りは約7.55%となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、800株（元本目安：約1,573,600円）が必要です。"
+        "question": "価格変動リスクはどの程度ですか？",
+        "answer": "年率ボラティリティは21.31%、月次VaR(95%)は-7.23%と市場平均に比べやや高めのリスク特性です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1967.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1986.0
   }
 }

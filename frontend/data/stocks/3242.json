@@ -3,152 +3,153 @@
     "code": "3242",
     "name": "アーバネットコーポレーション",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 534.0,
-    "min_s_kabu_yen": 534,
-    "unit_lot_yen": 53400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 536.0,
+    "min_s_kabu_yen": 536,
+    "unit_lot_yen": 53600,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 4.49,
-    "raw_annual_return_pct": 16.66,
-    "capped_annual_return_pct": 16.66,
-    "geometric_growth_pct": 15.12,
+    "dividend_yield_pct": 4.48,
+    "raw_annual_return_pct": 16.67,
+    "capped_annual_return_pct": 16.67,
+    "geometric_growth_pct": 15.13,
     "annual_volatility_pct": 17.55,
     "max_drawdown_pct": -24.88,
     "monthly_var_95_pct": -4.4,
     "sharpe_ratio": 1.06,
-    "quant_score": 93.4,
+    "quant_score": 93.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 267000,
+        "nisa_required_capital_yen": 268000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 335352
+        "specific_required_capital_yen": 336608
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 1335000,
+        "nisa_required_capital_yen": 1340000,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 1675692
+        "specific_required_capital_yen": 1681968
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 2670000,
+        "nisa_required_capital_yen": 2680000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 3350850
+        "specific_required_capital_yen": 3363400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 8010000,
+        "nisa_required_capital_yen": 8040000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 10052550
+        "specific_required_capital_yen": 10090200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 13350000,
+        "nisa_required_capital_yen": 13400000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 16753716
+        "specific_required_capital_yen": 16816464
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133666,
-        "upper_90_yen": 157189,
-        "lower_10_yen": 113926
+        "median_yen": 133660,
+        "upper_90_yen": 157181,
+        "lower_10_yen": 113921
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 296301,
-        "upper_90_yen": 372345,
-        "lower_10_yen": 236946
+        "median_yen": 296274,
+        "upper_90_yen": 372311,
+        "lower_10_yen": 236925
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 494184,
-        "upper_90_yen": 655795,
-        "lower_10_yen": 375150
+        "median_yen": 494117,
+        "upper_90_yen": 655703,
+        "lower_10_yen": 375100
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 734955,
-        "upper_90_yen": 1023728,
-        "lower_10_yen": 532754
+        "median_yen": 734818,
+        "upper_90_yen": 1023531,
+        "lower_10_yen": 532658
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1027909,
-        "upper_90_yen": 1497194,
-        "lower_10_yen": 714059
+        "median_yen": 1027663,
+        "upper_90_yen": 1496824,
+        "lower_10_yen": 713895
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1384354,
-        "upper_90_yen": 2102877,
-        "lower_10_yen": 923867
+        "median_yen": 1383949,
+        "upper_90_yen": 2102236,
+        "lower_10_yen": 923609
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1818053,
-        "upper_90_yen": 2874333,
-        "lower_10_yen": 1167724
+        "median_yen": 1817417,
+        "upper_90_yen": 2873285,
+        "lower_10_yen": 1167335
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2345748,
-        "upper_90_yen": 3853618,
-        "lower_10_yen": 1452116
+        "median_yen": 2344789,
+        "upper_90_yen": 3851975,
+        "lower_10_yen": 1451551
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2987812,
-        "upper_90_yen": 5093336,
-        "lower_10_yen": 1784688
+        "median_yen": 2986407,
+        "upper_90_yen": 5090838,
+        "lower_10_yen": 1783891
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3769030,
-        "upper_90_yen": 6659204,
-        "lower_10_yen": 2174484
+        "median_yen": 3767020,
+        "upper_90_yen": 6655502,
+        "lower_10_yen": 2173383
       }
     ]
   },
   "seo": {
-    "seo_title": "アーバネットコーポレーション(3242)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アーバネットコーポレーション(3242)を1株(534円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3242",
+    "seo_title": "アーバネットコーポレーション(3242)の500円台高配当と積立データ",
+    "meta_description": "アーバネットコーポレーション(3242)の定量指標。ワンコインで買える株価536円、配当利回り4.48%、幾何成長率15.13%のデータ分析。",
     "summary_points": [
-      "最小534円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.55%、幾何成長率は15.12%",
-      "新NISAで月1万円の配当金を得るには5,000株（約2,670,000円）が必要"
+      "1株約536円のワンコイン水準から取引可能",
+      "配当利回り4.48%、年間配当24.0円",
+      "幾何成長率15.13%、10年積立中央値約376.7万円"
     ],
-    "accumulation_strategy_analysis": "アーバネットコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約534円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,769,030円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り4.49%）です。月次95%VaR（最大想定損失率）は-4.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株約536円と投資しやすい価格帯です。月1万円を10年積み立てた場合、5,000株(元本約268.0万円)に達し、中央値試算は約376.7万円となります。高い幾何成長率(15.13%)が資産形成効果を押し上げています。",
+    "dividend_and_risk_commentary": "年率ボラティリティは17.55%、月次VaR(95%)は-4.40%です。配当利回りは4.48%と良好で、低単価であるため端株配当再投資を効率よく行いやすい特性を持っています。",
     "faqs": [
       {
-        "question": "アーバネットコーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約534円から購入可能です。"
+        "question": "投資初心者でも買いやすい単価ですか？",
+        "answer": "1株あたり約536円から投資できるため、少額から始めやすい銘柄です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約2,670,000円）が必要です。"
+        "question": "10年積立での想定株数は？",
+        "answer": "月1万円の投資で10年間に約5,000株を積み上げられる計算です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 534.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 536.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3140",
     "name": "ＢＲＵＮＯ",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1019.0,
-    "min_s_kabu_yen": 1019,
-    "unit_lot_yen": 101900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1020.0,
+    "min_s_kabu_yen": 1020,
+    "unit_lot_yen": 102000,
     "dps_yen": 11.5,
     "dividend_yield_pct": 1.13,
-    "raw_annual_return_pct": 3.73,
-    "capped_annual_return_pct": 3.73,
-    "geometric_growth_pct": 3.28,
+    "raw_annual_return_pct": 3.75,
+    "capped_annual_return_pct": 3.75,
+    "geometric_growth_pct": 3.3,
     "annual_volatility_pct": 9.49,
     "max_drawdown_pct": -13.79,
     "monthly_var_95_pct": -4.27,
     "sharpe_ratio": 0.36,
-    "quant_score": 53.0,
+    "quant_score": 53.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1044,
-        "nisa_required_capital_yen": 1063836,
+        "nisa_required_capital_yen": 1064880,
         "specific_required_shares": 1310,
-        "specific_required_capital_yen": 1334890
+        "specific_required_capital_yen": 1336200
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 5317142,
+        "nisa_required_capital_yen": 5322360,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 6672412
+        "specific_required_capital_yen": 6678960
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 10435,
-        "nisa_required_capital_yen": 10633265,
+        "nisa_required_capital_yen": 10643700,
         "specific_required_shares": 13096,
-        "specific_required_capital_yen": 13344824
+        "specific_required_capital_yen": 13357920
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 31305,
-        "nisa_required_capital_yen": 31899795,
+        "nisa_required_capital_yen": 31931100,
         "specific_required_shares": 39286,
-        "specific_required_capital_yen": 40032434
+        "specific_required_capital_yen": 40071720
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 52174,
-        "nisa_required_capital_yen": 53165306,
+        "nisa_required_capital_yen": 53217480,
         "specific_required_shares": 65476,
-        "specific_required_capital_yen": 66720044
+        "specific_required_capital_yen": 66785520
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122913,
-        "upper_90_yen": 133986,
-        "lower_10_yen": 112832
+        "median_yen": 122925,
+        "upper_90_yen": 134000,
+        "lower_10_yen": 112843
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251371,
-        "upper_90_yen": 283329,
-        "lower_10_yen": 223348
+        "median_yen": 251420,
+        "upper_90_yen": 283387,
+        "lower_10_yen": 223390
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 385624,
-        "upper_90_yen": 446296,
-        "lower_10_yen": 333960
+        "median_yen": 385737,
+        "upper_90_yen": 446431,
+        "lower_10_yen": 334055
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 525934,
-        "upper_90_yen": 622696,
-        "lower_10_yen": 445574
+        "median_yen": 526140,
+        "upper_90_yen": 622947,
+        "lower_10_yen": 445742
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 672574,
-        "upper_90_yen": 812734,
-        "lower_10_yen": 558735
+        "median_yen": 672904,
+        "upper_90_yen": 813146,
+        "lower_10_yen": 558998
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 825830,
-        "upper_90_yen": 1016809,
-        "lower_10_yen": 673833
+        "median_yen": 826318,
+        "upper_90_yen": 1017433,
+        "lower_10_yen": 674214
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 986001,
-        "upper_90_yen": 1235442,
-        "lower_10_yen": 791179
+        "median_yen": 986683,
+        "upper_90_yen": 1236332,
+        "lower_10_yen": 791703
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1153397,
-        "upper_90_yen": 1469241,
-        "lower_10_yen": 911037
+        "median_yen": 1154314,
+        "upper_90_yen": 1470459,
+        "lower_10_yen": 911729
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1328345,
-        "upper_90_yen": 1718888,
-        "lower_10_yen": 1033642
+        "median_yen": 1329540,
+        "upper_90_yen": 1720504,
+        "lower_10_yen": 1034529
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1511186,
-        "upper_90_yen": 1985132,
-        "lower_10_yen": 1159211
+        "median_yen": 1512706,
+        "upper_90_yen": 1987221,
+        "lower_10_yen": 1160320
       }
     ]
   },
   "seo": {
     "seo_title": "ＢＲＵＮＯ(3140)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＢＲＵＮＯ(3140)を1株(1,019円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＢＲＵＮＯ(3140)を1株(1,020円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,019円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは9.49%、幾何成長率は3.28%",
-      "新NISAで月1万円の配当金を得るには10,435株（約10,633,265円）が必要"
+      "最小1,020円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは9.49%、幾何成長率は3.3%",
+      "新NISAで月1万円の配当金を得るには10,435株（約10,643,700円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＢＲＵＮＯは単元未満株（S株・かぶミニ等）を利用することで1株（約1,019円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,511,186円となっています。",
+    "accumulation_strategy_analysis": "ＢＲＵＮＯは単元未満株（S株・かぶミニ等）を利用することで1株（約1,020円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,512,706円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.5円（利回り1.13%）です。月次95%VaR（最大想定損失率）は-4.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＢＲＵＮＯは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,019円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,020円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、10,435株（元本目安：約10,633,265円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、10,435株（元本目安：約10,643,700円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1019.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1020.0
   }
 }

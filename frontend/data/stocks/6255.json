@@ -3,152 +3,152 @@
     "code": "6255",
     "name": "エヌ・ピー・シー",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 631.0,
-    "min_s_kabu_yen": 631,
-    "unit_lot_yen": 63100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 620.0,
+    "min_s_kabu_yen": 620,
+    "unit_lot_yen": 62000,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 1.58,
-    "raw_annual_return_pct": 3.32,
-    "capped_annual_return_pct": 3.32,
-    "geometric_growth_pct": -11.6,
+    "dividend_yield_pct": 1.61,
+    "raw_annual_return_pct": 3.11,
+    "capped_annual_return_pct": 3.11,
+    "geometric_growth_pct": -11.81,
     "annual_volatility_pct": 54.62,
     "max_drawdown_pct": -57.3,
-    "monthly_var_95_pct": -21.6,
-    "sharpe_ratio": -0.2,
-    "quant_score": 12.7,
+    "monthly_var_95_pct": -21.54,
+    "sharpe_ratio": -0.21,
+    "quant_score": 12.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 757200,
+        "nisa_required_capital_yen": 744000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 950286
+        "specific_required_capital_yen": 933720
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3786000,
+        "nisa_required_capital_yen": 3720000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 4751430
+        "specific_required_capital_yen": 4668600
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 7572000,
+        "nisa_required_capital_yen": 7440000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 9502860
+        "specific_required_capital_yen": 9337200
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 22716000,
+        "nisa_required_capital_yen": 22320000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 28507318
+        "specific_required_capital_yen": 28010360
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 37860000,
+        "nisa_required_capital_yen": 37200000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 47512407
+        "specific_required_capital_yen": 46684140
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113711,
-        "upper_90_yen": 187370,
-        "lower_10_yen": 70611
+        "median_yen": 113600,
+        "upper_90_yen": 187180,
+        "lower_10_yen": 70544
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 216588,
-        "upper_90_yen": 431989,
-        "lower_10_yen": 114167
+        "median_yen": 216185,
+        "upper_90_yen": 431115,
+        "lower_10_yen": 113976
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 309661,
-        "upper_90_yen": 715604,
-        "lower_10_yen": 144833
+        "median_yen": 308824,
+        "upper_90_yen": 713427,
+        "lower_10_yen": 144497
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 393865,
-        "upper_90_yen": 1029559,
-        "lower_10_yen": 167482
+        "median_yen": 392481,
+        "upper_90_yen": 1025369,
+        "lower_10_yen": 166997
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 470046,
-        "upper_90_yen": 1367788,
-        "lower_10_yen": 184679
+        "median_yen": 468028,
+        "upper_90_yen": 1360816,
+        "lower_10_yen": 184049
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 538967,
-        "upper_90_yen": 1725510,
-        "lower_10_yen": 197983
+        "median_yen": 536249,
+        "upper_90_yen": 1714949,
+        "lower_10_yen": 197216
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 601321,
-        "upper_90_yen": 2098741,
-        "lower_10_yen": 208416
+        "median_yen": 597856,
+        "upper_90_yen": 2083758,
+        "lower_10_yen": 207523
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 657733,
-        "upper_90_yen": 2484063,
-        "lower_10_yen": 216686
+        "median_yen": 653490,
+        "upper_90_yen": 2463819,
+        "lower_10_yen": 215677
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 708770,
-        "upper_90_yen": 2878497,
-        "lower_10_yen": 223298
+        "median_yen": 703729,
+        "upper_90_yen": 2852155,
+        "lower_10_yen": 222185
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 754944,
-        "upper_90_yen": 3279423,
-        "lower_10_yen": 228621
+        "median_yen": 749098,
+        "upper_90_yen": 3246159,
+        "lower_10_yen": 227414
       }
     ]
   },
   "seo": {
     "seo_title": "エヌ・ピー・シー(6255)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エヌ・ピー・シー(6255)を1株(631円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エヌ・ピー・シー(6255)を1株(620円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小631円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.62%、幾何成長率は-11.6%",
-      "新NISAで月1万円の配当金を得るには12,000株（約7,572,000円）が必要"
+      "最小620円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.62%、幾何成長率は-11.81%",
+      "新NISAで月1万円の配当金を得るには12,000株（約7,440,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "エヌ・ピー・シーは単元未満株（S株・かぶミニ等）を利用することで1株（約631円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は754,944円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.58%）です。月次95%VaR（最大想定損失率）は-21.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エヌ・ピー・シーは単元未満株（S株・かぶミニ等）を利用することで1株（約620円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は749,098円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.61%）です。月次95%VaR（最大想定損失率）は-21.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エヌ・ピー・シーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約631円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約620円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約7,572,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約7,440,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 631.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 620.0
   }
 }

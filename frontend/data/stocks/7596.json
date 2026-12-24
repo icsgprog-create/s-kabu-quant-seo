@@ -3,20 +3,20 @@
     "code": "7596",
     "name": "魚力",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 2128.0,
     "min_s_kabu_yen": 2128,
     "unit_lot_yen": 212800,
     "dps_yen": 52.0,
     "dividend_yield_pct": 2.44,
-    "raw_annual_return_pct": 3.36,
-    "capped_annual_return_pct": 3.36,
-    "geometric_growth_pct": 2.34,
+    "raw_annual_return_pct": 3.42,
+    "capped_annual_return_pct": 3.42,
+    "geometric_growth_pct": 2.4,
     "annual_volatility_pct": 14.24,
     "max_drawdown_pct": -19.48,
     "monthly_var_95_pct": -6.71,
     "sharpe_ratio": 0.27,
-    "quant_score": 61.2,
+    "quant_score": 61.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123163,
-        "upper_90_yen": 140223,
-        "lower_10_yen": 108346
+        "median_yen": 123203,
+        "upper_90_yen": 140269,
+        "lower_10_yen": 108381
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252363,
-        "upper_90_yen": 302207,
-        "lower_10_yen": 211444
+        "median_yen": 252523,
+        "upper_90_yen": 302402,
+        "lower_10_yen": 211576
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 387896,
-        "upper_90_yen": 483495,
-        "lower_10_yen": 312797
+        "median_yen": 388263,
+        "upper_90_yen": 483965,
+        "lower_10_yen": 313085
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 530072,
-        "upper_90_yen": 683943,
-        "lower_10_yen": 413661
+        "median_yen": 530742,
+        "upper_90_yen": 684838,
+        "lower_10_yen": 414165
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 679217,
-        "upper_90_yen": 904011,
-        "lower_10_yen": 514756
+        "median_yen": 680295,
+        "upper_90_yen": 905503,
+        "lower_10_yen": 515538
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 835673,
-        "upper_90_yen": 1144459,
-        "lower_10_yen": 616572
+        "median_yen": 837272,
+        "upper_90_yen": 1146748,
+        "lower_10_yen": 617695
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 999798,
-        "upper_90_yen": 1406245,
-        "lower_10_yen": 719480
+        "median_yen": 1002043,
+        "upper_90_yen": 1409559,
+        "lower_10_yen": 721010
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1171968,
-        "upper_90_yen": 1690479,
-        "lower_10_yen": 823778
+        "median_yen": 1174994,
+        "upper_90_yen": 1695077,
+        "lower_10_yen": 825784
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1352577,
-        "upper_90_yen": 1998402,
-        "lower_10_yen": 929721
+        "median_yen": 1356532,
+        "upper_90_yen": 2004575,
+        "lower_10_yen": 932275
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1542039,
-        "upper_90_yen": 2331376,
-        "lower_10_yen": 1037533
+        "median_yen": 1547082,
+        "upper_90_yen": 2339454,
+        "lower_10_yen": 1040708
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "魚力(7596)を1株(2,128円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小2,128円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは14.24%、幾何成長率は2.34%",
+      "過去5年の年率ボラティリティは14.24%、幾何成長率は2.4%",
       "新NISAで月1万円の配当金を得るには2,308株（約4,911,424円）が必要"
     ],
-    "accumulation_strategy_analysis": "魚力は単元未満株（S株・かぶミニ等）を利用することで1株（約2,128円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,542,039円となっています。",
+    "accumulation_strategy_analysis": "魚力は単元未満株（S株・かぶミニ等）を利用することで1株（約2,128円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,547,082円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.0円（利回り2.44%）です。月次95%VaR（最大想定損失率）は-6.71%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 2128.0
   }
 }

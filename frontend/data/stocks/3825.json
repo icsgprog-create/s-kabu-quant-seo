@@ -3,19 +3,19 @@
     "code": "3825",
     "name": "リミックスポイント",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 191.0,
     "min_s_kabu_yen": 191,
     "unit_lot_yen": 19100,
     "dps_yen": 5.0,
     "dividend_yield_pct": 2.62,
-    "raw_annual_return_pct": -7.39,
-    "capped_annual_return_pct": -7.39,
-    "geometric_growth_pct": -36.8,
-    "annual_volatility_pct": 76.7,
+    "raw_annual_return_pct": -9.97,
+    "capped_annual_return_pct": -9.97,
+    "geometric_growth_pct": -39.22,
+    "annual_volatility_pct": 76.48,
     "max_drawdown_pct": -81.11,
     "monthly_var_95_pct": -27.7,
-    "sharpe_ratio": -0.46,
+    "sharpe_ratio": -0.49,
     "quant_score": 20.9,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100199,
-        "upper_90_yen": 200434,
-        "lower_10_yen": 52436
+        "median_yen": 98966,
+        "upper_90_yen": 197282,
+        "lower_10_yen": 51959
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 171386,
-        "upper_90_yen": 439253,
-        "lower_10_yen": 73937
+        "median_yen": 167598,
+        "upper_90_yen": 426551,
+        "lower_10_yen": 72776
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 221961,
-        "upper_90_yen": 679887,
-        "lower_10_yen": 84652
+        "median_yen": 215193,
+        "upper_90_yen": 651863,
+        "lower_10_yen": 82909
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 257893,
-        "upper_90_yen": 906993,
-        "lower_10_yen": 90369
+        "median_yen": 248201,
+        "upper_90_yen": 859284,
+        "lower_10_yen": 88192
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 283421,
-        "upper_90_yen": 1113274,
-        "lower_10_yen": 93542
+        "median_yen": 271091,
+        "upper_90_yen": 1043069,
+        "lower_10_yen": 91055
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 301558,
-        "upper_90_yen": 1295829,
-        "lower_10_yen": 95350
+        "median_yen": 286966,
+        "upper_90_yen": 1201739,
+        "lower_10_yen": 92649
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 314443,
-        "upper_90_yen": 1454320,
-        "lower_10_yen": 96401
+        "median_yen": 297974,
+        "upper_90_yen": 1336133,
+        "lower_10_yen": 93553
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 323597,
-        "upper_90_yen": 1589888,
-        "lower_10_yen": 97021
+        "median_yen": 305609,
+        "upper_90_yen": 1448287,
+        "lower_10_yen": 94074
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 330101,
-        "upper_90_yen": 1704466,
-        "lower_10_yen": 97391
+        "median_yen": 310903,
+        "upper_90_yen": 1540770,
+        "lower_10_yen": 94378
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 334722,
-        "upper_90_yen": 1800349,
-        "lower_10_yen": 97614
+        "median_yen": 314575,
+        "upper_90_yen": 1616281,
+        "lower_10_yen": 94557
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "リミックスポイント(3825)を1株(191円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小191円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは76.7%、幾何成長率は-36.8%",
+      "過去5年の年率ボラティリティは76.48%、幾何成長率は-39.22%",
       "新NISAで月1万円の配当金を得るには24,000株（約4,584,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "リミックスポイントは単元未満株（S株・かぶミニ等）を利用することで1株（約191円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は334,722円となっています。",
+    "accumulation_strategy_analysis": "リミックスポイントは単元未満株（S株・かぶミニ等）を利用することで1株（約191円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は314,575円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.62%）です。月次95%VaR（最大想定損失率）は-27.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 191.0
   }
 }

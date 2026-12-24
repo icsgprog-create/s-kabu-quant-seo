@@ -3,152 +3,152 @@
     "code": "9020",
     "name": "東日本旅客鉄道",
     "sector": "陸運業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4057.0,
-    "min_s_kabu_yen": 4057,
-    "unit_lot_yen": 405700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4059.0,
+    "min_s_kabu_yen": 4059,
+    "unit_lot_yen": 405900,
     "dps_yen": 83.0,
-    "dividend_yield_pct": 2.05,
-    "raw_annual_return_pct": 12.6,
-    "capped_annual_return_pct": 12.6,
-    "geometric_growth_pct": 10.05,
-    "annual_volatility_pct": 22.58,
+    "dividend_yield_pct": 2.04,
+    "raw_annual_return_pct": 12.9,
+    "capped_annual_return_pct": 12.9,
+    "geometric_growth_pct": 10.36,
+    "annual_volatility_pct": 22.57,
     "max_drawdown_pct": -21.07,
     "monthly_var_95_pct": -7.73,
-    "sharpe_ratio": 0.49,
-    "quant_score": 56.1,
+    "sharpe_ratio": 0.51,
+    "quant_score": 56.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 145,
-        "nisa_required_capital_yen": 588265,
+        "nisa_required_capital_yen": 588555,
         "specific_required_shares": 182,
-        "specific_required_capital_yen": 738374
+        "specific_required_capital_yen": 738738
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 723,
-        "nisa_required_capital_yen": 2933211,
+        "nisa_required_capital_yen": 2934657,
         "specific_required_shares": 908,
-        "specific_required_capital_yen": 3683756
+        "specific_required_capital_yen": 3685572
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1446,
-        "nisa_required_capital_yen": 5866422,
+        "nisa_required_capital_yen": 5869314,
         "specific_required_shares": 1815,
-        "specific_required_capital_yen": 7363455
+        "specific_required_capital_yen": 7367085
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4338,
-        "nisa_required_capital_yen": 17599266,
+        "nisa_required_capital_yen": 17607942,
         "specific_required_shares": 5444,
-        "specific_required_capital_yen": 22086308
+        "specific_required_capital_yen": 22097196
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7229,
-        "nisa_required_capital_yen": 29328053,
+        "nisa_required_capital_yen": 29342511,
         "specific_required_shares": 9072,
-        "specific_required_capital_yen": 36805104
+        "specific_required_capital_yen": 36823248
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128206,
-        "upper_90_yen": 157791,
-        "lower_10_yen": 104571
+        "median_yen": 128420,
+        "upper_90_yen": 158047,
+        "lower_10_yen": 104749
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 272903,
-        "upper_90_yen": 365062,
-        "lower_10_yen": 205699
+        "median_yen": 273795,
+        "upper_90_yen": 366263,
+        "lower_10_yen": 206365
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 436210,
-        "upper_90_yen": 624212,
-        "lower_10_yen": 308681
+        "median_yen": 438364,
+        "upper_90_yen": 627368,
+        "lower_10_yen": 310160
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 620524,
-        "upper_90_yen": 942099,
-        "lower_10_yen": 415600
+        "median_yen": 624662,
+        "upper_90_yen": 948606,
+        "lower_10_yen": 418254
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 828544,
-        "upper_90_yen": 1327694,
-        "lower_10_yen": 527865
+        "median_yen": 835557,
+        "upper_90_yen": 1339430,
+        "lower_10_yen": 532100
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1063321,
-        "upper_90_yen": 1791876,
-        "lower_10_yen": 646649
+        "median_yen": 1074297,
+        "upper_90_yen": 1811312,
+        "lower_10_yen": 652924
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1328296,
-        "upper_90_yen": 2347536,
-        "lower_10_yen": 773040
+        "median_yen": 1344559,
+        "upper_90_yen": 2377882,
+        "lower_10_yen": 781877
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1627353,
-        "upper_90_yen": 3009814,
-        "lower_10_yen": 908113
+        "median_yen": 1650504,
+        "upper_90_yen": 3055184,
+        "lower_10_yen": 920108
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1964876,
-        "upper_90_yen": 3796401,
-        "lower_10_yen": 1052973
+        "median_yen": 1996844,
+        "upper_90_yen": 3862025,
+        "lower_10_yen": 1068806
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2345813,
-        "upper_90_yen": 4727915,
-        "lower_10_yen": 1208783
+        "median_yen": 2388912,
+        "upper_90_yen": 4820391,
+        "lower_10_yen": 1229230
       }
     ]
   },
   "seo": {
     "seo_title": "東日本旅客鉄道(9020)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東日本旅客鉄道(9020)を1株(4,057円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東日本旅客鉄道(9020)を1株(4,059円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,057円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.58%、幾何成長率は10.05%",
-      "新NISAで月1万円の配当金を得るには1,446株（約5,866,422円）が必要"
+      "最小4,059円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.57%、幾何成長率は10.36%",
+      "新NISAで月1万円の配当金を得るには1,446株（約5,869,314円）が必要"
     ],
-    "accumulation_strategy_analysis": "東日本旅客鉄道は単元未満株（S株・かぶミニ等）を利用することで1株（約4,057円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,345,813円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり83.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-7.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東日本旅客鉄道は単元未満株（S株・かぶミニ等）を利用することで1株（約4,059円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,388,912円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり83.0円（利回り2.04%）です。月次95%VaR（最大想定損失率）は-7.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東日本旅客鉄道は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,057円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,059円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,446株（元本目安：約5,866,422円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,446株（元本目安：約5,869,314円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4057.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4059.0
   }
 }

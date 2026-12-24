@@ -3,152 +3,152 @@
     "code": "5588",
     "name": "ファーストアカウンティング",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 417.0,
-    "min_s_kabu_yen": 417,
-    "unit_lot_yen": 41700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 407.0,
+    "min_s_kabu_yen": 407,
+    "unit_lot_yen": 40700,
     "dps_yen": 3.7,
-    "dividend_yield_pct": 0.89,
-    "raw_annual_return_pct": -26.16,
+    "dividend_yield_pct": 0.91,
+    "raw_annual_return_pct": -26.87,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -36.95,
-    "annual_volatility_pct": 66.26,
+    "geometric_growth_pct": -36.94,
+    "annual_volatility_pct": 66.23,
     "max_drawdown_pct": -80.19,
     "monthly_var_95_pct": -30.31,
     "sharpe_ratio": -0.56,
-    "quant_score": 7.1,
+    "quant_score": 7.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 1352748,
+        "nisa_required_capital_yen": 1320308,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 1697607
+        "specific_required_capital_yen": 1656897
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 16217,
-        "nisa_required_capital_yen": 6762489,
+        "nisa_required_capital_yen": 6600319,
         "specific_required_shares": 20351,
-        "specific_required_capital_yen": 8486367
+        "specific_required_capital_yen": 8282857
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 32433,
-        "nisa_required_capital_yen": 13524561,
+        "nisa_required_capital_yen": 13200231,
         "specific_required_shares": 40701,
-        "specific_required_capital_yen": 16972317
+        "specific_required_capital_yen": 16565307
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 97298,
-        "nisa_required_capital_yen": 40573266,
+        "nisa_required_capital_yen": 39600286,
         "specific_required_shares": 122103,
-        "specific_required_capital_yen": 50916951
+        "specific_required_capital_yen": 49695921
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 162163,
-        "nisa_required_capital_yen": 67621971,
+        "nisa_required_capital_yen": 66000341,
         "specific_required_shares": 203504,
-        "specific_required_capital_yen": 84861168
+        "specific_required_capital_yen": 82826128
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 99236,
-        "upper_90_yen": 179998,
-        "lower_10_yen": 56616
+        "median_yen": 99257,
+        "upper_90_yen": 179991,
+        "lower_10_yen": 56640
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 168425,
-        "upper_90_yen": 376603,
-        "lower_10_yen": 81205
+        "median_yen": 168489,
+        "upper_90_yen": 376629,
+        "lower_10_yen": 81256
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 216663,
-        "upper_90_yen": 562059,
-        "lower_10_yen": 93827
+        "median_yen": 216777,
+        "upper_90_yen": 562168,
+        "lower_10_yen": 93898
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 250296,
-        "upper_90_yen": 727346,
-        "lower_10_yen": 100699
+        "median_yen": 250459,
+        "upper_90_yen": 727579,
+        "lower_10_yen": 100785
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 273745,
-        "upper_90_yen": 869848,
-        "lower_10_yen": 104570
+        "median_yen": 273951,
+        "upper_90_yen": 870234,
+        "lower_10_yen": 104666
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 290093,
-        "upper_90_yen": 989973,
-        "lower_10_yen": 106801
+        "median_yen": 290337,
+        "upper_90_yen": 990526,
+        "lower_10_yen": 106904
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 301492,
-        "upper_90_yen": 1089568,
-        "lower_10_yen": 108109
+        "median_yen": 301766,
+        "upper_90_yen": 1090295,
+        "lower_10_yen": 108216
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 309439,
-        "upper_90_yen": 1171088,
-        "lower_10_yen": 108885
+        "median_yen": 309738,
+        "upper_90_yen": 1171984,
+        "lower_10_yen": 108996
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 314980,
-        "upper_90_yen": 1237125,
-        "lower_10_yen": 109351
+        "median_yen": 315298,
+        "upper_90_yen": 1238180,
+        "lower_10_yen": 109464
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 318843,
-        "upper_90_yen": 1290163,
-        "lower_10_yen": 109632
+        "median_yen": 319176,
+        "upper_90_yen": 1291365,
+        "lower_10_yen": 109747
       }
     ]
   },
   "seo": {
     "seo_title": "ファーストアカウンティング(5588)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ファーストアカウンティング(5588)を1株(417円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ファーストアカウンティング(5588)を1株(407円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小417円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは66.26%、幾何成長率は-36.95%",
-      "新NISAで月1万円の配当金を得るには32,433株（約13,524,561円）が必要"
+      "最小407円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは66.23%、幾何成長率は-36.94%",
+      "新NISAで月1万円の配当金を得るには32,433株（約13,200,231円）が必要"
     ],
-    "accumulation_strategy_analysis": "ファーストアカウンティングは単元未満株（S株・かぶミニ等）を利用することで1株（約417円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は318,843円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.7円（利回り0.89%）です。月次95%VaR（最大想定損失率）は-30.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ファーストアカウンティングは単元未満株（S株・かぶミニ等）を利用することで1株（約407円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は319,176円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.7円（利回り0.91%）です。月次95%VaR（最大想定損失率）は-30.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ファーストアカウンティングは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約417円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約407円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、32,433株（元本目安：約13,524,561円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、32,433株（元本目安：約13,200,231円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 417.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 407.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "335A",
     "name": "ミライロ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 280.0,
-    "min_s_kabu_yen": 280,
-    "unit_lot_yen": 28000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 275.0,
+    "min_s_kabu_yen": 275,
+    "unit_lot_yen": 27500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -57.37,
+    "raw_annual_return_pct": -58.27,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -30.06,
-    "annual_volatility_pct": 54.89,
-    "max_drawdown_pct": -69.26,
-    "monthly_var_95_pct": -19.4,
+    "geometric_growth_pct": -30.03,
+    "annual_volatility_pct": 54.83,
+    "max_drawdown_pct": -69.81,
+    "monthly_var_95_pct": -19.39,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102349,
-        "upper_90_yen": 167639,
-        "lower_10_yen": 63969
+        "median_yen": 102364,
+        "upper_90_yen": 167586,
+        "lower_10_yen": 64005
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 178124,
-        "upper_90_yen": 347742,
-        "lower_10_yen": 96067
+        "median_yen": 178172,
+        "upper_90_yen": 347620,
+        "lower_10_yen": 96142
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 234225,
-        "upper_90_yen": 519013,
-        "lower_10_yen": 114517
+        "median_yen": 234312,
+        "upper_90_yen": 518834,
+        "lower_10_yen": 114625
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 275759,
-        "upper_90_yen": 674405,
-        "lower_10_yen": 125651
+        "median_yen": 275888,
+        "upper_90_yen": 674190,
+        "lower_10_yen": 125783
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 306509,
-        "upper_90_yen": 811569,
-        "lower_10_yen": 132560
+        "median_yen": 306677,
+        "upper_90_yen": 811336,
+        "lower_10_yen": 132711
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 329275,
-        "upper_90_yen": 930407,
-        "lower_10_yen": 136930
+        "median_yen": 329479,
+        "upper_90_yen": 930175,
+        "lower_10_yen": 137094
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 346130,
-        "upper_90_yen": 1031963,
-        "lower_10_yen": 139732
+        "median_yen": 346365,
+        "upper_90_yen": 1031748,
+        "lower_10_yen": 139906
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 358609,
-        "upper_90_yen": 1117833,
-        "lower_10_yen": 141547
+        "median_yen": 358870,
+        "upper_90_yen": 1117645,
+        "lower_10_yen": 141729
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 367848,
-        "upper_90_yen": 1189818,
-        "lower_10_yen": 142735
+        "median_yen": 368131,
+        "upper_90_yen": 1189664,
+        "lower_10_yen": 142921
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 374688,
-        "upper_90_yen": 1249737,
-        "lower_10_yen": 143516
+        "median_yen": 374989,
+        "upper_90_yen": 1249622,
+        "lower_10_yen": 143707
       }
     ]
   },
   "seo": {
     "seo_title": "ミライロ(335A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ミライロ(335A)を1株(280円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ミライロ(335A)を1株(275円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小280円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.89%、幾何成長率は-30.06%",
+      "最小275円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.83%、幾何成長率は-30.03%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ミライロは単元未満株（S株・かぶミニ等）を利用することで1株（約280円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は374,688円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ミライロは単元未満株（S株・かぶミニ等）を利用することで1株（約275円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は374,989円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ミライロは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約280円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約275円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 280.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 275.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "7239",
     "name": "タチエス",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2423.0,
-    "min_s_kabu_yen": 2423,
-    "unit_lot_yen": 242300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2456.0,
+    "min_s_kabu_yen": 2456,
+    "unit_lot_yen": 245600,
     "dps_yen": 110.6,
-    "dividend_yield_pct": 4.56,
-    "raw_annual_return_pct": 19.69,
-    "capped_annual_return_pct": 19.69,
-    "geometric_growth_pct": 16.66,
+    "dividend_yield_pct": 4.5,
+    "raw_annual_return_pct": 19.66,
+    "capped_annual_return_pct": 19.66,
+    "geometric_growth_pct": 16.63,
     "annual_volatility_pct": 24.65,
     "max_drawdown_pct": -28.96,
     "monthly_var_95_pct": -9.25,
     "sharpe_ratio": 0.82,
-    "quant_score": 82.4,
+    "quant_score": 81.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 109,
-        "nisa_required_capital_yen": 264107,
+        "nisa_required_capital_yen": 267704,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 331951
+        "specific_required_capital_yen": 336472
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 543,
-        "nisa_required_capital_yen": 1315689,
+        "nisa_required_capital_yen": 1333608,
         "specific_required_shares": 681,
-        "specific_required_capital_yen": 1650063
+        "specific_required_capital_yen": 1672536
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1085,
-        "nisa_required_capital_yen": 2628955,
+        "nisa_required_capital_yen": 2664760,
         "specific_required_shares": 1362,
-        "specific_required_capital_yen": 3300126
+        "specific_required_capital_yen": 3345072
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3255,
-        "nisa_required_capital_yen": 7886865,
+        "nisa_required_capital_yen": 7994280,
         "specific_required_shares": 4085,
-        "specific_required_capital_yen": 9897955
+        "specific_required_capital_yen": 10032760
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5425,
-        "nisa_required_capital_yen": 13144775,
+        "nisa_required_capital_yen": 13323800,
         "specific_required_shares": 6808,
-        "specific_required_capital_yen": 16495784
+        "specific_required_capital_yen": 16720448
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134868,
-        "upper_90_yen": 169507,
-        "lower_10_yen": 107798
+        "median_yen": 134801,
+        "upper_90_yen": 169417,
+        "lower_10_yen": 107748
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 301620,
-        "upper_90_yen": 416627,
-        "lower_10_yen": 220471
+        "median_yen": 301320,
+        "upper_90_yen": 416185,
+        "lower_10_yen": 220268
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 507791,
-        "upper_90_yen": 758219,
-        "lower_10_yen": 345010
+        "median_yen": 507021,
+        "upper_90_yen": 756984,
+        "lower_10_yen": 344527
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 762702,
-        "upper_90_yen": 1220707,
-        "lower_10_yen": 485591
+        "median_yen": 761124,
+        "upper_90_yen": 1217985,
+        "lower_10_yen": 484669
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1077874,
-        "upper_90_yen": 1839304,
-        "lower_10_yen": 646243
+        "median_yen": 1075016,
+        "upper_90_yen": 1834039,
+        "lower_10_yen": 644675
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1467554,
-        "upper_90_yen": 2659879,
-        "lower_10_yen": 831365
+        "median_yen": 1462766,
+        "upper_90_yen": 2650510,
+        "lower_10_yen": 828890
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1949354,
-        "upper_90_yen": 3741754,
-        "lower_10_yen": 1045996
+        "median_yen": 1941753,
+        "upper_90_yen": 3726009,
+        "lower_10_yen": 1042280
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2545052,
-        "upper_90_yen": 5161385,
-        "lower_10_yen": 1296029
+        "median_yen": 2533444,
+        "upper_90_yen": 5136008,
+        "lower_10_yen": 1290645
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3281575,
-        "upper_90_yen": 7017103,
-        "lower_10_yen": 1588420
+        "median_yen": 3264360,
+        "upper_90_yen": 6977485,
+        "lower_10_yen": 1580829
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4192212,
-        "upper_90_yen": 9435187,
-        "lower_10_yen": 1931435
+        "median_yen": 4167259,
+        "upper_90_yen": 9374865,
+        "lower_10_yen": 1920951
       }
     ]
   },
   "seo": {
-    "seo_title": "タチエス(7239)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "タチエス(7239)を1株(2,423円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7239",
+    "seo_title": "タチエス(7239)の新NISA・1株投資データ解説と長期積立シミュレーション",
+    "meta_description": "タチエス(7239)の定量分析。1株2,456円、配当利回り4.5%、幾何成長率16.63%。10年積立シミュレーション中央値416万円超のデータを客観解説。",
     "summary_points": [
-      "最小2,423円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.65%、幾何成長率は16.66%",
-      "新NISAで月1万円の配当金を得るには1,085株（約2,628,955円）が必要"
+      "1株2,456円から単元未満株で積立投資が可能",
+      "配当利回りは4.5%、1株配当金110.6円",
+      "幾何成長率16.63%と力強い実績、10年評価額中央値は416万円超"
     ],
-    "accumulation_strategy_analysis": "タチエスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,423円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,192,212円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.6円（利回り4.56%）です。月次95%VaR（最大想定損失率）は-9.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低購入金額は2,456円で、単元未満株を利用した分散積立が可能です。月1万円枠の試算では元本約266.4万円で1,085株を形成し、10年後の中央値評価額は416万7,259円に達します。幾何平均成長率16.63%と、中長期の株価推移は堅調な伸びを示しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.5%（配当金110.6円）とインカム面での訴求力があります。年率ボラティリティは24.65%、月次VaR(95%)は-9.25%と自動車部品セクター特有の景気変動サイクルに連動しやすい側面がある点には留意が必要です。",
     "faqs": [
       {
-        "question": "タチエスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,423円から購入可能です。"
+        "question": "タチエスを新NISAで積み立てるメリットは？",
+        "answer": "配当利回り4.5%の分配金が非課税となるほか、1株2,456円から定期買付を行うことで購入価格の平準化が図れます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,085株（元本目安：約2,628,955円）が必要です。"
+        "question": "10年後の想定評価額はどの程度ですか？",
+        "answer": "過去データに基づく試算では、元本約266万円の積立に対し中央値で416万7,259円と推計されています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2423.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2456.0
   }
 }

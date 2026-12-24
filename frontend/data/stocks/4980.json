@@ -3,152 +3,152 @@
     "code": "4980",
     "name": "デクセリアルズ",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1927.5,
-    "min_s_kabu_yen": 1928,
-    "unit_lot_yen": 192750,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1945.5,
+    "min_s_kabu_yen": 1946,
+    "unit_lot_yen": 194550,
     "dps_yen": 61.0,
-    "dividend_yield_pct": 3.16,
-    "raw_annual_return_pct": 9.21,
-    "capped_annual_return_pct": 9.21,
-    "geometric_growth_pct": -4.41,
+    "dividend_yield_pct": 3.14,
+    "raw_annual_return_pct": 9.3,
+    "capped_annual_return_pct": 9.3,
+    "geometric_growth_pct": -4.32,
     "annual_volatility_pct": 52.19,
     "max_drawdown_pct": -63.02,
-    "monthly_var_95_pct": -24.71,
+    "monthly_var_95_pct": -24.49,
     "sharpe_ratio": -0.04,
-    "quant_score": 29.2,
+    "quant_score": 29.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 197,
-        "nisa_required_capital_yen": 379718,
+        "nisa_required_capital_yen": 383264,
         "specific_required_shares": 247,
-        "specific_required_capital_yen": 476092
+        "specific_required_capital_yen": 480538
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 984,
-        "nisa_required_capital_yen": 1896660,
+        "nisa_required_capital_yen": 1914372,
         "specific_required_shares": 1235,
-        "specific_required_capital_yen": 2380462
+        "specific_required_capital_yen": 2402692
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1968,
-        "nisa_required_capital_yen": 3793320,
+        "nisa_required_capital_yen": 3828744,
         "specific_required_shares": 2469,
-        "specific_required_capital_yen": 4758998
+        "specific_required_capital_yen": 4803440
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5902,
-        "nisa_required_capital_yen": 11376105,
+        "nisa_required_capital_yen": 11482341,
         "specific_required_shares": 7407,
-        "specific_required_capital_yen": 14276992
+        "specific_required_capital_yen": 14410318
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9837,
-        "nisa_required_capital_yen": 18960818,
+        "nisa_required_capital_yen": 19137884,
         "specific_required_shares": 12344,
-        "specific_required_capital_yen": 23793060
+        "specific_required_capital_yen": 24015252
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119193,
-        "upper_90_yen": 192683,
-        "lower_10_yen": 75284
+        "median_yen": 119231,
+        "upper_90_yen": 192752,
+        "lower_10_yen": 75305
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 236909,
-        "upper_90_yen": 462519,
-        "lower_10_yen": 126952
+        "median_yen": 237054,
+        "upper_90_yen": 462841,
+        "lower_10_yen": 127019
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 353167,
-        "upper_90_yen": 800167,
-        "lower_10_yen": 167128
+        "median_yen": 353486,
+        "upper_90_yen": 801007,
+        "lower_10_yen": 167254
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 467983,
-        "upper_90_yen": 1204457,
-        "lower_10_yen": 199822
+        "median_yen": 468544,
+        "upper_90_yen": 1206159,
+        "lower_10_yen": 200015
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 581377,
-        "upper_90_yen": 1676178,
-        "lower_10_yen": 227135
+        "median_yen": 582242,
+        "upper_90_yen": 1679165,
+        "lower_10_yen": 227401
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 693366,
-        "upper_90_yen": 2216982,
-        "lower_10_yen": 250365
+        "median_yen": 694598,
+        "upper_90_yen": 2221764,
+        "lower_10_yen": 250705
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 803968,
-        "upper_90_yen": 2828999,
-        "lower_10_yen": 270380
+        "median_yen": 805628,
+        "upper_90_yen": 2836177,
+        "lower_10_yen": 270798
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 913198,
-        "upper_90_yen": 3514665,
-        "lower_10_yen": 287803
+        "median_yen": 915346,
+        "upper_90_yen": 3524936,
+        "lower_10_yen": 288297
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1021076,
-        "upper_90_yen": 4276630,
-        "lower_10_yen": 303093
+        "median_yen": 1023769,
+        "upper_90_yen": 4290791,
+        "lower_10_yen": 303663
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1127616,
-        "upper_90_yen": 5117706,
-        "lower_10_yen": 316601
+        "median_yen": 1130912,
+        "upper_90_yen": 5136663,
+        "lower_10_yen": 317248
       }
     ]
   },
   "seo": {
     "seo_title": "デクセリアルズ(4980)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "デクセリアルズ(4980)を1株(1,928円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "デクセリアルズ(4980)を1株(1,946円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,928円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.19%、幾何成長率は-4.41%",
-      "新NISAで月1万円の配当金を得るには1,968株（約3,793,320円）が必要"
+      "最小1,946円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.19%、幾何成長率は-4.32%",
+      "新NISAで月1万円の配当金を得るには1,968株（約3,828,744円）が必要"
     ],
-    "accumulation_strategy_analysis": "デクセリアルズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,928円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,127,616円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり61.0円（利回り3.16%）です。月次95%VaR（最大想定損失率）は-24.71%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "デクセリアルズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,946円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,130,912円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり61.0円（利回り3.14%）です。月次95%VaR（最大想定損失率）は-24.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "デクセリアルズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,928円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,946円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,968株（元本目安：約3,793,320円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,968株（元本目安：約3,828,744円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1927.5
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1945.5
   }
 }

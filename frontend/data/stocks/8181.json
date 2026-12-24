@@ -3,152 +3,152 @@
     "code": "8181",
     "name": "東天紅",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 935.0,
-    "min_s_kabu_yen": 935,
-    "unit_lot_yen": 93500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 941.0,
+    "min_s_kabu_yen": 941,
+    "unit_lot_yen": 94100,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 1.6,
-    "raw_annual_return_pct": -0.18,
-    "capped_annual_return_pct": -0.18,
-    "geometric_growth_pct": -2.55,
+    "dividend_yield_pct": 1.59,
+    "raw_annual_return_pct": -0.01,
+    "capped_annual_return_pct": -0.01,
+    "geometric_growth_pct": -2.38,
     "annual_volatility_pct": 21.81,
     "max_drawdown_pct": -31.59,
     "monthly_var_95_pct": -6.91,
-    "sharpe_ratio": -0.09,
-    "quant_score": 38.8,
+    "sharpe_ratio": -0.08,
+    "quant_score": 38.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 748000,
+        "nisa_required_capital_yen": 752800,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 938740
+        "specific_required_capital_yen": 944764
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 3740000,
+        "nisa_required_capital_yen": 3764000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 4693700
+        "specific_required_capital_yen": 4723820
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 7480000,
+        "nisa_required_capital_yen": 7528000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 9387400
+        "specific_required_capital_yen": 9447640
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 22440000,
+        "nisa_required_capital_yen": 22584000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 28161265
+        "specific_required_capital_yen": 28341979
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 37400000,
+        "nisa_required_capital_yen": 37640000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 46935130
+        "specific_required_capital_yen": 47236318
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119386,
-        "upper_90_yen": 145566,
-        "lower_10_yen": 98270
+        "median_yen": 119488,
+        "upper_90_yen": 145698,
+        "lower_10_yen": 98351
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237644,
-        "upper_90_yen": 312695,
-        "lower_10_yen": 182039
+        "median_yen": 238037,
+        "upper_90_yen": 313244,
+        "lower_10_yen": 182321
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354786,
-        "upper_90_yen": 495505,
-        "lower_10_yen": 257150
+        "median_yen": 355655,
+        "upper_90_yen": 496804,
+        "lower_10_yen": 257733
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 470823,
-        "upper_90_yen": 691788,
-        "lower_10_yen": 325778
+        "median_yen": 472347,
+        "upper_90_yen": 694207,
+        "lower_10_yen": 326746
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 585764,
-        "upper_90_yen": 900260,
-        "lower_10_yen": 389174
+        "median_yen": 588122,
+        "upper_90_yen": 904203,
+        "lower_10_yen": 390598
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 699620,
-        "upper_90_yen": 1120051,
-        "lower_10_yen": 448171
+        "median_yen": 702987,
+        "upper_90_yen": 1125954,
+        "lower_10_yen": 450115
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 812401,
-        "upper_90_yen": 1350520,
-        "lower_10_yen": 503374
+        "median_yen": 816949,
+        "upper_90_yen": 1358851,
+        "lower_10_yen": 505893
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 924118,
-        "upper_90_yen": 1591170,
-        "lower_10_yen": 555248
+        "median_yen": 930015,
+        "upper_90_yen": 1602423,
+        "lower_10_yen": 558389
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1034780,
-        "upper_90_yen": 1841597,
-        "lower_10_yen": 604158
+        "median_yen": 1042193,
+        "upper_90_yen": 1856297,
+        "lower_10_yen": 607966
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1144398,
-        "upper_90_yen": 2101466,
-        "lower_10_yen": 650404
+        "median_yen": 1153488,
+        "upper_90_yen": 2120164,
+        "lower_10_yen": 654917
       }
     ]
   },
   "seo": {
     "seo_title": "東天紅(8181)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東天紅(8181)を1株(935円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東天紅(8181)を1株(941円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小935円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.81%、幾何成長率は-2.55%",
-      "新NISAで月1万円の配当金を得るには8,000株（約7,480,000円）が必要"
+      "最小941円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.81%、幾何成長率は-2.38%",
+      "新NISAで月1万円の配当金を得るには8,000株（約7,528,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "東天紅は単元未満株（S株・かぶミニ等）を利用することで1株（約935円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,144,398円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り1.6%）です。月次95%VaR（最大想定損失率）は-6.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東天紅は単元未満株（S株・かぶミニ等）を利用することで1株（約941円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,153,488円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り1.59%）です。月次95%VaR（最大想定損失率）は-6.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東天紅は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約935円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約941円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約7,480,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約7,528,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 935.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 941.0
   }
 }

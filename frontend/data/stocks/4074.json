@@ -3,18 +3,18 @@
     "code": "4074",
     "name": "ラキール",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 737.0,
     "min_s_kabu_yen": 737,
     "unit_lot_yen": 73700,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -24.73,
+    "raw_annual_return_pct": -25.98,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -27.86,
-    "annual_volatility_pct": 50.71,
+    "geometric_growth_pct": -27.82,
+    "annual_volatility_pct": 50.63,
     "max_drawdown_pct": -78.2,
-    "monthly_var_95_pct": -23.01,
+    "monthly_var_95_pct": -22.95,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103524,
-        "upper_90_yen": 163330,
-        "lower_10_yen": 66942
+        "median_yen": 103546,
+        "upper_90_yen": 163247,
+        "lower_10_yen": 66999
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 181877,
-        "upper_90_yen": 337733,
-        "lower_10_yen": 102347
+        "median_yen": 181946,
+        "upper_90_yen": 337540,
+        "lower_10_yen": 102470
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 241179,
-        "upper_90_yen": 504080,
-        "lower_10_yen": 123561
+        "median_yen": 241308,
+        "upper_90_yen": 503788,
+        "lower_10_yen": 123739
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 286062,
-        "upper_90_yen": 655999,
-        "lower_10_yen": 136854
+        "median_yen": 286255,
+        "upper_90_yen": 655633,
+        "lower_10_yen": 137076
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 320032,
-        "upper_90_yen": 791262,
-        "lower_10_yen": 145402
+        "median_yen": 320287,
+        "upper_90_yen": 790849,
+        "lower_10_yen": 145658
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 345743,
-        "upper_90_yen": 909639,
-        "lower_10_yen": 150995
+        "median_yen": 346054,
+        "upper_90_yen": 909206,
+        "lower_10_yen": 151277
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 365202,
-        "upper_90_yen": 1011933,
-        "lower_10_yen": 154702
+        "median_yen": 365564,
+        "upper_90_yen": 1011504,
+        "lower_10_yen": 155003
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 379930,
-        "upper_90_yen": 1099464,
-        "lower_10_yen": 157183
+        "median_yen": 380337,
+        "upper_90_yen": 1099055,
+        "lower_10_yen": 157498
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 391077,
-        "upper_90_yen": 1173772,
-        "lower_10_yen": 158856
+        "median_yen": 391522,
+        "upper_90_yen": 1173397,
+        "lower_10_yen": 159183
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 399513,
-        "upper_90_yen": 1236440,
-        "lower_10_yen": 159993
+        "median_yen": 399991,
+        "upper_90_yen": 1236109,
+        "lower_10_yen": 160327
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ラキール(4074)を1株(737円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小737円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.71%、幾何成長率は-27.86%",
+      "過去5年の年率ボラティリティは50.63%、幾何成長率は-27.82%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ラキールは単元未満株（S株・かぶミニ等）を利用することで1株（約737円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は399,513円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ラキールは単元未満株（S株・かぶミニ等）を利用することで1株（約737円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は399,991円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-22.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ラキールは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 737.0
   }
 }

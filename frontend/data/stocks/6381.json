@@ -3,152 +3,153 @@
     "code": "6381",
     "name": "アネスト岩田",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1831.0,
-    "min_s_kabu_yen": 1831,
-    "unit_lot_yen": 183100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1848.0,
+    "min_s_kabu_yen": 1848,
+    "unit_lot_yen": 184800,
     "dps_yen": 89.0,
-    "dividend_yield_pct": 4.86,
-    "raw_annual_return_pct": 18.91,
-    "capped_annual_return_pct": 18.91,
-    "geometric_growth_pct": 15.61,
-    "annual_volatility_pct": 25.69,
+    "dividend_yield_pct": 4.82,
+    "raw_annual_return_pct": 19.07,
+    "capped_annual_return_pct": 19.07,
+    "geometric_growth_pct": 15.77,
+    "annual_volatility_pct": 25.7,
     "max_drawdown_pct": -37.91,
-    "monthly_var_95_pct": -9.98,
+    "monthly_var_95_pct": -9.93,
     "sharpe_ratio": 0.76,
-    "quant_score": 82.1,
+    "quant_score": 81.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 135,
-        "nisa_required_capital_yen": 247185,
+        "nisa_required_capital_yen": 249480,
         "specific_required_shares": 170,
-        "specific_required_capital_yen": 311270
+        "specific_required_capital_yen": 314160
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 675,
-        "nisa_required_capital_yen": 1235925,
+        "nisa_required_capital_yen": 1247400,
         "specific_required_shares": 847,
-        "specific_required_capital_yen": 1550857
+        "specific_required_capital_yen": 1565256
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1349,
-        "nisa_required_capital_yen": 2470019,
+        "nisa_required_capital_yen": 2492952,
         "specific_required_shares": 1693,
-        "specific_required_capital_yen": 3099883
+        "specific_required_capital_yen": 3128664
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4045,
-        "nisa_required_capital_yen": 7406395,
+        "nisa_required_capital_yen": 7475160,
         "specific_required_shares": 5077,
-        "specific_required_capital_yen": 9295987
+        "specific_required_capital_yen": 9382296
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6742,
-        "nisa_required_capital_yen": 12344602,
+        "nisa_required_capital_yen": 12459216,
         "specific_required_shares": 8461,
-        "specific_required_capital_yen": 15492091
+        "specific_required_capital_yen": 15635928
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134305,
-        "upper_90_yen": 170439,
-        "lower_10_yen": 106358
+        "median_yen": 134393,
+        "upper_90_yen": 170559,
+        "lower_10_yen": 106422
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299120,
-        "upper_90_yen": 418794,
-        "lower_10_yen": 215894
+        "median_yen": 299510,
+        "upper_90_yen": 419383,
+        "lower_10_yen": 216153
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501376,
-        "upper_90_yen": 761151,
-        "lower_10_yen": 335488
+        "median_yen": 502374,
+        "upper_90_yen": 762794,
+        "lower_10_yen": 336098
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 749579,
-        "upper_90_yen": 1222998,
-        "lower_10_yen": 468960
+        "median_yen": 751617,
+        "upper_90_yen": 1226609,
+        "lower_10_yen": 470120
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1054167,
-        "upper_90_yen": 1838179,
-        "lower_10_yen": 619842
+        "median_yen": 1057839,
+        "upper_90_yen": 1845144,
+        "lower_10_yen": 621798
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1427950,
-        "upper_90_yen": 2650560,
-        "lower_10_yen": 791892
+        "median_yen": 1434069,
+        "upper_90_yen": 2662918,
+        "lower_10_yen": 794958
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1886644,
-        "upper_90_yen": 3716545,
-        "lower_10_yen": 989336
+        "median_yen": 1896309,
+        "upper_90_yen": 3737248,
+        "lower_10_yen": 993910
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2449542,
-        "upper_90_yen": 5108400,
-        "lower_10_yen": 1217052
+        "median_yen": 2464224,
+        "upper_90_yen": 5141656,
+        "lower_10_yen": 1223631
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3140314,
-        "upper_90_yen": 6918510,
-        "lower_10_yen": 1480733
+        "median_yen": 3161972,
+        "upper_90_yen": 6970247,
+        "lower_10_yen": 1489946
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3988011,
-        "upper_90_yen": 9264791,
-        "lower_10_yen": 1787072
+        "median_yen": 4019235,
+        "upper_90_yen": 9343281,
+        "lower_10_yen": 1799706
       }
     ]
   },
   "seo": {
-    "seo_title": "アネスト岩田(6381)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アネスト岩田(6381)を1株(1,831円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "6381",
+    "seo_title": "アネスト岩田(6381)の新NISA・単元未満株分析と配当・リスク指標",
+    "meta_description": "アネスト岩田(6381)の1株投資(1,848円)と配当利回り4.82%を検証。幾何成長率15.77%、新NISA10年積立シミュレーション結果を客観的に解説。",
     "summary_points": [
-      "最小1,831円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.69%、幾何成長率は15.61%",
-      "新NISAで月1万円の配当金を得るには1,349株（約2,470,019円）が必要"
+      "単元未満株として1株1,848円から積立可能",
+      "配当利回り4.82%、年間配当金は89.0円",
+      "幾何成長率15.77%に対し年率ボラティリティは25.7%"
     ],
-    "accumulation_strategy_analysis": "アネスト岩田は単元未満株（S株・かぶミニ等）を利用することで1株（約1,831円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,988,011円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり89.0円（利回り4.86%）です。月次95%VaR（最大想定損失率）は-9.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アネスト岩田(6381)は1株1,848円から購入できます。月1万円積立モデルでは約249.2万円の投入で1,349株を保有する計算となり、10年後の中央値評価額は401万9,235円と試算されています。幾何成長率は15.77%と高水準ですが、価格変動を平準化するドルコスト平均法の活用が検討されます。",
+    "dividend_and_risk_commentary": "直近の配当利回りは4.82%（配当金89.0円）とインカムゲインの寄与度が高い一方、年率ボラティリティは25.7%、月次VaR(95%)は-9.93%と下振れ変動幅が大きめです。景気敏感業種である機械セクター特有の業績ブレが株価に影響する可能性があります。",
     "faqs": [
       {
-        "question": "アネスト岩田は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,831円から購入可能です。"
+        "question": "アネスト岩田の配当利回りと配当額は？",
+        "answer": "配当利回りは4.82%で、1株あたりの年間配当金は89.0円となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,349株（元本目安：約2,470,019円）が必要です。"
+        "question": "月次VaR(95%)の値が示すリスクは？",
+        "answer": "月次VaR(95%)は-9.93%であり、通常の市場環境下において月間で約10%程度の下落が生じる確率が5%あることを示しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1831.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1848.0
   }
 }

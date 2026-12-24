@@ -3,17 +3,17 @@
     "code": "7621",
     "name": "うかい",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3025.0,
-    "min_s_kabu_yen": 3025,
-    "unit_lot_yen": 302500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3015.0,
+    "min_s_kabu_yen": 3015,
+    "unit_lot_yen": 301500,
     "dps_yen": 15.0,
     "dividend_yield_pct": 0.5,
-    "raw_annual_return_pct": 0.54,
-    "capped_annual_return_pct": 0.54,
-    "geometric_growth_pct": -0.29,
+    "raw_annual_return_pct": 0.53,
+    "capped_annual_return_pct": 0.53,
+    "geometric_growth_pct": -0.3,
     "annual_volatility_pct": 12.89,
-    "max_drawdown_pct": -24.66,
+    "max_drawdown_pct": -24.91,
     "monthly_var_95_pct": -6.21,
     "sharpe_ratio": -0.06,
     "quant_score": 37.4,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 2420000,
+        "nisa_required_capital_yen": 2412000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 3037100
+        "specific_required_capital_yen": 3027060
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 12100000,
+        "nisa_required_capital_yen": 12060000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 15185500
+        "specific_required_capital_yen": 15135300
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 24200000,
+        "nisa_required_capital_yen": 24120000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 30371000
+        "specific_required_capital_yen": 30270600
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 72600000,
+        "nisa_required_capital_yen": 72360000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 91109975
+        "specific_required_capital_yen": 90808785
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 121000000,
+        "nisa_required_capital_yen": 120600000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 151848950
+        "specific_required_capital_yen": 151346970
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120132,
-        "upper_90_yen": 135032,
-        "lower_10_yen": 107013
+        "median_yen": 120129,
+        "upper_90_yen": 135029,
+        "lower_10_yen": 107010
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 240509,
-        "upper_90_yen": 282717,
-        "lower_10_yen": 205168
+        "median_yen": 240498,
+        "upper_90_yen": 282704,
+        "lower_10_yen": 205158
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 361131,
-        "upper_90_yen": 439646,
-        "lower_10_yen": 297904
+        "median_yen": 361106,
+        "upper_90_yen": 439615,
+        "lower_10_yen": 297883
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 481999,
-        "upper_90_yen": 604571,
-        "lower_10_yen": 386497
+        "median_yen": 481955,
+        "upper_90_yen": 604515,
+        "lower_10_yen": 386462
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 603113,
-        "upper_90_yen": 776790,
-        "lower_10_yen": 471682
+        "median_yen": 603044,
+        "upper_90_yen": 776700,
+        "lower_10_yen": 471629
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 724474,
-        "upper_90_yen": 955842,
-        "lower_10_yen": 553948
+        "median_yen": 724375,
+        "upper_90_yen": 955708,
+        "lower_10_yen": 553875
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 846082,
-        "upper_90_yen": 1141401,
-        "lower_10_yen": 633652
+        "median_yen": 845947,
+        "upper_90_yen": 1141213,
+        "lower_10_yen": 633554
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 967937,
-        "upper_90_yen": 1333224,
-        "lower_10_yen": 711066
+        "median_yen": 967761,
+        "upper_90_yen": 1332972,
+        "lower_10_yen": 710942
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1090041,
-        "upper_90_yen": 1531125,
-        "lower_10_yen": 786408
+        "median_yen": 1089817,
+        "upper_90_yen": 1530798,
+        "lower_10_yen": 786255
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1212393,
-        "upper_90_yen": 1734957,
-        "lower_10_yen": 859856
+        "median_yen": 1212117,
+        "upper_90_yen": 1734544,
+        "lower_10_yen": 859671
       }
     ]
   },
   "seo": {
     "seo_title": "うかい(7621)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "うかい(7621)を1株(3,025円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "うかい(7621)を1株(3,015円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,025円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは12.89%、幾何成長率は-0.29%",
-      "新NISAで月1万円の配当金を得るには8,000株（約24,200,000円）が必要"
+      "最小3,015円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは12.89%、幾何成長率は-0.3%",
+      "新NISAで月1万円の配当金を得るには8,000株（約24,120,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "うかいは単元未満株（S株・かぶミニ等）を利用することで1株（約3,025円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,212,393円となっています。",
+    "accumulation_strategy_analysis": "うかいは単元未満株（S株・かぶミニ等）を利用することで1株（約3,015円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,212,117円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り0.5%）です。月次95%VaR（最大想定損失率）は-6.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "うかいは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,025円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,015円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約24,200,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約24,120,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3025.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3015.0
   }
 }

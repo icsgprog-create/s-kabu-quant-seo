@@ -3,152 +3,152 @@
     "code": "6224",
     "name": "ＪＲＣ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1235.0,
-    "min_s_kabu_yen": 1235,
-    "unit_lot_yen": 123500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1250.0,
+    "min_s_kabu_yen": 1250,
+    "unit_lot_yen": 125000,
     "dps_yen": 34.0,
-    "dividend_yield_pct": 2.75,
-    "raw_annual_return_pct": 9.43,
-    "capped_annual_return_pct": 9.43,
-    "geometric_growth_pct": 0.36,
-    "annual_volatility_pct": 42.6,
+    "dividend_yield_pct": 2.72,
+    "raw_annual_return_pct": 9.78,
+    "capped_annual_return_pct": 9.78,
+    "geometric_growth_pct": 0.72,
+    "annual_volatility_pct": 42.58,
     "max_drawdown_pct": -39.61,
-    "monthly_var_95_pct": -18.82,
-    "sharpe_ratio": 0.05,
-    "quant_score": 30.7,
+    "monthly_var_95_pct": -18.81,
+    "sharpe_ratio": 0.06,
+    "quant_score": 30.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 353,
-        "nisa_required_capital_yen": 435955,
+        "nisa_required_capital_yen": 441250,
         "specific_required_shares": 443,
-        "specific_required_capital_yen": 547105
+        "specific_required_capital_yen": 553750
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 2179775,
+        "nisa_required_capital_yen": 2206250,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 2735525
+        "specific_required_capital_yen": 2768750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 4359550,
+        "nisa_required_capital_yen": 4412500,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 5471050
+        "specific_required_capital_yen": 5537500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10589,
-        "nisa_required_capital_yen": 13077415,
+        "nisa_required_capital_yen": 13236250,
         "specific_required_shares": 13288,
-        "specific_required_capital_yen": 16410680
+        "specific_required_capital_yen": 16610000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17648,
-        "nisa_required_capital_yen": 21795280,
+        "nisa_required_capital_yen": 22060000,
         "specific_required_shares": 22147,
-        "specific_required_capital_yen": 27351545
+        "specific_required_capital_yen": 27683750
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122046,
-        "upper_90_yen": 180612,
-        "lower_10_yen": 83620
+        "median_yen": 122262,
+        "upper_90_yen": 180914,
+        "lower_10_yen": 83774
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247954,
-        "upper_90_yen": 428492,
-        "lower_10_yen": 147834
+        "median_yen": 248800,
+        "upper_90_yen": 429968,
+        "lower_10_yen": 148327
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 377844,
-        "upper_90_yen": 738702,
-        "lower_10_yen": 202354
+        "median_yen": 379766,
+        "upper_90_yen": 742624,
+        "lower_10_yen": 203320
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 511843,
-        "upper_90_yen": 1113195,
-        "lower_10_yen": 250384
+        "median_yen": 515312,
+        "upper_90_yen": 1121263,
+        "lower_10_yen": 251928
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 650081,
-        "upper_90_yen": 1555844,
-        "lower_10_yen": 293615
+        "median_yen": 655600,
+        "upper_90_yen": 1570231,
+        "lower_10_yen": 295823
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 792692,
-        "upper_90_yen": 2071598,
-        "lower_10_yen": 333092
+        "median_yen": 800795,
+        "upper_90_yen": 2095012,
+        "lower_10_yen": 336040
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 939815,
-        "upper_90_yen": 2666206,
-        "lower_10_yen": 369528
+        "median_yen": 951069,
+        "upper_90_yen": 2701954,
+        "lower_10_yen": 373282
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1091591,
-        "upper_90_yen": 3346111,
-        "lower_10_yen": 403438
+        "median_yen": 1106601,
+        "upper_90_yen": 3398178,
+        "lower_10_yen": 408054
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1248169,
-        "upper_90_yen": 4118416,
-        "lower_10_yen": 435205
+        "median_yen": 1267572,
+        "upper_90_yen": 4191546,
+        "lower_10_yen": 440739
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1409700,
-        "upper_90_yen": 4990874,
-        "lower_10_yen": 465131
+        "median_yen": 1434175,
+        "upper_90_yen": 5090665,
+        "lower_10_yen": 471629
       }
     ]
   },
   "seo": {
     "seo_title": "ＪＲＣ(6224)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＪＲＣ(6224)を1株(1,235円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＪＲＣ(6224)を1株(1,250円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,235円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.6%、幾何成長率は0.36%",
-      "新NISAで月1万円の配当金を得るには3,530株（約4,359,550円）が必要"
+      "最小1,250円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.58%、幾何成長率は0.72%",
+      "新NISAで月1万円の配当金を得るには3,530株（約4,412,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＪＲＣは単元未満株（S株・かぶミニ等）を利用することで1株（約1,235円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,409,700円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-18.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＪＲＣは単元未満株（S株・かぶミニ等）を利用することで1株（約1,250円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,434,175円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.72%）です。月次95%VaR（最大想定損失率）は-18.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＪＲＣは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,235円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,250円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約4,359,550円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約4,412,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1235.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1250.0
   }
 }

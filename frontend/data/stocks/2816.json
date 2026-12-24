@@ -3,152 +3,152 @@
     "code": "2816",
     "name": "ダイショー",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1406.0,
-    "min_s_kabu_yen": 1406,
-    "unit_lot_yen": 140600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1410.0,
+    "min_s_kabu_yen": 1410,
+    "unit_lot_yen": 141000,
     "dps_yen": 22.0,
     "dividend_yield_pct": 1.56,
-    "raw_annual_return_pct": 1.49,
-    "capped_annual_return_pct": 1.49,
-    "geometric_growth_pct": 1.38,
+    "raw_annual_return_pct": 1.65,
+    "capped_annual_return_pct": 1.65,
+    "geometric_growth_pct": 1.53,
     "annual_volatility_pct": 4.75,
     "max_drawdown_pct": -4.22,
     "monthly_var_95_pct": -1.19,
-    "sharpe_ratio": 0.41,
-    "quant_score": 57.7,
+    "sharpe_ratio": 0.44,
+    "quant_score": 58.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 767676,
+        "nisa_required_capital_yen": 769860,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 963110
+        "specific_required_capital_yen": 965850
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 3835568,
+        "nisa_required_capital_yen": 3846480,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 4812738
+        "specific_required_capital_yen": 4826430
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 7669730,
+        "nisa_required_capital_yen": 7691550,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 9625476
+        "specific_required_capital_yen": 9652860
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 16364,
-        "nisa_required_capital_yen": 23007784,
+        "nisa_required_capital_yen": 23073240,
         "specific_required_shares": 20536,
-        "specific_required_capital_yen": 28873616
+        "specific_required_capital_yen": 28955760
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 27273,
-        "nisa_required_capital_yen": 38345838,
+        "nisa_required_capital_yen": 38454930,
         "specific_required_shares": 34226,
-        "specific_required_capital_yen": 48121756
+        "specific_required_capital_yen": 48258660
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121931,
-        "upper_90_yen": 127296,
-        "lower_10_yen": 116812
+        "median_yen": 122033,
+        "upper_90_yen": 127399,
+        "lower_10_yen": 116913
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247500,
-        "upper_90_yen": 262698,
-        "lower_10_yen": 233268
+        "median_yen": 247900,
+        "upper_90_yen": 263115,
+        "lower_10_yen": 233653
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 376815,
-        "upper_90_yen": 405190,
-        "lower_10_yen": 350629
+        "median_yen": 377723,
+        "upper_90_yen": 406155,
+        "lower_10_yen": 351483
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 509989,
-        "upper_90_yen": 554535,
-        "lower_10_yen": 469385
+        "median_yen": 511625,
+        "upper_90_yen": 556303,
+        "lower_10_yen": 470899
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 647137,
-        "upper_90_yen": 710693,
-        "lower_10_yen": 589839
+        "median_yen": 649735,
+        "upper_90_yen": 713540,
+        "lower_10_yen": 592211
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 788377,
-        "upper_90_yen": 873712,
-        "lower_10_yen": 712211
+        "median_yen": 792184,
+        "upper_90_yen": 877936,
+        "lower_10_yen": 715645
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 933831,
-        "upper_90_yen": 1043691,
-        "lower_10_yen": 836681
+        "median_yen": 939110,
+        "upper_90_yen": 1049613,
+        "lower_10_yen": 841389
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1083625,
-        "upper_90_yen": 1220765,
-        "lower_10_yen": 963399
+        "median_yen": 1090653,
+        "upper_90_yen": 1228730,
+        "lower_10_yen": 969604
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1237889,
-        "upper_90_yen": 1405093,
-        "lower_10_yen": 1092503
+        "median_yen": 1246957,
+        "upper_90_yen": 1415470,
+        "lower_10_yen": 1100435
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1396755,
-        "upper_90_yen": 1596855,
-        "lower_10_yen": 1224118
+        "median_yen": 1408173,
+        "upper_90_yen": 1610039,
+        "lower_10_yen": 1234016
       }
     ]
   },
   "seo": {
     "seo_title": "ダイショー(2816)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ダイショー(2816)を1株(1,406円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ダイショー(2816)を1株(1,410円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,406円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは4.75%、幾何成長率は1.38%",
-      "新NISAで月1万円の配当金を得るには5,455株（約7,669,730円）が必要"
+      "最小1,410円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは4.75%、幾何成長率は1.53%",
+      "新NISAで月1万円の配当金を得るには5,455株（約7,691,550円）が必要"
     ],
-    "accumulation_strategy_analysis": "ダイショーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,406円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,396,755円となっています。",
+    "accumulation_strategy_analysis": "ダイショーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,410円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,408,173円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り1.56%）です。月次95%VaR（最大想定損失率）は-1.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ダイショーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,406円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,410円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約7,669,730円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約7,691,550円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1406.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1410.0
   }
 }

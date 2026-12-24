@@ -3,152 +3,153 @@
     "code": "9709",
     "name": "ＮＣＳ＆Ａ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1194.0,
-    "min_s_kabu_yen": 1194,
-    "unit_lot_yen": 119400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1200.0,
+    "min_s_kabu_yen": 1200,
+    "unit_lot_yen": 120000,
     "dps_yen": 58.0,
-    "dividend_yield_pct": 4.86,
-    "raw_annual_return_pct": 21.96,
+    "dividend_yield_pct": 4.83,
+    "raw_annual_return_pct": 21.94,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.05,
     "annual_volatility_pct": 28.1,
     "max_drawdown_pct": -32.55,
     "monthly_var_95_pct": -8.8,
     "sharpe_ratio": 0.71,
-    "quant_score": 78.5,
+    "quant_score": 78.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 207,
-        "nisa_required_capital_yen": 247158,
+        "nisa_required_capital_yen": 248400,
         "specific_required_shares": 260,
-        "specific_required_capital_yen": 310440
+        "specific_required_capital_yen": 312000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1035,
-        "nisa_required_capital_yen": 1235790,
+        "nisa_required_capital_yen": 1242000,
         "specific_required_shares": 1299,
-        "specific_required_capital_yen": 1551006
+        "specific_required_capital_yen": 1558800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2069,
-        "nisa_required_capital_yen": 2470386,
+        "nisa_required_capital_yen": 2482800,
         "specific_required_shares": 2597,
-        "specific_required_capital_yen": 3100818
+        "specific_required_capital_yen": 3116400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6207,
-        "nisa_required_capital_yen": 7411158,
+        "nisa_required_capital_yen": 7448400,
         "specific_required_shares": 7790,
-        "specific_required_capital_yen": 9301260
+        "specific_required_capital_yen": 9348000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10345,
-        "nisa_required_capital_yen": 12351930,
+        "nisa_required_capital_yen": 12414000,
         "specific_required_shares": 12983,
-        "specific_required_capital_yen": 15501702
+        "specific_required_capital_yen": 15579600
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134634,
-        "upper_90_yen": 174768,
-        "lower_10_yen": 104333
+        "median_yen": 134616,
+        "upper_90_yen": 174743,
+        "lower_10_yen": 104320
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300580,
-        "upper_90_yen": 434641,
-        "lower_10_yen": 210487
+        "median_yen": 300499,
+        "upper_90_yen": 434516,
+        "lower_10_yen": 210435
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 505120,
-        "upper_90_yen": 798371,
-        "lower_10_yen": 325629
+        "median_yen": 504912,
+        "upper_90_yen": 798018,
+        "lower_10_yen": 325507
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 757228,
-        "upper_90_yen": 1295583,
-        "lower_10_yen": 453557
+        "median_yen": 756804,
+        "upper_90_yen": 1294796,
+        "lower_10_yen": 453325
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1067969,
-        "upper_90_yen": 1965895,
-        "lower_10_yen": 597694
+        "median_yen": 1067202,
+        "upper_90_yen": 1964363,
+        "lower_10_yen": 597305
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1450978,
-        "upper_90_yen": 2861087,
-        "lower_10_yen": 761644
+        "median_yen": 1449696,
+        "upper_90_yen": 2858341,
+        "lower_10_yen": 761036
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1923063,
-        "upper_90_yen": 4048309,
-        "lower_10_yen": 949439
+        "median_yen": 1921032,
+        "upper_90_yen": 4043666,
+        "lower_10_yen": 948536
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2504939,
-        "upper_90_yen": 5614335,
-        "lower_10_yen": 1165719
+        "median_yen": 2501845,
+        "upper_90_yen": 5606811,
+        "lower_10_yen": 1164423
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3222140,
-        "upper_90_yen": 7671039,
-        "lower_10_yen": 1415895
+        "median_yen": 3217562,
+        "upper_90_yen": 7659232,
+        "lower_10_yen": 1414085
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4106139,
-        "upper_90_yen": 10362419,
-        "lower_10_yen": 1706331
+        "median_yen": 4099518,
+        "upper_90_yen": 10344357,
+        "lower_10_yen": 1703854
       }
     ]
   },
   "seo": {
-    "seo_title": "ＮＣＳ＆Ａ(9709)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＮＣＳ＆Ａ(9709)を1株(1,194円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9709",
+    "seo_title": "NCS&A(9709)の1株投資・高成長×配当利回り4.83%の新NISA分析",
+    "meta_description": "NCS&A(9709)の定量分析。配当利回り4.83%、幾何平均成長率16.05%、ボラティリティ28.10%。新NISAでの単元未満株投資の可能性とリスクを客観解説。",
     "summary_points": [
-      "最小1,194円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.1%、幾何成長率は16.05%",
-      "新NISAで月1万円の配当金を得るには2,069株（約2,470,386円）が必要"
+      "配当利回り4.83%（DPS 58.0円）と情報通信セクター屈指の好利回り",
+      "幾何平均成長率は16.05%と高い成長トラックレコードを保有",
+      "ボラティリティ28.10%、月次VaR-8.80%と価格変動リスクは高め"
     ],
-    "accumulation_strategy_analysis": "ＮＣＳ＆Ａは単元未満株（S株・かぶミニ等）を利用することで1株（約1,194円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,106,139円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり58.0円（利回り4.86%）です。月次95%VaR（最大想定損失率）は-8.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "NCS&Aは1株約1,200円と買い求めやすく、幾何平均成長率16.05%という力強い成長実績を有しています。一方で年率ボラティリティは28.10%、月次VaR(95%)は-8.80%とブレ幅が大きいため、単元未満株で時期を分散しながら購入していく手法がリスク低減に寄与します。10年シミュレーション中央値は4,099,518円と高位に位置します。",
+    "dividend_and_risk_commentary": "配当利回りは4.83%と高く、キャピタルとインカムの両方を同時に狙えるプロフィールです。ただし、IT投資需要の波や中小型株特有の流動性リスクにより下落局面ではボラティリティが高まりやすいため、ポートフォリオ全体における資産配分比率の管理が肝要となります。",
     "faqs": [
       {
-        "question": "ＮＣＳ＆Ａは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,194円から購入可能です。"
+        "question": "NCS&Aはいくらから少額投資できますか？",
+        "answer": "1株あたり約1,200円から単元未満株での投資が可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,069株（元本目安：約2,470,386円）が必要です。"
+        "question": "新NISAで月1万円の配当金を得る目安は？",
+        "answer": "年間配当12万円の達成には約2,069株が必要であり、約2,482,800円の元本が目安となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1194.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1200.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "2060",
     "name": "フィード・ワン",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1405.0,
-    "min_s_kabu_yen": 1405,
-    "unit_lot_yen": 140500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1421.0,
+    "min_s_kabu_yen": 1421,
+    "unit_lot_yen": 142100,
     "dps_yen": 50.5,
-    "dividend_yield_pct": 3.59,
-    "raw_annual_return_pct": 17.93,
-    "capped_annual_return_pct": 17.93,
-    "geometric_growth_pct": 14.98,
+    "dividend_yield_pct": 3.55,
+    "raw_annual_return_pct": 18.27,
+    "capped_annual_return_pct": 18.27,
+    "geometric_growth_pct": 15.33,
     "annual_volatility_pct": 24.25,
     "max_drawdown_pct": -28.1,
     "monthly_var_95_pct": -7.43,
-    "sharpe_ratio": 0.72,
+    "sharpe_ratio": 0.74,
     "quant_score": 72.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 238,
-        "nisa_required_capital_yen": 334390,
+        "nisa_required_capital_yen": 338198,
         "specific_required_shares": 299,
-        "specific_required_capital_yen": 420095
+        "specific_required_capital_yen": 424879
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1189,
-        "nisa_required_capital_yen": 1670545,
+        "nisa_required_capital_yen": 1689569,
         "specific_required_shares": 1492,
-        "specific_required_capital_yen": 2096260
+        "specific_required_capital_yen": 2120132
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2377,
-        "nisa_required_capital_yen": 3339685,
+        "nisa_required_capital_yen": 3377717,
         "specific_required_shares": 2983,
-        "specific_required_capital_yen": 4191115
+        "specific_required_capital_yen": 4238843
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7129,
-        "nisa_required_capital_yen": 10016245,
+        "nisa_required_capital_yen": 10130309,
         "specific_required_shares": 8947,
-        "specific_required_capital_yen": 12570535
+        "specific_required_capital_yen": 12713687
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 11882,
-        "nisa_required_capital_yen": 16694210,
+        "nisa_required_capital_yen": 16884322,
         "specific_required_shares": 14911,
-        "specific_required_capital_yen": 20949955
+        "specific_required_capital_yen": 21188531
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132895,
-        "upper_90_yen": 166328,
-        "lower_10_yen": 106653
+        "median_yen": 133119,
+        "upper_90_yen": 166623,
+        "lower_10_yen": 106824
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292923,
-        "upper_90_yen": 401926,
-        "lower_10_yen": 215494
+        "median_yen": 293904,
+        "upper_90_yen": 403353,
+        "lower_10_yen": 216171
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485624,
-        "upper_90_yen": 718556,
-        "lower_10_yen": 332865
+        "median_yen": 488105,
+        "upper_90_yen": 722472,
+        "lower_10_yen": 334445
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 717670,
-        "upper_90_yen": 1135480,
-        "lower_10_yen": 462086
+        "median_yen": 722665,
+        "upper_90_yen": 1143953,
+        "lower_10_yen": 465055
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 997094,
-        "upper_90_yen": 1677924,
-        "lower_10_yen": 606086
+        "median_yen": 1005973,
+        "upper_90_yen": 1693992,
+        "lower_10_yen": 611043
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1333568,
-        "upper_90_yen": 2377947,
-        "lower_10_yen": 767874
+        "median_yen": 1348160,
+        "upper_90_yen": 2405974,
+        "lower_10_yen": 775562
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1738740,
-        "upper_90_yen": 3275909,
-        "lower_10_yen": 950749
+        "median_yen": 1761463,
+        "upper_90_yen": 3322054,
+        "lower_10_yen": 962086
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2226638,
-        "upper_90_yen": 4422411,
-        "lower_10_yen": 1158431
+        "median_yen": 2260661,
+        "upper_90_yen": 4495246,
+        "lower_10_yen": 1174553
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2814151,
-        "upper_90_yen": 5880743,
-        "lower_10_yen": 1395175
+        "median_yen": 2863606,
+        "upper_90_yen": 5992063,
+        "lower_10_yen": 1417487
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3521618,
-        "upper_90_yen": 7729936,
-        "lower_10_yen": 1665896
+        "median_yen": 3591858,
+        "upper_90_yen": 7895826,
+        "lower_10_yen": 1696126
       }
     ]
   },
   "seo": {
     "seo_title": "フィード・ワン(2060)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フィード・ワン(2060)を1株(1,405円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フィード・ワン(2060)を1株(1,421円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,405円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.25%、幾何成長率は14.98%",
-      "新NISAで月1万円の配当金を得るには2,377株（約3,339,685円）が必要"
+      "最小1,421円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.25%、幾何成長率は15.33%",
+      "新NISAで月1万円の配当金を得るには2,377株（約3,377,717円）が必要"
     ],
-    "accumulation_strategy_analysis": "フィード・ワンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,405円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,521,618円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.5円（利回り3.59%）です。月次95%VaR（最大想定損失率）は-7.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フィード・ワンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,421円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,591,858円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.5円（利回り3.55%）です。月次95%VaR（最大想定損失率）は-7.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フィード・ワンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,405円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,421円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,377株（元本目安：約3,339,685円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,377株（元本目安：約3,377,717円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1405.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1421.0
   }
 }

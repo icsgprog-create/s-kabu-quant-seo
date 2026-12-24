@@ -3,13 +3,13 @@
     "code": "2291",
     "name": "福留ハム",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 440.0,
     "min_s_kabu_yen": 440,
     "unit_lot_yen": 44000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -28.87,
+    "raw_annual_return_pct": -29.0,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -16.65,
     "annual_volatility_pct": 18.15,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109778,
-        "upper_90_yen": 129159,
-        "lower_10_yen": 93544
+        "median_yen": 109779,
+        "upper_90_yen": 129156,
+        "lower_10_yen": 93547
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 202721,
-        "upper_90_yen": 252955,
-        "lower_10_yen": 163375
+        "median_yen": 202722,
+        "upper_90_yen": 252947,
+        "lower_10_yen": 163382
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 281410,
-        "upper_90_yen": 366821,
-        "lower_10_yen": 217779
+        "median_yen": 281413,
+        "upper_90_yen": 366807,
+        "lower_10_yen": 217790
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 348032,
-        "upper_90_yen": 469932,
-        "lower_10_yen": 260838
+        "median_yen": 348036,
+        "upper_90_yen": 469912,
+        "lower_10_yen": 260853
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 404437,
-        "upper_90_yen": 562456,
-        "lower_10_yen": 295232
+        "median_yen": 404442,
+        "upper_90_yen": 562431,
+        "lower_10_yen": 295251
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 452191,
-        "upper_90_yen": 644971,
-        "lower_10_yen": 322875
+        "median_yen": 452198,
+        "upper_90_yen": 644941,
+        "lower_10_yen": 322897
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 492622,
-        "upper_90_yen": 718226,
-        "lower_10_yen": 345193
+        "median_yen": 492630,
+        "upper_90_yen": 718191,
+        "lower_10_yen": 345219
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 526853,
-        "upper_90_yen": 783032,
-        "lower_10_yen": 363277
+        "median_yen": 526862,
+        "upper_90_yen": 782992,
+        "lower_10_yen": 363305
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 555834,
-        "upper_90_yen": 840200,
-        "lower_10_yen": 377970
+        "median_yen": 555845,
+        "upper_90_yen": 840157,
+        "lower_10_yen": 378001
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 580370,
-        "upper_90_yen": 890513,
-        "lower_10_yen": 389937
+        "median_yen": 580383,
+        "upper_90_yen": 890466,
+        "lower_10_yen": 389971
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは18.15%、幾何成長率は-16.65%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "福留ハムは単元未満株（S株・かぶミニ等）を利用することで1株（約440円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は580,370円となっています。",
+    "accumulation_strategy_analysis": "福留ハムは単元未満株（S株・かぶミニ等）を利用することで1株（約440円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は580,383円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-17.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 440.0
   }
 }

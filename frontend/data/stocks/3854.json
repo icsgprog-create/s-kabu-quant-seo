@@ -3,152 +3,152 @@
     "code": "3854",
     "name": "アイル",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2336.0,
-    "min_s_kabu_yen": 2336,
-    "unit_lot_yen": 233600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2344.0,
+    "min_s_kabu_yen": 2344,
+    "unit_lot_yen": 234400,
     "dps_yen": 67.0,
-    "dividend_yield_pct": 2.87,
-    "raw_annual_return_pct": 11.0,
-    "capped_annual_return_pct": 11.0,
-    "geometric_growth_pct": 3.96,
-    "annual_volatility_pct": 37.52,
+    "dividend_yield_pct": 2.86,
+    "raw_annual_return_pct": 11.41,
+    "capped_annual_return_pct": 11.41,
+    "geometric_growth_pct": 4.38,
+    "annual_volatility_pct": 37.51,
     "max_drawdown_pct": -50.77,
-    "monthly_var_95_pct": -16.47,
-    "sharpe_ratio": 0.16,
-    "quant_score": 39.3,
+    "monthly_var_95_pct": -16.46,
+    "sharpe_ratio": 0.17,
+    "quant_score": 39.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 180,
-        "nisa_required_capital_yen": 420480,
+        "nisa_required_capital_yen": 421920,
         "specific_required_shares": 225,
-        "specific_required_capital_yen": 525600
+        "specific_required_capital_yen": 527400
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 896,
-        "nisa_required_capital_yen": 2093056,
+        "nisa_required_capital_yen": 2100224,
         "specific_required_shares": 1124,
-        "specific_required_capital_yen": 2625664
+        "specific_required_capital_yen": 2634656
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1792,
-        "nisa_required_capital_yen": 4186112,
+        "nisa_required_capital_yen": 4200448,
         "specific_required_shares": 2248,
-        "specific_required_capital_yen": 5251328
+        "specific_required_capital_yen": 5269312
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5374,
-        "nisa_required_capital_yen": 12553664,
+        "nisa_required_capital_yen": 12596656,
         "specific_required_shares": 6743,
-        "specific_required_capital_yen": 15751648
+        "specific_required_capital_yen": 15805592
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8956,
-        "nisa_required_capital_yen": 20921216,
+        "nisa_required_capital_yen": 20992864,
         "specific_required_shares": 11239,
-        "specific_required_capital_yen": 26254304
+        "specific_required_capital_yen": 26344216
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124549,
-        "upper_90_yen": 175961,
-        "lower_10_yen": 89106
+        "median_yen": 124825,
+        "upper_90_yen": 176359,
+        "lower_10_yen": 89300
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257905,
-        "upper_90_yen": 418217,
-        "lower_10_yen": 162748
+        "median_yen": 259021,
+        "upper_90_yen": 420125,
+        "lower_10_yen": 163409
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 400691,
-        "upper_90_yen": 725692,
-        "lower_10_yen": 229181
+        "median_yen": 403291,
+        "upper_90_yen": 730759,
+        "lower_10_yen": 230541
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 553576,
-        "upper_90_yen": 1103775,
-        "lower_10_yen": 291086
+        "median_yen": 558391,
+        "upper_90_yen": 1114264,
+        "lower_10_yen": 293352
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 717271,
-        "upper_90_yen": 1560117,
-        "lower_10_yen": 349867
+        "median_yen": 725134,
+        "upper_90_yen": 1579018,
+        "lower_10_yen": 353239
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 892542,
-        "upper_90_yen": 2104003,
-        "lower_10_yen": 406399
+        "median_yen": 904394,
+        "upper_90_yen": 2135166,
+        "lower_10_yen": 411069
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1080208,
-        "upper_90_yen": 2746218,
-        "lower_10_yen": 461278
+        "median_yen": 1097111,
+        "upper_90_yen": 2794513,
+        "lower_10_yen": 467438
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1281145,
-        "upper_90_yen": 3499071,
-        "lower_10_yen": 514942
+        "median_yen": 1304295,
+        "upper_90_yen": 3570574,
+        "lower_10_yen": 522785
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1496292,
-        "upper_90_yen": 4376486,
-        "lower_10_yen": 567727
+        "median_yen": 1527032,
+        "upper_90_yen": 4478697,
+        "lower_10_yen": 577446
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1726653,
-        "upper_90_yen": 5394145,
-        "lower_10_yen": 619898
+        "median_yen": 1766490,
+        "upper_90_yen": 5536232,
+        "lower_10_yen": 631694
       }
     ]
   },
   "seo": {
     "seo_title": "アイル(3854)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アイル(3854)を1株(2,336円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アイル(3854)を1株(2,344円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,336円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.52%、幾何成長率は3.96%",
-      "新NISAで月1万円の配当金を得るには1,792株（約4,186,112円）が必要"
+      "最小2,344円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.51%、幾何成長率は4.38%",
+      "新NISAで月1万円の配当金を得るには1,792株（約4,200,448円）が必要"
     ],
-    "accumulation_strategy_analysis": "アイルは単元未満株（S株・かぶミニ等）を利用することで1株（約2,336円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,726,653円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.0円（利回り2.87%）です。月次95%VaR（最大想定損失率）は-16.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アイルは単元未満株（S株・かぶミニ等）を利用することで1株（約2,344円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,766,490円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.0円（利回り2.86%）です。月次95%VaR（最大想定損失率）は-16.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アイルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,336円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,344円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,792株（元本目安：約4,186,112円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,792株（元本目安：約4,200,448円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2336.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2344.0
   }
 }

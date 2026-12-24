@@ -3,152 +3,152 @@
     "code": "4712",
     "name": "ＫｅｙＨｏｌｄｅｒ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1096.0,
-    "min_s_kabu_yen": 1096,
-    "unit_lot_yen": 109600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1100.0,
+    "min_s_kabu_yen": 1100,
+    "unit_lot_yen": 110000,
     "dps_yen": 10.0,
     "dividend_yield_pct": 0.91,
-    "raw_annual_return_pct": 12.49,
-    "capped_annual_return_pct": 12.49,
-    "geometric_growth_pct": 7.88,
-    "annual_volatility_pct": 30.36,
+    "raw_annual_return_pct": 12.91,
+    "capped_annual_return_pct": 12.91,
+    "geometric_growth_pct": 8.31,
+    "annual_volatility_pct": 30.35,
     "max_drawdown_pct": -43.8,
     "monthly_var_95_pct": -11.68,
-    "sharpe_ratio": 0.26,
-    "quant_score": 33.4,
+    "sharpe_ratio": 0.27,
+    "quant_score": 33.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1315200,
+        "nisa_required_capital_yen": 1320000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1650576
+        "specific_required_capital_yen": 1656600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6576000,
+        "nisa_required_capital_yen": 6600000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 8252880
+        "specific_required_capital_yen": 8283000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 13152000,
+        "nisa_required_capital_yen": 13200000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 16505760
+        "specific_required_capital_yen": 16566000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 39456000,
+        "nisa_required_capital_yen": 39600000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 49515088
+        "specific_required_capital_yen": 49695800
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 65760000,
+        "nisa_required_capital_yen": 66000000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 82525512
+        "specific_required_capital_yen": 82826700
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125895,
-        "upper_90_yen": 166461,
-        "lower_10_yen": 95883
+        "median_yen": 126186,
+        "upper_90_yen": 166847,
+        "lower_10_yen": 96104
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263362,
-        "upper_90_yen": 389313,
-        "lower_10_yen": 180855
+        "median_yen": 264553,
+        "upper_90_yen": 391134,
+        "lower_10_yen": 181641
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 413465,
-        "upper_90_yen": 668568,
-        "lower_10_yen": 261638
+        "median_yen": 416276,
+        "upper_90_yen": 673355,
+        "lower_10_yen": 263309
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 577366,
-        "upper_90_yen": 1009632,
-        "lower_10_yen": 340472
+        "median_yen": 582645,
+        "upper_90_yen": 1019481,
+        "lower_10_yen": 343347
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 756334,
-        "upper_90_yen": 1419963,
-        "lower_10_yen": 418583
+        "median_yen": 765074,
+        "upper_90_yen": 1437645,
+        "lower_10_yen": 422989
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 951752,
-        "upper_90_yen": 1908608,
-        "lower_10_yen": 496779
+        "median_yen": 965113,
+        "upper_90_yen": 1937702,
+        "lower_10_yen": 503056
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1165134,
-        "upper_90_yen": 2486140,
-        "lower_10_yen": 575655
+        "median_yen": 1184461,
+        "upper_90_yen": 2531200,
+        "lower_10_yen": 584162
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1398130,
-        "upper_90_yen": 3164744,
-        "lower_10_yen": 655686
+        "median_yen": 1424983,
+        "upper_90_yen": 3231488,
+        "lower_10_yen": 666807
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1652543,
-        "upper_90_yen": 3958352,
-        "lower_10_yen": 737276
+        "median_yen": 1688722,
+        "upper_90_yen": 4053891,
+        "lower_10_yen": 751417
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1930343,
-        "upper_90_yen": 4882830,
-        "lower_10_yen": 820780
+        "median_yen": 1977920,
+        "upper_90_yen": 5015932,
+        "lower_10_yen": 838381
       }
     ]
   },
   "seo": {
     "seo_title": "ＫｅｙＨｏｌｄｅｒ(4712)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＫｅｙＨｏｌｄｅｒ(4712)を1株(1,096円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＫｅｙＨｏｌｄｅｒ(4712)を1株(1,100円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,096円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.36%、幾何成長率は7.88%",
-      "新NISAで月1万円の配当金を得るには12,000株（約13,152,000円）が必要"
+      "最小1,100円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.35%、幾何成長率は8.31%",
+      "新NISAで月1万円の配当金を得るには12,000株（約13,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＫｅｙＨｏｌｄｅｒは単元未満株（S株・かぶミニ等）を利用することで1株（約1,096円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,930,343円となっています。",
+    "accumulation_strategy_analysis": "ＫｅｙＨｏｌｄｅｒは単元未満株（S株・かぶミニ等）を利用することで1株（約1,100円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,977,920円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.91%）です。月次95%VaR（最大想定損失率）は-11.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＫｅｙＨｏｌｄｅｒは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,096円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,100円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約13,152,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約13,200,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1096.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1100.0
   }
 }

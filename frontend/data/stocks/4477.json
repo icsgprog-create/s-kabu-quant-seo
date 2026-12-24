@@ -3,152 +3,152 @@
     "code": "4477",
     "name": "ＢＡＳＥ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 315.0,
-    "min_s_kabu_yen": 315,
-    "unit_lot_yen": 31500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 311.0,
+    "min_s_kabu_yen": 311,
+    "unit_lot_yen": 31100,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 1.59,
-    "raw_annual_return_pct": -14.24,
-    "capped_annual_return_pct": -14.24,
-    "geometric_growth_pct": -28.44,
+    "dividend_yield_pct": 1.61,
+    "raw_annual_return_pct": -14.34,
+    "capped_annual_return_pct": -14.34,
+    "geometric_growth_pct": -28.54,
     "annual_volatility_pct": 53.29,
-    "max_drawdown_pct": -70.15,
+    "max_drawdown_pct": -69.92,
     "monthly_var_95_pct": -24.28,
     "sharpe_ratio": -0.52,
-    "quant_score": 12.7,
+    "quant_score": 12.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 756000,
+        "nisa_required_capital_yen": 746400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 948780
+        "specific_required_capital_yen": 936732
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3780000,
+        "nisa_required_capital_yen": 3732000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 4743900
+        "specific_required_capital_yen": 4683660
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 7560000,
+        "nisa_required_capital_yen": 7464000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 9487485
+        "specific_required_capital_yen": 9367009
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 22680000,
+        "nisa_required_capital_yen": 22392000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 28462140
+        "specific_required_capital_yen": 28100716
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 37800000,
+        "nisa_required_capital_yen": 37320000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 47436795
+        "specific_required_capital_yen": 46834423
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104065,
-        "upper_90_yen": 168195,
-        "lower_10_yen": 65823
+        "median_yen": 104021,
+        "upper_90_yen": 168120,
+        "lower_10_yen": 65796
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 183622,
-        "upper_90_yen": 352711,
-        "lower_10_yen": 100345
+        "median_yen": 183479,
+        "upper_90_yen": 352408,
+        "lower_10_yen": 100275
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 244444,
-        "upper_90_yen": 532565,
-        "lower_10_yen": 120992
+        "median_yen": 244175,
+        "upper_90_yen": 531895,
+        "lower_10_yen": 120879
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 290942,
-        "upper_90_yen": 700062,
-        "lower_10_yen": 133935
+        "median_yen": 290538,
+        "upper_90_yen": 698913,
+        "lower_10_yen": 133784
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 326489,
-        "upper_90_yen": 851946,
-        "lower_10_yen": 142273
+        "median_yen": 325954,
+        "upper_90_yen": 850241,
+        "lower_10_yen": 142090
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 353665,
-        "upper_90_yen": 987204,
-        "lower_10_yen": 147742
+        "median_yen": 353007,
+        "upper_90_yen": 984893,
+        "lower_10_yen": 147535
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 374441,
-        "upper_90_yen": 1106064,
-        "lower_10_yen": 151379
+        "median_yen": 373672,
+        "upper_90_yen": 1103124,
+        "lower_10_yen": 151152
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 390324,
-        "upper_90_yen": 1209438,
-        "lower_10_yen": 153823
+        "median_yen": 389457,
+        "upper_90_yen": 1205868,
+        "lower_10_yen": 153581
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 402467,
-        "upper_90_yen": 1298599,
-        "lower_10_yen": 155478
+        "median_yen": 401515,
+        "upper_90_yen": 1294413,
+        "lower_10_yen": 155225
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 411750,
-        "upper_90_yen": 1374974,
-        "lower_10_yen": 156608
+        "median_yen": 410726,
+        "upper_90_yen": 1370197,
+        "lower_10_yen": 156345
       }
     ]
   },
   "seo": {
     "seo_title": "ＢＡＳＥ(4477)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＢＡＳＥ(4477)を1株(315円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＢＡＳＥ(4477)を1株(311円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小315円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.29%、幾何成長率は-28.44%",
-      "新NISAで月1万円の配当金を得るには24,000株（約7,560,000円）が必要"
+      "最小311円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.29%、幾何成長率は-28.54%",
+      "新NISAで月1万円の配当金を得るには24,000株（約7,464,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＢＡＳＥは単元未満株（S株・かぶミニ等）を利用することで1株（約315円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は411,750円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.59%）です。月次95%VaR（最大想定損失率）は-24.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＢＡＳＥは単元未満株（S株・かぶミニ等）を利用することで1株（約311円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は410,726円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.61%）です。月次95%VaR（最大想定損失率）は-24.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＢＡＳＥは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約315円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約311円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約7,560,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約7,464,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 315.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 311.0
   }
 }

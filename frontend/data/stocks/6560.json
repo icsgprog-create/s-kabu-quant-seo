@@ -3,152 +3,152 @@
     "code": "6560",
     "name": "エル・ティー・エス",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1270.0,
-    "min_s_kabu_yen": 1270,
-    "unit_lot_yen": 127000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1275.0,
+    "min_s_kabu_yen": 1275,
+    "unit_lot_yen": 127500,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 2.76,
-    "raw_annual_return_pct": -14.87,
-    "capped_annual_return_pct": -14.87,
-    "geometric_growth_pct": -26.22,
-    "annual_volatility_pct": 47.65,
+    "dividend_yield_pct": 2.75,
+    "raw_annual_return_pct": -15.43,
+    "capped_annual_return_pct": -15.0,
+    "geometric_growth_pct": -26.34,
+    "annual_volatility_pct": 47.63,
     "max_drawdown_pct": -71.83,
     "monthly_var_95_pct": -23.92,
-    "sharpe_ratio": -0.51,
+    "sharpe_ratio": -0.52,
     "quant_score": 22.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 435610,
+        "nisa_required_capital_yen": 437325,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 547370
+        "specific_required_capital_yen": 549525
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2178050,
+        "nisa_required_capital_yen": 2186625,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2733040
+        "specific_required_capital_yen": 2743800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 4354830,
+        "nisa_required_capital_yen": 4371975,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 5464810
+        "specific_required_capital_yen": 5486325
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 13063220,
+        "nisa_required_capital_yen": 13114650,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 16393160
+        "specific_required_capital_yen": 16457700
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 21771610,
+        "nisa_required_capital_yen": 21857325,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 27322780
+        "specific_required_capital_yen": 27430350
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 105917,
-        "upper_90_yen": 162742,
-        "lower_10_yen": 70159
+        "median_yen": 105846,
+        "upper_90_yen": 162591,
+        "lower_10_yen": 70128
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 189680,
-        "upper_90_yen": 340521,
-        "lower_10_yen": 109827
+        "median_yen": 189444,
+        "upper_90_yen": 339955,
+        "lower_10_yen": 109732
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 255922,
-        "upper_90_yen": 515220,
-        "lower_10_yen": 135021
+        "median_yen": 255470,
+        "upper_90_yen": 514003,
+        "lower_10_yen": 134857
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 308309,
-        "upper_90_yen": 680033,
-        "lower_10_yen": 151709
+        "median_yen": 307619,
+        "upper_90_yen": 677977,
+        "lower_10_yen": 151478
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 349738,
-        "upper_90_yen": 831858,
-        "lower_10_yen": 163033
+        "median_yen": 348807,
+        "upper_90_yen": 828824,
+        "lower_10_yen": 162743
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 382502,
-        "upper_90_yen": 969477,
-        "lower_10_yen": 170844
+        "median_yen": 381337,
+        "upper_90_yen": 965372,
+        "lower_10_yen": 170503
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 408412,
-        "upper_90_yen": 1092743,
-        "lower_10_yen": 176297
+        "median_yen": 407030,
+        "upper_90_yen": 1087512,
+        "lower_10_yen": 175914
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 428903,
-        "upper_90_yen": 1202137,
-        "lower_10_yen": 180139
+        "median_yen": 427322,
+        "upper_90_yen": 1195763,
+        "lower_10_yen": 179722
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 445108,
-        "upper_90_yen": 1298501,
-        "lower_10_yen": 182867
+        "median_yen": 443349,
+        "upper_90_yen": 1290991,
+        "lower_10_yen": 182422
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 457924,
-        "upper_90_yen": 1382865,
-        "lower_10_yen": 184815
+        "median_yen": 456008,
+        "upper_90_yen": 1374249,
+        "lower_10_yen": 184348
       }
     ]
   },
   "seo": {
     "seo_title": "エル・ティー・エス(6560)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エル・ティー・エス(6560)を1株(1,270円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エル・ティー・エス(6560)を1株(1,275円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,270円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.65%、幾何成長率は-26.22%",
-      "新NISAで月1万円の配当金を得るには3,429株（約4,354,830円）が必要"
+      "最小1,275円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは47.63%、幾何成長率は-26.34%",
+      "新NISAで月1万円の配当金を得るには3,429株（約4,371,975円）が必要"
     ],
-    "accumulation_strategy_analysis": "エル・ティー・エスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,270円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は457,924円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り2.76%）です。月次95%VaR（最大想定損失率）は-23.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エル・ティー・エスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,275円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は456,008円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-23.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エル・ティー・エスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,270円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,275円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約4,354,830円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約4,371,975円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1270.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1275.0
   }
 }

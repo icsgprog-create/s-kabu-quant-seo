@@ -3,18 +3,18 @@
     "code": "6046",
     "name": "リンクバル",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 133.0,
-    "min_s_kabu_yen": 133,
-    "unit_lot_yen": 13300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 132.0,
+    "min_s_kabu_yen": 132,
+    "unit_lot_yen": 13200,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -14.88,
-    "capped_annual_return_pct": -14.88,
-    "geometric_growth_pct": -27.38,
+    "raw_annual_return_pct": -14.89,
+    "capped_annual_return_pct": -14.89,
+    "geometric_growth_pct": -27.39,
     "annual_volatility_pct": 50.0,
     "max_drawdown_pct": -67.83,
-    "monthly_var_95_pct": -18.68,
+    "monthly_var_95_pct": -18.59,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103782,
-        "upper_90_yen": 162704,
-        "lower_10_yen": 67497
+        "median_yen": 103778,
+        "upper_90_yen": 162698,
+        "lower_10_yen": 67494
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 182707,
-        "upper_90_yen": 336438,
-        "lower_10_yen": 103553
+        "median_yen": 182694,
+        "upper_90_yen": 336412,
+        "lower_10_yen": 103547
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 242729,
-        "upper_90_yen": 502403,
-        "lower_10_yen": 125333
+        "median_yen": 242705,
+        "upper_90_yen": 502348,
+        "lower_10_yen": 125323
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 288375,
-        "upper_90_yen": 654301,
-        "lower_10_yen": 139083
+        "median_yen": 288340,
+        "upper_90_yen": 654208,
+        "lower_10_yen": 139070
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 323088,
-        "upper_90_yen": 789885,
-        "lower_10_yen": 147988
+        "median_yen": 323042,
+        "upper_90_yen": 789749,
+        "lower_10_yen": 147971
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 349488,
-        "upper_90_yen": 908871,
-        "lower_10_yen": 153854
+        "median_yen": 349431,
+        "upper_90_yen": 908688,
+        "lower_10_yen": 153835
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 369564,
-        "upper_90_yen": 1011994,
-        "lower_10_yen": 157767
+        "median_yen": 369498,
+        "upper_90_yen": 1011764,
+        "lower_10_yen": 157747
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 384832,
-        "upper_90_yen": 1100506,
-        "lower_10_yen": 160404
+        "median_yen": 384758,
+        "upper_90_yen": 1100228,
+        "lower_10_yen": 160382
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 396443,
-        "upper_90_yen": 1175885,
-        "lower_10_yen": 162194
+        "median_yen": 396362,
+        "upper_90_yen": 1175562,
+        "lower_10_yen": 162171
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 405273,
-        "upper_90_yen": 1239666,
-        "lower_10_yen": 163418
+        "median_yen": 405187,
+        "upper_90_yen": 1239300,
+        "lower_10_yen": 163394
       }
     ]
   },
   "seo": {
     "seo_title": "リンクバル(6046)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "リンクバル(6046)を1株(133円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "リンクバル(6046)を1株(132円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小133円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.0%、幾何成長率は-27.38%",
+      "最小132円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは50.0%、幾何成長率は-27.39%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "リンクバルは単元未満株（S株・かぶミニ等）を利用することで1株（約133円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は405,273円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "リンクバルは単元未満株（S株・かぶミニ等）を利用することで1株（約132円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は405,187円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "リンクバルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約133円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約132円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 133.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 132.0
   }
 }

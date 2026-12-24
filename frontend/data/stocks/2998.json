@@ -3,152 +3,152 @@
     "code": "2998",
     "name": "クリアル",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 324.0,
-    "min_s_kabu_yen": 324,
-    "unit_lot_yen": 32400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 338.0,
+    "min_s_kabu_yen": 338,
+    "unit_lot_yen": 33800,
     "dps_yen": 8.0,
-    "dividend_yield_pct": 2.47,
-    "raw_annual_return_pct": 4.65,
-    "capped_annual_return_pct": 4.65,
-    "geometric_growth_pct": -20.04,
+    "dividend_yield_pct": 2.37,
+    "raw_annual_return_pct": 5.56,
+    "capped_annual_return_pct": 5.56,
+    "geometric_growth_pct": -19.13,
     "annual_volatility_pct": 70.27,
     "max_drawdown_pct": -82.24,
-    "monthly_var_95_pct": -34.82,
-    "sharpe_ratio": -0.26,
-    "quant_score": 19.8,
+    "monthly_var_95_pct": -34.8,
+    "sharpe_ratio": -0.25,
+    "quant_score": 18.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 486000,
+        "nisa_required_capital_yen": 507000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 610092
+        "specific_required_capital_yen": 636454
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 2430000,
+        "nisa_required_capital_yen": 2535000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 3049812
+        "specific_required_capital_yen": 3181594
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 4860000,
+        "nisa_required_capital_yen": 5070000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 6099300
+        "specific_required_capital_yen": 6362850
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 45000,
-        "nisa_required_capital_yen": 14580000,
+        "nisa_required_capital_yen": 15210000,
         "specific_required_shares": 56473,
-        "specific_required_capital_yen": 18297252
+        "specific_required_capital_yen": 19087874
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 75000,
-        "nisa_required_capital_yen": 24300000,
+        "nisa_required_capital_yen": 25350000,
         "specific_required_shares": 94121,
-        "specific_required_capital_yen": 30495204
+        "specific_required_capital_yen": 31812898
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109245,
-        "upper_90_yen": 207713,
-        "lower_10_yen": 59689
+        "median_yen": 109712,
+        "upper_90_yen": 208683,
+        "lower_10_yen": 59919
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 200887,
-        "upper_90_yen": 486752,
-        "lower_10_yen": 90122
+        "median_yen": 202491,
+        "upper_90_yen": 491239,
+        "lower_10_yen": 90723
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 277762,
-        "upper_90_yen": 808849,
-        "lower_10_yen": 108592
+        "median_yen": 280952,
+        "upper_90_yen": 820017,
+        "lower_10_yen": 109572
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 342250,
-        "upper_90_yen": 1159160,
-        "lower_10_yen": 120520
+        "median_yen": 347303,
+        "upper_90_yen": 1180479,
+        "lower_10_yen": 121844
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 396346,
-        "upper_90_yen": 1527076,
-        "lower_10_yen": 128503
+        "median_yen": 403415,
+        "upper_90_yen": 1562114,
+        "lower_10_yen": 130125
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 441725,
-        "upper_90_yen": 1904415,
-        "lower_10_yen": 133977
+        "median_yen": 450866,
+        "upper_90_yen": 1956690,
+        "lower_10_yen": 135849
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 479793,
-        "upper_90_yen": 2284708,
-        "lower_10_yen": 137798
+        "median_yen": 490995,
+        "upper_90_yen": 2357571,
+        "lower_10_yen": 139876
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 511726,
-        "upper_90_yen": 2662804,
-        "lower_10_yen": 140501
+        "median_yen": 524930,
+        "upper_90_yen": 2759362,
+        "lower_10_yen": 142748
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 538513,
-        "upper_90_yen": 3034620,
-        "lower_10_yen": 142434
+        "median_yen": 553628,
+        "upper_90_yen": 3157678,
+        "lower_10_yen": 144820
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 560984,
-        "upper_90_yen": 3396958,
-        "lower_10_yen": 143830
+        "median_yen": 577897,
+        "upper_90_yen": 3548984,
+        "lower_10_yen": 146328
       }
     ]
   },
   "seo": {
     "seo_title": "クリアル(2998)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クリアル(2998)を1株(324円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クリアル(2998)を1株(338円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小324円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは70.27%、幾何成長率は-20.04%",
-      "新NISAで月1万円の配当金を得るには15,000株（約4,860,000円）が必要"
+      "最小338円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは70.27%、幾何成長率は-19.13%",
+      "新NISAで月1万円の配当金を得るには15,000株（約5,070,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "クリアルは単元未満株（S株・かぶミニ等）を利用することで1株（約324円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は560,984円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り2.47%）です。月次95%VaR（最大想定損失率）は-34.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クリアルは単元未満株（S株・かぶミニ等）を利用することで1株（約338円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は577,897円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り2.37%）です。月次95%VaR（最大想定損失率）は-34.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クリアルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約324円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約338円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、15,000株（元本目安：約4,860,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、15,000株（元本目安：約5,070,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 324.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 338.0
   }
 }

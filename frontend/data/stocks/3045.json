@@ -3,20 +3,20 @@
     "code": "3045",
     "name": "カワサキ",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1470.0,
     "min_s_kabu_yen": 1470,
     "unit_lot_yen": 147000,
     "dps_yen": 50.0,
     "dividend_yield_pct": 3.4,
-    "raw_annual_return_pct": 7.56,
-    "capped_annual_return_pct": 7.56,
-    "geometric_growth_pct": 6.4,
-    "annual_volatility_pct": 15.21,
+    "raw_annual_return_pct": 7.47,
+    "capped_annual_return_pct": 7.47,
+    "geometric_growth_pct": 6.32,
+    "annual_volatility_pct": 15.2,
     "max_drawdown_pct": -18.09,
     "monthly_var_95_pct": -4.68,
-    "sharpe_ratio": 0.58,
-    "quant_score": 76.5,
+    "sharpe_ratio": 0.57,
+    "quant_score": 76.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,97 +58,98 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126593,
-        "upper_90_yen": 145493,
-        "lower_10_yen": 110342
+        "median_yen": 126535,
+        "upper_90_yen": 145424,
+        "lower_10_yen": 110294
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 266222,
-        "upper_90_yen": 323311,
-        "lower_10_yen": 220041
+        "median_yen": 265984,
+        "upper_90_yen": 323008,
+        "lower_10_yen": 219853
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 420230,
-        "upper_90_yen": 533459,
-        "lower_10_yen": 332941
+        "median_yen": 419665,
+        "upper_90_yen": 532705,
+        "lower_10_yen": 332516
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 590097,
-        "upper_90_yen": 778630,
-        "lower_10_yen": 450659
+        "median_yen": 589030,
+        "upper_90_yen": 777145,
+        "lower_10_yen": 449890
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 777456,
-        "upper_90_yen": 1062507,
-        "lower_10_yen": 574337
+        "median_yen": 775679,
+        "upper_90_yen": 1059940,
+        "lower_10_yen": 573103
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 984108,
-        "upper_90_yen": 1389522,
-        "lower_10_yen": 704947
+        "median_yen": 981378,
+        "upper_90_yen": 1385434,
+        "lower_10_yen": 703114
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1212040,
-        "upper_90_yen": 1764806,
-        "lower_10_yen": 843400
+        "median_yen": 1208069,
+        "upper_90_yen": 1758662,
+        "lower_10_yen": 840819
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1463444,
-        "upper_90_yen": 2194224,
-        "lower_10_yen": 990601
+        "median_yen": 1457896,
+        "upper_90_yen": 2185370,
+        "lower_10_yen": 987101
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1740737,
-        "upper_90_yen": 2684421,
-        "lower_10_yen": 1147473
+        "median_yen": 1733220,
+        "upper_90_yen": 2672068,
+        "lower_10_yen": 1142865
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2046584,
-        "upper_90_yen": 3242906,
-        "lower_10_yen": 1314979
+        "median_yen": 2036642,
+        "upper_90_yen": 3226102,
+        "lower_10_yen": 1309051
       }
     ]
   },
   "seo": {
-    "seo_title": "カワサキ(3045)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "カワサキ(3045)を1株(1,470円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3045",
+    "seo_title": "カワサキ(3045)の1株投資・低リスク配当利回りデータ分析",
+    "meta_description": "カワサキ(3045)の配当利回り3.4%、年間配当50.0円。年率ボラティリティ15.2%の低リスク特性と新NISA1株1,470円からの積立分析。",
     "summary_points": [
-      "最小1,470円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.21%、幾何成長率は6.4%",
-      "新NISAで月1万円の配当金を得るには2,400株（約3,528,000円）が必要"
+      "1株1,470円から単元未満株で少額積立が可能",
+      "配当利回り3.4%、年間配当50.0円の安定推移",
+      "年率ボラティリティ15.20%、月次VaR-4.68%の優れた価格安定性"
     ],
-    "accumulation_strategy_analysis": "カワサキは単元未満株（S株・かぶミニ等）を利用することで1株（約1,470円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,046,584円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.4%）です。月次95%VaR（最大想定損失率）は-4.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "カワサキは1株1,470円から取引可能です。月1万円積立の試算では、累計元本3,528,000円で約2,400株を取得します。幾何平均成長率は6.32%、10年積立シミュレーション中央値は2,036,642円となっています。大きな値上がり益よりも、価格の安定性を重視しながら着実に株数を増やす積立戦略に適しています。",
+    "dividend_and_risk_commentary": "配当利回りは3.4%と手堅い水準です。本銘柄の特筆すべき強みは年率ボラティリティ15.20%、月次VaR（95%）-4.68%という極めて低いリスク指標にあります。下落耐性が高く、守りを固めたいポートフォリオ構築に寄与します。",
     "faqs": [
       {
-        "question": "カワサキは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,470円から購入可能です。"
+        "question": "カワサキの価格変動リスクはどの程度低いですか？",
+        "answer": "年率ボラティリティは15.20%、月次VaR（95%）は-4.68%であり、一般的な日本株と比較して価格変動が極めて穏やかです。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約3,528,000円）が必要です。"
+        "question": "新NISAで1株から始める場合の最低金額は？",
+        "answer": "1株あたり1,470円から投資可能で、配当利回りは3.4%（DPS 50.0円）となっています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1470.0
   }
 }

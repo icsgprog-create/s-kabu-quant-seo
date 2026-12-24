@@ -3,152 +3,153 @@
     "code": "8007",
     "name": "高島",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 725.0,
-    "min_s_kabu_yen": 725,
-    "unit_lot_yen": 72500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 734.0,
+    "min_s_kabu_yen": 734,
+    "unit_lot_yen": 73400,
     "dps_yen": 45.5,
-    "dividend_yield_pct": 6.28,
+    "dividend_yield_pct": 6.2,
     "raw_annual_return_pct": 26.02,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.59,
     "annual_volatility_pct": 26.1,
     "max_drawdown_pct": -44.58,
     "monthly_var_95_pct": -8.21,
-    "sharpe_ratio": 0.84,
+    "sharpe_ratio": 0.83,
     "quant_score": 84.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 264,
-        "nisa_required_capital_yen": 191400,
+        "nisa_required_capital_yen": 193776,
         "specific_required_shares": 331,
-        "specific_required_capital_yen": 239975
+        "specific_required_capital_yen": 242954
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1319,
-        "nisa_required_capital_yen": 956275,
+        "nisa_required_capital_yen": 968146,
         "specific_required_shares": 1655,
-        "specific_required_capital_yen": 1199875
+        "specific_required_capital_yen": 1214770
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2638,
-        "nisa_required_capital_yen": 1912550,
+        "nisa_required_capital_yen": 1936292,
         "specific_required_shares": 3310,
-        "specific_required_capital_yen": 2399750
+        "specific_required_capital_yen": 2429540
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7913,
-        "nisa_required_capital_yen": 5736925,
+        "nisa_required_capital_yen": 5808142,
         "specific_required_shares": 9930,
-        "specific_required_capital_yen": 7199250
+        "specific_required_capital_yen": 7288620
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13187,
-        "nisa_required_capital_yen": 9560575,
+        "nisa_required_capital_yen": 9679258,
         "specific_required_shares": 16549,
-        "specific_required_capital_yen": 11998025
+        "specific_required_capital_yen": 12146966
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 136119,
-        "upper_90_yen": 173485,
-        "lower_10_yen": 107348
+        "median_yen": 136060,
+        "upper_90_yen": 173407,
+        "lower_10_yen": 107304
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 307215,
-        "upper_90_yen": 433057,
-        "lower_10_yen": 220297
+        "median_yen": 306951,
+        "upper_90_yen": 432666,
+        "lower_10_yen": 220117
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 522275,
-        "upper_90_yen": 800215,
-        "lower_10_yen": 346382
+        "median_yen": 521588,
+        "upper_90_yen": 799099,
+        "lower_10_yen": 345955
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 792597,
-        "upper_90_yen": 1308283,
-        "lower_10_yen": 490302
+        "median_yen": 791169,
+        "upper_90_yen": 1305775,
+        "lower_10_yen": 489482
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1132379,
-        "upper_90_yen": 2002343,
-        "lower_10_yen": 656730
+        "median_yen": 1129761,
+        "upper_90_yen": 1997400,
+        "lower_10_yen": 655327
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1559471,
-        "upper_90_yen": 2942209,
-        "lower_10_yen": 850889
+        "median_yen": 1555029,
+        "upper_90_yen": 2933251,
+        "lower_10_yen": 848657
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 2096308,
-        "upper_90_yen": 4206737,
-        "lower_10_yen": 1078875
+        "median_yen": 2089162,
+        "upper_90_yen": 4191407,
+        "lower_10_yen": 1075495
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2771088,
-        "upper_90_yen": 5899552,
-        "lower_10_yen": 1347935
+        "median_yen": 2760026,
+        "upper_90_yen": 5874397,
+        "lower_10_yen": 1342994
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3619258,
-        "upper_90_yen": 8156549,
-        "lower_10_yen": 1666759
+        "median_yen": 3602626,
+        "upper_90_yen": 8116569,
+        "lower_10_yen": 1659725
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4685371,
-        "upper_90_yen": 11155677,
-        "lower_10_yen": 2045827
+        "median_yen": 4660922,
+        "upper_90_yen": 11093706,
+        "lower_10_yen": 2036014
       }
     ]
   },
   "seo": {
-    "seo_title": "高島(8007)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "高島(8007)を1株(725円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8007",
+    "seo_title": "高島(8007)の配当利回り6.20%・1株積立データとリスク特性解説",
+    "meta_description": "高島(8007)の定量的投資データ。配当利回り6.20%、年間配当45.5円。幾何平均成長率16.59%と新NISA10年積立シミュレーションを分析。",
     "summary_points": [
-      "最小725円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.1%、幾何成長率は16.59%",
-      "新NISAで月1万円の配当金を得るには2,638株（約1,912,550円）が必要"
+      "配当利回り6.20%、年間配当金45.5円の高インカム銘柄",
+      "幾何平均成長率16.59%、10年積立中央値は約466万円",
+      "最低投資金額は約734円と単元未満株で少額購入可能"
     ],
-    "accumulation_strategy_analysis": "高島は単元未満株（S株・かぶミニ等）を利用することで1株（約725円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,685,371円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり45.5円（利回り6.28%）です。月次95%VaR（最大想定損失率）は-8.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "高島は1株約734円から投資でき、少額からの分割積立に適しています。過去データによる幾何平均成長率は年率16.59%と力強く、10年間の積立シミュレーション中央値は466万922円(元本約194万円)に達します。一方で年率ボラティリティは26.10%と高く、価格の波が激しいため、定額購入による取得原価の平準化が有効に機能する特性を持ちます。",
+    "dividend_and_risk_commentary": "6.20%という高配当利回りが魅力ですが、建材や産業資材・電子資材を扱う商社であるため景気循環の影響を受けやすい構造です。月次VaR(95%)は-8.21%となっており、景気後退局面や業績低迷期における株価急落および減配リスクには留意が必要です。",
     "faqs": [
       {
-        "question": "高島は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約725円から購入可能です。"
+        "question": "高島は新NISAで少額積立ができますか？",
+        "answer": "はい、1株約734円から購入可能なため、毎月数千円単位などの少額からでも無理のない積立投資が行えます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,638株（元本目安：約1,912,550円）が必要です。"
+        "question": "リスク指標はどのように評価されますか？",
+        "answer": "年率ボラティリティ26.10%、月次VaR(95%)-8.21%と価格変動が大きいため、リスク許容度に合わせた資産配分が求められます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 725.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 734.0
   }
 }

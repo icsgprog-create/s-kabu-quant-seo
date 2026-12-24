@@ -3,15 +3,15 @@
     "code": "2693",
     "name": "ＹＫＴ",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 265.0,
     "min_s_kabu_yen": 265,
     "unit_lot_yen": 26500,
     "dps_yen": 5.0,
     "dividend_yield_pct": 1.89,
-    "raw_annual_return_pct": 1.72,
-    "capped_annual_return_pct": 1.72,
-    "geometric_growth_pct": -6.97,
+    "raw_annual_return_pct": 1.58,
+    "capped_annual_return_pct": 1.58,
+    "geometric_growth_pct": -7.12,
     "annual_volatility_pct": 41.71,
     "max_drawdown_pct": -56.35,
     "monthly_var_95_pct": -13.77,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116751,
-        "upper_90_yen": 170893,
-        "lower_10_yen": 80833
+        "median_yen": 116660,
+        "upper_90_yen": 170750,
+        "lower_10_yen": 80775
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 227710,
-        "upper_90_yen": 385956,
-        "lower_10_yen": 138306
+        "median_yen": 227372,
+        "upper_90_yen": 385324,
+        "lower_10_yen": 138122
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 333166,
-        "upper_90_yen": 632991,
-        "lower_10_yen": 183429
+        "median_yen": 332440,
+        "upper_90_yen": 631441,
+        "lower_10_yen": 183081
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 433390,
-        "upper_90_yen": 906885,
-        "lower_10_yen": 220165
+        "median_yen": 432152,
+        "upper_90_yen": 903921,
+        "lower_10_yen": 219631
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 528643,
-        "upper_90_yen": 1204323,
-        "lower_10_yen": 250709
+        "median_yen": 526780,
+        "upper_90_yen": 1199393,
+        "lower_10_yen": 249976
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 619171,
-        "upper_90_yen": 1522810,
-        "lower_10_yen": 276468
+        "median_yen": 616585,
+        "upper_90_yen": 1515317,
+        "lower_10_yen": 275531
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 705209,
-        "upper_90_yen": 1860315,
-        "lower_10_yen": 298421
+        "median_yen": 701810,
+        "upper_90_yen": 1849620,
+        "lower_10_yen": 297278
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 786979,
-        "upper_90_yen": 2215101,
-        "lower_10_yen": 317282
+        "median_yen": 782692,
+        "upper_90_yen": 2200531,
+        "lower_10_yen": 315935
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 864693,
-        "upper_90_yen": 2585639,
-        "lower_10_yen": 333592
+        "median_yen": 859449,
+        "upper_90_yen": 2566488,
+        "lower_10_yen": 332046
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 938551,
-        "upper_90_yen": 2970549,
-        "lower_10_yen": 347774
+        "median_yen": 932294,
+        "upper_90_yen": 2946090,
+        "lower_10_yen": 346033
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ＹＫＴ(2693)を1株(265円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小265円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.71%、幾何成長率は-6.97%",
+      "過去5年の年率ボラティリティは41.71%、幾何成長率は-7.12%",
       "新NISAで月1万円の配当金を得るには24,000株（約6,360,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＹＫＴは単元未満株（S株・かぶミニ等）を利用することで1株（約265円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は938,551円となっています。",
+    "accumulation_strategy_analysis": "ＹＫＴは単元未満株（S株・かぶミニ等）を利用することで1株（約265円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は932,294円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.89%）です。月次95%VaR（最大想定損失率）は-13.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 265.0
   }
 }

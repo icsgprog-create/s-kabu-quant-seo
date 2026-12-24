@@ -3,152 +3,152 @@
     "code": "8260",
     "name": "井筒屋",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 359.0,
-    "min_s_kabu_yen": 359,
-    "unit_lot_yen": 35900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 365.0,
+    "min_s_kabu_yen": 365,
+    "unit_lot_yen": 36500,
     "dps_yen": 6.0,
-    "dividend_yield_pct": 1.67,
-    "raw_annual_return_pct": 0.11,
-    "capped_annual_return_pct": 0.11,
-    "geometric_growth_pct": -4.84,
-    "annual_volatility_pct": 31.45,
+    "dividend_yield_pct": 1.64,
+    "raw_annual_return_pct": 0.6,
+    "capped_annual_return_pct": 0.6,
+    "geometric_growth_pct": -4.35,
+    "annual_volatility_pct": 31.46,
     "max_drawdown_pct": -35.84,
     "monthly_var_95_pct": -11.92,
-    "sharpe_ratio": -0.13,
-    "quant_score": 28.6,
+    "sharpe_ratio": -0.12,
+    "quant_score": 28.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 718000,
+        "nisa_required_capital_yen": 730000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 901090
+        "specific_required_capital_yen": 916150
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 3590000,
+        "nisa_required_capital_yen": 3650000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 4505450
+        "specific_required_capital_yen": 4580750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 7180000,
+        "nisa_required_capital_yen": 7300000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 9010541
+        "specific_required_capital_yen": 9161135
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 21540000,
+        "nisa_required_capital_yen": 21900000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 27031623
+        "specific_required_capital_yen": 27483405
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 35900000,
+        "nisa_required_capital_yen": 36500000,
         "specific_required_shares": 125495,
-        "specific_required_capital_yen": 45052705
+        "specific_required_capital_yen": 45805675
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117965,
-        "upper_90_yen": 157112,
-        "lower_10_yen": 89246
+        "median_yen": 118259,
+        "upper_90_yen": 157531,
+        "lower_10_yen": 89453
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232253,
-        "upper_90_yen": 345340,
-        "lower_10_yen": 158794
+        "median_yen": 233362,
+        "upper_90_yen": 347134,
+        "lower_10_yen": 159485
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 342980,
-        "upper_90_yen": 555731,
-        "lower_10_yen": 217146
+        "median_yen": 345395,
+        "upper_90_yen": 560045,
+        "lower_10_yen": 218514
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 450257,
-        "upper_90_yen": 784688,
-        "lower_10_yen": 267458
+        "median_yen": 454438,
+        "upper_90_yen": 792820,
+        "lower_10_yen": 269644
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 554190,
-        "upper_90_yen": 1029977,
-        "lower_10_yen": 311529
+        "median_yen": 560572,
+        "upper_90_yen": 1043358,
+        "lower_10_yen": 314639
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 654885,
-        "upper_90_yen": 1289986,
-        "lower_10_yen": 350549
+        "median_yen": 663875,
+        "upper_90_yen": 1310164,
+        "lower_10_yen": 354660
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 752442,
-        "upper_90_yen": 1563447,
-        "lower_10_yen": 385371
+        "median_yen": 764421,
+        "upper_90_yen": 1592077,
+        "lower_10_yen": 390539
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 846959,
-        "upper_90_yen": 1849315,
-        "lower_10_yen": 416635
+        "median_yen": 862285,
+        "upper_90_yen": 1888146,
+        "lower_10_yen": 422902
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 938530,
-        "upper_90_yen": 2146689,
-        "lower_10_yen": 444844
+        "median_yen": 957538,
+        "upper_90_yen": 2197563,
+        "lower_10_yen": 452236
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1027248,
-        "upper_90_yen": 2454781,
-        "lower_10_yen": 470400
+        "median_yen": 1050249,
+        "upper_90_yen": 2519618,
+        "lower_10_yen": 478935
       }
     ]
   },
   "seo": {
     "seo_title": "井筒屋(8260)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "井筒屋(8260)を1株(359円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "井筒屋(8260)を1株(365円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小359円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.45%、幾何成長率は-4.84%",
-      "新NISAで月1万円の配当金を得るには20,000株（約7,180,000円）が必要"
+      "最小365円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.46%、幾何成長率は-4.35%",
+      "新NISAで月1万円の配当金を得るには20,000株（約7,300,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "井筒屋は単元未満株（S株・かぶミニ等）を利用することで1株（約359円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,027,248円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.67%）です。月次95%VaR（最大想定損失率）は-11.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "井筒屋は単元未満株（S株・かぶミニ等）を利用することで1株（約365円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,050,249円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.64%）です。月次95%VaR（最大想定損失率）は-11.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "井筒屋は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約359円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約365円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約7,180,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約7,300,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 359.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 365.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3241",
     "name": "ウィル",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 573.0,
-    "min_s_kabu_yen": 573,
-    "unit_lot_yen": 57300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 576.0,
+    "min_s_kabu_yen": 576,
+    "unit_lot_yen": 57600,
     "dps_yen": 21.0,
-    "dividend_yield_pct": 3.66,
-    "raw_annual_return_pct": 12.66,
-    "capped_annual_return_pct": 12.66,
-    "geometric_growth_pct": 10.31,
+    "dividend_yield_pct": 3.65,
+    "raw_annual_return_pct": 12.77,
+    "capped_annual_return_pct": 12.77,
+    "geometric_growth_pct": 10.42,
     "annual_volatility_pct": 21.68,
     "max_drawdown_pct": -29.47,
-    "monthly_var_95_pct": -4.45,
+    "monthly_var_95_pct": -4.44,
     "sharpe_ratio": 0.6,
     "quant_score": 72.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 572,
-        "nisa_required_capital_yen": 327756,
+        "nisa_required_capital_yen": 329472,
         "specific_required_shares": 718,
-        "specific_required_capital_yen": 411414
+        "specific_required_capital_yen": 413568
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 1637634,
+        "nisa_required_capital_yen": 1646208,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 2054778
+        "specific_required_capital_yen": 2065536
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5715,
-        "nisa_required_capital_yen": 3274695,
+        "nisa_required_capital_yen": 3291840,
         "specific_required_shares": 7172,
-        "specific_required_capital_yen": 4109556
+        "specific_required_capital_yen": 4131072
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 9822939,
+        "nisa_required_capital_yen": 9874368,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 12327522
+        "specific_required_capital_yen": 12392064
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 28572,
-        "nisa_required_capital_yen": 16371756,
+        "nisa_required_capital_yen": 16457472,
         "specific_required_shares": 35856,
-        "specific_required_capital_yen": 20545488
+        "specific_required_capital_yen": 20653056
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129543,
-        "upper_90_yen": 158159,
-        "lower_10_yen": 106483
+        "median_yen": 129605,
+        "upper_90_yen": 158238,
+        "lower_10_yen": 106531
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 278521,
-        "upper_90_yen": 368555,
-        "lower_10_yen": 212082
+        "median_yen": 278781,
+        "upper_90_yen": 368919,
+        "lower_10_yen": 212268
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 449849,
-        "upper_90_yen": 635500,
-        "lower_10_yen": 322112
+        "median_yen": 450484,
+        "upper_90_yen": 636454,
+        "lower_10_yen": 322535
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 646881,
-        "upper_90_yen": 968042,
-        "lower_10_yen": 438906
+        "median_yen": 648115,
+        "upper_90_yen": 970019,
+        "lower_10_yen": 439681
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 873472,
-        "upper_90_yen": 1377877,
-        "lower_10_yen": 564228
+        "median_yen": 875590,
+        "upper_90_yen": 1381467,
+        "lower_10_yen": 565489
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1134056,
-        "upper_90_yen": 1879296,
-        "lower_10_yen": 699692
+        "median_yen": 1137416,
+        "upper_90_yen": 1885291,
+        "lower_10_yen": 701593
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1433735,
-        "upper_90_yen": 2489474,
-        "lower_10_yen": 846910
+        "median_yen": 1438780,
+        "upper_90_yen": 2498923,
+        "lower_10_yen": 849633
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1778373,
-        "upper_90_yen": 3228904,
-        "lower_10_yen": 1007574
+        "median_yen": 1785652,
+        "upper_90_yen": 3243176,
+        "lower_10_yen": 1011333
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2174714,
-        "upper_90_yen": 4121950,
-        "lower_10_yen": 1183506
+        "median_yen": 2184904,
+        "upper_90_yen": 4142819,
+        "lower_10_yen": 1188550
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2630516,
-        "upper_90_yen": 5197521,
-        "lower_10_yen": 1376697
+        "median_yen": 2644447,
+        "upper_90_yen": 5227264,
+        "lower_10_yen": 1383318
       }
     ]
   },
   "seo": {
     "seo_title": "ウィル(3241)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ウィル(3241)を1株(573円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ウィル(3241)を1株(576円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小573円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.68%、幾何成長率は10.31%",
-      "新NISAで月1万円の配当金を得るには5,715株（約3,274,695円）が必要"
+      "最小576円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.68%、幾何成長率は10.42%",
+      "新NISAで月1万円の配当金を得るには5,715株（約3,291,840円）が必要"
     ],
-    "accumulation_strategy_analysis": "ウィルは単元未満株（S株・かぶミニ等）を利用することで1株（約573円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,630,516円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり21.0円（利回り3.66%）です。月次95%VaR（最大想定損失率）は-4.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ウィルは単元未満株（S株・かぶミニ等）を利用することで1株（約576円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,644,447円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり21.0円（利回り3.65%）です。月次95%VaR（最大想定損失率）は-4.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ウィルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約573円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約576円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,715株（元本目安：約3,274,695円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,715株（元本目安：約3,291,840円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 573.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 576.0
   }
 }

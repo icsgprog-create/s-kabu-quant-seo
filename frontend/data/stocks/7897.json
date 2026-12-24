@@ -3,19 +3,19 @@
     "code": "7897",
     "name": "ホクシン",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 111.0,
     "min_s_kabu_yen": 111,
     "unit_lot_yen": 11100,
     "dps_yen": 2.0,
     "dividend_yield_pct": 1.8,
-    "raw_annual_return_pct": -4.52,
-    "capped_annual_return_pct": -4.52,
-    "geometric_growth_pct": -10.06,
-    "annual_volatility_pct": 33.29,
+    "raw_annual_return_pct": -4.91,
+    "capped_annual_return_pct": -4.91,
+    "geometric_growth_pct": -10.45,
+    "annual_volatility_pct": 33.28,
     "max_drawdown_pct": -53.59,
     "monthly_var_95_pct": -10.2,
-    "sharpe_ratio": -0.28,
+    "sharpe_ratio": -0.29,
     "quant_score": 26.1,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114781,
-        "upper_90_yen": 155279,
-        "lower_10_yen": 85571
+        "median_yen": 114546,
+        "upper_90_yen": 154929,
+        "lower_10_yen": 85413
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 220460,
-        "upper_90_yen": 334348,
-        "lower_10_yen": 148094
+        "median_yen": 219604,
+        "upper_90_yen": 332905,
+        "lower_10_yen": 147583
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 317759,
-        "upper_90_yen": 526178,
-        "lower_10_yen": 197519
+        "median_yen": 315962,
+        "upper_90_yen": 522826,
+        "lower_10_yen": 196544
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 407343,
-        "upper_90_yen": 725927,
-        "lower_10_yen": 237738
+        "median_yen": 404339,
+        "upper_90_yen": 719824,
+        "lower_10_yen": 236234
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 489823,
-        "upper_90_yen": 930501,
-        "lower_10_yen": 271020
+        "median_yen": 485396,
+        "upper_90_yen": 920800,
+        "lower_10_yen": 268953
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 565762,
-        "upper_90_yen": 1137669,
-        "lower_10_yen": 298876
+        "median_yen": 559741,
+        "upper_90_yen": 1123540,
+        "lower_10_yen": 296233
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 635680,
-        "upper_90_yen": 1345731,
-        "lower_10_yen": 322385
+        "median_yen": 627928,
+        "upper_90_yen": 1326369,
+        "lower_10_yen": 319170
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 700054,
-        "upper_90_yen": 1553348,
-        "lower_10_yen": 342355
+        "median_yen": 690467,
+        "upper_90_yen": 1527985,
+        "lower_10_yen": 338579
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 759323,
-        "upper_90_yen": 1759450,
-        "lower_10_yen": 359406
+        "median_yen": 747827,
+        "upper_90_yen": 1727358,
+        "lower_10_yen": 355088
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 813893,
-        "upper_90_yen": 1963170,
-        "lower_10_yen": 374029
+        "median_yen": 800437,
+        "upper_90_yen": 1923667,
+        "lower_10_yen": 369193
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ホクシン(7897)を1株(111円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小111円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.29%、幾何成長率は-10.06%",
+      "過去5年の年率ボラティリティは33.28%、幾何成長率は-10.45%",
       "新NISAで月1万円の配当金を得るには60,000株（約6,660,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ホクシンは単元未満株（S株・かぶミニ等）を利用することで1株（約111円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は813,893円となっています。",
+    "accumulation_strategy_analysis": "ホクシンは単元未満株（S株・かぶミニ等）を利用することで1株（約111円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は800,437円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り1.8%）です。月次95%VaR（最大想定損失率）は-10.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 111.0
   }
 }

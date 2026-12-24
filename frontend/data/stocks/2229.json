@@ -3,20 +3,20 @@
     "code": "2229",
     "name": "カルビー",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 3405.0,
     "min_s_kabu_yen": 3405,
     "unit_lot_yen": 340500,
     "dps_yen": 66.0,
     "dividend_yield_pct": 1.94,
-    "raw_annual_return_pct": 6.57,
-    "capped_annual_return_pct": 6.57,
-    "geometric_growth_pct": 4.1,
-    "annual_volatility_pct": 22.2,
+    "raw_annual_return_pct": 6.88,
+    "capped_annual_return_pct": 6.88,
+    "geometric_growth_pct": 4.42,
+    "annual_volatility_pct": 22.19,
     "max_drawdown_pct": -26.38,
     "monthly_var_95_pct": -8.75,
-    "sharpe_ratio": 0.23,
-    "quant_score": 49.0,
+    "sharpe_ratio": 0.24,
+    "quant_score": 49.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124011,
-        "upper_90_yen": 151938,
-        "lower_10_yen": 101598
+        "median_yen": 124226,
+        "upper_90_yen": 152193,
+        "lower_10_yen": 101779
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 255748,
-        "upper_90_yen": 339407,
-        "lower_10_yen": 194273
+        "median_yen": 256609,
+        "upper_90_yen": 340555,
+        "lower_10_yen": 194923
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 395689,
-        "upper_90_yen": 559677,
-        "lower_10_yen": 283240
+        "median_yen": 397684,
+        "upper_90_yen": 562561,
+        "lower_10_yen": 284629
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 544348,
-        "upper_90_yen": 813655,
-        "lower_10_yen": 370294
+        "median_yen": 548022,
+        "upper_90_yen": 819342,
+        "lower_10_yen": 372689
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 702267,
-        "upper_90_yen": 1103287,
-        "lower_10_yen": 456429
+        "median_yen": 708231,
+        "upper_90_yen": 1113088,
+        "lower_10_yen": 460099
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 870022,
-        "upper_90_yen": 1431114,
-        "lower_10_yen": 542299
+        "median_yen": 878960,
+        "upper_90_yen": 1446614,
+        "lower_10_yen": 547520
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1048227,
-        "upper_90_yen": 1800129,
-        "lower_10_yen": 628380
+        "median_yen": 1060898,
+        "upper_90_yen": 1823223,
+        "lower_10_yen": 635436
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1237533,
-        "upper_90_yen": 2213731,
-        "lower_10_yen": 715044
+        "median_yen": 1254782,
+        "upper_90_yen": 2246663,
+        "lower_10_yen": 724230
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1438629,
-        "upper_90_yen": 2675707,
-        "lower_10_yen": 802598
+        "median_yen": 1461396,
+        "upper_90_yen": 2721117,
+        "lower_10_yen": 814224
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1652253,
-        "upper_90_yen": 3190241,
-        "lower_10_yen": 891305
+        "median_yen": 1681576,
+        "upper_90_yen": 3251210,
+        "lower_10_yen": 905695
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "カルビー(2229)を1株(3,405円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,405円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.2%、幾何成長率は4.1%",
+      "過去5年の年率ボラティリティは22.19%、幾何成長率は4.42%",
       "新NISAで月1万円の配当金を得るには1,819株（約6,193,695円）が必要"
     ],
-    "accumulation_strategy_analysis": "カルビーは単元未満株（S株・かぶミニ等）を利用することで1株（約3,405円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,652,253円となっています。",
+    "accumulation_strategy_analysis": "カルビーは単元未満株（S株・かぶミニ等）を利用することで1株（約3,405円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,681,576円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり66.0円（利回り1.94%）です。月次95%VaR（最大想定損失率）は-8.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 3405.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7762",
     "name": "シチズン時計",
     "sector": "精密機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1923.0,
-    "min_s_kabu_yen": 1923,
-    "unit_lot_yen": 192300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1953.0,
+    "min_s_kabu_yen": 1953,
+    "unit_lot_yen": 195300,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 2.6,
-    "raw_annual_return_pct": 30.79,
+    "dividend_yield_pct": 2.56,
+    "raw_annual_return_pct": 31.22,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 14.29,
-    "annual_volatility_pct": 33.79,
+    "annual_volatility_pct": 33.8,
     "max_drawdown_pct": -36.65,
     "monthly_var_95_pct": -11.19,
     "sharpe_ratio": 0.47,
-    "quant_score": 48.8,
+    "quant_score": 48.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 461520,
+        "nisa_required_capital_yen": 468720,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 580746
+        "specific_required_capital_yen": 589806
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2307600,
+        "nisa_required_capital_yen": 2343600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 2896038
+        "specific_required_capital_yen": 2941218
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 4615200,
+        "nisa_required_capital_yen": 4687200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 5792076
+        "specific_required_capital_yen": 5882436
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 13845600,
+        "nisa_required_capital_yen": 14061600,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 17376228
+        "specific_required_capital_yen": 17647308
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 23076000,
+        "nisa_required_capital_yen": 23436000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 28960380
+        "specific_required_capital_yen": 29412180
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131652,
-        "upper_90_yen": 180115,
-        "lower_10_yen": 97061
+        "median_yen": 131622,
+        "upper_90_yen": 180079,
+        "lower_10_yen": 97035
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287528,
-        "upper_90_yen": 447348,
-        "lower_10_yen": 188215
+        "median_yen": 287397,
+        "upper_90_yen": 447157,
+        "lower_10_yen": 188125
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 472087,
-        "upper_90_yen": 816036,
-        "lower_10_yen": 280743
+        "median_yen": 471760,
+        "upper_90_yen": 815487,
+        "lower_10_yen": 280547
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 690605,
-        "upper_90_yen": 1310447,
-        "lower_10_yen": 377429
+        "median_yen": 689957,
+        "upper_90_yen": 1309222,
+        "lower_10_yen": 377080
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 949331,
-        "upper_90_yen": 1962475,
-        "lower_10_yen": 480180
+        "median_yen": 948195,
+        "upper_90_yen": 1960097,
+        "lower_10_yen": 479625
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1255665,
-        "upper_90_yen": 2812661,
-        "lower_10_yen": 590633
+        "median_yen": 1253824,
+        "upper_90_yen": 2808439,
+        "lower_10_yen": 589810
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1618365,
-        "upper_90_yen": 3911982,
-        "lower_10_yen": 710370
+        "median_yen": 1615540,
+        "upper_90_yen": 3904934,
+        "lower_10_yen": 709205
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2047804,
-        "upper_90_yen": 5324225,
-        "lower_10_yen": 841022
+        "median_yen": 2043636,
+        "upper_90_yen": 5312979,
+        "lower_10_yen": 839428
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2556261,
-        "upper_90_yen": 7128967,
-        "lower_10_yen": 984337
+        "median_yen": 2550293,
+        "upper_90_yen": 7111630,
+        "lower_10_yen": 982212
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3158278,
-        "upper_90_yen": 9425288,
-        "lower_10_yen": 1142229
+        "median_yen": 3149930,
+        "upper_90_yen": 9399273,
+        "lower_10_yen": 1139453
       }
     ]
   },
   "seo": {
     "seo_title": "シチズン時計(7762)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "シチズン時計(7762)を1株(1,923円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "シチズン時計(7762)を1株(1,953円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,923円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.79%、幾何成長率は14.29%",
-      "新NISAで月1万円の配当金を得るには2,400株（約4,615,200円）が必要"
+      "最小1,953円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.8%、幾何成長率は14.29%",
+      "新NISAで月1万円の配当金を得るには2,400株（約4,687,200円）が必要"
     ],
-    "accumulation_strategy_analysis": "シチズン時計は単元未満株（S株・かぶミニ等）を利用することで1株（約1,923円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,158,278円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り2.6%）です。月次95%VaR（最大想定損失率）は-11.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "シチズン時計は単元未満株（S株・かぶミニ等）を利用することで1株（約1,953円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,149,930円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り2.56%）です。月次95%VaR（最大想定損失率）は-11.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "シチズン時計は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,923円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,953円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約4,615,200円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約4,687,200円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1923.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1953.0
   }
 }

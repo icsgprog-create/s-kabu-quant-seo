@@ -3,152 +3,152 @@
     "code": "6736",
     "name": "サン電子",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 10430.0,
-    "min_s_kabu_yen": 10430,
-    "unit_lot_yen": 1043000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 10680.0,
+    "min_s_kabu_yen": 10680,
+    "unit_lot_yen": 1068000,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 0.48,
-    "raw_annual_return_pct": 30.99,
+    "dividend_yield_pct": 0.47,
+    "raw_annual_return_pct": 31.3,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 6.01,
-    "annual_volatility_pct": 52.89,
+    "annual_volatility_pct": 52.9,
     "max_drawdown_pct": -49.37,
-    "monthly_var_95_pct": -20.97,
+    "monthly_var_95_pct": -20.7,
     "sharpe_ratio": 0.1,
-    "quant_score": 11.4,
+    "quant_score": 11.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 2503200,
+        "nisa_required_capital_yen": 2563200,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 3149860
+        "specific_required_capital_yen": 3225360
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 12516000,
+        "nisa_required_capital_yen": 12816000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 15707580
+        "specific_required_capital_yen": 16084080
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 25032000,
+        "nisa_required_capital_yen": 25632000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 31415160
+        "specific_required_capital_yen": 32168160
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 75096000,
+        "nisa_required_capital_yen": 76896000,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 94245480
+        "specific_required_capital_yen": 96504480
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 125160000,
+        "nisa_required_capital_yen": 128160000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 157075800
+        "specific_required_capital_yen": 160840800
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124316,
-        "upper_90_yen": 202933,
-        "lower_10_yen": 77792
+        "median_yen": 124305,
+        "upper_90_yen": 202931,
+        "lower_10_yen": 77780
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 256969,
-        "upper_90_yen": 510977,
-        "lower_10_yen": 135275
+        "median_yen": 256925,
+        "upper_90_yen": 510941,
+        "lower_10_yen": 135241
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 398517,
-        "upper_90_yen": 928607,
-        "lower_10_yen": 183431
+        "median_yen": 398417,
+        "upper_90_yen": 928476,
+        "lower_10_yen": 183369
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 549559,
-        "upper_90_yen": 1470182,
-        "lower_10_yen": 225669
+        "median_yen": 549374,
+        "upper_90_yen": 1469860,
+        "lower_10_yen": 225575
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 710729,
-        "upper_90_yen": 2154364,
-        "lower_10_yen": 263715
+        "median_yen": 710429,
+        "upper_90_yen": 2153710,
+        "lower_10_yen": 263585
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 882708,
-        "upper_90_yen": 3003467,
-        "lower_10_yen": 298608
+        "median_yen": 882257,
+        "upper_90_yen": 3002290,
+        "lower_10_yen": 298438
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1066221,
-        "upper_90_yen": 4043515,
-        "lower_10_yen": 331035
+        "median_yen": 1065579,
+        "upper_90_yen": 4041556,
+        "lower_10_yen": 330822
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1262040,
-        "upper_90_yen": 5304529,
-        "lower_10_yen": 361481
+        "median_yen": 1261165,
+        "upper_90_yen": 5301449,
+        "lower_10_yen": 361223
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1470991,
-        "upper_90_yen": 6820937,
-        "lower_10_yen": 390305
+        "median_yen": 1469834,
+        "upper_90_yen": 6816299,
+        "lower_10_yen": 389999
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1693955,
-        "upper_90_yen": 8632088,
-        "lower_10_yen": 417781
+        "median_yen": 1692462,
+        "upper_90_yen": 8625338,
+        "lower_10_yen": 417424
       }
     ]
   },
   "seo": {
     "seo_title": "サン電子(6736)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サン電子(6736)を1株(10,430円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サン電子(6736)を1株(10,680円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小10,430円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.89%、幾何成長率は6.01%",
-      "新NISAで月1万円の配当金を得るには2,400株（約25,032,000円）が必要"
+      "最小10,680円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.9%、幾何成長率は6.01%",
+      "新NISAで月1万円の配当金を得るには2,400株（約25,632,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サン電子は単元未満株（S株・かぶミニ等）を利用することで1株（約10,430円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,693,955円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り0.48%）です。月次95%VaR（最大想定損失率）は-20.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サン電子は単元未満株（S株・かぶミニ等）を利用することで1株（約10,680円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,692,462円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り0.47%）です。月次95%VaR（最大想定損失率）は-20.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サン電子は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約10,430円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約10,680円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約25,032,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約25,632,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 10430.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 10680.0
   }
 }

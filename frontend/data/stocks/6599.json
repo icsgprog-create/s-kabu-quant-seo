@@ -3,152 +3,152 @@
     "code": "6599",
     "name": "エブレン",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3410.0,
-    "min_s_kabu_yen": 3410,
-    "unit_lot_yen": 341000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3500.0,
+    "min_s_kabu_yen": 3500,
+    "unit_lot_yen": 350000,
     "dps_yen": 48.0,
-    "dividend_yield_pct": 1.41,
-    "raw_annual_return_pct": 7.73,
-    "capped_annual_return_pct": 7.73,
-    "geometric_growth_pct": 0.95,
-    "annual_volatility_pct": 36.8,
+    "dividend_yield_pct": 1.37,
+    "raw_annual_return_pct": 7.12,
+    "capped_annual_return_pct": 7.12,
+    "geometric_growth_pct": 0.37,
+    "annual_volatility_pct": 36.73,
     "max_drawdown_pct": -36.91,
     "monthly_var_95_pct": -10.24,
-    "sharpe_ratio": 0.04,
-    "quant_score": 25.4,
+    "sharpe_ratio": 0.02,
+    "quant_score": 24.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 250,
-        "nisa_required_capital_yen": 852500,
+        "nisa_required_capital_yen": 875000,
         "specific_required_shares": 314,
-        "specific_required_capital_yen": 1070740
+        "specific_required_capital_yen": 1099000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1250,
-        "nisa_required_capital_yen": 4262500,
+        "nisa_required_capital_yen": 4375000,
         "specific_required_shares": 1569,
-        "specific_required_capital_yen": 5350290
+        "specific_required_capital_yen": 5491500
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 8525000,
+        "nisa_required_capital_yen": 8750000,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 10700580
+        "specific_required_capital_yen": 10983000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 25575000,
+        "nisa_required_capital_yen": 26250000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 32098330
+        "specific_required_capital_yen": 32945500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12500,
-        "nisa_required_capital_yen": 42625000,
+        "nisa_required_capital_yen": 43750000,
         "specific_required_shares": 15687,
-        "specific_required_capital_yen": 53492670
+        "specific_required_capital_yen": 54904500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121548,
-        "upper_90_yen": 170364,
-        "lower_10_yen": 87620
+        "median_yen": 121139,
+        "upper_90_yen": 169655,
+        "lower_10_yen": 87393
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246001,
-        "upper_90_yen": 393731,
-        "lower_10_yen": 157172
+        "median_yen": 244408,
+        "upper_90_yen": 390637,
+        "lower_10_yen": 156364
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 373428,
-        "upper_90_yen": 664007,
-        "lower_10_yen": 217360
+        "median_yen": 369844,
+        "upper_90_yen": 656300,
+        "lower_10_yen": 215697
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 503900,
-        "upper_90_yen": 981010,
-        "lower_10_yen": 271130
+        "median_yen": 497484,
+        "upper_90_yen": 965895,
+        "lower_10_yen": 268389
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 637491,
-        "upper_90_yen": 1346089,
-        "lower_10_yen": 320064
+        "median_yen": 627368,
+        "upper_90_yen": 1320167,
+        "lower_10_yen": 316055
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 774275,
-        "upper_90_yen": 1761348,
-        "lower_10_yen": 365157
+        "median_yen": 759534,
+        "upper_90_yen": 1720571,
+        "lower_10_yen": 359718
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 914327,
-        "upper_90_yen": 2229385,
-        "lower_10_yen": 407095
+        "median_yen": 894024,
+        "upper_90_yen": 2169001,
+        "lower_10_yen": 400081
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1057727,
-        "upper_90_yen": 2753173,
-        "lower_10_yen": 446378
+        "median_yen": 1030878,
+        "upper_90_yen": 2667666,
+        "lower_10_yen": 437662
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1204554,
-        "upper_90_yen": 3336003,
-        "lower_10_yen": 483386
+        "median_yen": 1170137,
+        "upper_90_yen": 3219034,
+        "lower_10_yen": 472854
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1354890,
-        "upper_90_yen": 3981463,
-        "lower_10_yen": 518419
+        "median_yen": 1311844,
+        "upper_90_yen": 3825794,
+        "lower_10_yen": 505965
       }
     ]
   },
   "seo": {
     "seo_title": "エブレン(6599)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エブレン(6599)を1株(3,410円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エブレン(6599)を1株(3,500円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,410円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.8%、幾何成長率は0.95%",
-      "新NISAで月1万円の配当金を得るには2,500株（約8,525,000円）が必要"
+      "最小3,500円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.73%、幾何成長率は0.37%",
+      "新NISAで月1万円の配当金を得るには2,500株（約8,750,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "エブレンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,410円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,354,890円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り1.41%）です。月次95%VaR（最大想定損失率）は-10.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エブレンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,500円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,311,844円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り1.37%）です。月次95%VaR（最大想定損失率）は-10.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エブレンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,410円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,500円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約8,525,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約8,750,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3410.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3500.0
   }
 }

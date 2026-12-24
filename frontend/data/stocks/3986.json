@@ -3,20 +3,20 @@
     "code": "3986",
     "name": "ビーブレイクシステムズ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 507.0,
     "min_s_kabu_yen": 507,
     "unit_lot_yen": 50700,
     "dps_yen": 15.0,
     "dividend_yield_pct": 2.96,
-    "raw_annual_return_pct": -0.06,
-    "capped_annual_return_pct": -0.06,
-    "geometric_growth_pct": -5.15,
-    "annual_volatility_pct": 31.9,
+    "raw_annual_return_pct": 0.34,
+    "capped_annual_return_pct": 0.34,
+    "geometric_growth_pct": -4.74,
+    "annual_volatility_pct": 31.89,
     "max_drawdown_pct": -33.93,
-    "monthly_var_95_pct": -11.08,
-    "sharpe_ratio": -0.1,
-    "quant_score": 39.3,
+    "monthly_var_95_pct": -11.04,
+    "sharpe_ratio": -0.09,
+    "quant_score": 39.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118589,
-        "upper_90_yen": 158637,
-        "lower_10_yen": 89345
+        "median_yen": 118847,
+        "upper_90_yen": 158980,
+        "lower_10_yen": 89539
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 234612,
-        "upper_90_yen": 351115,
-        "lower_10_yen": 159442
+        "median_yen": 235591,
+        "upper_90_yen": 352626,
+        "lower_10_yen": 160082
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 348125,
-        "upper_90_yen": 568807,
-        "lower_10_yen": 218713
+        "median_yen": 350269,
+        "upper_90_yen": 572506,
+        "lower_10_yen": 219974
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 459182,
-        "upper_90_yen": 808430,
-        "lower_10_yen": 270234
+        "median_yen": 462918,
+        "upper_90_yen": 815501,
+        "lower_10_yen": 272247
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 567835,
-        "upper_90_yen": 1068040,
-        "lower_10_yen": 315743
+        "median_yen": 573573,
+        "upper_90_yen": 1079813,
+        "lower_10_yen": 318609
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 674139,
-        "upper_90_yen": 1346290,
-        "lower_10_yen": 356381
+        "median_yen": 682271,
+        "upper_90_yen": 1364232,
+        "lower_10_yen": 360177
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 778142,
-        "upper_90_yen": 1642157,
-        "lower_10_yen": 392959
+        "median_yen": 789046,
+        "upper_90_yen": 1667869,
+        "lower_10_yen": 397744
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 879894,
-        "upper_90_yen": 1954825,
-        "lower_10_yen": 426088
+        "median_yen": 893931,
+        "upper_90_yen": 1990029,
+        "lower_10_yen": 431907
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 979446,
-        "upper_90_yen": 2283609,
-        "lower_10_yen": 456243
+        "median_yen": 996960,
+        "upper_90_yen": 2330150,
+        "lower_10_yen": 463129
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1076843,
-        "upper_90_yen": 2627920,
-        "lower_10_yen": 483805
+        "median_yen": 1098166,
+        "upper_90_yen": 2687758,
+        "lower_10_yen": 491782
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ビーブレイクシステムズ(3986)を1株(507円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小507円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.9%、幾何成長率は-5.15%",
+      "過去5年の年率ボラティリティは31.89%、幾何成長率は-4.74%",
       "新NISAで月1万円の配当金を得るには8,000株（約4,056,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ビーブレイクシステムズは単元未満株（S株・かぶミニ等）を利用することで1株（約507円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,076,843円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.96%）です。月次95%VaR（最大想定損失率）は-11.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ビーブレイクシステムズは単元未満株（S株・かぶミニ等）を利用することで1株（約507円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,098,166円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.96%）です。月次95%VaR（最大想定損失率）は-11.04%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ビーブレイクシステムズは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 507.0
   }
 }

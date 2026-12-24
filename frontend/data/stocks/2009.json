@@ -3,152 +3,153 @@
     "code": "2009",
     "name": "鳥越製粉",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1255.0,
-    "min_s_kabu_yen": 1255,
-    "unit_lot_yen": 125500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1261.0,
+    "min_s_kabu_yen": 1261,
+    "unit_lot_yen": 126100,
     "dps_yen": 49.0,
-    "dividend_yield_pct": 3.9,
-    "raw_annual_return_pct": 15.65,
-    "capped_annual_return_pct": 15.65,
-    "geometric_growth_pct": 13.6,
+    "dividend_yield_pct": 3.89,
+    "raw_annual_return_pct": 15.96,
+    "capped_annual_return_pct": 15.96,
+    "geometric_growth_pct": 13.91,
     "annual_volatility_pct": 20.24,
     "max_drawdown_pct": -15.53,
     "monthly_var_95_pct": -4.55,
-    "sharpe_ratio": 0.82,
-    "quant_score": 81.4,
+    "sharpe_ratio": 0.83,
+    "quant_score": 81.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 245,
-        "nisa_required_capital_yen": 307475,
+        "nisa_required_capital_yen": 308945,
         "specific_required_shares": 308,
-        "specific_required_capital_yen": 386540
+        "specific_required_capital_yen": 388388
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1225,
-        "nisa_required_capital_yen": 1537375,
+        "nisa_required_capital_yen": 1544725,
         "specific_required_shares": 1537,
-        "specific_required_capital_yen": 1928935
+        "specific_required_capital_yen": 1938157
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2449,
-        "nisa_required_capital_yen": 3073495,
+        "nisa_required_capital_yen": 3088189,
         "specific_required_shares": 3074,
-        "specific_required_capital_yen": 3857870
+        "specific_required_capital_yen": 3876314
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7347,
-        "nisa_required_capital_yen": 9220485,
+        "nisa_required_capital_yen": 9264567,
         "specific_required_shares": 9220,
-        "specific_required_capital_yen": 11571100
+        "specific_required_capital_yen": 11626420
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12245,
-        "nisa_required_capital_yen": 15367475,
+        "nisa_required_capital_yen": 15440945,
         "specific_required_shares": 15367,
-        "specific_required_capital_yen": 19285585
+        "specific_required_capital_yen": 19377787
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132104,
-        "upper_90_yen": 159241,
-        "lower_10_yen": 109932
+        "median_yen": 132315,
+        "upper_90_yen": 159494,
+        "lower_10_yen": 110107
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289486,
-        "upper_90_yen": 376544,
-        "lower_10_yen": 224018
+        "median_yen": 290398,
+        "upper_90_yen": 377754,
+        "lower_10_yen": 224709
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 476980,
-        "upper_90_yen": 660291,
-        "lower_10_yen": 347979
+        "median_yen": 479268,
+        "upper_90_yen": 663558,
+        "lower_10_yen": 349590
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 700348,
-        "upper_90_yen": 1024519,
-        "lower_10_yen": 485017
+        "median_yen": 704921,
+        "upper_90_yen": 1031471,
+        "lower_10_yen": 488044
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 966456,
-        "upper_90_yen": 1487397,
-        "lower_10_yen": 638048
+        "median_yen": 974519,
+        "upper_90_yen": 1500361,
+        "lower_10_yen": 643103
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1283480,
-        "upper_90_yen": 2071649,
-        "lower_10_yen": 810114
+        "median_yen": 1296622,
+        "upper_90_yen": 2093889,
+        "lower_10_yen": 817949
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1661163,
-        "upper_90_yen": 2805412,
-        "lower_10_yen": 1004556
+        "median_yen": 1681455,
+        "upper_90_yen": 2841424,
+        "lower_10_yen": 1016104
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2111111,
-        "upper_90_yen": 3723354,
-        "lower_10_yen": 1225148
+        "median_yen": 2141234,
+        "upper_90_yen": 3779264,
+        "lower_10_yen": 1241554
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2647151,
-        "upper_90_yen": 4868103,
-        "lower_10_yen": 1476195
+        "median_yen": 2690555,
+        "upper_90_yen": 4952161,
+        "lower_10_yen": 1498868
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3285755,
-        "upper_90_yen": 6291982,
-        "lower_10_yen": 1762648
+        "median_yen": 3346857,
+        "upper_90_yen": 6415215,
+        "lower_10_yen": 1793317
       }
     ]
   },
   "seo": {
-    "seo_title": "鳥越製粉(2009)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "鳥越製粉(2009)を1株(1,255円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2009",
+    "seo_title": "鳥越製粉(2009)の1株投資・配当シミュレーションと新NISA積立リスク分析",
+    "meta_description": "鳥越製粉(2009)の単元未満株(S株)投資データ解説。配当利回り3.89%、月次VaR-4.55%など1株からの積立投資や新NISA運用に必要な指標を客観的にまとめました。",
     "summary_points": [
-      "最小1,255円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.24%、幾何成長率は13.6%",
-      "新NISAで月1万円の配当金を得るには2,449株（約3,073,495円）が必要"
+      "最低投資金額約1,261円と1株投資が始めやすい価格帯",
+      "予想配当利回り3.89%（年間配当49.0円）のインカム水準",
+      "年率ボラティリティ20.24%、月次VaR-4.55%とディフェンシブな特性"
     ],
-    "accumulation_strategy_analysis": "鳥越製粉は単元未満株（S株・かぶミニ等）を利用することで1株（約1,255円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,285,755円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり49.0円（利回り3.9%）です。月次95%VaR（最大想定損失率）は-4.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "鳥越製粉は食料品セクターに属し、最低投資金額は約1,261円です。新NISA成長投資枠などを活用した月1万円の積立シミュレーションでは、10年間で約2,449株（投資元本約3,088,189円）の取得規模となり、試算上の10年資産中央値は3,346,857円となります。幾何成長率は13.91%と底堅い推移を見せており、少額からコツコツと単元未満株で買い増す手法に適したプロファイルです。",
+    "dividend_and_risk_commentary": "配当利回りは3.89%、1株あたり配当金は49.0円です。年率ボラティリティは20.24%、月次VaR(95%信頼区間)は-4.55%と、食品株特有のディフェンシブ性を示しています。急激な値動きは限定的である一方、原材料価格の変動や為替動向による収益変動リスクには留意が必要です。",
     "faqs": [
       {
-        "question": "鳥越製粉は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,255円から購入可能です。"
+        "question": "鳥越製粉はいくらから購入できますか？",
+        "answer": "単元未満株(1株)サービスを利用すれば、約1,261円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,449株（元本目安：約3,073,495円）が必要です。"
+        "question": "新NISAでの積立に向いていますか？",
+        "answer": "月次VaRが-4.55%と下振れリスクが比較的抑えられており、安定的なインカムを目的とした分散積立の一角として検討しやすい指標水準です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1255.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1261.0
   }
 }

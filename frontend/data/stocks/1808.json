@@ -3,152 +3,153 @@
     "code": "1808",
     "name": "長谷工コーポレーション",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2571.5,
-    "min_s_kabu_yen": 2572,
-    "unit_lot_yen": 257150,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2586.5,
+    "min_s_kabu_yen": 2587,
+    "unit_lot_yen": 258650,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 3.89,
-    "raw_annual_return_pct": 16.41,
-    "capped_annual_return_pct": 16.41,
-    "geometric_growth_pct": 14.14,
+    "dividend_yield_pct": 3.87,
+    "raw_annual_return_pct": 16.58,
+    "capped_annual_return_pct": 16.58,
+    "geometric_growth_pct": 14.31,
     "annual_volatility_pct": 21.29,
     "max_drawdown_pct": -26.32,
     "monthly_var_95_pct": -6.32,
-    "sharpe_ratio": 0.8,
+    "sharpe_ratio": 0.81,
     "quant_score": 79.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 308580,
+        "nisa_required_capital_yen": 310380,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 388296
+        "specific_required_capital_yen": 390562
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1542900,
+        "nisa_required_capital_yen": 1551900,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1936340
+        "specific_required_capital_yen": 1947634
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 3085800,
+        "nisa_required_capital_yen": 3103800,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3872679
+        "specific_required_capital_yen": 3895269
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 9257400,
+        "nisa_required_capital_yen": 9311400,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 11618037
+        "specific_required_capital_yen": 11685807
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 15429000,
+        "nisa_required_capital_yen": 15519000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 19363395
+        "specific_required_capital_yen": 19476345
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132487,
-        "upper_90_yen": 161281,
-        "lower_10_yen": 109206
+        "median_yen": 132599,
+        "upper_90_yen": 161421,
+        "lower_10_yen": 109295
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 291148,
-        "upper_90_yen": 384057,
-        "lower_10_yen": 222318
+        "median_yen": 291632,
+        "upper_90_yen": 384726,
+        "lower_10_yen": 222670
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 481152,
-        "upper_90_yen": 677850,
-        "lower_10_yen": 345274
+        "median_yen": 482370,
+        "upper_90_yen": 679661,
+        "lower_10_yen": 346097
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 708691,
-        "upper_90_yen": 1058407,
-        "lower_10_yen": 481382
+        "median_yen": 711132,
+        "upper_90_yen": 1062273,
+        "lower_10_yen": 482933
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 981182,
-        "upper_90_yen": 1546182,
-        "lower_10_yen": 633657
+        "median_yen": 985501,
+        "upper_90_yen": 1553424,
+        "lower_10_yen": 636254
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1307503,
-        "upper_90_yen": 2166924,
-        "lower_10_yen": 805250
+        "median_yen": 1314567,
+        "upper_90_yen": 2179405,
+        "lower_10_yen": 809286
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1698289,
-        "upper_90_yen": 2952721,
-        "lower_10_yen": 999639
+        "median_yen": 1709235,
+        "upper_90_yen": 2973029,
+        "lower_10_yen": 1005600
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2166276,
-        "upper_90_yen": 3943387,
-        "lower_10_yen": 1220759
+        "median_yen": 2182584,
+        "upper_90_yen": 3975075,
+        "lower_10_yen": 1229246
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2726714,
-        "upper_90_yen": 5188211,
-        "lower_10_yen": 1473122
+        "median_yen": 2750298,
+        "upper_90_yen": 5236100,
+        "lower_10_yen": 1484878
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3397868,
-        "upper_90_yen": 6748120,
-        "lower_10_yen": 1761933
+        "median_yen": 3431191,
+        "upper_90_yen": 6818696,
+        "lower_10_yen": 1777871
       }
     ]
   },
   "seo": {
-    "seo_title": "長谷工コーポレーション(1808)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "長谷工コーポレーション(1808)を1株(2,572円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1808",
+    "seo_title": "【長谷工(1808)】新NISAを活用した1株投資・配当利回りとリスク指標",
+    "meta_description": "長谷工コーポレーション(1808)の単元未満株積立シミュレーション。配当利回り3.87%、1株2,587円からの投資判断指標を詳細解説。",
     "summary_points": [
-      "最小2,572円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.29%、幾何成長率は14.14%",
-      "新NISAで月1万円の配当金を得るには1,200株（約3,085,800円）が必要"
+      "最低約2,587円から単元未満株での投資が可能",
+      "1株あたり配当金100円、配当利回り3.87%",
+      "10年積立シミュレーション中央値は3,431,191円(元本3,103,800円)"
     ],
-    "accumulation_strategy_analysis": "長谷工コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約2,572円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,397,868円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り3.89%）です。月次95%VaR（最大想定損失率）は-6.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "マンション建設大手の長谷工コーポレーション(1808)は1株約2,587円で購入可能です。年率幾何平均成長率は14.31%と良好で、月1万円枠の10年積立では1,200株を取得し、累計元本3,103,800円に対し資産評価額中央値は3,431,191円となる試算です。安定した施工需要を背景に少額積立を継続しやすい構造を持っています。",
+    "dividend_and_risk_commentary": "配当利回りは3.87%でDPSは100円。年率ボラティリティは21.29%、月次VaR(95%)は-6.32%と建設セクターとしては中程度のリスクプロファイルです。不動産開発市況や建設コストの変動が一定の価格調整圧力になり得る点には注意を要します。",
     "faqs": [
       {
-        "question": "長谷工コーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,572円から購入可能です。"
+        "question": "長谷工をNISA成長投資枠で積み立てる意義は？",
+        "answer": "年間配当100円を非課税で受け取れ、複数年にわたる取得単価の平準化を図りながらまとまった単元株を目指せる点にあります。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約3,085,800円）が必要です。"
+        "question": "ボラティリティ21.29%はどのようなリスクを示しますか？",
+        "answer": "年間を通じた標準的な株価変動幅が2割程度であることを示しており、建設業界内では標準的なリスク水準と評価されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2571.5
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2586.5
   }
 }

@@ -3,19 +3,19 @@
     "code": "8254",
     "name": "さいか屋",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 248.0,
     "min_s_kabu_yen": 248,
     "unit_lot_yen": 24800,
     "dps_yen": 5.0,
     "dividend_yield_pct": 2.02,
-    "raw_annual_return_pct": -1.52,
-    "capped_annual_return_pct": -1.52,
-    "geometric_growth_pct": -14.24,
-    "annual_volatility_pct": 50.44,
+    "raw_annual_return_pct": -1.67,
+    "capped_annual_return_pct": -1.67,
+    "geometric_growth_pct": -14.4,
+    "annual_volatility_pct": 50.46,
     "max_drawdown_pct": -67.03,
-    "monthly_var_95_pct": -23.91,
-    "sharpe_ratio": -0.26,
+    "monthly_var_95_pct": -23.92,
+    "sharpe_ratio": -0.27,
     "quant_score": 16.1,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112383,
-        "upper_90_yen": 177952,
-        "lower_10_yen": 72379
+        "median_yen": 112288,
+        "upper_90_yen": 177823,
+        "lower_10_yen": 72311
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 211839,
-        "upper_90_yen": 399126,
-        "lower_10_yen": 117358
+        "median_yen": 211501,
+        "upper_90_yen": 398519,
+        "lower_10_yen": 117167
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 299855,
-        "upper_90_yen": 645301,
-        "lower_10_yen": 148935
+        "median_yen": 299162,
+        "upper_90_yen": 643794,
+        "lower_10_yen": 148605
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 377746,
-        "upper_90_yen": 907808,
-        "lower_10_yen": 172103
+        "median_yen": 376615,
+        "upper_90_yen": 904944,
+        "lower_10_yen": 171632
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 446677,
-        "upper_90_yen": 1180788,
-        "lower_10_yen": 189542
+        "median_yen": 445050,
+        "upper_90_yen": 1176099,
+        "lower_10_yen": 188937
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 507679,
-        "upper_90_yen": 1459860,
-        "lower_10_yen": 202898
+        "median_yen": 505516,
+        "upper_90_yen": 1452878,
+        "lower_10_yen": 202167
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 561664,
-        "upper_90_yen": 1741597,
-        "lower_10_yen": 213255
+        "median_yen": 558941,
+        "upper_90_yen": 1731870,
+        "lower_10_yen": 212411
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 609439,
-        "upper_90_yen": 2023264,
-        "lower_10_yen": 221368
+        "median_yen": 606145,
+        "upper_90_yen": 2010362,
+        "lower_10_yen": 220422
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 651718,
-        "upper_90_yen": 2302654,
-        "lower_10_yen": 227773
+        "median_yen": 647853,
+        "upper_90_yen": 2286174,
+        "lower_10_yen": 226735
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 689134,
-        "upper_90_yen": 2577987,
-        "lower_10_yen": 232862
+        "median_yen": 684704,
+        "upper_90_yen": 2557560,
+        "lower_10_yen": 231744
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "さいか屋(8254)を1株(248円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小248円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.44%、幾何成長率は-14.24%",
+      "過去5年の年率ボラティリティは50.46%、幾何成長率は-14.4%",
       "新NISAで月1万円の配当金を得るには24,000株（約5,952,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "さいか屋は単元未満株（S株・かぶミニ等）を利用することで1株（約248円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は689,134円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.02%）です。月次95%VaR（最大想定損失率）は-23.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "さいか屋は単元未満株（S株・かぶミニ等）を利用することで1株（約248円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は684,704円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.02%）です。月次95%VaR（最大想定損失率）は-23.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "さいか屋は1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 248.0
   }
 }

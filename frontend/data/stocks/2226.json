@@ -3,20 +3,20 @@
     "code": "2226",
     "name": "湖池屋",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 4710.0,
     "min_s_kabu_yen": 4710,
     "unit_lot_yen": 471000,
     "dps_yen": 55.0,
     "dividend_yield_pct": 1.17,
-    "raw_annual_return_pct": 12.78,
-    "capped_annual_return_pct": 12.78,
-    "geometric_growth_pct": 11.29,
+    "raw_annual_return_pct": 12.82,
+    "capped_annual_return_pct": 12.82,
+    "geometric_growth_pct": 11.32,
     "annual_volatility_pct": 17.27,
     "max_drawdown_pct": -20.22,
     "monthly_var_95_pct": -6.56,
-    "sharpe_ratio": 0.66,
-    "quant_score": 58.6,
+    "sharpe_ratio": 0.67,
+    "quant_score": 58.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128456,
-        "upper_90_yen": 150526,
-        "lower_10_yen": 109870
+        "median_yen": 128483,
+        "upper_90_yen": 150558,
+        "lower_10_yen": 109893
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 273948,
-        "upper_90_yen": 342043,
-        "lower_10_yen": 220472
+        "median_yen": 274062,
+        "upper_90_yen": 342188,
+        "lower_10_yen": 220560
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 438736,
-        "upper_90_yen": 576640,
-        "lower_10_yen": 336269
+        "median_yen": 439010,
+        "upper_90_yen": 577013,
+        "lower_10_yen": 336471
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 625377,
-        "upper_90_yen": 859835,
-        "lower_10_yen": 459311
+        "median_yen": 625904,
+        "upper_90_yen": 860590,
+        "lower_10_yen": 459681
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 836770,
-        "upper_90_yen": 1198775,
-        "lower_10_yen": 591184
+        "median_yen": 837665,
+        "upper_90_yen": 1200118,
+        "lower_10_yen": 591785
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1076198,
-        "upper_90_yen": 1602081,
-        "lower_10_yen": 733350
+        "median_yen": 1077602,
+        "upper_90_yen": 1604277,
+        "lower_10_yen": 734254
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1347380,
-        "upper_90_yen": 2079922,
-        "lower_10_yen": 887273
+        "median_yen": 1349463,
+        "upper_90_yen": 2083311,
+        "lower_10_yen": 888564
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1654525,
-        "upper_90_yen": 2644190,
-        "lower_10_yen": 1054482
+        "median_yen": 1657495,
+        "upper_90_yen": 2649202,
+        "lower_10_yen": 1056258
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2002403,
-        "upper_90_yen": 3308727,
-        "lower_10_yen": 1236615
+        "median_yen": 2006511,
+        "upper_90_yen": 3315907,
+        "lower_10_yen": 1238988
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2396417,
-        "upper_90_yen": 4089613,
-        "lower_10_yen": 1435444
+        "median_yen": 2401965,
+        "upper_90_yen": 4099638,
+        "lower_10_yen": 1438547
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "湖池屋(2226)を1株(4,710円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小4,710円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.27%、幾何成長率は11.29%",
+      "過去5年の年率ボラティリティは17.27%、幾何成長率は11.32%",
       "新NISAで月1万円の配当金を得るには2,182株（約10,277,220円）が必要"
     ],
-    "accumulation_strategy_analysis": "湖池屋は単元未満株（S株・かぶミニ等）を利用することで1株（約4,710円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,396,417円となっています。",
+    "accumulation_strategy_analysis": "湖池屋は単元未満株（S株・かぶミニ等）を利用することで1株（約4,710円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,401,965円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り1.17%）です。月次95%VaR（最大想定損失率）は-6.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 4710.0
   }
 }

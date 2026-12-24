@@ -3,18 +3,18 @@
     "code": "2138",
     "name": "クルーズ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 480.0,
-    "min_s_kabu_yen": 480,
-    "unit_lot_yen": 48000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 476.0,
+    "min_s_kabu_yen": 476,
+    "unit_lot_yen": 47600,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -14.19,
-    "capped_annual_return_pct": -14.19,
-    "geometric_growth_pct": -27.58,
+    "raw_annual_return_pct": -13.98,
+    "capped_annual_return_pct": -13.98,
+    "geometric_growth_pct": -27.37,
     "annual_volatility_pct": 51.74,
     "max_drawdown_pct": -77.69,
-    "monthly_var_95_pct": -18.58,
+    "monthly_var_95_pct": -18.56,
     "sharpe_ratio": -0.55,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103675,
-        "upper_90_yen": 165146,
-        "lower_10_yen": 66454
+        "median_yen": 103788,
+        "upper_90_yen": 165331,
+        "lower_10_yen": 66523
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 182363,
-        "upper_90_yen": 343194,
-        "lower_10_yen": 101440
+        "median_yen": 182727,
+        "upper_90_yen": 343941,
+        "lower_10_yen": 101622
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 242086,
-        "upper_90_yen": 514294,
-        "lower_10_yen": 122361
+        "median_yen": 242766,
+        "upper_90_yen": 515935,
+        "lower_10_yen": 122656
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 287416,
-        "upper_90_yen": 671591,
-        "lower_10_yen": 135458
+        "median_yen": 288431,
+        "upper_90_yen": 674382,
+        "lower_10_yen": 135851
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 321820,
-        "upper_90_yen": 812500,
-        "lower_10_yen": 143875
+        "median_yen": 323163,
+        "upper_90_yen": 816616,
+        "lower_10_yen": 144349
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 347933,
-        "upper_90_yen": 936531,
-        "lower_10_yen": 149382
+        "median_yen": 349580,
+        "upper_90_yen": 942073,
+        "lower_10_yen": 149920
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 367752,
-        "upper_90_yen": 1044303,
-        "lower_10_yen": 153031
+        "median_yen": 369671,
+        "upper_90_yen": 1051312,
+        "lower_10_yen": 153621
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 382794,
-        "upper_90_yen": 1137012,
-        "lower_10_yen": 155475
+        "median_yen": 384953,
+        "upper_90_yen": 1145479,
+        "lower_10_yen": 156103
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 394211,
-        "upper_90_yen": 1216121,
-        "lower_10_yen": 157124
+        "median_yen": 396575,
+        "upper_90_yen": 1225999,
+        "lower_10_yen": 157783
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 402877,
-        "upper_90_yen": 1283174,
-        "lower_10_yen": 158245
+        "median_yen": 405416,
+        "upper_90_yen": 1294391,
+        "lower_10_yen": 158927
       }
     ]
   },
   "seo": {
     "seo_title": "クルーズ(2138)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クルーズ(2138)を1株(480円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クルーズ(2138)を1株(476円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小480円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは51.74%、幾何成長率は-27.58%",
+      "最小476円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは51.74%、幾何成長率は-27.37%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "クルーズは単元未満株（S株・かぶミニ等）を利用することで1株（約480円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は402,877円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クルーズは単元未満株（S株・かぶミニ等）を利用することで1株（約476円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は405,416円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クルーズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約480円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約476円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 480.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 476.0
   }
 }

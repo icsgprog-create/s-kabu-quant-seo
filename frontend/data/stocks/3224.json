@@ -3,152 +3,152 @@
     "code": "3224",
     "name": "ゼネラル・オイスター",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 621.0,
-    "min_s_kabu_yen": 621,
-    "unit_lot_yen": 62100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 613.0,
+    "min_s_kabu_yen": 613,
+    "unit_lot_yen": 61300,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 1.61,
-    "raw_annual_return_pct": -8.24,
-    "capped_annual_return_pct": -8.24,
-    "geometric_growth_pct": -15.35,
-    "annual_volatility_pct": 37.7,
+    "dividend_yield_pct": 1.63,
+    "raw_annual_return_pct": -8.5,
+    "capped_annual_return_pct": -8.5,
+    "geometric_growth_pct": -15.61,
+    "annual_volatility_pct": 37.71,
     "max_drawdown_pct": -72.47,
     "monthly_var_95_pct": -15.82,
-    "sharpe_ratio": -0.39,
-    "quant_score": 20.2,
+    "sharpe_ratio": -0.4,
+    "quant_score": 20.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 745200,
+        "nisa_required_capital_yen": 735600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 935226
+        "specific_required_capital_yen": 923178
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3726000,
+        "nisa_required_capital_yen": 3678000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 4676130
+        "specific_required_capital_yen": 4615890
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 7452000,
+        "nisa_required_capital_yen": 7356000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 9352260
+        "specific_required_capital_yen": 9231780
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 22356000,
+        "nisa_required_capital_yen": 22068000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 28055538
+        "specific_required_capital_yen": 27694114
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 37260000,
+        "nisa_required_capital_yen": 36780000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 46759437
+        "specific_required_capital_yen": 46157061
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111480,
-        "upper_90_yen": 156830,
-        "lower_10_yen": 80117
+        "median_yen": 111337,
+        "upper_90_yen": 156625,
+        "lower_10_yen": 80018
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 208646,
-        "upper_90_yen": 333289,
-        "lower_10_yen": 133793
+        "median_yen": 208146,
+        "upper_90_yen": 332439,
+        "lower_10_yen": 133495
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 293338,
-        "upper_90_yen": 515897,
-        "lower_10_yen": 173147
+        "median_yen": 292323,
+        "upper_90_yen": 513948,
+        "lower_10_yen": 172607
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 367156,
-        "upper_90_yen": 698885,
-        "lower_10_yen": 202966
+        "median_yen": 365516,
+        "upper_90_yen": 695399,
+        "lower_10_yen": 202172
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 431496,
-        "upper_90_yen": 878833,
-        "lower_10_yen": 225996
+        "median_yen": 429157,
+        "upper_90_yen": 873410,
+        "lower_10_yen": 224949
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 487576,
-        "upper_90_yen": 1053546,
-        "lower_10_yen": 244012
+        "median_yen": 484495,
+        "upper_90_yen": 1045829,
+        "lower_10_yen": 242725
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 536456,
-        "upper_90_yen": 1221589,
-        "lower_10_yen": 258241
+        "median_yen": 532612,
+        "upper_90_yen": 1211268,
+        "lower_10_yen": 256730
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 579060,
-        "upper_90_yen": 1382041,
-        "lower_10_yen": 269560
+        "median_yen": 574449,
+        "upper_90_yen": 1368856,
+        "lower_10_yen": 267844
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 616194,
-        "upper_90_yen": 1534345,
-        "lower_10_yen": 278619
+        "median_yen": 610828,
+        "upper_90_yen": 1518083,
+        "lower_10_yen": 276718
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 648560,
-        "upper_90_yen": 1678214,
-        "lower_10_yen": 285905
+        "median_yen": 642460,
+        "upper_90_yen": 1658706,
+        "lower_10_yen": 283837
       }
     ]
   },
   "seo": {
     "seo_title": "ゼネラル・オイスター(3224)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ゼネラル・オイスター(3224)を1株(621円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ゼネラル・オイスター(3224)を1株(613円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小621円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.7%、幾何成長率は-15.35%",
-      "新NISAで月1万円の配当金を得るには12,000株（約7,452,000円）が必要"
+      "最小613円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.71%、幾何成長率は-15.61%",
+      "新NISAで月1万円の配当金を得るには12,000株（約7,356,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ゼネラル・オイスターは単元未満株（S株・かぶミニ等）を利用することで1株（約621円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は648,560円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.61%）です。月次95%VaR（最大想定損失率）は-15.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ゼネラル・オイスターは単元未満株（S株・かぶミニ等）を利用することで1株（約613円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は642,460円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.63%）です。月次95%VaR（最大想定損失率）は-15.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ゼネラル・オイスターは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約621円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約613円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約7,452,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約7,356,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 621.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 613.0
   }
 }

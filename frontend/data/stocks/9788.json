@@ -3,20 +3,20 @@
     "code": "9788",
     "name": "ナック",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 497.0,
     "min_s_kabu_yen": 497,
     "unit_lot_yen": 49700,
     "dps_yen": 22.0,
     "dividend_yield_pct": 4.43,
-    "raw_annual_return_pct": 4.9,
-    "capped_annual_return_pct": 4.9,
-    "geometric_growth_pct": 3.63,
+    "raw_annual_return_pct": 4.86,
+    "capped_annual_return_pct": 4.86,
+    "geometric_growth_pct": 3.59,
     "annual_volatility_pct": 15.96,
     "max_drawdown_pct": -25.05,
     "monthly_var_95_pct": -5.08,
     "sharpe_ratio": 0.44,
-    "quant_score": 80.5,
+    "quant_score": 80.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,97 +58,98 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125386,
-        "upper_90_yen": 145080,
-        "lower_10_yen": 108576
+        "median_yen": 125357,
+        "upper_90_yen": 145045,
+        "lower_10_yen": 108552
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261293,
-        "upper_90_yen": 320227,
-        "lower_10_yen": 214093
+        "median_yen": 261174,
+        "upper_90_yen": 320076,
+        "lower_10_yen": 214000
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 408601,
-        "upper_90_yen": 524341,
-        "lower_10_yen": 320442
+        "median_yen": 408324,
+        "upper_90_yen": 523969,
+        "lower_10_yen": 320235
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 568269,
-        "upper_90_yen": 759009,
-        "lower_10_yen": 429106
+        "median_yen": 567752,
+        "upper_90_yen": 758283,
+        "lower_10_yen": 428737
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 741333,
-        "upper_90_yen": 1026674,
-        "lower_10_yen": 541025
+        "median_yen": 740483,
+        "upper_90_yen": 1025431,
+        "lower_10_yen": 540442
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 928916,
-        "upper_90_yen": 1330334,
-        "lower_10_yen": 656922
+        "median_yen": 927627,
+        "upper_90_yen": 1328376,
+        "lower_10_yen": 656067
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1132238,
-        "upper_90_yen": 1673466,
-        "lower_10_yen": 777415
+        "median_yen": 1130386,
+        "upper_90_yen": 1670556,
+        "lower_10_yen": 776228
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1352619,
-        "upper_90_yen": 2060009,
-        "lower_10_yen": 903076
+        "median_yen": 1350063,
+        "upper_90_yen": 2055861,
+        "lower_10_yen": 901489
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1591489,
-        "upper_90_yen": 2494372,
-        "lower_10_yen": 1034451
+        "median_yen": 1588070,
+        "upper_90_yen": 2488652,
+        "lower_10_yen": 1032391
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1850400,
-        "upper_90_yen": 2981470,
-        "lower_10_yen": 1172085
+        "median_yen": 1845937,
+        "upper_90_yen": 2973779,
+        "lower_10_yen": 1169471
       }
     ]
   },
   "seo": {
-    "seo_title": "ナック(9788)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ナック(9788)を1株(497円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9788",
+    "seo_title": "ナック(9788)の配当利回り4.43%・新NISA1株積立データ解説",
+    "meta_description": "ナック(9788)の1株投資(497円〜)や配当利回り4.43%を分析。毎月1万円の10年積立シミュレーションと低ボラティリティなリスク特性を解説します。",
     "summary_points": [
-      "最小497円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.96%、幾何成長率は3.63%",
-      "新NISAで月1万円の配当金を得るには5,455株（約2,711,135円）が必要"
+      "500円未満(1株約497円)から始められる手軽な単元未満株投資",
+      "年間配当金22.0円、配当利回り4.43%のインカムゲイン",
+      "年率ボラティリティ15.96%と価格変動が比較的安定"
     ],
-    "accumulation_strategy_analysis": "ナックは単元未満株（S株・かぶミニ等）を利用することで1株（約497円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,850,400円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り4.43%）です。月次95%VaR（最大想定損失率）は-5.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ナック(9788)は株価が約497円と単元未満株の中でもワンコイン感覚で投資可能な銘柄です。月1万円の枠で定期買付を10年継続した場合、累計株数は5,455株、投下元本は2,711,135円に達します。年率成長率は3.59%で、10年後の資産評価額中央値は1,845,937円と試算されます。元本に対して評価額中央値が低めに出る試算モデルですが、安定した配当の再投資を組み合わせることでコツコツ積立を継続するスタイルに向いています。",
+    "dividend_and_risk_commentary": "配当利回りは4.43%、1株あたり年間配当22.0円を提供しています。年率ボラティリティは15.96%、月次VaR(95%)は-5.08%と、他銘柄に比べ下落耐性が高く安定的な値動きが特徴です。サービス業としての多角展開(宅配水事業や住宅関連等)による収益構造の推移を定期的に確認することが推奨されます。",
     "faqs": [
       {
-        "question": "ナックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約497円から購入可能です。"
+        "question": "配当金を受け取るための権利月はいつですか？",
+        "answer": "主に3月末日(中間配当がある場合は9月末日)時点の株主名簿に記載されていることで配当権利が得られます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,455株（元本目安：約2,711,135円）が必要です。"
+        "question": "単元未満株投資でも株主優待はもらえますか？",
+        "answer": "ナックの株主優待は通常100株(1単元)以上の保有が条件となるため、優待獲得を目指す場合は100株までの買い増しが必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 497.0
   }
 }

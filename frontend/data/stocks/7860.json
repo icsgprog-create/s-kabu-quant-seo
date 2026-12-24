@@ -3,152 +3,152 @@
     "code": "7860",
     "name": "エイベックス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1464.0,
-    "min_s_kabu_yen": 1464,
-    "unit_lot_yen": 146400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1481.0,
+    "min_s_kabu_yen": 1481,
+    "unit_lot_yen": 148100,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 3.42,
-    "raw_annual_return_pct": 2.98,
-    "capped_annual_return_pct": 2.98,
-    "geometric_growth_pct": -0.24,
-    "annual_volatility_pct": 25.37,
+    "dividend_yield_pct": 3.38,
+    "raw_annual_return_pct": 3.56,
+    "capped_annual_return_pct": 3.56,
+    "geometric_growth_pct": 0.34,
+    "annual_volatility_pct": 25.36,
     "max_drawdown_pct": -29.71,
-    "monthly_var_95_pct": -9.91,
-    "sharpe_ratio": 0.09,
-    "quant_score": 54.1,
+    "monthly_var_95_pct": -9.9,
+    "sharpe_ratio": 0.11,
+    "quant_score": 54.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 351360,
+        "nisa_required_capital_yen": 355440,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 442128
+        "specific_required_capital_yen": 447262
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1756800,
+        "nisa_required_capital_yen": 1777200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 2204784
+        "specific_required_capital_yen": 2230386
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 3513600,
+        "nisa_required_capital_yen": 3554400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 4409568
+        "specific_required_capital_yen": 4460772
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 10540800,
+        "nisa_required_capital_yen": 10663200,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 13228704
+        "specific_required_capital_yen": 13382316
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 17568000,
+        "nisa_required_capital_yen": 17772000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 22047840
+        "specific_required_capital_yen": 22303860
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122089,
-        "upper_90_yen": 153945,
-        "lower_10_yen": 97301
+        "median_yen": 122450,
+        "upper_90_yen": 154407,
+        "lower_10_yen": 97584
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248119,
-        "upper_90_yen": 342524,
-        "lower_10_yen": 181651
+        "median_yen": 249540,
+        "upper_90_yen": 344563,
+        "lower_10_yen": 182648
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 378220,
-        "upper_90_yen": 560972,
-        "lower_10_yen": 259202
+        "median_yen": 381448,
+        "upper_90_yen": 566024,
+        "lower_10_yen": 261283
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 512521,
-        "upper_90_yen": 808624,
-        "lower_10_yen": 332078
+        "median_yen": 518355,
+        "upper_90_yen": 818450,
+        "lower_10_yen": 335583
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 651158,
-        "upper_90_yen": 1085866,
-        "lower_10_yen": 401438
+        "median_yen": 660452,
+        "upper_90_yen": 1102564,
+        "lower_10_yen": 406685
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 794272,
-        "upper_90_yen": 1393586,
-        "lower_10_yen": 468024
+        "median_yen": 807934,
+        "upper_90_yen": 1419621,
+        "lower_10_yen": 475315
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 942007,
-        "upper_90_yen": 1732986,
-        "lower_10_yen": 532352
+        "median_yen": 961006,
+        "upper_90_yen": 1771212,
+        "lower_10_yen": 541980
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1094512,
-        "upper_90_yen": 2105498,
-        "lower_10_yen": 594805
+        "median_yen": 1119880,
+        "upper_90_yen": 2159196,
+        "lower_10_yen": 607056
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1251942,
-        "upper_90_yen": 2512739,
-        "lower_10_yen": 655679
+        "median_yen": 1284775,
+        "upper_90_yen": 2585650,
+        "lower_10_yen": 670832
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1414454,
-        "upper_90_yen": 2956493,
-        "lower_10_yen": 715208
+        "median_yen": 1455921,
+        "upper_90_yen": 3052860,
+        "lower_10_yen": 733539
       }
     ]
   },
   "seo": {
     "seo_title": "エイベックス(7860)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エイベックス(7860)を1株(1,464円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エイベックス(7860)を1株(1,481円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,464円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.37%、幾何成長率は-0.24%",
-      "新NISAで月1万円の配当金を得るには2,400株（約3,513,600円）が必要"
+      "最小1,481円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.36%、幾何成長率は0.34%",
+      "新NISAで月1万円の配当金を得るには2,400株（約3,554,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "エイベックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,464円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,414,454円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.42%）です。月次95%VaR（最大想定損失率）は-9.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エイベックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,481円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,455,921円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.38%）です。月次95%VaR（最大想定損失率）は-9.9%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エイベックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,464円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,481円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約3,513,600円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約3,554,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1464.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1481.0
   }
 }

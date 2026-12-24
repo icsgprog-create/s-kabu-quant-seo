@@ -3,152 +3,152 @@
     "code": "9264",
     "name": "ポエック",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1368.0,
-    "min_s_kabu_yen": 1368,
-    "unit_lot_yen": 136800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1388.0,
+    "min_s_kabu_yen": 1388,
+    "unit_lot_yen": 138800,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 5.48,
-    "raw_annual_return_pct": -2.94,
-    "capped_annual_return_pct": -2.94,
-    "geometric_growth_pct": -16.86,
+    "dividend_yield_pct": 5.4,
+    "raw_annual_return_pct": -2.33,
+    "capped_annual_return_pct": -2.33,
+    "geometric_growth_pct": -16.25,
     "annual_volatility_pct": 52.76,
     "max_drawdown_pct": -66.89,
-    "monthly_var_95_pct": -21.89,
-    "sharpe_ratio": -0.23,
+    "monthly_var_95_pct": -21.58,
+    "sharpe_ratio": -0.22,
     "quant_score": 40.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 218880,
+        "nisa_required_capital_yen": 222080,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 274968
+        "specific_required_capital_yen": 278988
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 1094400,
+        "nisa_required_capital_yen": 1110400,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 1373472
+        "specific_required_capital_yen": 1393552
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 2188800,
+        "nisa_required_capital_yen": 2220800,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 2746944
+        "specific_required_capital_yen": 2787104
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 6566400,
+        "nisa_required_capital_yen": 6662400,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 8240832
+        "specific_required_capital_yen": 8361312
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 10944000,
+        "nisa_required_capital_yen": 11104000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 13734720
+        "specific_required_capital_yen": 13935520
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112890,
-        "upper_90_yen": 182715,
-        "lower_10_yen": 71259
+        "median_yen": 113208,
+        "upper_90_yen": 183269,
+        "lower_10_yen": 71445
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 213642,
-        "upper_90_yen": 415230,
-        "lower_10_yen": 115191
+        "median_yen": 214780,
+        "upper_90_yen": 417702,
+        "lower_10_yen": 115729
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 303561,
-        "upper_90_yen": 678963,
-        "lower_10_yen": 145963
+        "median_yen": 305913,
+        "upper_90_yen": 685014,
+        "lower_10_yen": 146914
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 383812,
-        "upper_90_yen": 965007,
-        "lower_10_yen": 168539
+        "median_yen": 387678,
+        "upper_90_yen": 976473,
+        "lower_10_yen": 169914
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 455435,
-        "upper_90_yen": 1267212,
-        "lower_10_yen": 185549
+        "median_yen": 461039,
+        "upper_90_yen": 1286029,
+        "lower_10_yen": 187336
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 519357,
-        "upper_90_yen": 1580849,
-        "lower_10_yen": 198599
+        "median_yen": 526859,
+        "upper_90_yen": 1608996,
+        "lower_10_yen": 200773
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 576406,
-        "upper_90_yen": 1902104,
-        "lower_10_yen": 208745
+        "median_yen": 585914,
+        "upper_90_yen": 1941561,
+        "lower_10_yen": 211275
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 627321,
-        "upper_90_yen": 2227821,
-        "lower_10_yen": 216713
+        "median_yen": 638899,
+        "upper_90_yen": 2280531,
+        "lower_10_yen": 219567
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 672762,
-        "upper_90_yen": 2555359,
-        "lower_10_yen": 223025
+        "median_yen": 686438,
+        "upper_90_yen": 2623202,
+        "lower_10_yen": 226170
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 713317,
-        "upper_90_yen": 2882490,
-        "lower_10_yen": 228057
+        "median_yen": 729091,
+        "upper_90_yen": 2967262,
+        "lower_10_yen": 231463
       }
     ]
   },
   "seo": {
     "seo_title": "ポエック(9264)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ポエック(9264)を1株(1,368円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ポエック(9264)を1株(1,388円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,368円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.76%、幾何成長率は-16.86%",
-      "新NISAで月1万円の配当金を得るには1,600株（約2,188,800円）が必要"
+      "最小1,388円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.76%、幾何成長率は-16.25%",
+      "新NISAで月1万円の配当金を得るには1,600株（約2,220,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "ポエックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,368円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は713,317円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り5.48%）です。月次95%VaR（最大想定損失率）は-21.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ポエックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,388円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は729,091円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り5.4%）です。月次95%VaR（最大想定損失率）は-21.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ポエックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,368円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,388円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約2,188,800円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約2,220,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1368.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1388.0
   }
 }

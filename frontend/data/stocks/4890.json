@@ -3,18 +3,18 @@
     "code": "4890",
     "name": "坪田ラボ",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 183.0,
-    "min_s_kabu_yen": 183,
-    "unit_lot_yen": 18300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 180.0,
+    "min_s_kabu_yen": 180,
+    "unit_lot_yen": 18000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -34.18,
+    "raw_annual_return_pct": -34.52,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -34.27,
-    "annual_volatility_pct": 62.08,
+    "geometric_growth_pct": -34.25,
+    "annual_volatility_pct": 62.05,
     "max_drawdown_pct": -88.52,
-    "monthly_var_95_pct": -27.1,
+    "monthly_var_95_pct": -27.09,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100156,
-        "upper_90_yen": 174939,
-        "lower_10_yen": 59089
+        "median_yen": 100164,
+        "upper_90_yen": 174915,
+        "lower_10_yen": 59105
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 171254,
-        "upper_90_yen": 364103,
-        "lower_10_yen": 86043
+        "median_yen": 171278,
+        "upper_90_yen": 364051,
+        "lower_10_yen": 86075
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 221724,
-        "upper_90_yen": 542345,
-        "lower_10_yen": 100408
+        "median_yen": 221767,
+        "upper_90_yen": 542272,
+        "lower_10_yen": 100452
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 257551,
-        "upper_90_yen": 701595,
-        "lower_10_yen": 108498
+        "median_yen": 257613,
+        "upper_90_yen": 701514,
+        "lower_10_yen": 108551
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 282983,
-        "upper_90_yen": 839522,
-        "lower_10_yen": 113201
+        "median_yen": 283062,
+        "upper_90_yen": 839444,
+        "lower_10_yen": 113261
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 301037,
-        "upper_90_yen": 956488,
-        "lower_10_yen": 115994
+        "median_yen": 301131,
+        "upper_90_yen": 956421,
+        "lower_10_yen": 116058
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 313853,
-        "upper_90_yen": 1054150,
-        "lower_10_yen": 117680
+        "median_yen": 313959,
+        "upper_90_yen": 1054102,
+        "lower_10_yen": 117746
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 322951,
-        "upper_90_yen": 1134717,
-        "lower_10_yen": 118709
+        "median_yen": 323067,
+        "upper_90_yen": 1134692,
+        "lower_10_yen": 118777
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 329409,
-        "upper_90_yen": 1200540,
-        "lower_10_yen": 119343
+        "median_yen": 329533,
+        "upper_90_yen": 1200539,
+        "lower_10_yen": 119413
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 333993,
-        "upper_90_yen": 1253887,
-        "lower_10_yen": 119738
+        "median_yen": 334124,
+        "upper_90_yen": 1253911,
+        "lower_10_yen": 119809
       }
     ]
   },
   "seo": {
     "seo_title": "坪田ラボ(4890)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "坪田ラボ(4890)を1株(183円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "坪田ラボ(4890)を1株(180円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小183円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは62.08%、幾何成長率は-34.27%",
+      "最小180円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは62.05%、幾何成長率は-34.25%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "坪田ラボは単元未満株（S株・かぶミニ等）を利用することで1株（約183円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は333,993円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-27.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "坪田ラボは単元未満株（S株・かぶミニ等）を利用することで1株（約180円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は334,124円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-27.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "坪田ラボは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約183円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約180円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 183.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 180.0
   }
 }

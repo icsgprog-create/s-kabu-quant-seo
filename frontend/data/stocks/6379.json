@@ -3,152 +3,152 @@
     "code": "6379",
     "name": "レイズネクスト",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1016.0,
-    "min_s_kabu_yen": 1016,
-    "unit_lot_yen": 101600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1017.0,
+    "min_s_kabu_yen": 1017,
+    "unit_lot_yen": 101700,
     "dps_yen": 43.33,
     "dividend_yield_pct": 4.26,
-    "raw_annual_return_pct": 25.22,
+    "raw_annual_return_pct": 25.43,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.57,
     "annual_volatility_pct": 29.77,
     "max_drawdown_pct": -38.21,
     "monthly_var_95_pct": -8.4,
     "sharpe_ratio": 0.63,
-    "quant_score": 70.2,
+    "quant_score": 70.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 277,
-        "nisa_required_capital_yen": 281432,
+        "nisa_required_capital_yen": 281709,
         "specific_required_shares": 348,
-        "specific_required_capital_yen": 353568
+        "specific_required_capital_yen": 353916
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1385,
-        "nisa_required_capital_yen": 1407160,
+        "nisa_required_capital_yen": 1408545,
         "specific_required_shares": 1738,
-        "specific_required_capital_yen": 1765808
+        "specific_required_capital_yen": 1767546
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 2814320,
+        "nisa_required_capital_yen": 2817090,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 3531616
+        "specific_required_capital_yen": 3535092
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8309,
-        "nisa_required_capital_yen": 8441944,
+        "nisa_required_capital_yen": 8450253,
         "specific_required_shares": 10427,
-        "specific_required_capital_yen": 10593832
+        "specific_required_capital_yen": 10604259
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13848,
-        "nisa_required_capital_yen": 14069568,
+        "nisa_required_capital_yen": 14083416,
         "specific_required_shares": 17378,
-        "specific_required_capital_yen": 17656048
+        "specific_required_capital_yen": 17673426
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133827,
-        "upper_90_yen": 176427,
-        "lower_10_yen": 102192
+        "median_yen": 133825,
+        "upper_90_yen": 176417,
+        "lower_10_yen": 102194
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 297012,
-        "upper_90_yen": 438864,
-        "lower_10_yen": 203862
+        "median_yen": 297002,
+        "upper_90_yen": 438826,
+        "lower_10_yen": 203865
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 495995,
-        "upper_90_yen": 805013,
-        "lower_10_yen": 312128
+        "median_yen": 495969,
+        "upper_90_yen": 804918,
+        "lower_10_yen": 312130
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 738629,
-        "upper_90_yen": 1303233,
+        "median_yen": 738577,
+        "upper_90_yen": 1303038,
         "lower_10_yen": 430391
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1034490,
-        "upper_90_yen": 1971269,
-        "lower_10_yen": 561509
+        "median_yen": 1034395,
+        "upper_90_yen": 1970913,
+        "lower_10_yen": 561504
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1395253,
-        "upper_90_yen": 2858092,
-        "lower_10_yen": 708349
+        "median_yen": 1395097,
+        "upper_90_yen": 2857484,
+        "lower_10_yen": 708335
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1835157,
-        "upper_90_yen": 4026707,
-        "lower_10_yen": 874019
+        "median_yen": 1834912,
+        "upper_90_yen": 4025719,
+        "lower_10_yen": 873992
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2371563,
-        "upper_90_yen": 5557853,
-        "lower_10_yen": 1062013
+        "median_yen": 2371193,
+        "upper_90_yen": 5556308,
+        "lower_10_yen": 1061967
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3025641,
-        "upper_90_yen": 7554747,
-        "lower_10_yen": 1276330
+        "median_yen": 3025098,
+        "upper_90_yen": 7552396,
+        "lower_10_yen": 1276257
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3823204,
-        "upper_90_yen": 10149107,
-        "lower_10_yen": 1521595
+        "median_yen": 3822425,
+        "upper_90_yen": 10145608,
+        "lower_10_yen": 1521486
       }
     ]
   },
   "seo": {
     "seo_title": "レイズネクスト(6379)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "レイズネクスト(6379)を1株(1,016円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "レイズネクスト(6379)を1株(1,017円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,016円（1株）から単元未満株で購入可能",
+      "最小1,017円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは29.77%、幾何成長率は15.57%",
-      "新NISAで月1万円の配当金を得るには2,770株（約2,814,320円）が必要"
+      "新NISAで月1万円の配当金を得るには2,770株（約2,817,090円）が必要"
     ],
-    "accumulation_strategy_analysis": "レイズネクストは単元未満株（S株・かぶミニ等）を利用することで1株（約1,016円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,823,204円となっています。",
+    "accumulation_strategy_analysis": "レイズネクストは単元未満株（S株・かぶミニ等）を利用することで1株（約1,017円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,822,425円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.33円（利回り4.26%）です。月次95%VaR（最大想定損失率）は-8.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "レイズネクストは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,016円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,017円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,770株（元本目安：約2,814,320円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,770株（元本目安：約2,817,090円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1016.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1017.0
   }
 }

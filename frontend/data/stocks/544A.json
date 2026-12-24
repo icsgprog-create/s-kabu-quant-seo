@@ -3,152 +3,152 @@
     "code": "544A",
     "name": "ＧＭＳグループ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 252.0,
-    "min_s_kabu_yen": 252,
-    "unit_lot_yen": 25200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 259.0,
+    "min_s_kabu_yen": 259,
+    "unit_lot_yen": 25900,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 1.98,
-    "raw_annual_return_pct": -66.26,
+    "dividend_yield_pct": 1.93,
+    "raw_annual_return_pct": -62.12,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -19.32,
-    "annual_volatility_pct": 29.4,
+    "geometric_growth_pct": -19.36,
+    "annual_volatility_pct": 29.53,
     "max_drawdown_pct": -42.72,
-    "monthly_var_95_pct": -22.49,
+    "monthly_var_95_pct": -22.41,
     "sharpe_ratio": -0.62,
-    "quant_score": 31.5,
+    "quant_score": 30.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 604800,
+        "nisa_required_capital_yen": 621600,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 759024
+        "specific_required_capital_yen": 780108
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3024000,
+        "nisa_required_capital_yen": 3108000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 3795120
+        "specific_required_capital_yen": 3900540
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 6048000,
+        "nisa_required_capital_yen": 6216000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 7589988
+        "specific_required_capital_yen": 7800821
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 18144000,
+        "nisa_required_capital_yen": 18648000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 22769712
+        "specific_required_capital_yen": 23402204
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 30240000,
+        "nisa_required_capital_yen": 31080000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 37949436
+        "specific_required_capital_yen": 39003587
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109380,
-        "upper_90_yen": 142481,
-        "lower_10_yen": 84532
+        "median_yen": 109327,
+        "upper_90_yen": 142576,
+        "lower_10_yen": 84399
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 201349,
-        "upper_90_yen": 288823,
-        "lower_10_yen": 142443
+        "median_yen": 201168,
+        "upper_90_yen": 289010,
+        "lower_10_yen": 142113
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 278679,
-        "upper_90_yen": 429524,
-        "lower_10_yen": 184993
+        "median_yen": 278319,
+        "upper_90_yen": 429754,
+        "lower_10_yen": 184454
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 343700,
-        "upper_90_yen": 561434,
-        "lower_10_yen": 217070
+        "median_yen": 343130,
+        "upper_90_yen": 561646,
+        "lower_10_yen": 216329
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 398371,
-        "upper_90_yen": 683297,
-        "lower_10_yen": 241613
+        "median_yen": 397575,
+        "upper_90_yen": 683431,
+        "lower_10_yen": 240685
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 444340,
-        "upper_90_yen": 794760,
-        "lower_10_yen": 260582
+        "median_yen": 443312,
+        "upper_90_yen": 794762,
+        "lower_10_yen": 259485
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 482992,
-        "upper_90_yen": 895964,
-        "lower_10_yen": 275350
+        "median_yen": 481734,
+        "upper_90_yen": 895788,
+        "lower_10_yen": 274104
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 515492,
-        "upper_90_yen": 987332,
-        "lower_10_yen": 286915
+        "median_yen": 514010,
+        "upper_90_yen": 986939,
+        "lower_10_yen": 285537
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 542818,
-        "upper_90_yen": 1069441,
-        "lower_10_yen": 296012
+        "median_yen": 541124,
+        "upper_90_yen": 1068803,
+        "lower_10_yen": 294521
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 565795,
-        "upper_90_yen": 1142949,
-        "lower_10_yen": 303197
+        "median_yen": 563901,
+        "upper_90_yen": 1142045,
+        "lower_10_yen": 301606
       }
     ]
   },
   "seo": {
     "seo_title": "ＧＭＳグループ(544A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＧＭＳグループ(544A)を1株(252円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＧＭＳグループ(544A)を1株(259円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小252円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.4%、幾何成長率は-19.32%",
-      "新NISAで月1万円の配当金を得るには24,000株（約6,048,000円）が必要"
+      "最小259円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.53%、幾何成長率は-19.36%",
+      "新NISAで月1万円の配当金を得るには24,000株（約6,216,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＧＭＳグループは単元未満株（S株・かぶミニ等）を利用することで1株（約252円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は565,795円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.98%）です。月次95%VaR（最大想定損失率）は-22.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＧＭＳグループは単元未満株（S株・かぶミニ等）を利用することで1株（約259円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は563,901円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.93%）です。月次95%VaR（最大想定損失率）は-22.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＧＭＳグループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約252円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約259円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約6,048,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約6,216,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 252.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 259.0
   }
 }

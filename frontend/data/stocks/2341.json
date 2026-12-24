@@ -3,20 +3,20 @@
     "code": "2341",
     "name": "アルバイトタイムス",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 163.0,
     "min_s_kabu_yen": 163,
     "unit_lot_yen": 16300,
     "dps_yen": 5.0,
     "dividend_yield_pct": 3.07,
-    "raw_annual_return_pct": 7.31,
-    "capped_annual_return_pct": 7.31,
-    "geometric_growth_pct": 4.36,
+    "raw_annual_return_pct": 7.01,
+    "capped_annual_return_pct": 7.01,
+    "geometric_growth_pct": 4.06,
     "annual_volatility_pct": 24.31,
     "max_drawdown_pct": -31.36,
     "monthly_var_95_pct": -9.13,
-    "sharpe_ratio": 0.26,
-    "quant_score": 56.8,
+    "sharpe_ratio": 0.25,
+    "quant_score": 56.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124954,
-        "upper_90_yen": 156153,
-        "lower_10_yen": 100439
+        "median_yen": 124747,
+        "upper_90_yen": 155873,
+        "lower_10_yen": 100287
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 259541,
-        "upper_90_yen": 354263,
-        "lower_10_yen": 191992
+        "median_yen": 258706,
+        "upper_90_yen": 353024,
+        "lower_10_yen": 191429
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 404503,
-        "upper_90_yen": 592542,
-        "lower_10_yen": 280253
+        "median_yen": 402557,
+        "upper_90_yen": 589426,
+        "lower_10_yen": 279032
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 560640,
-        "upper_90_yen": 873288,
-        "lower_10_yen": 367138
+        "median_yen": 557030,
+        "upper_90_yen": 867113,
+        "lower_10_yen": 365011
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 728814,
-        "upper_90_yen": 1200102,
-        "lower_10_yen": 453716
+        "median_yen": 722910,
+        "upper_90_yen": 1189382,
+        "lower_10_yen": 450431
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 909952,
-        "upper_90_yen": 1577436,
-        "lower_10_yen": 540703
+        "median_yen": 901038,
+        "upper_90_yen": 1560337,
+        "lower_10_yen": 535997
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1105054,
-        "upper_90_yen": 2010475,
-        "lower_10_yen": 628632
+        "median_yen": 1092319,
+        "upper_90_yen": 1984762,
+        "lower_10_yen": 622231
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1315197,
-        "upper_90_yen": 2505115,
-        "lower_10_yen": 717932
+        "median_yen": 1297725,
+        "upper_90_yen": 2468091,
+        "lower_10_yen": 709548
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1541540,
-        "upper_90_yen": 3067986,
-        "lower_10_yen": 808971
+        "median_yen": 1518299,
+        "upper_90_yen": 3016420,
+        "lower_10_yen": 798298
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1785331,
-        "upper_90_yen": 3706496,
-        "lower_10_yen": 902073
+        "median_yen": 1755160,
+        "upper_90_yen": 3636547,
+        "lower_10_yen": 888788
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "アルバイトタイムス(2341)を1株(163円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小163円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.31%、幾何成長率は4.36%",
+      "過去5年の年率ボラティリティは24.31%、幾何成長率は4.06%",
       "新NISAで月1万円の配当金を得るには24,000株（約3,912,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アルバイトタイムスは単元未満株（S株・かぶミニ等）を利用することで1株（約163円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,785,331円となっています。",
+    "accumulation_strategy_analysis": "アルバイトタイムスは単元未満株（S株・かぶミニ等）を利用することで1株（約163円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,755,160円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り3.07%）です。月次95%VaR（最大想定損失率）は-9.13%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 163.0
   }
 }

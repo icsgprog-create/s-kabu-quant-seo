@@ -3,152 +3,152 @@
     "code": "2212",
     "name": "山崎製パン",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4300.0,
-    "min_s_kabu_yen": 4300,
-    "unit_lot_yen": 430000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4311.0,
+    "min_s_kabu_yen": 4311,
+    "unit_lot_yen": 431100,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 1.4,
-    "raw_annual_return_pct": 21.83,
+    "dividend_yield_pct": 1.39,
+    "raw_annual_return_pct": 21.94,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.22,
     "annual_volatility_pct": 30.92,
     "max_drawdown_pct": -36.5,
     "monthly_var_95_pct": -9.49,
-    "sharpe_ratio": 0.51,
-    "quant_score": 42.9,
+    "sharpe_ratio": 0.5,
+    "quant_score": 42.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 860000,
+        "nisa_required_capital_yen": 862200,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 1079300
+        "specific_required_capital_yen": 1082061
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 4300000,
+        "nisa_required_capital_yen": 4311000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 5396500
+        "specific_required_capital_yen": 5410305
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 8600000,
+        "nisa_required_capital_yen": 8622000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 10793000
+        "specific_required_capital_yen": 10820610
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 25800000,
+        "nisa_required_capital_yen": 25866000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 32379000
+        "specific_required_capital_yen": 32461830
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 43000000,
+        "nisa_required_capital_yen": 43110000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 53965000
+        "specific_required_capital_yen": 54103050
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131451,
-        "upper_90_yen": 175039,
-        "lower_10_yen": 99431
+        "median_yen": 131449,
+        "upper_90_yen": 175035,
+        "lower_10_yen": 99430
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286664,
-        "upper_90_yen": 429171,
-        "lower_10_yen": 194431
+        "median_yen": 286653,
+        "upper_90_yen": 429152,
+        "lower_10_yen": 194424
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 469932,
-        "upper_90_yen": 774319,
-        "lower_10_yen": 291868
+        "median_yen": 469905,
+        "upper_90_yen": 774268,
+        "lower_10_yen": 291854
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 686328,
-        "upper_90_yen": 1231040,
-        "lower_10_yen": 394491
+        "median_yen": 686274,
+        "upper_90_yen": 1230928,
+        "lower_10_yen": 394465
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 941840,
-        "upper_90_yen": 1826233,
-        "lower_10_yen": 504259
+        "median_yen": 941745,
+        "upper_90_yen": 1826023,
+        "lower_10_yen": 504216
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1243537,
-        "upper_90_yen": 2593864,
-        "lower_10_yen": 622903
+        "median_yen": 1243385,
+        "upper_90_yen": 2593498,
+        "lower_10_yen": 622839
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1599770,
-        "upper_90_yen": 3576333,
-        "lower_10_yen": 752133
+        "median_yen": 1599537,
+        "upper_90_yen": 3575734,
+        "lower_10_yen": 752041
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2020395,
-        "upper_90_yen": 4826301,
-        "lower_10_yen": 893738
+        "median_yen": 2020051,
+        "upper_90_yen": 4825361,
+        "lower_10_yen": 893610
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2517052,
-        "upper_90_yen": 6408982,
-        "lower_10_yen": 1049652
+        "median_yen": 2516561,
+        "upper_90_yen": 6407555,
+        "lower_10_yen": 1049479
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3103484,
-        "upper_90_yen": 8404980,
-        "lower_10_yen": 1222006
+        "median_yen": 3102799,
+        "upper_90_yen": 8402867,
+        "lower_10_yen": 1221779
       }
     ]
   },
   "seo": {
     "seo_title": "山崎製パン(2212)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "山崎製パン(2212)を1株(4,300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "山崎製パン(2212)を1株(4,311円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,300円（1株）から単元未満株で購入可能",
+      "最小4,311円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは30.92%、幾何成長率は15.22%",
-      "新NISAで月1万円の配当金を得るには2,000株（約8,600,000円）が必要"
+      "新NISAで月1万円の配当金を得るには2,000株（約8,622,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "山崎製パンは単元未満株（S株・かぶミニ等）を利用することで1株（約4,300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,103,484円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り1.4%）です。月次95%VaR（最大想定損失率）は-9.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "山崎製パンは単元未満株（S株・かぶミニ等）を利用することで1株（約4,311円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,102,799円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り1.39%）です。月次95%VaR（最大想定損失率）は-9.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "山崎製パンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,300円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,311円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約8,600,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約8,622,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4300.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4311.0
   }
 }

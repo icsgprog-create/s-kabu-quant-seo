@@ -3,152 +3,152 @@
     "code": "8119",
     "name": "三栄コーポレーション",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 773.0,
-    "min_s_kabu_yen": 773,
-    "unit_lot_yen": 77300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 775.0,
+    "min_s_kabu_yen": 775,
+    "unit_lot_yen": 77500,
     "dps_yen": 31.0,
-    "dividend_yield_pct": 4.01,
-    "raw_annual_return_pct": 15.54,
-    "capped_annual_return_pct": 15.54,
-    "geometric_growth_pct": 10.76,
+    "dividend_yield_pct": 4.0,
+    "raw_annual_return_pct": 15.58,
+    "capped_annual_return_pct": 15.58,
+    "geometric_growth_pct": 10.8,
     "annual_volatility_pct": 30.93,
     "max_drawdown_pct": -30.69,
     "monthly_var_95_pct": -7.94,
     "sharpe_ratio": 0.45,
-    "quant_score": 62.3,
+    "quant_score": 62.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 388,
-        "nisa_required_capital_yen": 299924,
+        "nisa_required_capital_yen": 300700,
         "specific_required_shares": 486,
-        "specific_required_capital_yen": 375678
+        "specific_required_capital_yen": 376650
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1936,
-        "nisa_required_capital_yen": 1496528,
+        "nisa_required_capital_yen": 1500400,
         "specific_required_shares": 2429,
-        "specific_required_capital_yen": 1877617
+        "specific_required_capital_yen": 1882475
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 2992283,
+        "nisa_required_capital_yen": 3000025,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 3755234
+        "specific_required_capital_yen": 3764950
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11613,
-        "nisa_required_capital_yen": 8976849,
+        "nisa_required_capital_yen": 9000075,
         "specific_required_shares": 14574,
-        "specific_required_capital_yen": 11265702
+        "specific_required_capital_yen": 11294850
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 19355,
-        "nisa_required_capital_yen": 14961415,
+        "nisa_required_capital_yen": 15000125,
         "specific_required_shares": 24290,
-        "specific_required_capital_yen": 18776170
+        "specific_required_capital_yen": 18824750
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130113,
-        "upper_90_yen": 173195,
-        "lower_10_yen": 98457
+        "median_yen": 130134,
+        "upper_90_yen": 173224,
+        "lower_10_yen": 98472
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280937,
-        "upper_90_yen": 420114,
-        "lower_10_yen": 190781
+        "median_yen": 281027,
+        "upper_90_yen": 420257,
+        "lower_10_yen": 190837
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 455769,
-        "upper_90_yen": 749366,
-        "lower_10_yen": 283735
+        "median_yen": 455989,
+        "upper_90_yen": 749757,
+        "lower_10_yen": 283860
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 658430,
-        "upper_90_yen": 1177114,
-        "lower_10_yen": 379841
+        "median_yen": 658861,
+        "upper_90_yen": 1177953,
+        "lower_10_yen": 380066
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 893350,
-        "upper_90_yen": 1724385,
-        "lower_10_yen": 480754
+        "median_yen": 894095,
+        "upper_90_yen": 1725957,
+        "lower_10_yen": 481113
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1165664,
-        "upper_90_yen": 2417335,
-        "lower_10_yen": 587830
+        "median_yen": 1166851,
+        "upper_90_yen": 2420038,
+        "lower_10_yen": 588363
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1481323,
-        "upper_90_yen": 3288037,
-        "lower_10_yen": 702324
+        "median_yen": 1483117,
+        "upper_90_yen": 3292418,
+        "lower_10_yen": 703076
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1847229,
-        "upper_90_yen": 4375590,
-        "lower_10_yen": 825486
+        "median_yen": 1849832,
+        "upper_90_yen": 4382384,
+        "lower_10_yen": 826509
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2271378,
-        "upper_90_yen": 5727487,
-        "lower_10_yen": 958610
+        "median_yen": 2275045,
+        "upper_90_yen": 5737680,
+        "lower_10_yen": 959967
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2763042,
-        "upper_90_yen": 7401307,
-        "lower_10_yen": 1103080
+        "median_yen": 2768086,
+        "upper_90_yen": 7416198,
+        "lower_10_yen": 1104840
       }
     ]
   },
   "seo": {
     "seo_title": "三栄コーポレーション(8119)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三栄コーポレーション(8119)を1株(773円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三栄コーポレーション(8119)を1株(775円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小773円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.93%、幾何成長率は10.76%",
-      "新NISAで月1万円の配当金を得るには3,871株（約2,992,283円）が必要"
+      "最小775円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.93%、幾何成長率は10.8%",
+      "新NISAで月1万円の配当金を得るには3,871株（約3,000,025円）が必要"
     ],
-    "accumulation_strategy_analysis": "三栄コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約773円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,763,042円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り4.01%）です。月次95%VaR（最大想定損失率）は-7.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三栄コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約775円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,768,086円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり31.0円（利回り4.0%）です。月次95%VaR（最大想定損失率）は-7.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三栄コーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約773円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約775円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約2,992,283円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,871株（元本目安：約3,000,025円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 773.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 775.0
   }
 }

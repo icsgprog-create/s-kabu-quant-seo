@@ -3,152 +3,152 @@
     "code": "4318",
     "name": "クイック",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 784.0,
-    "min_s_kabu_yen": 784,
-    "unit_lot_yen": 78400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 793.0,
+    "min_s_kabu_yen": 793,
+    "unit_lot_yen": 79300,
     "dps_yen": 40.0,
-    "dividend_yield_pct": 5.1,
-    "raw_annual_return_pct": 14.11,
-    "capped_annual_return_pct": 14.11,
-    "geometric_growth_pct": 9.89,
+    "dividend_yield_pct": 5.04,
+    "raw_annual_return_pct": 14.34,
+    "capped_annual_return_pct": 14.34,
+    "geometric_growth_pct": 10.12,
     "annual_volatility_pct": 29.05,
     "max_drawdown_pct": -30.1,
-    "monthly_var_95_pct": -11.54,
-    "sharpe_ratio": 0.48,
-    "quant_score": 73.0,
+    "monthly_var_95_pct": -11.51,
+    "sharpe_ratio": 0.49,
+    "quant_score": 73.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 235200,
+        "nisa_required_capital_yen": 237900,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 295568
+        "specific_required_capital_yen": 298961
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 1176000,
+        "nisa_required_capital_yen": 1189500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 1476272
+        "specific_required_capital_yen": 1493219
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 2352000,
+        "nisa_required_capital_yen": 2379000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 2951760
+        "specific_required_capital_yen": 2985645
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 7056000,
+        "nisa_required_capital_yen": 7137000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 8855280
+        "specific_required_capital_yen": 8956935
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 11760000,
+        "nisa_required_capital_yen": 11895000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 14758800
+        "specific_required_capital_yen": 14928225
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130272,
-        "upper_90_yen": 170398,
-        "lower_10_yen": 100231
+        "median_yen": 130394,
+        "upper_90_yen": 170571,
+        "lower_10_yen": 100318
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281611,
-        "upper_90_yen": 410856,
-        "lower_10_yen": 195661
+        "median_yen": 282135,
+        "upper_90_yen": 411687,
+        "lower_10_yen": 195993
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 457427,
-        "upper_90_yen": 729485,
-        "lower_10_yen": 292784
+        "median_yen": 458716,
+        "upper_90_yen": 731736,
+        "lower_10_yen": 293529
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 661676,
-        "upper_90_yen": 1141488,
-        "lower_10_yen": 394122
+        "median_yen": 664204,
+        "upper_90_yen": 1146283,
+        "lower_10_yen": 395470
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 898958,
-        "upper_90_yen": 1666622,
-        "lower_10_yen": 501406
+        "median_yen": 903332,
+        "upper_90_yen": 1675568,
+        "lower_10_yen": 503575
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1174615,
-        "upper_90_yen": 2329447,
-        "lower_10_yen": 616106
+        "median_yen": 1181606,
+        "upper_90_yen": 2344775,
+        "lower_10_yen": 619349
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1494853,
-        "upper_90_yen": 3160058,
-        "lower_10_yen": 739626
+        "median_yen": 1505435,
+        "upper_90_yen": 3184820,
+        "lower_10_yen": 744236
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1866881,
-        "upper_90_yen": 4195118,
-        "lower_10_yen": 873394
+        "median_yen": 1882275,
+        "upper_90_yen": 4233429,
+        "lower_10_yen": 879713
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2299076,
-        "upper_90_yen": 5479143,
-        "lower_10_yen": 1018917
+        "median_yen": 2320807,
+        "upper_90_yen": 5536487,
+        "lower_10_yen": 1027346
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2801169,
-        "upper_90_yen": 7066071,
-        "lower_10_yen": 1177823
+        "median_yen": 2831127,
+        "upper_90_yen": 7149694,
+        "lower_10_yen": 1188829
       }
     ]
   },
   "seo": {
     "seo_title": "クイック(4318)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クイック(4318)を1株(784円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クイック(4318)を1株(793円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小784円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.05%、幾何成長率は9.89%",
-      "新NISAで月1万円の配当金を得るには3,000株（約2,352,000円）が必要"
+      "最小793円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.05%、幾何成長率は10.12%",
+      "新NISAで月1万円の配当金を得るには3,000株（約2,379,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "クイックは単元未満株（S株・かぶミニ等）を利用することで1株（約784円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,801,169円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り5.1%）です。月次95%VaR（最大想定損失率）は-11.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クイックは単元未満株（S株・かぶミニ等）を利用することで1株（約793円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,831,127円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り5.04%）です。月次95%VaR（最大想定損失率）は-11.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クイックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約784円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約793円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約2,352,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約2,379,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 784.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 793.0
   }
 }

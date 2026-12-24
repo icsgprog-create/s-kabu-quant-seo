@@ -3,152 +3,152 @@
     "code": "2930",
     "name": "北の達人コーポレーション",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 102.0,
-    "min_s_kabu_yen": 102,
-    "unit_lot_yen": 10200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 100.0,
+    "min_s_kabu_yen": 100,
+    "unit_lot_yen": 10000,
     "dps_yen": 3.5,
-    "dividend_yield_pct": 3.43,
-    "raw_annual_return_pct": -22.49,
+    "dividend_yield_pct": 3.5,
+    "raw_annual_return_pct": -22.77,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -23.72,
-    "annual_volatility_pct": 41.77,
+    "geometric_growth_pct": -23.73,
+    "annual_volatility_pct": 41.78,
     "max_drawdown_pct": -70.93,
     "monthly_var_95_pct": -17.21,
     "sharpe_ratio": -0.51,
-    "quant_score": 30.7,
+    "quant_score": 31.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 349758,
+        "nisa_required_capital_yen": 342900,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 438906
+        "specific_required_capital_yen": 430300
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 1748586,
+        "nisa_required_capital_yen": 1714300,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 2194428
+        "specific_required_capital_yen": 2151400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 34286,
-        "nisa_required_capital_yen": 3497172,
+        "nisa_required_capital_yen": 3428600,
         "specific_required_shares": 43027,
-        "specific_required_capital_yen": 4388754
+        "specific_required_capital_yen": 4302700
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 102858,
-        "nisa_required_capital_yen": 10491516,
+        "nisa_required_capital_yen": 10285800,
         "specific_required_shares": 129080,
-        "specific_required_capital_yen": 13166160
+        "specific_required_capital_yen": 12908000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 171429,
-        "nisa_required_capital_yen": 17485758,
+        "nisa_required_capital_yen": 17142900,
         "specific_required_shares": 215133,
-        "specific_required_capital_yen": 21943566
+        "specific_required_capital_yen": 21513300
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107692,
-        "upper_90_yen": 156947,
-        "lower_10_yen": 74901
+        "median_yen": 107729,
+        "upper_90_yen": 157016,
+        "lower_10_yen": 74920
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 195606,
-        "upper_90_yen": 327043,
-        "lower_10_yen": 120518
+        "median_yen": 195731,
+        "upper_90_yen": 327305,
+        "lower_10_yen": 120576
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 267374,
-        "upper_90_yen": 495018,
-        "lower_10_yen": 151253
+        "median_yen": 267617,
+        "upper_90_yen": 495585,
+        "lower_10_yen": 151356
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 325961,
-        "upper_90_yen": 655074,
-        "lower_10_yen": 172734
+        "median_yen": 326339,
+        "upper_90_yen": 656043,
+        "lower_10_yen": 172883
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 373788,
-        "upper_90_yen": 804433,
-        "lower_10_yen": 188069
+        "median_yen": 374308,
+        "upper_90_yen": 805877,
+        "lower_10_yen": 188260
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 412832,
-        "upper_90_yen": 941848,
-        "lower_10_yen": 199174
+        "median_yen": 413492,
+        "upper_90_yen": 943822,
+        "lower_10_yen": 199402
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 444704,
-        "upper_90_yen": 1066963,
-        "lower_10_yen": 207301
+        "median_yen": 445501,
+        "upper_90_yen": 1069505,
+        "lower_10_yen": 207562
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 470723,
-        "upper_90_yen": 1179960,
-        "lower_10_yen": 213297
+        "median_yen": 471648,
+        "upper_90_yen": 1183091,
+        "lower_10_yen": 213585
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 491964,
-        "upper_90_yen": 1281349,
-        "lower_10_yen": 217750
+        "median_yen": 493007,
+        "upper_90_yen": 1285077,
+        "lower_10_yen": 218062
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 509303,
-        "upper_90_yen": 1371833,
-        "lower_10_yen": 221075
+        "median_yen": 510455,
+        "upper_90_yen": 1376155,
+        "lower_10_yen": 221406
       }
     ]
   },
   "seo": {
     "seo_title": "北の達人コーポレーション(2930)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "北の達人コーポレーション(2930)を1株(102円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "北の達人コーポレーション(2930)を1株(100円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小102円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.77%、幾何成長率は-23.72%",
-      "新NISAで月1万円の配当金を得るには34,286株（約3,497,172円）が必要"
+      "最小100円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.78%、幾何成長率は-23.73%",
+      "新NISAで月1万円の配当金を得るには34,286株（約3,428,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "北の達人コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約102円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は509,303円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.5円（利回り3.43%）です。月次95%VaR（最大想定損失率）は-17.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "北の達人コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約100円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は510,455円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.5円（利回り3.5%）です。月次95%VaR（最大想定損失率）は-17.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "北の達人コーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約102円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約100円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、34,286株（元本目安：約3,497,172円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、34,286株（元本目安：約3,428,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 102.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 100.0
   }
 }

@@ -3,20 +3,20 @@
     "code": "2186",
     "name": "ソーバル",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 871.0,
     "min_s_kabu_yen": 871,
     "unit_lot_yen": 87100,
     "dps_yen": 33.0,
     "dividend_yield_pct": 3.79,
-    "raw_annual_return_pct": -0.29,
-    "capped_annual_return_pct": -0.29,
-    "geometric_growth_pct": -2.15,
+    "raw_annual_return_pct": -0.4,
+    "capped_annual_return_pct": -0.4,
+    "geometric_growth_pct": -2.27,
     "annual_volatility_pct": 19.3,
     "max_drawdown_pct": -35.66,
     "monthly_var_95_pct": -5.37,
     "sharpe_ratio": 0.03,
-    "quant_score": 61.8,
+    "quant_score": 61.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121070,
-        "upper_90_yen": 144324,
-        "lower_10_yen": 101853
+        "median_yen": 120995,
+        "upper_90_yen": 144229,
+        "lower_10_yen": 101793
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244139,
-        "upper_90_yen": 311496,
-        "lower_10_yen": 192529
+        "median_yen": 243846,
+        "upper_90_yen": 311100,
+        "lower_10_yen": 192312
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 369239,
-        "upper_90_yen": 497012,
-        "lower_10_yen": 276931
+        "median_yen": 368582,
+        "upper_90_yen": 496068,
+        "lower_10_yen": 276472
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 496404,
-        "upper_90_yen": 699529,
-        "lower_10_yen": 356809
+        "median_yen": 495232,
+        "upper_90_yen": 697755,
+        "lower_10_yen": 356030
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 625668,
-        "upper_90_yen": 918491,
-        "lower_10_yen": 433141
+        "median_yen": 623824,
+        "upper_90_yen": 915568,
+        "lower_10_yen": 431970
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 757066,
-        "upper_90_yen": 1153695,
-        "lower_10_yen": 506564
+        "median_yen": 754390,
+        "upper_90_yen": 1149268,
+        "lower_10_yen": 504932
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 890632,
-        "upper_90_yen": 1405133,
-        "lower_10_yen": 577530
+        "median_yen": 886958,
+        "upper_90_yen": 1398812,
+        "lower_10_yen": 575372
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1026404,
-        "upper_90_yen": 1672925,
-        "lower_10_yen": 646378
+        "median_yen": 1021560,
+        "upper_90_yen": 1664281,
+        "lower_10_yen": 643631
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1164416,
-        "upper_90_yen": 1957279,
-        "lower_10_yen": 713373
+        "median_yen": 1158228,
+        "upper_90_yen": 1945845,
+        "lower_10_yen": 709978
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1304707,
-        "upper_90_yen": 2258469,
-        "lower_10_yen": 778727
+        "median_yen": 1296992,
+        "upper_90_yen": 2243735,
+        "lower_10_yen": 774626
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ソーバル(2186)を1株(871円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小871円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.3%、幾何成長率は-2.15%",
+      "過去5年の年率ボラティリティは19.3%、幾何成長率は-2.27%",
       "新NISAで月1万円の配当金を得るには3,637株（約3,167,827円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソーバルは単元未満株（S株・かぶミニ等）を利用することで1株（約871円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,304,707円となっています。",
+    "accumulation_strategy_analysis": "ソーバルは単元未満株（S株・かぶミニ等）を利用することで1株（約871円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,296,992円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり33.0円（利回り3.79%）です。月次95%VaR（最大想定損失率）は-5.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 871.0
   }
 }

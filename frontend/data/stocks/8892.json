@@ -3,152 +3,153 @@
     "code": "8892",
     "name": "エスコン",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1069.0,
-    "min_s_kabu_yen": 1069,
-    "unit_lot_yen": 106900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1181.0,
+    "min_s_kabu_yen": 1181,
+    "unit_lot_yen": 118100,
     "dps_yen": 48.0,
-    "dividend_yield_pct": 4.49,
-    "raw_annual_return_pct": 10.59,
-    "capped_annual_return_pct": 10.59,
-    "geometric_growth_pct": 8.62,
-    "annual_volatility_pct": 19.82,
+    "dividend_yield_pct": 4.06,
+    "raw_annual_return_pct": 12.41,
+    "capped_annual_return_pct": 12.41,
+    "geometric_growth_pct": 10.35,
+    "annual_volatility_pct": 20.31,
     "max_drawdown_pct": -21.79,
     "monthly_var_95_pct": -7.38,
-    "sharpe_ratio": 0.61,
-    "quant_score": 81.4,
+    "sharpe_ratio": 0.66,
+    "quant_score": 78.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 250,
-        "nisa_required_capital_yen": 267250,
+        "nisa_required_capital_yen": 295250,
         "specific_required_shares": 314,
-        "specific_required_capital_yen": 335666
+        "specific_required_capital_yen": 370834
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1250,
-        "nisa_required_capital_yen": 1336250,
+        "nisa_required_capital_yen": 1476250,
         "specific_required_shares": 1569,
-        "specific_required_capital_yen": 1677261
+        "specific_required_capital_yen": 1852989
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 2672500,
+        "nisa_required_capital_yen": 2952500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 3354522
+        "specific_required_capital_yen": 3705978
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 8017500,
+        "nisa_required_capital_yen": 8857500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 10062497
+        "specific_required_capital_yen": 11116753
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12500,
-        "nisa_required_capital_yen": 13362500,
+        "nisa_required_capital_yen": 14762500,
         "specific_required_shares": 15687,
-        "specific_required_capital_yen": 16769403
+        "specific_required_capital_yen": 18526347
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128927,
-        "upper_90_yen": 154703,
-        "lower_10_yen": 107765
+        "median_yen": 129858,
+        "upper_90_yen": 156561,
+        "lower_10_yen": 108045
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 275921,
-        "upper_90_yen": 356243,
-        "lower_10_yen": 215070
+        "median_yen": 279852,
+        "upper_90_yen": 363847,
+        "lower_10_yen": 216683
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 443514,
-        "upper_90_yen": 607641,
-        "lower_10_yen": 326855
+        "median_yen": 453107,
+        "upper_90_yen": 626374,
+        "lower_10_yen": 331086
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 634594,
-        "upper_90_yen": 916017,
-        "lower_10_yen": 445299
+        "median_yen": 653228,
+        "upper_90_yen": 953203,
+        "lower_10_yen": 453671
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 852452,
-        "upper_90_yen": 1290585,
-        "lower_10_yen": 572048
+        "median_yen": 884382,
+        "upper_90_yen": 1356008,
+        "lower_10_yen": 586362
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1100840,
-        "upper_90_yen": 1742523,
-        "lower_10_yen": 708596
+        "median_yen": 1151381,
+        "upper_90_yen": 1849065,
+        "lower_10_yen": 730983
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1384037,
-        "upper_90_yen": 2285136,
-        "lower_10_yen": 856430
+        "median_yen": 1459783,
+        "upper_90_yen": 2449564,
+        "lower_10_yen": 889405
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1706920,
-        "upper_90_yen": 2934131,
-        "lower_10_yen": 1017097
+        "median_yen": 1816010,
+        "upper_90_yen": 3178055,
+        "lower_10_yen": 1063630
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2075052,
-        "upper_90_yen": 3707976,
-        "lower_10_yen": 1192252
+        "median_yen": 2227476,
+        "upper_90_yen": 4059035,
+        "lower_10_yen": 1255839
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2494774,
-        "upper_90_yen": 4628335,
-        "lower_10_yen": 1383689
+        "median_yen": 2702750,
+        "upper_90_yen": 5121639,
+        "lower_10_yen": 1468446
       }
     ]
   },
   "seo": {
-    "seo_title": "エスコン(8892)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エスコン(8892)を1株(1,069円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8892",
+    "seo_title": "日本エスコン(8892)の1株投資・配当利回り4.06%と新NISA積立シミュレーション",
+    "meta_description": "日本エスコン(8892)の単元未満株(S株)投資を徹底分析。配当利回り4.06%、DPS48.0円、幾何平均成長率10.35%、月次VaR-7.38%などの客観指標から新NISAでの長期積立適性を検証します。",
     "summary_points": [
-      "最小1,069円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.82%、幾何成長率は8.62%",
-      "新NISAで月1万円の配当金を得るには2,500株（約2,672,500円）が必要"
+      "1株あたりの投資金額は約1,181円で少額からのエントリーが可能",
+      "予想配当利回りは4.06%（DPS 48.0円）と高水準",
+      "年率ボラティリティ20.31%、過去の幾何成長率は10.35%で推移"
     ],
-    "accumulation_strategy_analysis": "エスコンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,069円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,494,774円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り4.49%）です。月次95%VaR（最大想定損失率）は-7.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本エスコンは最低投資金額が約1,181円と手頃であり、1株単位の単元未満株取引を活用した時間分散積立に適した価格帯です。過去データに基づく幾何成長率は10.35%を記録しており、月次VaR(95%)は-7.38%と不動産セクターの中では中程度のリスクプロファイルに位置します。毎月定額を新NISAの成長投資枠等で積み立てる場合、短期的な市況変動の影響を平準化しながら長期保有による複利効果を狙うアプローチが考えられます。",
+    "dividend_and_risk_commentary": "配当利回りは4.06%（年間配当48.0円）とインカムゲインの魅力があります。ただし年率ボラティリティは20.31%であり、不動産市況や金利動向による株価感応度に留意が必要です。10年シミュレーションの中央値は2,702,750円となっており、不動産業特有の景気循環リスクを織り込みつつ配当とキャピタルゲインの双方を追跡する設計が基本となります。",
     "faqs": [
       {
-        "question": "エスコンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,069円から購入可能です。"
+        "question": "日本エスコンは1株いくらから買えますか？",
+        "answer": "最低購入金額の目安は約1,181円です（株価変動により前後します）。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約2,672,500円）が必要です。"
+        "question": "新NISAで月1万円の配当を得るための目安は？",
+        "answer": "現在の配当水準（1株48円）で月1万円（年間12万円）の配当を得るには約2,500株が必要で、必要資金は約2,952,500円です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1069.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1181.0
   }
 }

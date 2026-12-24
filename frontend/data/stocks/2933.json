@@ -3,152 +3,152 @@
     "code": "2933",
     "name": "紀文食品",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1049.0,
-    "min_s_kabu_yen": 1049,
-    "unit_lot_yen": 104900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1053.0,
+    "min_s_kabu_yen": 1053,
+    "unit_lot_yen": 105300,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 1.91,
-    "raw_annual_return_pct": 3.8,
-    "capped_annual_return_pct": 3.8,
-    "geometric_growth_pct": 1.77,
+    "dividend_yield_pct": 1.9,
+    "raw_annual_return_pct": 4.05,
+    "capped_annual_return_pct": 4.05,
+    "geometric_growth_pct": 2.02,
     "annual_volatility_pct": 20.15,
     "max_drawdown_pct": -27.44,
     "monthly_var_95_pct": -8.31,
-    "sharpe_ratio": 0.13,
-    "quant_score": 48.4,
+    "sharpe_ratio": 0.14,
+    "quant_score": 48.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 629400,
+        "nisa_required_capital_yen": 631800,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 789897
+        "specific_required_capital_yen": 792909
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 3147000,
+        "nisa_required_capital_yen": 3159000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 3949485
+        "specific_required_capital_yen": 3964545
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6294000,
+        "nisa_required_capital_yen": 6318000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 7898970
+        "specific_required_capital_yen": 7929090
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 18882000,
+        "nisa_required_capital_yen": 18954000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 23695861
+        "specific_required_capital_yen": 23786217
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 31470000,
+        "nisa_required_capital_yen": 31590000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 39493801
+        "specific_required_capital_yen": 39644397
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122421,
-        "upper_90_yen": 147128,
-        "lower_10_yen": 102179
+        "median_yen": 122582,
+        "upper_90_yen": 147323,
+        "lower_10_yen": 102313
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249428,
-        "upper_90_yen": 322036,
-        "lower_10_yen": 194488
+        "median_yen": 250064,
+        "upper_90_yen": 322879,
+        "lower_10_yen": 194968
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 381193,
-        "upper_90_yen": 520897,
-        "lower_10_yen": 281842
+        "median_yen": 382640,
+        "upper_90_yen": 522956,
+        "lower_10_yen": 282865
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 517893,
-        "upper_90_yen": 743152,
-        "lower_10_yen": 365954
+        "median_yen": 520514,
+        "upper_90_yen": 747106,
+        "lower_10_yen": 367705
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 659715,
-        "upper_90_yen": 989073,
-        "lower_10_yen": 447767
+        "median_yen": 663899,
+        "upper_90_yen": 995720,
+        "lower_10_yen": 450425
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 806849,
-        "upper_90_yen": 1259336,
-        "lower_10_yen": 527888
+        "median_yen": 813015,
+        "upper_90_yen": 1269600,
+        "lower_10_yen": 531632
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 959494,
-        "upper_90_yen": 1554864,
-        "lower_10_yen": 606749
+        "median_yen": 968090,
+        "upper_90_yen": 1569804,
+        "lower_10_yen": 611755
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1117857,
-        "upper_90_yen": 1876762,
-        "lower_10_yen": 684673
+        "median_yen": 1129362,
+        "upper_90_yen": 1897583,
+        "lower_10_yen": 691119
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1282153,
-        "upper_90_yen": 2226286,
-        "lower_10_yen": 761913
+        "median_yen": 1297080,
+        "upper_90_yen": 2254349,
+        "lower_10_yen": 769977
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1452603,
-        "upper_90_yen": 2604821,
-        "lower_10_yen": 838676
+        "median_yen": 1471501,
+        "upper_90_yen": 2641658,
+        "lower_10_yen": 848537
       }
     ]
   },
   "seo": {
     "seo_title": "紀文食品(2933)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "紀文食品(2933)を1株(1,049円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "紀文食品(2933)を1株(1,053円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,049円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.15%、幾何成長率は1.77%",
-      "新NISAで月1万円の配当金を得るには6,000株（約6,294,000円）が必要"
+      "最小1,053円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.15%、幾何成長率は2.02%",
+      "新NISAで月1万円の配当金を得るには6,000株（約6,318,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "紀文食品は単元未満株（S株・かぶミニ等）を利用することで1株（約1,049円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,452,603円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.91%）です。月次95%VaR（最大想定損失率）は-8.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "紀文食品は単元未満株（S株・かぶミニ等）を利用することで1株（約1,053円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,471,501円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.9%）です。月次95%VaR（最大想定損失率）は-8.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "紀文食品は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,049円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,053円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,294,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,318,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1049.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1053.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "9820",
     "name": "エムティジェネックス",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4300.0,
-    "min_s_kabu_yen": 4300,
-    "unit_lot_yen": 430000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4260.0,
+    "min_s_kabu_yen": 4260,
+    "unit_lot_yen": 426000,
     "dps_yen": 40.0,
-    "dividend_yield_pct": 0.93,
-    "raw_annual_return_pct": 12.26,
-    "capped_annual_return_pct": 12.26,
-    "geometric_growth_pct": 7.62,
+    "dividend_yield_pct": 0.94,
+    "raw_annual_return_pct": 12.32,
+    "capped_annual_return_pct": 12.32,
+    "geometric_growth_pct": 7.67,
     "annual_volatility_pct": 30.47,
     "max_drawdown_pct": -32.2,
     "monthly_var_95_pct": -6.98,
     "sharpe_ratio": 0.25,
-    "quant_score": 33.2,
+    "quant_score": 33.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 1290000,
+        "nisa_required_capital_yen": 1278000,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 1621100
+        "specific_required_capital_yen": 1606020
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 6450000,
+        "nisa_required_capital_yen": 6390000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 8096900
+        "specific_required_capital_yen": 8021580
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 12900000,
+        "nisa_required_capital_yen": 12780000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 16189500
+        "specific_required_capital_yen": 16038900
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 38700000,
+        "nisa_required_capital_yen": 38340000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 48568500
+        "specific_required_capital_yen": 48116700
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 64500000,
+        "nisa_required_capital_yen": 63900000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 80947500
+        "specific_required_capital_yen": 80194500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125727,
-        "upper_90_yen": 166398,
-        "lower_10_yen": 95669
+        "median_yen": 125770,
+        "upper_90_yen": 166455,
+        "lower_10_yen": 95702
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262678,
-        "upper_90_yen": 388794,
-        "lower_10_yen": 180179
+        "median_yen": 262853,
+        "upper_90_yen": 389059,
+        "lower_10_yen": 180295
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 411856,
-        "upper_90_yen": 666938,
-        "lower_10_yen": 260287
+        "median_yen": 412267,
+        "upper_90_yen": 667635,
+        "lower_10_yen": 260533
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 574351,
-        "upper_90_yen": 1005960,
-        "lower_10_yen": 338241
+        "median_yen": 575121,
+        "upper_90_yen": 1007391,
+        "lower_10_yen": 338662
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 751352,
-        "upper_90_yen": 1412987,
-        "lower_10_yen": 415266
+        "median_yen": 752623,
+        "upper_90_yen": 1415551,
+        "lower_10_yen": 415909
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 944155,
-        "upper_90_yen": 1896673,
-        "lower_10_yen": 492164
+        "median_yen": 946092,
+        "upper_90_yen": 1900882,
+        "lower_10_yen": 493077
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1154171,
-        "upper_90_yen": 2467122,
-        "lower_10_yen": 569520
+        "median_yen": 1156964,
+        "upper_90_yen": 2473622,
+        "lower_10_yen": 570753
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1382936,
-        "upper_90_yen": 3135953,
-        "lower_10_yen": 647799
+        "median_yen": 1386805,
+        "upper_90_yen": 3145555,
+        "lower_10_yen": 649405
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1632123,
-        "upper_90_yen": 3916428,
-        "lower_10_yen": 727388
+        "median_yen": 1637319,
+        "upper_90_yen": 3930133,
+        "lower_10_yen": 729423
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1903556,
-        "upper_90_yen": 4823614,
-        "lower_10_yen": 808629
+        "median_yen": 1910368,
+        "upper_90_yen": 4842652,
+        "lower_10_yen": 811153
       }
     ]
   },
   "seo": {
     "seo_title": "エムティジェネックス(9820)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エムティジェネックス(9820)を1株(4,300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エムティジェネックス(9820)を1株(4,260円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,300円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.47%、幾何成長率は7.62%",
-      "新NISAで月1万円の配当金を得るには3,000株（約12,900,000円）が必要"
+      "最小4,260円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.47%、幾何成長率は7.67%",
+      "新NISAで月1万円の配当金を得るには3,000株（約12,780,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "エムティジェネックスは単元未満株（S株・かぶミニ等）を利用することで1株（約4,300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,903,556円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り0.93%）です。月次95%VaR（最大想定損失率）は-6.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エムティジェネックスは単元未満株（S株・かぶミニ等）を利用することで1株（約4,260円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,910,368円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り0.94%）です。月次95%VaR（最大想定損失率）は-6.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エムティジェネックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,300円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,260円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約12,900,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約12,780,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4300.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4260.0
   }
 }

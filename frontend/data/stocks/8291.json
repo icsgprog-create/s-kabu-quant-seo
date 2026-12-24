@@ -3,152 +3,153 @@
     "code": "8291",
     "name": "日産東京販売ホールディングス",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 509.0,
-    "min_s_kabu_yen": 509,
-    "unit_lot_yen": 50900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 520.0,
+    "min_s_kabu_yen": 520,
+    "unit_lot_yen": 52000,
     "dps_yen": 28.0,
-    "dividend_yield_pct": 5.5,
-    "raw_annual_return_pct": 21.72,
+    "dividend_yield_pct": 5.38,
+    "raw_annual_return_pct": 22.06,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 16.25,
-    "annual_volatility_pct": 27.4,
+    "geometric_growth_pct": 16.24,
+    "annual_volatility_pct": 27.41,
     "max_drawdown_pct": -33.94,
     "monthly_var_95_pct": -7.37,
-    "sharpe_ratio": 0.76,
-    "quant_score": 81.5,
+    "sharpe_ratio": 0.75,
+    "quant_score": 81.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 429,
-        "nisa_required_capital_yen": 218361,
+        "nisa_required_capital_yen": 223080,
         "specific_required_shares": 538,
-        "specific_required_capital_yen": 273842
+        "specific_required_capital_yen": 279760
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2143,
-        "nisa_required_capital_yen": 1090787,
+        "nisa_required_capital_yen": 1114360,
         "specific_required_shares": 2690,
-        "specific_required_capital_yen": 1369210
+        "specific_required_capital_yen": 1398800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 2181574,
+        "nisa_required_capital_yen": 2228720,
         "specific_required_shares": 5379,
-        "specific_required_capital_yen": 2737911
+        "specific_required_capital_yen": 2797080
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12858,
-        "nisa_required_capital_yen": 6544722,
+        "nisa_required_capital_yen": 6686160,
         "specific_required_shares": 16135,
-        "specific_required_capital_yen": 8212715
+        "specific_required_capital_yen": 8390200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 21429,
-        "nisa_required_capital_yen": 10907361,
+        "nisa_required_capital_yen": 11143080,
         "specific_required_shares": 26892,
-        "specific_required_capital_yen": 13688028
+        "specific_required_capital_yen": 13983840
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135267,
-        "upper_90_yen": 174470,
-        "lower_10_yen": 105464
+        "median_yen": 135175,
+        "upper_90_yen": 174372,
+        "lower_10_yen": 105382
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 303394,
-        "upper_90_yen": 434854,
-        "lower_10_yen": 214204
+        "median_yen": 302987,
+        "upper_90_yen": 434326,
+        "lower_10_yen": 213894
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 512365,
-        "upper_90_yen": 801197,
-        "lower_10_yen": 333527
+        "median_yen": 511315,
+        "upper_90_yen": 799649,
+        "lower_10_yen": 332814
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 772103,
-        "upper_90_yen": 1304889,
-        "lower_10_yen": 467561
+        "median_yen": 769942,
+        "upper_90_yen": 1301363,
+        "lower_10_yen": 466228
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1094940,
-        "upper_90_yen": 1988119,
-        "lower_10_yen": 620193
+        "median_yen": 1091010,
+        "upper_90_yen": 1981123,
+        "lower_10_yen": 617963
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1496205,
-        "upper_90_yen": 2906396,
-        "lower_10_yen": 795616
+        "median_yen": 1489597,
+        "upper_90_yen": 2893675,
+        "lower_10_yen": 792139
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1994952,
-        "upper_90_yen": 4132236,
-        "lower_10_yen": 998616
+        "median_yen": 1984419,
+        "upper_90_yen": 4110455,
+        "lower_10_yen": 993443
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2614861,
-        "upper_90_yen": 5760045,
-        "lower_10_yen": 1234772
+        "median_yen": 2598709,
+        "upper_90_yen": 5724346,
+        "lower_10_yen": 1227337
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3385367,
-        "upper_90_yen": 7912461,
-        "lower_10_yen": 1510675
+        "median_yen": 3361312,
+        "upper_90_yen": 7855863,
+        "lower_10_yen": 1500259
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4343056,
-        "upper_90_yen": 10748543,
-        "lower_10_yen": 1834154
+        "median_yen": 4308036,
+        "upper_90_yen": 10661117,
+        "lower_10_yen": 1819847
       }
     ]
   },
   "seo": {
-    "seo_title": "日産東京販売ホールディングス(8291)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日産東京販売ホールディングス(8291)を1株(509円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8291",
+    "seo_title": "日産東京販売HD(8291)利回り5.38%の1株投資と新NISA長期積立試算",
+    "meta_description": "日産東京販売ホールディングス(8291)の定量分析。1株520円、配当利回り5.38%、10年資産中央値430万円試算など高配当バリュー株の積立リスクを検証。",
     "summary_points": [
-      "最小509円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.4%、幾何成長率は16.25%",
-      "新NISAで月1万円の配当金を得るには4,286株（約2,181,574円）が必要"
+      "配当利回り5.38%（年間配当28.0円）の好利回り",
+      "1株約520円とワンコイン投資が可能な低位株水準",
+      "幾何成長率16.24%、10年資産中央値試算は4,308,036円"
     ],
-    "accumulation_strategy_analysis": "日産東京販売ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約509円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,343,056円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り5.5%）です。月次95%VaR（最大想定損失率）は-7.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日産車ディーラーである同社は、1株約520円から購入可能です。月1万円積立シミュレーションでは10年間で約4,286株（元本約2,228,720円）に達し、10年資産中央値は4,308,036円と高い伸張性を示します。幾何成長率16.24%と好調な推移を背景に、成長枠での少額積立効果が期待できます。",
+    "dividend_and_risk_commentary": "配当利回りは5.38%と高水準ですが、年率ボラティリティは27.41%、月次VaRは-7.37%と高めです。自動車販売は新車投入サイクルや消費マインド、金利動向に左右される景気敏感株であるため、一定の価格急変動を想定しておく必要があります。",
     "faqs": [
       {
-        "question": "日産東京販売ホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約509円から購入可能です。"
+        "question": "1株500円程度でもNISA口座で買えますか？",
+        "answer": "はい、各証券会社の単元未満株（S株・プチ株・ミニ株など）サービスを利用すれば新NISA成長投資枠で買付可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約2,181,574円）が必要です。"
+        "question": "配当性向や減配リスクはどう評価すべきですか？",
+        "answer": "5%超の高利回り銘柄は自動車需要のサイクルに業績が連動しやすいため、過年度の配当推移を確認することが大切です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 509.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 520.0
   }
 }

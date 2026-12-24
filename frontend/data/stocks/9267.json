@@ -3,152 +3,152 @@
     "code": "9267",
     "name": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3930.0,
-    "min_s_kabu_yen": 3930,
-    "unit_lot_yen": 393000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3900.0,
+    "min_s_kabu_yen": 3900,
+    "unit_lot_yen": 390000,
     "dps_yen": 13.0,
     "dividend_yield_pct": 0.33,
-    "raw_annual_return_pct": 7.33,
-    "capped_annual_return_pct": 7.33,
-    "geometric_growth_pct": 0.79,
-    "annual_volatility_pct": 36.15,
+    "raw_annual_return_pct": 6.71,
+    "capped_annual_return_pct": 6.71,
+    "geometric_growth_pct": 0.18,
+    "annual_volatility_pct": 36.14,
     "max_drawdown_pct": -52.17,
-    "monthly_var_95_pct": -14.52,
-    "sharpe_ratio": 0.0,
-    "quant_score": 16.6,
+    "monthly_var_95_pct": -14.51,
+    "sharpe_ratio": -0.01,
+    "quant_score": 16.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 3631320,
+        "nisa_required_capital_yen": 3603600,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 4554870
+        "specific_required_capital_yen": 4520100
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 18140880,
+        "nisa_required_capital_yen": 18002400,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 22766490
+        "specific_required_capital_yen": 22592700
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 36277830,
+        "nisa_required_capital_yen": 36000900,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 45529050
+        "specific_required_capital_yen": 45181500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 27693,
-        "nisa_required_capital_yen": 108833490,
+        "nisa_required_capital_yen": 108002700,
         "specific_required_shares": 34753,
-        "specific_required_capital_yen": 136579290
+        "specific_required_capital_yen": 135536700
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 46154,
-        "nisa_required_capital_yen": 181385220,
+        "nisa_required_capital_yen": 180000600,
         "specific_required_shares": 57921,
-        "specific_required_capital_yen": 227629530
+        "specific_required_capital_yen": 225891900
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120732,
-        "upper_90_yen": 168143,
-        "lower_10_yen": 87559
+        "median_yen": 120334,
+        "upper_90_yen": 167541,
+        "lower_10_yen": 87295
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 242826,
-        "upper_90_yen": 384980,
-        "lower_10_yen": 156508
+        "median_yen": 241287,
+        "upper_90_yen": 382289,
+        "lower_10_yen": 155620
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 366296,
-        "upper_90_yen": 643373,
-        "lower_10_yen": 215611
+        "median_yen": 362863,
+        "upper_90_yen": 636631,
+        "lower_10_yen": 213835
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 491160,
-        "upper_90_yen": 941995,
-        "lower_10_yen": 267886
+        "median_yen": 485064,
+        "upper_90_yen": 928779,
+        "lower_10_yen": 265014
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 617432,
-        "upper_90_yen": 1280968,
-        "lower_10_yen": 314970
+        "median_yen": 607893,
+        "upper_90_yen": 1258380,
+        "lower_10_yen": 310833
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 745128,
-        "upper_90_yen": 1661080,
-        "lower_10_yen": 357903
+        "median_yen": 731355,
+        "upper_90_yen": 1625730,
+        "lower_10_yen": 352360
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 874265,
-        "upper_90_yen": 2083511,
-        "lower_10_yen": 397407
+        "median_yen": 855452,
+        "upper_90_yen": 2031489,
+        "lower_10_yen": 390340
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1004858,
-        "upper_90_yen": 2549704,
-        "lower_10_yen": 434011
+        "median_yen": 980187,
+        "upper_90_yen": 2476554,
+        "lower_10_yen": 425319
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1136924,
-        "upper_90_yen": 3061307,
-        "lower_10_yen": 468121
+        "median_yen": 1105564,
+        "upper_90_yen": 2961996,
+        "lower_10_yen": 457717
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1270480,
-        "upper_90_yen": 3620131,
-        "lower_10_yen": 500055
+        "median_yen": 1231586,
+        "upper_90_yen": 3489015,
+        "lower_10_yen": 487866
       }
     ]
   },
   "seo": {
     "seo_title": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ(9267)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ(9267)を1株(3,930円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ(9267)を1株(3,900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,930円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.15%、幾何成長率は0.79%",
-      "新NISAで月1万円の配当金を得るには9,231株（約36,277,830円）が必要"
+      "最小3,900円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.14%、幾何成長率は0.18%",
+      "新NISAで月1万円の配当金を得るには9,231株（約36,000,900円）が必要"
     ],
-    "accumulation_strategy_analysis": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓは単元未満株（S株・かぶミニ等）を利用することで1株（約3,930円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,270,480円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り0.33%）です。月次95%VaR（最大想定損失率）は-14.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓは単元未満株（S株・かぶミニ等）を利用することで1株（約3,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,231,586円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り0.33%）です。月次95%VaR（最大想定損失率）は-14.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,930円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,900円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約36,277,830円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約36,000,900円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3930.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3900.0
   }
 }

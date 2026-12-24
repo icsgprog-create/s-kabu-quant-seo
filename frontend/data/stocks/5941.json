@@ -3,152 +3,153 @@
     "code": "5941",
     "name": "中西製作所",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2584.0,
-    "min_s_kabu_yen": 2584,
-    "unit_lot_yen": 258400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2586.0,
+    "min_s_kabu_yen": 2586,
+    "unit_lot_yen": 258600,
     "dps_yen": 110.0,
-    "dividend_yield_pct": 4.26,
-    "raw_annual_return_pct": 18.26,
-    "capped_annual_return_pct": 18.26,
-    "geometric_growth_pct": 15.59,
-    "annual_volatility_pct": 23.11,
+    "dividend_yield_pct": 4.25,
+    "raw_annual_return_pct": 18.52,
+    "capped_annual_return_pct": 18.52,
+    "geometric_growth_pct": 15.85,
+    "annual_volatility_pct": 23.1,
     "max_drawdown_pct": -33.12,
     "monthly_var_95_pct": -6.95,
-    "sharpe_ratio": 0.82,
-    "quant_score": 81.3,
+    "sharpe_ratio": 0.83,
+    "quant_score": 81.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 110,
-        "nisa_required_capital_yen": 284240,
+        "nisa_required_capital_yen": 284460,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 354008
+        "specific_required_capital_yen": 354282
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 1410864,
+        "nisa_required_capital_yen": 1411956,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 1770040
+        "specific_required_capital_yen": 1771410
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 2819144,
+        "nisa_required_capital_yen": 2821326,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 3540080
+        "specific_required_capital_yen": 3542820
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3273,
-        "nisa_required_capital_yen": 8457432,
+        "nisa_required_capital_yen": 8463978,
         "specific_required_shares": 4108,
-        "specific_required_capital_yen": 10615072
+        "specific_required_capital_yen": 10623288
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 14095720,
+        "nisa_required_capital_yen": 14106630,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 17690064
+        "specific_required_capital_yen": 17703756
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133836,
-        "upper_90_yen": 165767,
-        "lower_10_yen": 108490
+        "median_yen": 134032,
+        "upper_90_yen": 166006,
+        "lower_10_yen": 108651
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 297049,
-        "upper_90_yen": 401745,
-        "lower_10_yen": 221511
+        "median_yen": 297913,
+        "upper_90_yen": 402928,
+        "lower_10_yen": 222145
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 496089,
-        "upper_90_yen": 721262,
-        "lower_10_yen": 345589
+        "median_yen": 498293,
+        "upper_90_yen": 724553,
+        "lower_10_yen": 347075
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 738820,
-        "upper_90_yen": 1145555,
-        "lower_10_yen": 484523
+        "median_yen": 743299,
+        "upper_90_yen": 1152752,
+        "lower_10_yen": 487334
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1034832,
-        "upper_90_yen": 1702579,
-        "lower_10_yen": 641891
+        "median_yen": 1042870,
+        "upper_90_yen": 1716367,
+        "lower_10_yen": 646624
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1395820,
-        "upper_90_yen": 2428200,
-        "lower_10_yen": 821537
+        "median_yen": 1409158,
+        "upper_90_yen": 2452484,
+        "lower_10_yen": 828947
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1836048,
-        "upper_90_yen": 3368049,
-        "lower_10_yen": 1027799
+        "median_yen": 1857022,
+        "upper_90_yen": 3408411,
+        "lower_10_yen": 1038835
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2372909,
-        "upper_90_yen": 4579965,
-        "lower_10_yen": 1265677
+        "median_yen": 2404628,
+        "upper_90_yen": 4644274,
+        "lower_10_yen": 1281536
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3027615,
-        "upper_90_yen": 6137111,
-        "lower_10_yen": 1541008
+        "median_yen": 3074192,
+        "upper_90_yen": 6236327,
+        "lower_10_yen": 1563191
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3826033,
-        "upper_90_yen": 8131886,
-        "lower_10_yen": 1860640
+        "median_yen": 3892873,
+        "upper_90_yen": 8281142,
+        "lower_10_yen": 1891028
       }
     ]
   },
   "seo": {
-    "seo_title": "中西製作所(5941)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中西製作所(5941)を1株(2,584円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5941",
+    "seo_title": "中西製作所(5941)の配当利回り4.25%と新NISA単元未満株積立の検証",
+    "meta_description": "中西製作所(5941)の株価・配当データ分析。利回り4.25%、配当金110円、10年資産中央値389万円試算など、単元未満株投資における定量データを解説。",
     "summary_points": [
-      "最小2,584円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.11%、幾何成長率は15.59%",
-      "新NISAで月1万円の配当金を得るには1,091株（約2,819,144円）が必要"
+      "配当利回り4.25%、1株あたり年間配当110.0円の高配当水準",
+      "1株投資は約2,586円から可能で機動的な買付に対応",
+      "幾何成長率15.85%、10年資産中央値試算は3,892,873円"
     ],
-    "accumulation_strategy_analysis": "中西製作所は単元未満株（S株・かぶミニ等）を利用することで1株（約2,584円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,826,033円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り4.26%）です。月次95%VaR（最大想定損失率）は-6.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中西製作所は学校給食や厨房設備を手掛ける金属製品メーカーで、1株あたり約2,586円から投資可能です。月1万円積立シナリオでは10年間で約1,091株（元本約2,821,326円）を積み上げ、資産中央値試算は3,892,873円に達します。幾何成長率は15.85%と比較的高く、インカムとキャピタルの双方を狙う積立戦略の候補となり得ます。",
+    "dividend_and_risk_commentary": "配当利回りは4.25%と金属製品セクターの中でも高い水準を誇ります。年率ボラティリティは23.10%、月次VaRは-6.95%となっており、設備投資サイクルの影響を受けやすい点には注意が必要です。景気動向に応じた業績変動を踏まえた時間分散が有効です。",
     "faqs": [
       {
-        "question": "中西製作所は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,584円から購入可能です。"
+        "question": "中西製作所の1株配当はいくらですか？",
+        "answer": "年間で110.0円の配当が予定されており、利回りは4.25%です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約2,819,144円）が必要です。"
+        "question": "株価の変動幅は大きいですか？",
+        "answer": "年率ボラティリティは23.10%、月次VaRは-6.95%と中程度の変動幅を持ちます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2584.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2586.0
   }
 }

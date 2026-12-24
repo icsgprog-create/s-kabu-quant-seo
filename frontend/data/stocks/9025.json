@@ -3,152 +3,152 @@
     "code": "9025",
     "name": "鴻池運輸",
     "sector": "陸運業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2875.0,
-    "min_s_kabu_yen": 2875,
-    "unit_lot_yen": 287500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2900.0,
+    "min_s_kabu_yen": 2900,
+    "unit_lot_yen": 290000,
     "dps_yen": 110.0,
-    "dividend_yield_pct": 3.83,
-    "raw_annual_return_pct": 20.97,
+    "dividend_yield_pct": 3.79,
+    "raw_annual_return_pct": 21.06,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.66,
     "annual_volatility_pct": 25.83,
     "max_drawdown_pct": -26.04,
     "monthly_var_95_pct": -8.08,
     "sharpe_ratio": 0.75,
-    "quant_score": 73.6,
+    "quant_score": 73.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 110,
-        "nisa_required_capital_yen": 316250,
+        "nisa_required_capital_yen": 319000,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 393875
+        "specific_required_capital_yen": 397300
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 1569750,
+        "nisa_required_capital_yen": 1583400,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 1969375
+        "specific_required_capital_yen": 1986500
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 3136625,
+        "nisa_required_capital_yen": 3163900,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 3938750
+        "specific_required_capital_yen": 3973000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3273,
-        "nisa_required_capital_yen": 9409875,
+        "nisa_required_capital_yen": 9491700,
         "specific_required_shares": 4108,
-        "specific_required_capital_yen": 11810500
+        "specific_required_capital_yen": 11913200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 15683125,
+        "nisa_required_capital_yen": 15819500,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 19682250
+        "specific_required_capital_yen": 19853400
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134319,
-        "upper_90_yen": 170676,
-        "lower_10_yen": 106237
+        "median_yen": 134293,
+        "upper_90_yen": 170646,
+        "lower_10_yen": 106216
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299181,
-        "upper_90_yen": 419648,
-        "lower_10_yen": 215567
+        "median_yen": 299070,
+        "upper_90_yen": 419495,
+        "lower_10_yen": 215486
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501533,
-        "upper_90_yen": 763131,
-        "lower_10_yen": 334883
+        "median_yen": 501249,
+        "upper_90_yen": 762697,
+        "lower_10_yen": 334695
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 749900,
-        "upper_90_yen": 1226816,
-        "lower_10_yen": 468002
+        "median_yen": 749320,
+        "upper_90_yen": 1225850,
+        "lower_10_yen": 467650
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1054745,
-        "upper_90_yen": 1844830,
-        "lower_10_yen": 618447
+        "median_yen": 1053700,
+        "upper_90_yen": 1842952,
+        "lower_10_yen": 617858
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1428911,
-        "upper_90_yen": 2661420,
-        "lower_10_yen": 789962
+        "median_yen": 1427170,
+        "upper_90_yen": 2658071,
+        "lower_10_yen": 789044
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1888163,
-        "upper_90_yen": 3733511,
-        "lower_10_yen": 986760
+        "median_yen": 1885414,
+        "upper_90_yen": 3727875,
+        "lower_10_yen": 985398
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2451848,
-        "upper_90_yen": 5134060,
-        "lower_10_yen": 1213697
+        "median_yen": 2447674,
+        "upper_90_yen": 5124977,
+        "lower_10_yen": 1211746
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3143714,
-        "upper_90_yen": 6956375,
-        "lower_10_yen": 1476443
+        "median_yen": 3137561,
+        "upper_90_yen": 6942208,
+        "lower_10_yen": 1473722
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3992910,
-        "upper_90_yen": 9319604,
-        "lower_10_yen": 1781663
+        "median_yen": 3984043,
+        "upper_90_yen": 9298062,
+        "lower_10_yen": 1777943
       }
     ]
   },
   "seo": {
     "seo_title": "鴻池運輸(9025)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "鴻池運輸(9025)を1株(2,875円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "鴻池運輸(9025)を1株(2,900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,875円（1株）から単元未満株で購入可能",
+      "最小2,900円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは25.83%、幾何成長率は16.66%",
-      "新NISAで月1万円の配当金を得るには1,091株（約3,136,625円）が必要"
+      "新NISAで月1万円の配当金を得るには1,091株（約3,163,900円）が必要"
     ],
-    "accumulation_strategy_analysis": "鴻池運輸は単元未満株（S株・かぶミニ等）を利用することで1株（約2,875円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,992,910円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.83%）です。月次95%VaR（最大想定損失率）は-8.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "鴻池運輸は単元未満株（S株・かぶミニ等）を利用することで1株（約2,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,984,043円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.79%）です。月次95%VaR（最大想定損失率）は-8.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "鴻池運輸は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,875円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,900円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約3,136,625円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約3,163,900円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2875.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2900.0
   }
 }

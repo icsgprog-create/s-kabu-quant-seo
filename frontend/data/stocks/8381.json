@@ -3,152 +3,152 @@
     "code": "8381",
     "name": "山陰合同銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1853.0,
-    "min_s_kabu_yen": 1853,
-    "unit_lot_yen": 185300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1888.5,
+    "min_s_kabu_yen": 1889,
+    "unit_lot_yen": 188850,
     "dps_yen": 66.0,
-    "dividend_yield_pct": 3.56,
-    "raw_annual_return_pct": 25.61,
+    "dividend_yield_pct": 3.49,
+    "raw_annual_return_pct": 25.84,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.25,
-    "annual_volatility_pct": 30.82,
+    "annual_volatility_pct": 30.83,
     "max_drawdown_pct": -30.67,
     "monthly_var_95_pct": -10.68,
     "sharpe_ratio": 0.58,
-    "quant_score": 62.1,
+    "quant_score": 61.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 182,
-        "nisa_required_capital_yen": 337246,
+        "nisa_required_capital_yen": 343707,
         "specific_required_shares": 229,
-        "specific_required_capital_yen": 424337
+        "specific_required_capital_yen": 432466
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 910,
-        "nisa_required_capital_yen": 1686230,
+        "nisa_required_capital_yen": 1718535,
         "specific_required_shares": 1141,
-        "specific_required_capital_yen": 2114273
+        "specific_required_capital_yen": 2154778
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1819,
-        "nisa_required_capital_yen": 3370607,
+        "nisa_required_capital_yen": 3435182,
         "specific_required_shares": 2282,
-        "specific_required_capital_yen": 4228546
+        "specific_required_capital_yen": 4309557
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 10108115,
+        "nisa_required_capital_yen": 10301768,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 12685638
+        "specific_required_capital_yen": 12928671
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9091,
-        "nisa_required_capital_yen": 16845623,
+        "nisa_required_capital_yen": 17168354,
         "specific_required_shares": 11409,
-        "specific_required_capital_yen": 21140877
+        "specific_required_capital_yen": 21545896
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133067,
-        "upper_90_yen": 177126,
-        "lower_10_yen": 100684
+        "median_yen": 133015,
+        "upper_90_yen": 177069,
+        "lower_10_yen": 100639
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 293674,
-        "upper_90_yen": 439772,
-        "lower_10_yen": 199103
+        "median_yen": 293448,
+        "upper_90_yen": 439466,
+        "lower_10_yen": 198938
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 487522,
-        "upper_90_yen": 804224,
-        "lower_10_yen": 302340
+        "median_yen": 486951,
+        "upper_90_yen": 803333,
+        "lower_10_yen": 301973
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 721491,
-        "upper_90_yen": 1297006,
-        "lower_10_yen": 413528
+        "median_yen": 720340,
+        "upper_90_yen": 1294997,
+        "lower_10_yen": 412862
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1003884,
-        "upper_90_yen": 1953237,
-        "lower_10_yen": 535136
+        "median_yen": 1001838,
+        "upper_90_yen": 1949304,
+        "lower_10_yen": 534055
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1344725,
-        "upper_90_yen": 2818131,
-        "lower_10_yen": 669533
+        "median_yen": 1341360,
+        "upper_90_yen": 2811083,
+        "lower_10_yen": 667897
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1756108,
-        "upper_90_yen": 3949365,
-        "lower_10_yen": 819210
+        "median_yen": 1750868,
+        "upper_90_yen": 3937483,
+        "lower_10_yen": 816849
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2252636,
-        "upper_90_yen": 5420202,
-        "lower_10_yen": 986901
+        "median_yen": 2244786,
+        "upper_90_yen": 5401047,
+        "lower_10_yen": 983606
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2851930,
-        "upper_90_yen": 7323462,
-        "lower_10_yen": 1175676
+        "median_yen": 2840515,
+        "upper_90_yen": 7293615,
+        "lower_10_yen": 1171196
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3575259,
-        "upper_90_yen": 9776532,
-        "lower_10_yen": 1389034
+        "median_yen": 3559041,
+        "upper_90_yen": 9731250,
+        "lower_10_yen": 1383063
       }
     ]
   },
   "seo": {
     "seo_title": "山陰合同銀行(8381)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "山陰合同銀行(8381)を1株(1,853円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "山陰合同銀行(8381)を1株(1,889円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,853円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.82%、幾何成長率は15.25%",
-      "新NISAで月1万円の配当金を得るには1,819株（約3,370,607円）が必要"
+      "最小1,889円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.83%、幾何成長率は15.25%",
+      "新NISAで月1万円の配当金を得るには1,819株（約3,435,182円）が必要"
     ],
-    "accumulation_strategy_analysis": "山陰合同銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,853円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,575,259円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり66.0円（利回り3.56%）です。月次95%VaR（最大想定損失率）は-10.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "山陰合同銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,889円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,559,041円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり66.0円（利回り3.49%）です。月次95%VaR（最大想定損失率）は-10.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "山陰合同銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,853円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,889円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,819株（元本目安：約3,370,607円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,819株（元本目安：約3,435,182円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1853.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1888.5
   }
 }

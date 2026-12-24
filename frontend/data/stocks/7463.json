@@ -3,152 +3,153 @@
     "code": "7463",
     "name": "アドヴァングループ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 900.0,
-    "min_s_kabu_yen": 900,
-    "unit_lot_yen": 90000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 901.0,
+    "min_s_kabu_yen": 901,
+    "unit_lot_yen": 90100,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 11.11,
-    "raw_annual_return_pct": 3.89,
-    "capped_annual_return_pct": 3.89,
-    "geometric_growth_pct": 1.49,
-    "annual_volatility_pct": 21.9,
+    "dividend_yield_pct": 11.1,
+    "raw_annual_return_pct": 4.34,
+    "capped_annual_return_pct": 4.34,
+    "geometric_growth_pct": 1.95,
+    "annual_volatility_pct": 21.88,
     "max_drawdown_pct": -38.66,
     "monthly_var_95_pct": -10.23,
-    "sharpe_ratio": 0.53,
-    "quant_score": 81.3,
+    "sharpe_ratio": 0.55,
+    "quant_score": 81.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 108000,
+        "nisa_required_capital_yen": 108120,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 135900
+        "specific_required_capital_yen": 136051
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 540000,
+        "nisa_required_capital_yen": 540600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 677700
+        "specific_required_capital_yen": 678453
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1080000,
+        "nisa_required_capital_yen": 1081200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1355400
+        "specific_required_capital_yen": 1356906
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 3240000,
+        "nisa_required_capital_yen": 3243600,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 4066200
+        "specific_required_capital_yen": 4070718
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 5400000,
+        "nisa_required_capital_yen": 5406000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 6777000
+        "specific_required_capital_yen": 6784530
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128559,
-        "upper_90_yen": 157254,
-        "lower_10_yen": 105483
+        "median_yen": 128876,
+        "upper_90_yen": 157623,
+        "lower_10_yen": 105755
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274380,
-        "upper_90_yen": 363916,
-        "lower_10_yen": 208484
+        "median_yen": 275710,
+        "upper_90_yen": 365658,
+        "lower_10_yen": 209503
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 439778,
-        "upper_90_yen": 622805,
-        "lower_10_yen": 314222
+        "median_yen": 443003,
+        "upper_90_yen": 627405,
+        "lower_10_yen": 316495
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 627385,
-        "upper_90_yen": 941166,
-        "lower_10_yen": 424827
+        "median_yen": 633606,
+        "upper_90_yen": 950692,
+        "lower_10_yen": 428922
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 840180,
-        "upper_90_yen": 1328432,
-        "lower_10_yen": 541795
+        "median_yen": 850767,
+        "upper_90_yen": 1345681,
+        "lower_10_yen": 548357
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1081546,
-        "upper_90_yen": 1796056,
-        "lower_10_yen": 666414
+        "median_yen": 1098186,
+        "upper_90_yen": 1824732,
+        "lower_10_yen": 676182
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1355319,
-        "upper_90_yen": 2357647,
-        "lower_10_yen": 799910
+        "median_yen": 1380079,
+        "upper_90_yen": 2402586,
+        "lower_10_yen": 813732
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1665850,
-        "upper_90_yen": 3029247,
-        "lower_10_yen": 943523
+        "median_yen": 1701251,
+        "upper_90_yen": 3096686,
+        "lower_10_yen": 962375
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2018074,
-        "upper_90_yen": 3829672,
-        "lower_10_yen": 1098548
+        "median_yen": 2067174,
+        "upper_90_yen": 3927585,
+        "lower_10_yen": 1123556
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2417590,
-        "upper_90_yen": 4780947,
-        "lower_10_yen": 1266365
+        "median_yen": 2484083,
+        "upper_90_yen": 4919447,
+        "lower_10_yen": 1298825
       }
     ]
   },
   "seo": {
-    "seo_title": "アドヴァングループ(7463)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アドヴァングループ(7463)を1株(900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7463",
+    "seo_title": "アドヴァングループ(7463)の配当利回り11.1%と1株積立シミュレーション",
+    "meta_description": "アドヴァングループ(7463)の定量分析。1株901円、配当利回り11.1%、10年積立中央値248万2,083円。高配当とリスク特性を客観的に整理。",
     "summary_points": [
-      "最小900円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.9%、幾何成長率は1.49%",
-      "新NISAで月1万円の配当金を得るには1,200株（約1,080,000円）が必要"
+      "1株901円と1,000円以下から単元未満株投資が可能",
+      "配当利回りは11.1%、年間配当100.0円と極めて高水準",
+      "幾何成長率は1.95%、月次VaR(95%)は-10.23%"
     ],
-    "accumulation_strategy_analysis": "アドヴァングループは単元未満株（S株・かぶミニ等）を利用することで1株（約900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,417,590円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り11.11%）です。月次95%VaR（最大想定損失率）は-10.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "最低購入金額901円から取引可能であり、小額資金での定期積立に向いています。月1万円枠の積立シミュレーションでは元本108万1,200円で1,200株を取得でき、10年後の中央値評価額は248万4,083円となります。株価の上昇トレンドによる成長率は年率1.95%と限定的ながら、配当によるリターン蓄積が主軸となる構造です。",
+    "dividend_and_risk_commentary": "配当利回り11.1%は市場平均を大きく上回る水準ですが、年率ボラティリティは21.88%、月次VaR(95%)は-10.23%を記録しています。高配当が維持されるかどうかの業績・資本政策推移に留意し、減配時の株価下落リスクを認識しておく必要があります。",
     "faqs": [
       {
-        "question": "アドヴァングループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約900円から購入可能です。"
+        "question": "アドヴァングループの配当利回りが高い理由は？",
+        "answer": "株価901円に対して年間配当金が100.0円と設定されているため、利回りは11.1%と算出されます。資本政策や特別配当等の要因を確認することが重要です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約1,080,000円）が必要です。"
+        "question": "少額からでも新NISAで購入できますか？",
+        "answer": "単元未満株取引に対応した証券会社を利用すれば、1株約901円から購入可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 900.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 901.0
   }
 }

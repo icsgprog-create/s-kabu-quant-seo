@@ -3,152 +3,152 @@
     "code": "6240",
     "name": "ヤマシンフィルタ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 476.0,
-    "min_s_kabu_yen": 476,
-    "unit_lot_yen": 47600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 480.0,
+    "min_s_kabu_yen": 480,
+    "unit_lot_yen": 48000,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 4.2,
-    "raw_annual_return_pct": 1.57,
-    "capped_annual_return_pct": 1.57,
-    "geometric_growth_pct": -8.71,
+    "dividend_yield_pct": 4.17,
+    "raw_annual_return_pct": 2.03,
+    "capped_annual_return_pct": 2.03,
+    "geometric_growth_pct": -8.26,
     "annual_volatility_pct": 45.36,
     "max_drawdown_pct": -47.86,
     "monthly_var_95_pct": -19.7,
-    "sharpe_ratio": -0.12,
-    "quant_score": 35.6,
+    "sharpe_ratio": -0.11,
+    "quant_score": 35.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 285600,
+        "nisa_required_capital_yen": 288000,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 358428
+        "specific_required_capital_yen": 361440
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 1428000,
+        "nisa_required_capital_yen": 1440000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 1792140
+        "specific_required_capital_yen": 1807200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 2856000,
+        "nisa_required_capital_yen": 2880000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 3584280
+        "specific_required_capital_yen": 3614400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 8568000,
+        "nisa_required_capital_yen": 8640000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 10752364
+        "specific_required_capital_yen": 10842720
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 14280000,
+        "nisa_required_capital_yen": 14400000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 17920924
+        "specific_required_capital_yen": 18071520
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117112,
-        "upper_90_yen": 177384,
-        "lower_10_yen": 78549
+        "median_yen": 117379,
+        "upper_90_yen": 177810,
+        "lower_10_yen": 78718
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 229056,
-        "upper_90_yen": 407372,
-        "lower_10_yen": 133288
+        "median_yen": 230055,
+        "upper_90_yen": 409310,
+        "lower_10_yen": 133814
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 336059,
-        "upper_90_yen": 677493,
-        "lower_10_yen": 175793
+        "median_yen": 338217,
+        "upper_90_yen": 682355,
+        "lower_10_yen": 176779
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 438341,
-        "upper_90_yen": 982788,
-        "lower_10_yen": 210128
+        "median_yen": 442045,
+        "upper_90_yen": 992257,
+        "lower_10_yen": 211634
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 536109,
-        "upper_90_yen": 1320143,
-        "lower_10_yen": 238506
+        "median_yen": 541712,
+        "upper_90_yen": 1336154,
+        "lower_10_yen": 240564
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 629563,
-        "upper_90_yen": 1687262,
-        "lower_10_yen": 262325
+        "median_yen": 637386,
+        "upper_90_yen": 1711977,
+        "lower_10_yen": 264950
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 718892,
-        "upper_90_yen": 2082289,
-        "lower_10_yen": 282548
+        "median_yen": 729227,
+        "upper_90_yen": 2118082,
+        "lower_10_yen": 285742
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 804280,
-        "upper_90_yen": 2503634,
-        "lower_10_yen": 299868
+        "median_yen": 817387,
+        "upper_90_yen": 2553080,
+        "lower_10_yen": 303626
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 885899,
-        "upper_90_yen": 2949889,
-        "lower_10_yen": 314808
+        "median_yen": 902016,
+        "upper_90_yen": 3015748,
+        "lower_10_yen": 319119
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 963916,
-        "upper_90_yen": 3419768,
-        "lower_10_yen": 327771
+        "median_yen": 983253,
+        "upper_90_yen": 3504975,
+        "lower_10_yen": 332618
       }
     ]
   },
   "seo": {
     "seo_title": "ヤマシンフィルタ(6240)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヤマシンフィルタ(6240)を1株(476円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ヤマシンフィルタ(6240)を1株(480円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小476円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.36%、幾何成長率は-8.71%",
-      "新NISAで月1万円の配当金を得るには6,000株（約2,856,000円）が必要"
+      "最小480円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.36%、幾何成長率は-8.26%",
+      "新NISAで月1万円の配当金を得るには6,000株（約2,880,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヤマシンフィルタは単元未満株（S株・かぶミニ等）を利用することで1株（約476円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は963,916円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り4.2%）です。月次95%VaR（最大想定損失率）は-19.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ヤマシンフィルタは単元未満株（S株・かぶミニ等）を利用することで1株（約480円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は983,253円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り4.17%）です。月次95%VaR（最大想定損失率）は-19.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ヤマシンフィルタは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約476円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約480円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約2,856,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約2,880,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 476.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 480.0
   }
 }

@@ -3,19 +3,19 @@
     "code": "8105",
     "name": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎ",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 58.0,
     "min_s_kabu_yen": 58,
     "unit_lot_yen": 5800,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -0.34,
-    "capped_annual_return_pct": -0.34,
-    "geometric_growth_pct": -39.35,
+    "raw_annual_return_pct": -0.0,
+    "capped_annual_return_pct": -0.0,
+    "geometric_growth_pct": -39.0,
     "annual_volatility_pct": 88.32,
     "max_drawdown_pct": -95.45,
     "monthly_var_95_pct": -43.47,
-    "sharpe_ratio": -0.46,
+    "sharpe_ratio": -0.45,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 97588,
-        "upper_90_yen": 216891,
-        "lower_10_yen": 46658
+        "median_yen": 97760,
+        "upper_90_yen": 217318,
+        "lower_10_yen": 46730
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 163430,
-        "upper_90_yen": 482028,
-        "lower_10_yen": 63297
+        "median_yen": 163947,
+        "upper_90_yen": 483866,
+        "lower_10_yen": 63455
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 207854,
-        "upper_90_yen": 749521,
-        "lower_10_yen": 70752
+        "median_yen": 208758,
+        "upper_90_yen": 753702,
+        "lower_10_yen": 70975
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 237826,
-        "upper_90_yen": 999822,
-        "lower_10_yen": 74368
+        "median_yen": 239097,
+        "upper_90_yen": 1007064,
+        "lower_10_yen": 74635
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 258049,
-        "upper_90_yen": 1223925,
-        "lower_10_yen": 76204
+        "median_yen": 259638,
+        "upper_90_yen": 1234690,
+        "lower_10_yen": 76500
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 271693,
-        "upper_90_yen": 1418650,
-        "lower_10_yen": 77164
+        "median_yen": 273545,
+        "upper_90_yen": 1433159,
+        "lower_10_yen": 77479
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 280898,
-        "upper_90_yen": 1584156,
-        "lower_10_yen": 77678
+        "median_yen": 282960,
+        "upper_90_yen": 1602429,
+        "lower_10_yen": 78005
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 287109,
-        "upper_90_yen": 1722438,
-        "lower_10_yen": 77958
+        "median_yen": 289335,
+        "upper_90_yen": 1744345,
+        "lower_10_yen": 78292
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 291300,
-        "upper_90_yen": 1836390,
-        "lower_10_yen": 78113
+        "median_yen": 293651,
+        "upper_90_yen": 1861696,
+        "lower_10_yen": 78451
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 294127,
-        "upper_90_yen": 1929225,
-        "lower_10_yen": 78199
+        "median_yen": 296573,
+        "upper_90_yen": 1957631,
+        "lower_10_yen": 78540
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎ(8105)を1株(58円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小58円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは88.32%、幾何成長率は-39.35%",
+      "過去5年の年率ボラティリティは88.32%、幾何成長率は-39.0%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎは単元未満株（S株・かぶミニ等）を利用することで1株（約58円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は294,127円となっています。",
+    "accumulation_strategy_analysis": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎは単元未満株（S株・かぶミニ等）を利用することで1株（約58円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は296,573円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-43.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 58.0
   }
 }

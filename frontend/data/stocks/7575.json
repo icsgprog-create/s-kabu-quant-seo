@@ -3,152 +3,152 @@
     "code": "7575",
     "name": "日本ライフライン",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1665.0,
-    "min_s_kabu_yen": 1665,
-    "unit_lot_yen": 166500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1676.0,
+    "min_s_kabu_yen": 1676,
+    "unit_lot_yen": 167600,
     "dps_yen": 79.0,
-    "dividend_yield_pct": 4.74,
-    "raw_annual_return_pct": 13.02,
-    "capped_annual_return_pct": 13.02,
-    "geometric_growth_pct": 9.4,
+    "dividend_yield_pct": 4.71,
+    "raw_annual_return_pct": 13.17,
+    "capped_annual_return_pct": 13.17,
+    "geometric_growth_pct": 9.55,
     "annual_volatility_pct": 26.93,
     "max_drawdown_pct": -25.22,
     "monthly_var_95_pct": -9.48,
     "sharpe_ratio": 0.49,
-    "quant_score": 73.2,
+    "quant_score": 73.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 152,
-        "nisa_required_capital_yen": 253080,
+        "nisa_required_capital_yen": 254752,
         "specific_required_shares": 191,
-        "specific_required_capital_yen": 318015
+        "specific_required_capital_yen": 320116
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 760,
-        "nisa_required_capital_yen": 1265400,
+        "nisa_required_capital_yen": 1273760,
         "specific_required_shares": 954,
-        "specific_required_capital_yen": 1588410
+        "specific_required_capital_yen": 1598904
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1519,
-        "nisa_required_capital_yen": 2529135,
+        "nisa_required_capital_yen": 2545844,
         "specific_required_shares": 1907,
-        "specific_required_capital_yen": 3175155
+        "specific_required_capital_yen": 3196132
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4557,
-        "nisa_required_capital_yen": 7587405,
+        "nisa_required_capital_yen": 7637532,
         "specific_required_shares": 5719,
-        "specific_required_capital_yen": 9522135
+        "specific_required_capital_yen": 9585044
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7595,
-        "nisa_required_capital_yen": 12645675,
+        "nisa_required_capital_yen": 12729220,
         "specific_required_shares": 9532,
-        "specific_required_capital_yen": 15870780
+        "specific_required_capital_yen": 15975632
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129661,
-        "upper_90_yen": 166237,
-        "lower_10_yen": 101688
+        "median_yen": 129747,
+        "upper_90_yen": 166353,
+        "lower_10_yen": 101752
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279019,
-        "upper_90_yen": 395606,
-        "lower_10_yen": 199103
+        "median_yen": 279383,
+        "upper_90_yen": 396157,
+        "lower_10_yen": 199345
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 451066,
-        "upper_90_yen": 694104,
-        "lower_10_yen": 298364
+        "median_yen": 451957,
+        "upper_90_yen": 695579,
+        "lower_10_yen": 298905
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 649249,
-        "upper_90_yen": 1073836,
-        "lower_10_yen": 401868
+        "median_yen": 650984,
+        "upper_90_yen": 1076945,
+        "lower_10_yen": 402847
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 877539,
-        "upper_90_yen": 1550513,
-        "lower_10_yen": 511260
+        "median_yen": 880521,
+        "upper_90_yen": 1556247,
+        "lower_10_yen": 512831
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1140509,
-        "upper_90_yen": 2143489,
-        "lower_10_yen": 627932
+        "median_yen": 1145244,
+        "upper_90_yen": 2153204,
+        "lower_10_yen": 630276
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1443426,
-        "upper_90_yen": 2876226,
-        "lower_10_yen": 753207
+        "median_yen": 1450547,
+        "upper_90_yen": 2891747,
+        "lower_10_yen": 756531
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1792360,
-        "upper_90_yen": 3776979,
-        "lower_10_yen": 888421
+        "median_yen": 1802649,
+        "upper_90_yen": 3800726,
+        "lower_10_yen": 892966
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2194302,
-        "upper_90_yen": 4879651,
-        "lower_10_yen": 1034977
+        "median_yen": 2208726,
+        "upper_90_yen": 4914802,
+        "lower_10_yen": 1041022
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2657303,
-        "upper_90_yen": 6224832,
-        "lower_10_yen": 1194380
+        "median_yen": 2677051,
+        "upper_90_yen": 6275526,
+        "lower_10_yen": 1202249
       }
     ]
   },
   "seo": {
     "seo_title": "日本ライフライン(7575)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本ライフライン(7575)を1株(1,665円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本ライフライン(7575)を1株(1,676円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,665円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.93%、幾何成長率は9.4%",
-      "新NISAで月1万円の配当金を得るには1,519株（約2,529,135円）が必要"
+      "最小1,676円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.93%、幾何成長率は9.55%",
+      "新NISAで月1万円の配当金を得るには1,519株（約2,545,844円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本ライフラインは単元未満株（S株・かぶミニ等）を利用することで1株（約1,665円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,657,303円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり79.0円（利回り4.74%）です。月次95%VaR（最大想定損失率）は-9.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本ライフラインは単元未満株（S株・かぶミニ等）を利用することで1株（約1,676円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,677,051円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり79.0円（利回り4.71%）です。月次95%VaR（最大想定損失率）は-9.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本ライフラインは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,665円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,676円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,519株（元本目安：約2,529,135円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,519株（元本目安：約2,545,844円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1665.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1676.0
   }
 }

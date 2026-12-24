@@ -3,152 +3,152 @@
     "code": "2359",
     "name": "コア",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2163.0,
-    "min_s_kabu_yen": 2163,
-    "unit_lot_yen": 216300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2195.0,
+    "min_s_kabu_yen": 2195,
+    "unit_lot_yen": 219500,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 2.77,
-    "raw_annual_return_pct": 8.36,
-    "capped_annual_return_pct": 8.36,
-    "geometric_growth_pct": 5.39,
-    "annual_volatility_pct": 24.37,
+    "dividend_yield_pct": 2.73,
+    "raw_annual_return_pct": 8.79,
+    "capped_annual_return_pct": 8.79,
+    "geometric_growth_pct": 5.82,
+    "annual_volatility_pct": 24.38,
     "max_drawdown_pct": -28.04,
-    "monthly_var_95_pct": -8.47,
-    "sharpe_ratio": 0.29,
+    "monthly_var_95_pct": -8.35,
+    "sharpe_ratio": 0.31,
     "quant_score": 55.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 432600,
+        "nisa_required_capital_yen": 439000,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 542913
+        "specific_required_capital_yen": 550945
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 2163000,
+        "nisa_required_capital_yen": 2195000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 2714565
+        "specific_required_capital_yen": 2754725
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 4326000,
+        "nisa_required_capital_yen": 4390000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 5429130
+        "specific_required_capital_yen": 5509450
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 12978000,
+        "nisa_required_capital_yen": 13170000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 16287390
+        "specific_required_capital_yen": 16528350
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 21630000,
+        "nisa_required_capital_yen": 21950000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 27145650
+        "specific_required_capital_yen": 27547250
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125458,
-        "upper_90_yen": 156888,
-        "lower_10_yen": 100779
+        "median_yen": 125726,
+        "upper_90_yen": 157244,
+        "lower_10_yen": 100980
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261585,
-        "upper_90_yen": 357464,
-        "lower_10_yen": 193288
+        "median_yen": 262675,
+        "upper_90_yen": 359059,
+        "lower_10_yen": 194035
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 409288,
-        "upper_90_yen": 600546,
-        "lower_10_yen": 283108
+        "median_yen": 411847,
+        "upper_90_yen": 604600,
+        "lower_10_yen": 284734
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 569550,
-        "upper_90_yen": 889124,
-        "lower_10_yen": 372161
+        "median_yen": 574335,
+        "upper_90_yen": 897238,
+        "lower_10_yen": 375007
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 743441,
-        "upper_90_yen": 1227592,
-        "lower_10_yen": 461538
+        "median_yen": 751326,
+        "upper_90_yen": 1241809,
+        "lower_10_yen": 465960
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 932118,
-        "upper_90_yen": 1621327,
-        "lower_10_yen": 551985
+        "median_yen": 944116,
+        "upper_90_yen": 1644212,
+        "lower_10_yen": 558358
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1136840,
-        "upper_90_yen": 2076588,
-        "lower_10_yen": 644073
+        "median_yen": 1154114,
+        "upper_90_yen": 2111314,
+        "lower_10_yen": 652798
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1358971,
-        "upper_90_yen": 2600519,
-        "lower_10_yen": 738274
+        "median_yen": 1382856,
+        "upper_90_yen": 2650972,
+        "lower_10_yen": 749780
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1599990,
-        "upper_90_yen": 3201197,
-        "lower_10_yen": 835005
+        "median_yen": 1632016,
+        "upper_90_yen": 3272097,
+        "lower_10_yen": 849752
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1861505,
-        "upper_90_yen": 3887703,
-        "lower_10_yen": 934647
+        "median_yen": 1903416,
+        "upper_90_yen": 3984745,
+        "lower_10_yen": 953132
       }
     ]
   },
   "seo": {
     "seo_title": "コア(2359)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "コア(2359)を1株(2,163円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "コア(2359)を1株(2,195円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,163円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.37%、幾何成長率は5.39%",
-      "新NISAで月1万円の配当金を得るには2,000株（約4,326,000円）が必要"
+      "最小2,195円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.38%、幾何成長率は5.82%",
+      "新NISAで月1万円の配当金を得るには2,000株（約4,390,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "コアは単元未満株（S株・かぶミニ等）を利用することで1株（約2,163円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,861,505円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り2.77%）です。月次95%VaR（最大想定損失率）は-8.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "コアは単元未満株（S株・かぶミニ等）を利用することで1株（約2,195円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,903,416円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り2.73%）です。月次95%VaR（最大想定損失率）は-8.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "コアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,163円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,195円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約4,326,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約4,390,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2163.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2195.0
   }
 }

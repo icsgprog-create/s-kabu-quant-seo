@@ -3,152 +3,152 @@
     "code": "6250",
     "name": "やまびこ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3555.0,
-    "min_s_kabu_yen": 3555,
-    "unit_lot_yen": 355500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3595.0,
+    "min_s_kabu_yen": 3595,
+    "unit_lot_yen": 359500,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 2.81,
-    "raw_annual_return_pct": 24.93,
+    "dividend_yield_pct": 2.78,
+    "raw_annual_return_pct": 25.13,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 13.67,
     "annual_volatility_pct": 35.57,
     "max_drawdown_pct": -35.17,
-    "monthly_var_95_pct": -13.74,
-    "sharpe_ratio": 0.44,
-    "quant_score": 47.8,
+    "monthly_var_95_pct": -13.59,
+    "sharpe_ratio": 0.43,
+    "quant_score": 47.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 426600,
+        "nisa_required_capital_yen": 431400,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 536805
+        "specific_required_capital_yen": 542845
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 2133000,
+        "nisa_required_capital_yen": 2157000,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 2676915
+        "specific_required_capital_yen": 2707035
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 4266000,
+        "nisa_required_capital_yen": 4314000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 5353830
+        "specific_required_capital_yen": 5414070
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 12798000,
+        "nisa_required_capital_yen": 12942000,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 16061490
+        "specific_required_capital_yen": 16242210
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 21330000,
+        "nisa_required_capital_yen": 21570000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 26769150
+        "specific_required_capital_yen": 27070350
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131357,
-        "upper_90_yen": 182722,
-        "lower_10_yen": 95336
+        "median_yen": 131333,
+        "upper_90_yen": 182692,
+        "lower_10_yen": 95317
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286257,
-        "upper_90_yen": 455925,
-        "lower_10_yen": 183410
+        "median_yen": 286155,
+        "upper_90_yen": 455769,
+        "lower_10_yen": 183343
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 468920,
-        "upper_90_yen": 834358,
-        "lower_10_yen": 271728
+        "median_yen": 468668,
+        "upper_90_yen": 833911,
+        "lower_10_yen": 271583
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 684322,
-        "upper_90_yen": 1343111,
-        "lower_10_yen": 363038
+        "median_yen": 683823,
+        "upper_90_yen": 1342114,
+        "lower_10_yen": 362783
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 938332,
-        "upper_90_yen": 2015149,
-        "lower_10_yen": 459137
+        "median_yen": 937458,
+        "upper_90_yen": 2013214,
+        "lower_10_yen": 458732
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1237868,
-        "upper_90_yen": 2892335,
-        "lower_10_yen": 561499
+        "median_yen": 1236456,
+        "upper_90_yen": 2888901,
+        "lower_10_yen": 560903
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1591090,
-        "upper_90_yen": 4027246,
-        "lower_10_yen": 671506
+        "median_yen": 1588931,
+        "upper_90_yen": 4021514,
+        "lower_10_yen": 670667
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2007621,
-        "upper_90_yen": 5485578,
-        "lower_10_yen": 790544
+        "median_yen": 2004446,
+        "upper_90_yen": 5476434,
+        "lower_10_yen": 789402
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2498808,
-        "upper_90_yen": 7349178,
-        "lower_10_yen": 920071
+        "median_yen": 2494276,
+        "upper_90_yen": 7335085,
+        "lower_10_yen": 918557
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3078031,
-        "upper_90_yen": 9719794,
-        "lower_10_yen": 1061659
+        "median_yen": 3071712,
+        "upper_90_yen": 9698656,
+        "lower_10_yen": 1059692
       }
     ]
   },
   "seo": {
     "seo_title": "やまびこ(6250)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "やまびこ(6250)を1株(3,555円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "やまびこ(6250)を1株(3,595円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,555円（1株）から単元未満株で購入可能",
+      "最小3,595円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは35.57%、幾何成長率は13.67%",
-      "新NISAで月1万円の配当金を得るには1,200株（約4,266,000円）が必要"
+      "新NISAで月1万円の配当金を得るには1,200株（約4,314,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "やまびこは単元未満株（S株・かぶミニ等）を利用することで1株（約3,555円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,078,031円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り2.81%）です。月次95%VaR（最大想定損失率）は-13.74%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "やまびこは単元未満株（S株・かぶミニ等）を利用することで1株（約3,595円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,071,712円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り2.78%）です。月次95%VaR（最大想定損失率）は-13.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "やまびこは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,555円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,595円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約4,266,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約4,314,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3555.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3595.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7374",
     "name": "コンフィデンス・インターワークス",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1200.0,
-    "min_s_kabu_yen": 1200,
-    "unit_lot_yen": 120000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1211.0,
+    "min_s_kabu_yen": 1211,
+    "unit_lot_yen": 121100,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 6.67,
-    "raw_annual_return_pct": -4.88,
-    "capped_annual_return_pct": -4.88,
-    "geometric_growth_pct": -9.25,
+    "dividend_yield_pct": 6.61,
+    "raw_annual_return_pct": -4.35,
+    "capped_annual_return_pct": -4.35,
+    "geometric_growth_pct": -8.71,
     "annual_volatility_pct": 29.56,
     "max_drawdown_pct": -36.95,
     "monthly_var_95_pct": -9.91,
-    "sharpe_ratio": -0.12,
-    "quant_score": 57.4,
+    "sharpe_ratio": -0.11,
+    "quant_score": 57.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 180000,
+        "nisa_required_capital_yen": 181650,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 226800
+        "specific_required_capital_yen": 228879
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 900000,
+        "nisa_required_capital_yen": 908250,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 1130400
+        "specific_required_capital_yen": 1140762
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 1800000,
+        "nisa_required_capital_yen": 1816500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 2259600
+        "specific_required_capital_yen": 2280313
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 5400000,
+        "nisa_required_capital_yen": 5449500,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 6777600
+        "specific_required_capital_yen": 6839728
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 9000000,
+        "nisa_required_capital_yen": 9082500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 11295600
+        "specific_required_capital_yen": 11399143
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118336,
-        "upper_90_yen": 154906,
-        "lower_10_yen": 91007
+        "median_yen": 118639,
+        "upper_90_yen": 155309,
+        "lower_10_yen": 91236
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 233656,
-        "upper_90_yen": 339227,
-        "lower_10_yen": 163298
+        "median_yen": 234803,
+        "upper_90_yen": 340971,
+        "lower_10_yen": 164060
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 346036,
-        "upper_90_yen": 544687,
-        "lower_10_yen": 224838
+        "median_yen": 348544,
+        "upper_90_yen": 548898,
+        "lower_10_yen": 226351
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 455551,
-        "upper_90_yen": 768021,
-        "lower_10_yen": 278586
+        "median_yen": 459911,
+        "upper_90_yen": 775980,
+        "lower_10_yen": 281015
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 562273,
-        "upper_90_yen": 1007238,
-        "lower_10_yen": 326230
+        "median_yen": 568955,
+        "upper_90_yen": 1020360,
+        "lower_10_yen": 329702
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 666276,
-        "upper_90_yen": 1260920,
-        "lower_10_yen": 368890
+        "median_yen": 675723,
+        "upper_90_yen": 1280741,
+        "lower_10_yen": 373506
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 767626,
-        "upper_90_yen": 1527968,
-        "lower_10_yen": 407373
+        "median_yen": 780264,
+        "upper_90_yen": 1556139,
+        "lower_10_yen": 413207
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 866393,
-        "upper_90_yen": 1807486,
-        "lower_10_yen": 442286
+        "median_yen": 882623,
+        "upper_90_yen": 1845758,
+        "lower_10_yen": 449398
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 962643,
-        "upper_90_yen": 2098709,
-        "lower_10_yen": 474107
+        "median_yen": 982847,
+        "upper_90_yen": 2148935,
+        "lower_10_yen": 482542
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1056438,
-        "upper_90_yen": 2400973,
-        "lower_10_yen": 503222
+        "median_yen": 1080980,
+        "upper_90_yen": 2465095,
+        "lower_10_yen": 513011
       }
     ]
   },
   "seo": {
     "seo_title": "コンフィデンス・インターワークス(7374)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "コンフィデンス・インターワークス(7374)を1株(1,200円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "コンフィデンス・インターワークス(7374)を1株(1,211円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,200円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.56%、幾何成長率は-9.25%",
-      "新NISAで月1万円の配当金を得るには1,500株（約1,800,000円）が必要"
+      "最小1,211円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.56%、幾何成長率は-8.71%",
+      "新NISAで月1万円の配当金を得るには1,500株（約1,816,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "コンフィデンス・インターワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,200円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,056,438円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り6.67%）です。月次95%VaR（最大想定損失率）は-9.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "コンフィデンス・インターワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,211円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,080,980円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り6.61%）です。月次95%VaR（最大想定損失率）は-9.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "コンフィデンス・インターワークスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,200円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,211円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約1,800,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約1,816,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1200.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1211.0
   }
 }

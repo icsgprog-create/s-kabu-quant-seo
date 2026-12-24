@@ -3,152 +3,152 @@
     "code": "8439",
     "name": "東京センチュリー",
     "sector": "その他金融業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2645.5,
-    "min_s_kabu_yen": 2646,
-    "unit_lot_yen": 264550,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2676.0,
+    "min_s_kabu_yen": 2676,
+    "unit_lot_yen": 267600,
     "dps_yen": 96.0,
-    "dividend_yield_pct": 3.63,
-    "raw_annual_return_pct": 16.39,
-    "capped_annual_return_pct": 16.39,
-    "geometric_growth_pct": 12.56,
+    "dividend_yield_pct": 3.59,
+    "raw_annual_return_pct": 16.44,
+    "capped_annual_return_pct": 16.44,
+    "geometric_growth_pct": 12.61,
     "annual_volatility_pct": 27.66,
     "max_drawdown_pct": -35.11,
     "monthly_var_95_pct": -8.24,
     "sharpe_ratio": 0.55,
-    "quant_score": 65.1,
+    "quant_score": 64.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 125,
-        "nisa_required_capital_yen": 330688,
+        "nisa_required_capital_yen": 334500,
         "specific_required_shares": 157,
-        "specific_required_capital_yen": 415344
+        "specific_required_capital_yen": 420132
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 625,
-        "nisa_required_capital_yen": 1653438,
+        "nisa_required_capital_yen": 1672500,
         "specific_required_shares": 785,
-        "specific_required_capital_yen": 2076718
+        "specific_required_capital_yen": 2100660
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1250,
-        "nisa_required_capital_yen": 3306875,
+        "nisa_required_capital_yen": 3345000,
         "specific_required_shares": 1569,
-        "specific_required_capital_yen": 4150790
+        "specific_required_capital_yen": 4198644
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 9920625,
+        "nisa_required_capital_yen": 10035000,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 12452368
+        "specific_required_capital_yen": 12595932
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6250,
-        "nisa_required_capital_yen": 16534375,
+        "nisa_required_capital_yen": 16725000,
         "specific_required_shares": 7844,
-        "specific_required_capital_yen": 20751302
+        "specific_required_capital_yen": 20990544
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131140,
-        "upper_90_yen": 169365,
-        "lower_10_yen": 102130
+        "median_yen": 131147,
+        "upper_90_yen": 169378,
+        "lower_10_yen": 102134
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285327,
-        "upper_90_yen": 409005,
-        "lower_10_yen": 201504
+        "median_yen": 285357,
+        "upper_90_yen": 409062,
+        "lower_10_yen": 201520
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 466608,
-        "upper_90_yen": 728360,
-        "lower_10_yen": 304515
+        "median_yen": 466685,
+        "upper_90_yen": 728509,
+        "lower_10_yen": 304553
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 679748,
-        "upper_90_yen": 1144141,
-        "lower_10_yen": 413856
+        "median_yen": 679899,
+        "upper_90_yen": 1144454,
+        "lower_10_yen": 413927
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 930343,
-        "upper_90_yen": 1678106,
-        "lower_10_yen": 531530
+        "median_yen": 930607,
+        "upper_90_yen": 1678684,
+        "lower_10_yen": 531648
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1224977,
-        "upper_90_yen": 2357500,
-        "lower_10_yen": 659364
+        "median_yen": 1225401,
+        "upper_90_yen": 2358486,
+        "lower_10_yen": 659546
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1571388,
-        "upper_90_yen": 3216022,
-        "lower_10_yen": 799195
+        "median_yen": 1572036,
+        "upper_90_yen": 3217613,
+        "lower_10_yen": 799459
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1978675,
-        "upper_90_yen": 4295134,
-        "lower_10_yen": 952969
+        "median_yen": 1979626,
+        "upper_90_yen": 4297596,
+        "lower_10_yen": 953338
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2457536,
-        "upper_90_yen": 5645699,
-        "lower_10_yen": 1122808
+        "median_yen": 2458891,
+        "upper_90_yen": 5649391,
+        "lower_10_yen": 1123308
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3020550,
-        "upper_90_yen": 7329995,
-        "lower_10_yen": 1311059
+        "median_yen": 3022434,
+        "upper_90_yen": 7335391,
+        "lower_10_yen": 1311723
       }
     ]
   },
   "seo": {
     "seo_title": "東京センチュリー(8439)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東京センチュリー(8439)を1株(2,646円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東京センチュリー(8439)を1株(2,676円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,646円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.66%、幾何成長率は12.56%",
-      "新NISAで月1万円の配当金を得るには1,250株（約3,306,875円）が必要"
+      "最小2,676円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.66%、幾何成長率は12.61%",
+      "新NISAで月1万円の配当金を得るには1,250株（約3,345,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "東京センチュリーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,646円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,020,550円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり96.0円（利回り3.63%）です。月次95%VaR（最大想定損失率）は-8.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東京センチュリーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,676円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,022,434円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり96.0円（利回り3.59%）です。月次95%VaR（最大想定損失率）は-8.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東京センチュリーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,646円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,676円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,250株（元本目安：約3,306,875円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,250株（元本目安：約3,345,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2645.5
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2676.0
   }
 }

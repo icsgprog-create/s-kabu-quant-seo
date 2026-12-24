@@ -3,152 +3,152 @@
     "code": "7115",
     "name": "アルファパーチェス",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1224.0,
-    "min_s_kabu_yen": 1224,
-    "unit_lot_yen": 122400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1235.0,
+    "min_s_kabu_yen": 1235,
+    "unit_lot_yen": 123500,
     "dps_yen": 37.0,
-    "dividend_yield_pct": 3.02,
-    "raw_annual_return_pct": 15.03,
-    "capped_annual_return_pct": 15.03,
-    "geometric_growth_pct": 4.62,
-    "annual_volatility_pct": 45.63,
+    "dividend_yield_pct": 3.0,
+    "raw_annual_return_pct": 15.24,
+    "capped_annual_return_pct": 15.24,
+    "geometric_growth_pct": 4.84,
+    "annual_volatility_pct": 45.61,
     "max_drawdown_pct": -70.86,
-    "monthly_var_95_pct": -17.65,
+    "monthly_var_95_pct": -17.63,
     "sharpe_ratio": 0.15,
-    "quant_score": 32.8,
+    "quant_score": 32.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 325,
-        "nisa_required_capital_yen": 397800,
+        "nisa_required_capital_yen": 401375,
         "specific_required_shares": 408,
-        "specific_required_capital_yen": 499392
+        "specific_required_capital_yen": 503880
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1622,
-        "nisa_required_capital_yen": 1985328,
+        "nisa_required_capital_yen": 2003170,
         "specific_required_shares": 2036,
-        "specific_required_capital_yen": 2492064
+        "specific_required_capital_yen": 2514460
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 3970656,
+        "nisa_required_capital_yen": 4006340,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 4982904
+        "specific_required_capital_yen": 5027685
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9730,
-        "nisa_required_capital_yen": 11909520,
+        "nisa_required_capital_yen": 12016550,
         "specific_required_shares": 12211,
-        "specific_required_capital_yen": 14946264
+        "specific_required_capital_yen": 15080585
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16217,
-        "nisa_required_capital_yen": 19849608,
+        "nisa_required_capital_yen": 20027995,
         "specific_required_shares": 20351,
-        "specific_required_capital_yen": 24909624
+        "specific_required_capital_yen": 25133485
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125104,
-        "upper_90_yen": 190775,
-        "lower_10_yen": 83347
+        "median_yen": 125236,
+        "upper_90_yen": 190950,
+        "lower_10_yen": 83445
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 260148,
-        "upper_90_yen": 470068,
-        "lower_10_yen": 148949
+        "median_yen": 260682,
+        "upper_90_yen": 470989,
+        "lower_10_yen": 149261
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 405923,
-        "upper_90_yen": 840761,
-        "lower_10_yen": 206435
+        "median_yen": 407172,
+        "upper_90_yen": 843347,
+        "lower_10_yen": 207053
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 563279,
-        "upper_90_yen": 1314220,
-        "lower_10_yen": 258838
+        "median_yen": 565604,
+        "upper_90_yen": 1319808,
+        "lower_10_yen": 259840
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 733138,
-        "upper_90_yen": 1905436,
-        "lower_10_yen": 307715
+        "median_yen": 736953,
+        "upper_90_yen": 1915874,
+        "lower_10_yen": 309174
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 916493,
-        "upper_90_yen": 2632455,
-        "lower_10_yen": 354017
+        "median_yen": 922273,
+        "upper_90_yen": 2650219,
+        "lower_10_yen": 356001
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1114417,
-        "upper_90_yen": 3516408,
-        "lower_10_yen": 398381
+        "median_yen": 1122701,
+        "upper_90_yen": 3544744,
+        "lower_10_yen": 400958
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1328066,
-        "upper_90_yen": 4581758,
-        "lower_10_yen": 441267
+        "median_yen": 1339470,
+        "upper_90_yen": 4624851,
+        "lower_10_yen": 444503
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1558691,
-        "upper_90_yen": 5856658,
-        "lower_10_yen": 483021
+        "median_yen": 1573913,
+        "upper_90_yen": 5919831,
+        "lower_10_yen": 486981
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1807640,
-        "upper_90_yen": 7373384,
-        "lower_10_yen": 523913
+        "median_yen": 1827469,
+        "upper_90_yen": 7463337,
+        "lower_10_yen": 528665
       }
     ]
   },
   "seo": {
     "seo_title": "アルファパーチェス(7115)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アルファパーチェス(7115)を1株(1,224円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アルファパーチェス(7115)を1株(1,235円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,224円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.63%、幾何成長率は4.62%",
-      "新NISAで月1万円の配当金を得るには3,244株（約3,970,656円）が必要"
+      "最小1,235円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.61%、幾何成長率は4.84%",
+      "新NISAで月1万円の配当金を得るには3,244株（約4,006,340円）が必要"
     ],
-    "accumulation_strategy_analysis": "アルファパーチェスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,224円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,807,640円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり37.0円（利回り3.02%）です。月次95%VaR（最大想定損失率）は-17.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アルファパーチェスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,235円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,827,469円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり37.0円（利回り3.0%）です。月次95%VaR（最大想定損失率）は-17.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アルファパーチェスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,224円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,235円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,244株（元本目安：約3,970,656円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,244株（元本目安：約4,006,340円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1224.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1235.0
   }
 }

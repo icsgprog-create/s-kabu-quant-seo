@@ -3,152 +3,152 @@
     "code": "4021",
     "name": "日産化学",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 6456.0,
-    "min_s_kabu_yen": 6456,
-    "unit_lot_yen": 645600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 6505.0,
+    "min_s_kabu_yen": 6505,
+    "unit_lot_yen": 650500,
     "dps_yen": 210.0,
-    "dividend_yield_pct": 3.25,
-    "raw_annual_return_pct": 2.08,
-    "capped_annual_return_pct": 2.08,
-    "geometric_growth_pct": -2.0,
-    "annual_volatility_pct": 28.54,
+    "dividend_yield_pct": 3.23,
+    "raw_annual_return_pct": 2.2,
+    "capped_annual_return_pct": 2.2,
+    "geometric_growth_pct": -1.87,
+    "annual_volatility_pct": 28.55,
     "max_drawdown_pct": -43.78,
     "monthly_var_95_pct": -14.47,
     "sharpe_ratio": 0.01,
-    "quant_score": 47.7,
+    "quant_score": 47.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 58,
-        "nisa_required_capital_yen": 374448,
+        "nisa_required_capital_yen": 377290,
         "specific_required_shares": 72,
-        "specific_required_capital_yen": 464832
+        "specific_required_capital_yen": 468360
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 286,
-        "nisa_required_capital_yen": 1846416,
+        "nisa_required_capital_yen": 1860430,
         "specific_required_shares": 359,
-        "specific_required_capital_yen": 2317704
+        "specific_required_capital_yen": 2335295
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 572,
-        "nisa_required_capital_yen": 3692832,
+        "nisa_required_capital_yen": 3720860,
         "specific_required_shares": 718,
-        "specific_required_capital_yen": 4635408
+        "specific_required_capital_yen": 4670590
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 11072040,
+        "nisa_required_capital_yen": 11156075,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 13893312
+        "specific_required_capital_yen": 13998760
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 18451248,
+        "nisa_required_capital_yen": 18591290,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 23151216
+        "specific_required_capital_yen": 23326930
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120821,
-        "upper_90_yen": 156815,
-        "lower_10_yen": 93670
+        "median_yen": 120885,
+        "upper_90_yen": 156903,
+        "lower_10_yen": 93716
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 243171,
-        "upper_90_yen": 349324,
-        "lower_10_yen": 171572
+        "median_yen": 243418,
+        "upper_90_yen": 349709,
+        "lower_10_yen": 171731
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 367069,
-        "upper_90_yen": 571261,
-        "lower_10_yen": 240815
+        "median_yen": 367622,
+        "upper_90_yen": 572205,
+        "lower_10_yen": 241142
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 492535,
-        "upper_90_yen": 820996,
-        "lower_10_yen": 303899
+        "median_yen": 493520,
+        "upper_90_yen": 822812,
+        "lower_10_yen": 304439
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 619589,
-        "upper_90_yen": 1098050,
-        "lower_10_yen": 362200
+        "median_yen": 621134,
+        "upper_90_yen": 1101105,
+        "lower_10_yen": 362994
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 748251,
-        "upper_90_yen": 1402462,
-        "lower_10_yen": 416607
+        "median_yen": 750489,
+        "upper_90_yen": 1407177,
+        "lower_10_yen": 417691
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 878541,
-        "upper_90_yen": 1734570,
-        "lower_10_yen": 467743
+        "median_yen": 881608,
+        "upper_90_yen": 1741420,
+        "lower_10_yen": 469149
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1010480,
-        "upper_90_yen": 2094897,
-        "lower_10_yen": 516072
+        "median_yen": 1014515,
+        "upper_90_yen": 2104418,
+        "lower_10_yen": 517829
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1144089,
-        "upper_90_yen": 2484110,
-        "lower_10_yen": 561952
+        "median_yen": 1149235,
+        "upper_90_yen": 2496897,
+        "lower_10_yen": 564086
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1279388,
-        "upper_90_yen": 2902979,
-        "lower_10_yen": 605668
+        "median_yen": 1285791,
+        "upper_90_yen": 2919692,
+        "lower_10_yen": 608205
       }
     ]
   },
   "seo": {
     "seo_title": "日産化学(4021)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日産化学(4021)を1株(6,456円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日産化学(4021)を1株(6,505円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,456円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.54%、幾何成長率は-2.0%",
-      "新NISAで月1万円の配当金を得るには572株（約3,692,832円）が必要"
+      "最小6,505円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.55%、幾何成長率は-1.87%",
+      "新NISAで月1万円の配当金を得るには572株（約3,720,860円）が必要"
     ],
-    "accumulation_strategy_analysis": "日産化学は単元未満株（S株・かぶミニ等）を利用することで1株（約6,456円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,279,388円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり210.0円（利回り3.25%）です。月次95%VaR（最大想定損失率）は-14.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日産化学は単元未満株（S株・かぶミニ等）を利用することで1株（約6,505円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,285,791円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり210.0円（利回り3.23%）です。月次95%VaR（最大想定損失率）は-14.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日産化学は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,456円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,505円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、572株（元本目安：約3,692,832円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、572株（元本目安：約3,720,860円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 6456.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 6505.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3494",
     "name": "マリオン",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 344.0,
-    "min_s_kabu_yen": 344,
-    "unit_lot_yen": 34400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 342.0,
+    "min_s_kabu_yen": 342,
+    "unit_lot_yen": 34200,
     "dps_yen": 7.0,
-    "dividend_yield_pct": 2.03,
-    "raw_annual_return_pct": 10.85,
-    "capped_annual_return_pct": 10.85,
-    "geometric_growth_pct": -6.79,
-    "annual_volatility_pct": 59.4,
+    "dividend_yield_pct": 2.05,
+    "raw_annual_return_pct": 11.64,
+    "capped_annual_return_pct": 11.64,
+    "geometric_growth_pct": -5.98,
+    "annual_volatility_pct": 59.37,
     "max_drawdown_pct": -62.16,
     "monthly_var_95_pct": -13.95,
-    "sharpe_ratio": -0.1,
-    "quant_score": 18.9,
+    "sharpe_ratio": -0.08,
+    "quant_score": 19.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 589960,
+        "nisa_required_capital_yen": 586530,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 740288
+        "specific_required_capital_yen": 735984
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 2948768,
+        "nisa_required_capital_yen": 2931624,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 3700408
+        "specific_required_capital_yen": 3678894
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 5897192,
+        "nisa_required_capital_yen": 5862906,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 7400816
+        "specific_required_capital_yen": 7357788
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 17691576,
+        "nisa_required_capital_yen": 17588718,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 22201760
+        "specific_required_capital_yen": 22072680
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 29485960,
+        "nisa_required_capital_yen": 29314530,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 37003048
+        "specific_required_capital_yen": 36787914
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116959,
-        "upper_90_yen": 202041,
-        "lower_10_yen": 69562
+        "median_yen": 117478,
+        "upper_90_yen": 202946,
+        "lower_10_yen": 69863
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 228487,
-        "upper_90_yen": 488624,
-        "lower_10_yen": 113309
+        "median_yen": 230423,
+        "upper_90_yen": 493075,
+        "lower_10_yen": 114182
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 334834,
-        "upper_90_yen": 846379,
-        "lower_10_yen": 145073
+        "median_yen": 339012,
+        "upper_90_yen": 858171,
+        "lower_10_yen": 146632
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 436243,
-        "upper_90_yen": 1271143,
-        "lower_10_yen": 169366
+        "median_yen": 443412,
+        "upper_90_yen": 1295160,
+        "lower_10_yen": 171659
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 532942,
-        "upper_90_yen": 1760828,
-        "lower_10_yen": 188511
+        "median_yen": 543785,
+        "upper_90_yen": 1803033,
+        "lower_10_yen": 191548
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 625149,
-        "upper_90_yen": 2314170,
-        "lower_10_yen": 203910
+        "median_yen": 640286,
+        "upper_90_yen": 2381598,
+        "lower_10_yen": 207679
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 713075,
-        "upper_90_yen": 2930282,
-        "lower_10_yen": 216481
+        "median_yen": 733064,
+        "upper_90_yen": 3031044,
+        "lower_10_yen": 220957
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 796917,
-        "upper_90_yen": 3608462,
-        "lower_10_yen": 226863
+        "median_yen": 822263,
+        "upper_90_yen": 3751751,
+        "lower_10_yen": 232015
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 876865,
-        "upper_90_yen": 4348093,
-        "lower_10_yen": 235517
+        "median_yen": 908022,
+        "upper_90_yen": 4544181,
+        "lower_10_yen": 241309
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 953100,
-        "upper_90_yen": 5148590,
-        "lower_10_yen": 242786
+        "median_yen": 990472,
+        "upper_90_yen": 5408830,
+        "lower_10_yen": 249181
       }
     ]
   },
   "seo": {
     "seo_title": "マリオン(3494)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マリオン(3494)を1株(344円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マリオン(3494)を1株(342円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小344円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは59.4%、幾何成長率は-6.79%",
-      "新NISAで月1万円の配当金を得るには17,143株（約5,897,192円）が必要"
+      "最小342円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは59.37%、幾何成長率は-5.98%",
+      "新NISAで月1万円の配当金を得るには17,143株（約5,862,906円）が必要"
     ],
-    "accumulation_strategy_analysis": "マリオンは単元未満株（S株・かぶミニ等）を利用することで1株（約344円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は953,100円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り2.03%）です。月次95%VaR（最大想定損失率）は-13.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "マリオンは単元未満株（S株・かぶミニ等）を利用することで1株（約342円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は990,472円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-13.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マリオンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約344円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約342円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約5,897,192円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約5,862,906円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 344.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 342.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4574",
     "name": "大幸薬品",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 230.0,
-    "min_s_kabu_yen": 230,
-    "unit_lot_yen": 23000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 233.0,
+    "min_s_kabu_yen": 233,
+    "unit_lot_yen": 23300,
     "dps_yen": 3.3,
-    "dividend_yield_pct": 1.43,
-    "raw_annual_return_pct": -22.49,
+    "dividend_yield_pct": 1.42,
+    "raw_annual_return_pct": -22.98,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -22.58,
-    "annual_volatility_pct": 38.94,
+    "geometric_growth_pct": -22.57,
+    "annual_volatility_pct": 38.9,
     "max_drawdown_pct": -72.09,
-    "monthly_var_95_pct": -15.31,
+    "monthly_var_95_pct": -15.25,
     "sharpe_ratio": -0.57,
-    "quant_score": 17.5,
+    "quant_score": 17.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 3637,
-        "nisa_required_capital_yen": 836510,
+        "nisa_required_capital_yen": 847421,
         "specific_required_shares": 4564,
-        "specific_required_capital_yen": 1049720
+        "specific_required_capital_yen": 1063412
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 18182,
-        "nisa_required_capital_yen": 4181860,
+        "nisa_required_capital_yen": 4236406,
         "specific_required_shares": 22818,
-        "specific_required_capital_yen": 5248140
+        "specific_required_capital_yen": 5316594
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 36364,
-        "nisa_required_capital_yen": 8363720,
+        "nisa_required_capital_yen": 8472812,
         "specific_required_shares": 45635,
-        "specific_required_capital_yen": 10496050
+        "specific_required_capital_yen": 10632955
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 109091,
-        "nisa_required_capital_yen": 25090930,
+        "nisa_required_capital_yen": 25418203,
         "specific_required_shares": 136903,
-        "specific_required_capital_yen": 31487690
+        "specific_required_capital_yen": 31898399
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 181819,
-        "nisa_required_capital_yen": 41818370,
+        "nisa_required_capital_yen": 42363827,
         "specific_required_shares": 228172,
-        "specific_required_capital_yen": 52479560
+        "specific_required_capital_yen": 53164076
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107211,
-        "upper_90_yen": 152203,
-        "lower_10_yen": 76412
+        "median_yen": 107208,
+        "upper_90_yen": 152153,
+        "lower_10_yen": 76431
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 193989,
-        "upper_90_yen": 312707,
-        "lower_10_yen": 123489
+        "median_yen": 193978,
+        "upper_90_yen": 312560,
+        "lower_10_yen": 123528
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 264227,
-        "upper_90_yen": 467860,
-        "lower_10_yen": 155351
+        "median_yen": 264206,
+        "upper_90_yen": 467587,
+        "lower_10_yen": 155406
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 321078,
-        "upper_90_yen": 612918,
-        "lower_10_yen": 177665
+        "median_yen": 321045,
+        "upper_90_yen": 612502,
+        "lower_10_yen": 177733
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 367094,
-        "upper_90_yen": 745922,
-        "lower_10_yen": 193603
+        "median_yen": 367049,
+        "upper_90_yen": 745353,
+        "lower_10_yen": 193681
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 404339,
-        "upper_90_yen": 866273,
-        "lower_10_yen": 205140
+        "median_yen": 404282,
+        "upper_90_yen": 865547,
+        "lower_10_yen": 205226
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 434486,
-        "upper_90_yen": 974119,
-        "lower_10_yen": 213574
+        "median_yen": 434417,
+        "upper_90_yen": 973238,
+        "lower_10_yen": 213665
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 458886,
-        "upper_90_yen": 1070033,
-        "lower_10_yen": 219785
+        "median_yen": 458807,
+        "upper_90_yen": 1069001,
+        "lower_10_yen": 219881
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 478636,
-        "upper_90_yen": 1154819,
-        "lower_10_yen": 224389
+        "median_yen": 478547,
+        "upper_90_yen": 1153641,
+        "lower_10_yen": 224488
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 494622,
-        "upper_90_yen": 1229390,
-        "lower_10_yen": 227818
+        "median_yen": 494524,
+        "upper_90_yen": 1228075,
+        "lower_10_yen": 227919
       }
     ]
   },
   "seo": {
     "seo_title": "大幸薬品(4574)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大幸薬品(4574)を1株(230円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大幸薬品(4574)を1株(233円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小230円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.94%、幾何成長率は-22.58%",
-      "新NISAで月1万円の配当金を得るには36,364株（約8,363,720円）が必要"
+      "最小233円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは38.9%、幾何成長率は-22.57%",
+      "新NISAで月1万円の配当金を得るには36,364株（約8,472,812円）が必要"
     ],
-    "accumulation_strategy_analysis": "大幸薬品は単元未満株（S株・かぶミニ等）を利用することで1株（約230円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は494,622円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.3円（利回り1.43%）です。月次95%VaR（最大想定損失率）は-15.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大幸薬品は単元未満株（S株・かぶミニ等）を利用することで1株（約233円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は494,524円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.3円（利回り1.42%）です。月次95%VaR（最大想定損失率）は-15.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大幸薬品は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約230円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約233円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、36,364株（元本目安：約8,363,720円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、36,364株（元本目安：約8,472,812円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 230.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 233.0
   }
 }

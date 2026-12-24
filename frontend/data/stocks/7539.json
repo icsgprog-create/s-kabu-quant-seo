@@ -3,152 +3,153 @@
     "code": "7539",
     "name": "アイナボホールディングス",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 751.0,
-    "min_s_kabu_yen": 751,
-    "unit_lot_yen": 75100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 752.0,
+    "min_s_kabu_yen": 752,
+    "unit_lot_yen": 75200,
     "dps_yen": 30.0,
     "dividend_yield_pct": 3.99,
-    "raw_annual_return_pct": 11.38,
-    "capped_annual_return_pct": 11.38,
-    "geometric_growth_pct": 9.44,
+    "raw_annual_return_pct": 11.57,
+    "capped_annual_return_pct": 11.57,
+    "geometric_growth_pct": 9.62,
     "annual_volatility_pct": 19.73,
     "max_drawdown_pct": -28.14,
     "monthly_var_95_pct": -7.6,
-    "sharpe_ratio": 0.63,
-    "quant_score": 78.0,
+    "sharpe_ratio": 0.64,
+    "quant_score": 78.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 300400,
+        "nisa_required_capital_yen": 300800,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 377002
+        "specific_required_capital_yen": 377504
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 1502000,
+        "nisa_required_capital_yen": 1504000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 1885010
+        "specific_required_capital_yen": 1887520
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 3004000,
+        "nisa_required_capital_yen": 3008000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 3770020
+        "specific_required_capital_yen": 3775040
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 9012000,
+        "nisa_required_capital_yen": 9024000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 11310060
+        "specific_required_capital_yen": 11325120
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 15020000,
+        "nisa_required_capital_yen": 15040000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 18849349
+        "specific_required_capital_yen": 18874448
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129151,
-        "upper_90_yen": 154852,
-        "lower_10_yen": 108034
+        "median_yen": 129278,
+        "upper_90_yen": 155004,
+        "lower_10_yen": 108141
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276867,
-        "upper_90_yen": 357096,
-        "lower_10_yen": 216017
+        "median_yen": 277403,
+        "upper_90_yen": 357799,
+        "lower_10_yen": 216426
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 445815,
-        "upper_90_yen": 610066,
-        "lower_10_yen": 328909
+        "median_yen": 447120,
+        "upper_90_yen": 611906,
+        "lower_10_yen": 329839
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 639047,
-        "upper_90_yen": 921246,
-        "lower_10_yen": 448945
+        "median_yen": 641577,
+        "upper_90_yen": 925037,
+        "lower_10_yen": 450645
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 860055,
-        "upper_90_yen": 1300304,
-        "lower_10_yen": 577840
+        "median_yen": 864382,
+        "upper_90_yen": 1307145,
+        "lower_10_yen": 580599
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1112830,
-        "upper_90_yen": 1758986,
-        "lower_10_yen": 717175
+        "median_yen": 1119667,
+        "upper_90_yen": 1770336,
+        "lower_10_yen": 721330
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1401938,
-        "upper_90_yen": 2311305,
-        "lower_10_yen": 868537
+        "median_yen": 1412166,
+        "upper_90_yen": 2329074,
+        "lower_10_yen": 874484
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1732603,
-        "upper_90_yen": 2973851,
-        "lower_10_yen": 1033595
+        "median_yen": 1747304,
+        "upper_90_yen": 3000507,
+        "lower_10_yen": 1041794
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2110797,
-        "upper_90_yen": 3766187,
-        "lower_10_yen": 1214141
+        "median_yen": 2131297,
+        "upper_90_yen": 3804894,
+        "lower_10_yen": 1225130
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2543353,
-        "upper_90_yen": 4711333,
-        "lower_10_yen": 1412132
+        "median_yen": 2571266,
+        "upper_90_yen": 4766116,
+        "lower_10_yen": 1426541
       }
     ]
   },
   "seo": {
-    "seo_title": "アイナボホールディングス(7539)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アイナボホールディングス(7539)を1株(751円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7539",
+    "seo_title": "アイナボHD(7539)の配当利回り3.99%・1株積立データと新NISA活用法",
+    "meta_description": "アイナボホールディングス(7539)を定量評価。最低投資額752円、利回り3.99%、幾何成長率9.62%、月次VaR-7.60%。新NISAでの少額積立特性を分析。",
     "summary_points": [
-      "最小751円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.73%、幾何成長率は9.44%",
-      "新NISAで月1万円の配当金を得るには4,000株（約3,004,000円）が必要"
+      "1株約752円と非常に小額から積立開始が可能",
+      "配当利回りは3.99%（DPS 30.0円）と安定した還元水準",
+      "年率ボラティリティ19.73%、幾何成長率9.62%と堅調なトラックレコード"
     ],
-    "accumulation_strategy_analysis": "アイナボホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約751円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,543,353円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り3.99%）です。月次95%VaR（最大想定損失率）は-7.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アイナボホールディングスは最低投資単価が約752円と3桁台にあり、毎月ワンコイン感覚で新NISA積立を実行できる利便性があります。幾何平均成長率は9.62%、年率ボラティリティは19.73%と、極端な振れ幅を避けながら堅実な資産形成を志向する長期投資家に適したバランスを有しています。",
+    "dividend_and_risk_commentary": "配当利回りは約3.99%であり、手堅いインカムゲインを享受できます。10年シミュレーション中央値は2,571,266円です。住宅関連市場の動向が売上に影響するため、月次VaR-7.60%が示すような調整局面を想定した分散保有が推奨されます。",
     "faqs": [
       {
-        "question": "アイナボホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約751円から購入可能です。"
+        "question": "アイナボHDの最低投資金額はいくらですか？",
+        "answer": "1株単位で約752円から購入することができます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約3,004,000円）が必要です。"
+        "question": "新NISAで月1万円の配当金を得るにはいくら必要？",
+        "answer": "年間12万円の配当には約4,000株が必要で、約3,008,000円の元本が必要となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 751.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 752.0
   }
 }

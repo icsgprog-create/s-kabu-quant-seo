@@ -3,152 +3,152 @@
     "code": "6407",
     "name": "ＣＫＤ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4225.0,
-    "min_s_kabu_yen": 4225,
-    "unit_lot_yen": 422500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4266.0,
+    "min_s_kabu_yen": 4266,
+    "unit_lot_yen": 426600,
     "dps_yen": 125.0,
-    "dividend_yield_pct": 2.96,
-    "raw_annual_return_pct": 15.01,
-    "capped_annual_return_pct": 15.01,
-    "geometric_growth_pct": 4.13,
+    "dividend_yield_pct": 2.93,
+    "raw_annual_return_pct": 14.98,
+    "capped_annual_return_pct": 14.98,
+    "geometric_growth_pct": 4.1,
     "annual_volatility_pct": 46.66,
     "max_drawdown_pct": -55.7,
     "monthly_var_95_pct": -19.41,
     "sharpe_ratio": 0.13,
-    "quant_score": 31.9,
+    "quant_score": 31.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 96,
-        "nisa_required_capital_yen": 405600,
+        "nisa_required_capital_yen": 409536,
         "specific_required_shares": 121,
-        "specific_required_capital_yen": 511225
+        "specific_required_capital_yen": 516186
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 2028000,
+        "nisa_required_capital_yen": 2047680,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 2547675
+        "specific_required_capital_yen": 2572398
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 960,
-        "nisa_required_capital_yen": 4056000,
+        "nisa_required_capital_yen": 4095360,
         "specific_required_shares": 1205,
-        "specific_required_capital_yen": 5091125
+        "specific_required_capital_yen": 5140530
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2880,
-        "nisa_required_capital_yen": 12168000,
+        "nisa_required_capital_yen": 12286080,
         "specific_required_shares": 3615,
-        "specific_required_capital_yen": 15273375
+        "specific_required_capital_yen": 15421590
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 20280000,
+        "nisa_required_capital_yen": 20476800,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 25451400
+        "specific_required_capital_yen": 25698384
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124721,
-        "upper_90_yen": 192000,
-        "lower_10_yen": 82368
+        "median_yen": 124682,
+        "upper_90_yen": 191936,
+        "lower_10_yen": 82345
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 258599,
-        "upper_90_yen": 473432,
-        "lower_10_yen": 146366
+        "median_yen": 258444,
+        "upper_90_yen": 473117,
+        "lower_10_yen": 146288
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 402307,
-        "upper_90_yen": 846608,
-        "lower_10_yen": 201869
+        "median_yen": 401946,
+        "upper_90_yen": 845752,
+        "lower_10_yen": 201713
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 556566,
-        "upper_90_yen": 1322376,
-        "lower_10_yen": 251989
+        "median_yen": 555898,
+        "upper_90_yen": 1320562,
+        "lower_10_yen": 251735
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 722152,
-        "upper_90_yen": 1915100,
-        "lower_10_yen": 298323
+        "median_yen": 721061,
+        "upper_90_yen": 1911758,
+        "lower_10_yen": 297952
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 899895,
-        "upper_90_yen": 2642031,
-        "lower_10_yen": 341842
+        "median_yen": 898251,
+        "upper_90_yen": 2636408,
+        "lower_10_yen": 341335
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1090689,
-        "upper_90_yen": 3523297,
-        "lower_10_yen": 383195
+        "median_yen": 1088344,
+        "upper_90_yen": 3514415,
+        "lower_10_yen": 382538
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1295491,
-        "upper_90_yen": 4582101,
-        "lower_10_yen": 422849
+        "median_yen": 1292279,
+        "upper_90_yen": 4568708,
+        "lower_10_yen": 422025
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1515331,
-        "upper_90_yen": 5845015,
-        "lower_10_yen": 461150
+        "median_yen": 1511064,
+        "upper_90_yen": 5825535,
+        "lower_10_yen": 460143
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1751312,
-        "upper_90_yen": 7342366,
-        "lower_10_yen": 498369
+        "median_yen": 1745782,
+        "upper_90_yen": 7314828,
+        "lower_10_yen": 497164
       }
     ]
   },
   "seo": {
     "seo_title": "ＣＫＤ(6407)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＣＫＤ(6407)を1株(4,225円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＣＫＤ(6407)を1株(4,266円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,225円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.66%、幾何成長率は4.13%",
-      "新NISAで月1万円の配当金を得るには960株（約4,056,000円）が必要"
+      "最小4,266円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは46.66%、幾何成長率は4.1%",
+      "新NISAで月1万円の配当金を得るには960株（約4,095,360円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＣＫＤは単元未満株（S株・かぶミニ等）を利用することで1株（約4,225円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,751,312円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり125.0円（利回り2.96%）です。月次95%VaR（最大想定損失率）は-19.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＣＫＤは単元未満株（S株・かぶミニ等）を利用することで1株（約4,266円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,745,782円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり125.0円（利回り2.93%）です。月次95%VaR（最大想定損失率）は-19.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＣＫＤは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,225円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,266円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、960株（元本目安：約4,056,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、960株（元本目安：約4,095,360円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4225.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4266.0
   }
 }

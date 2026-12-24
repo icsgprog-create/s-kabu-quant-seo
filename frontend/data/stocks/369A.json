@@ -3,152 +3,152 @@
     "code": "369A",
     "name": "エータイ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2228.0,
-    "min_s_kabu_yen": 2228,
-    "unit_lot_yen": 222800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2240.0,
+    "min_s_kabu_yen": 2240,
+    "unit_lot_yen": 224000,
     "dps_yen": 67.0,
-    "dividend_yield_pct": 3.01,
-    "raw_annual_return_pct": -7.68,
-    "capped_annual_return_pct": -7.68,
-    "geometric_growth_pct": -18.37,
-    "annual_volatility_pct": 46.22,
+    "dividend_yield_pct": 2.99,
+    "raw_annual_return_pct": -7.3,
+    "capped_annual_return_pct": -7.3,
+    "geometric_growth_pct": -17.96,
+    "annual_volatility_pct": 46.16,
     "max_drawdown_pct": -49.55,
-    "monthly_var_95_pct": -18.26,
+    "monthly_var_95_pct": -18.2,
     "sharpe_ratio": -0.35,
-    "quant_score": 24.1,
+    "quant_score": 23.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 180,
-        "nisa_required_capital_yen": 401040,
+        "nisa_required_capital_yen": 403200,
         "specific_required_shares": 225,
-        "specific_required_capital_yen": 501300
+        "specific_required_capital_yen": 504000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 896,
-        "nisa_required_capital_yen": 1996288,
+        "nisa_required_capital_yen": 2007040,
         "specific_required_shares": 1124,
-        "specific_required_capital_yen": 2504272
+        "specific_required_capital_yen": 2517760
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1792,
-        "nisa_required_capital_yen": 3992576,
+        "nisa_required_capital_yen": 4014080,
         "specific_required_shares": 2248,
-        "specific_required_capital_yen": 5008544
+        "specific_required_capital_yen": 5035520
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5374,
-        "nisa_required_capital_yen": 11973272,
+        "nisa_required_capital_yen": 12037760,
         "specific_required_shares": 6743,
-        "specific_required_capital_yen": 15023404
+        "specific_required_capital_yen": 15104320
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8956,
-        "nisa_required_capital_yen": 19953968,
+        "nisa_required_capital_yen": 20061440,
         "specific_required_shares": 11239,
-        "specific_required_capital_yen": 25040492
+        "specific_required_capital_yen": 25175360
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110528,
-        "upper_90_yen": 168105,
-        "lower_10_yen": 73880
+        "median_yen": 110759,
+        "upper_90_yen": 168385,
+        "lower_10_yen": 74063
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 205318,
-        "upper_90_yen": 365113,
-        "lower_10_yen": 119708
+        "median_yen": 206123,
+        "upper_90_yen": 366409,
+        "lower_10_yen": 120209
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 286612,
-        "upper_90_yen": 573625,
-        "lower_10_yen": 151494
+        "median_yen": 288233,
+        "upper_90_yen": 576762,
+        "lower_10_yen": 152351
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 356330,
-        "upper_90_yen": 785788,
-        "lower_10_yen": 174451
+        "median_yen": 358930,
+        "upper_90_yen": 791596,
+        "lower_10_yen": 175664
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 416122,
-        "upper_90_yen": 996746,
-        "lower_10_yen": 191425
+        "median_yen": 419801,
+        "upper_90_yen": 1006012,
+        "lower_10_yen": 192972
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 467400,
-        "upper_90_yen": 1203250,
-        "lower_10_yen": 204175
+        "median_yen": 472211,
+        "upper_90_yen": 1216693,
+        "lower_10_yen": 206027
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 511377,
-        "upper_90_yen": 1403077,
-        "lower_10_yen": 213864
+        "median_yen": 517336,
+        "upper_90_yen": 1421335,
+        "lower_10_yen": 215989
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 549092,
-        "upper_90_yen": 1594720,
-        "lower_10_yen": 221293
+        "median_yen": 556190,
+        "upper_90_yen": 1618343,
+        "lower_10_yen": 223659
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 581438,
-        "upper_90_yen": 1777193,
-        "lower_10_yen": 227031
+        "median_yen": 589643,
+        "upper_90_yen": 1806640,
+        "lower_10_yen": 229607
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 609177,
-        "upper_90_yen": 1949902,
-        "lower_10_yen": 231490
+        "median_yen": 618446,
+        "upper_90_yen": 1985542,
+        "lower_10_yen": 234248
       }
     ]
   },
   "seo": {
     "seo_title": "エータイ(369A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エータイ(369A)を1株(2,228円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エータイ(369A)を1株(2,240円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,228円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.22%、幾何成長率は-18.37%",
-      "新NISAで月1万円の配当金を得るには1,792株（約3,992,576円）が必要"
+      "最小2,240円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは46.16%、幾何成長率は-17.96%",
+      "新NISAで月1万円の配当金を得るには1,792株（約4,014,080円）が必要"
     ],
-    "accumulation_strategy_analysis": "エータイは単元未満株（S株・かぶミニ等）を利用することで1株（約2,228円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は609,177円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.0円（利回り3.01%）です。月次95%VaR（最大想定損失率）は-18.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エータイは単元未満株（S株・かぶミニ等）を利用することで1株（約2,240円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は618,446円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.0円（利回り2.99%）です。月次95%VaR（最大想定損失率）は-18.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エータイは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,228円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,240円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,792株（元本目安：約3,992,576円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,792株（元本目安：約4,014,080円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2228.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2240.0
   }
 }

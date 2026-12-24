@@ -3,152 +3,152 @@
     "code": "5947",
     "name": "リンナイ",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3468.0,
-    "min_s_kabu_yen": 3468,
-    "unit_lot_yen": 346800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3507.0,
+    "min_s_kabu_yen": 3507,
+    "unit_lot_yen": 350700,
     "dps_yen": 103.0,
-    "dividend_yield_pct": 2.97,
-    "raw_annual_return_pct": 2.11,
-    "capped_annual_return_pct": 2.11,
-    "geometric_growth_pct": -0.88,
+    "dividend_yield_pct": 2.94,
+    "raw_annual_return_pct": 2.45,
+    "capped_annual_return_pct": 2.45,
+    "geometric_growth_pct": -0.54,
     "annual_volatility_pct": 24.43,
     "max_drawdown_pct": -25.93,
     "monthly_var_95_pct": -10.32,
-    "sharpe_ratio": 0.04,
+    "sharpe_ratio": 0.06,
     "quant_score": 50.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 117,
-        "nisa_required_capital_yen": 405756,
+        "nisa_required_capital_yen": 410319,
         "specific_required_shares": 147,
-        "specific_required_capital_yen": 509796
+        "specific_required_capital_yen": 515529
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 583,
-        "nisa_required_capital_yen": 2021844,
+        "nisa_required_capital_yen": 2044581,
         "specific_required_shares": 732,
-        "specific_required_capital_yen": 2538576
+        "specific_required_capital_yen": 2567124
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1166,
-        "nisa_required_capital_yen": 4043688,
+        "nisa_required_capital_yen": 4089162,
         "specific_required_shares": 1463,
-        "specific_required_capital_yen": 5073684
+        "specific_required_capital_yen": 5130741
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3496,
-        "nisa_required_capital_yen": 12124128,
+        "nisa_required_capital_yen": 12260472,
         "specific_required_shares": 4387,
-        "specific_required_capital_yen": 15214116
+        "specific_required_capital_yen": 15385209
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5826,
-        "nisa_required_capital_yen": 20204568,
+        "nisa_required_capital_yen": 20431782,
         "specific_required_shares": 7311,
-        "specific_required_capital_yen": 25354548
+        "specific_required_capital_yen": 25639677
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121371,
-        "upper_90_yen": 151679,
-        "lower_10_yen": 97563
+        "median_yen": 121573,
+        "upper_90_yen": 151945,
+        "lower_10_yen": 97716
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245310,
-        "upper_90_yen": 334338,
-        "lower_10_yen": 181771
+        "median_yen": 246100,
+        "upper_90_yen": 335487,
+        "lower_10_yen": 182317
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371872,
-        "upper_90_yen": 542756,
-        "lower_10_yen": 258688
+        "median_yen": 373652,
+        "upper_90_yen": 545557,
+        "lower_10_yen": 259827
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 501112,
-        "upper_90_yen": 775680,
-        "lower_10_yen": 330439
+        "median_yen": 504303,
+        "upper_90_yen": 781049,
+        "lower_10_yen": 332353
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 633086,
-        "upper_90_yen": 1032847,
-        "lower_10_yen": 398196
+        "median_yen": 638127,
+        "upper_90_yen": 1041852,
+        "lower_10_yen": 401053
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 767853,
-        "upper_90_yen": 1314447,
-        "lower_10_yen": 462716
+        "median_yen": 775203,
+        "upper_90_yen": 1328313,
+        "lower_10_yen": 466669
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 905472,
-        "upper_90_yen": 1620935,
-        "lower_10_yen": 524529
+        "median_yen": 915609,
+        "upper_90_yen": 1641050,
+        "lower_10_yen": 529725
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1046003,
-        "upper_90_yen": 1952939,
-        "lower_10_yen": 584029
+        "median_yen": 1059425,
+        "upper_90_yen": 1980865,
+        "lower_10_yen": 590608
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1189507,
-        "upper_90_yen": 2311216,
-        "lower_10_yen": 641521
+        "median_yen": 1206736,
+        "upper_90_yen": 2348701,
+        "lower_10_yen": 649617
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1336048,
-        "upper_90_yen": 2696632,
-        "lower_10_yen": 697250
+        "median_yen": 1357625,
+        "upper_90_yen": 2745615,
+        "lower_10_yen": 706990
       }
     ]
   },
   "seo": {
     "seo_title": "リンナイ(5947)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "リンナイ(5947)を1株(3,468円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "リンナイ(5947)を1株(3,507円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,468円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.43%、幾何成長率は-0.88%",
-      "新NISAで月1万円の配当金を得るには1,166株（約4,043,688円）が必要"
+      "最小3,507円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.43%、幾何成長率は-0.54%",
+      "新NISAで月1万円の配当金を得るには1,166株（約4,089,162円）が必要"
     ],
-    "accumulation_strategy_analysis": "リンナイは単元未満株（S株・かぶミニ等）を利用することで1株（約3,468円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,336,048円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり103.0円（利回り2.97%）です。月次95%VaR（最大想定損失率）は-10.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "リンナイは単元未満株（S株・かぶミニ等）を利用することで1株（約3,507円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,357,625円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり103.0円（利回り2.94%）です。月次95%VaR（最大想定損失率）は-10.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "リンナイは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,468円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,507円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,166株（元本目安：約4,043,688円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,166株（元本目安：約4,089,162円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3468.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3507.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "9252",
     "name": "ラストワンマイル",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3990.0,
-    "min_s_kabu_yen": 3990,
-    "unit_lot_yen": 399000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3985.0,
+    "min_s_kabu_yen": 3985,
+    "unit_lot_yen": 398500,
     "dps_yen": 30.0,
     "dividend_yield_pct": 0.75,
-    "raw_annual_return_pct": 16.68,
-    "capped_annual_return_pct": 16.68,
-    "geometric_growth_pct": -4.07,
-    "annual_volatility_pct": 64.42,
+    "raw_annual_return_pct": 17.39,
+    "capped_annual_return_pct": 17.39,
+    "geometric_growth_pct": -3.35,
+    "annual_volatility_pct": 64.4,
     "max_drawdown_pct": -65.11,
-    "monthly_var_95_pct": -25.25,
-    "sharpe_ratio": -0.07,
-    "quant_score": 9.3,
+    "monthly_var_95_pct": -25.17,
+    "sharpe_ratio": -0.06,
+    "quant_score": 9.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 1596000,
+        "nisa_required_capital_yen": 1594000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 2002980
+        "specific_required_capital_yen": 2000470
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 7980000,
+        "nisa_required_capital_yen": 7970000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 10014900
+        "specific_required_capital_yen": 10002350
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 15960000,
+        "nisa_required_capital_yen": 15940000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 20029800
+        "specific_required_capital_yen": 20004700
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 47880000,
+        "nisa_required_capital_yen": 47820000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 60089400
+        "specific_required_capital_yen": 60014100
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 79800000,
+        "nisa_required_capital_yen": 79700000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 100145010
+        "specific_required_capital_yen": 100019515
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117867,
-        "upper_90_yen": 213640,
-        "lower_10_yen": 67126
+        "median_yen": 118330,
+        "upper_90_yen": 214512,
+        "lower_10_yen": 67377
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 231884,
-        "upper_90_yen": 531193,
-        "lower_10_yen": 108447
+        "median_yen": 233632,
+        "upper_90_yen": 535595,
+        "lower_10_yen": 109169
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 342179,
-        "upper_90_yen": 942508,
-        "lower_10_yen": 138188
+        "median_yen": 345984,
+        "upper_90_yen": 954460,
+        "lower_10_yen": 139474
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 448871,
-        "upper_90_yen": 1447136,
-        "lower_10_yen": 160836
+        "median_yen": 455460,
+        "upper_90_yen": 1472050,
+        "lower_10_yen": 162722
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 552080,
-        "upper_90_yen": 2046810,
-        "lower_10_yen": 178654
+        "median_yen": 562135,
+        "upper_90_yen": 2091567,
+        "lower_10_yen": 181148
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 651918,
-        "upper_90_yen": 2744143,
-        "lower_10_yen": 192985
+        "median_yen": 666080,
+        "upper_90_yen": 2817183,
+        "lower_10_yen": 196076
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 748496,
-        "upper_90_yen": 3542169,
-        "lower_10_yen": 204698
+        "median_yen": 767365,
+        "upper_90_yen": 3653587,
+        "lower_10_yen": 208367
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 841921,
-        "upper_90_yen": 4444147,
-        "lower_10_yen": 214393
+        "median_yen": 866059,
+        "upper_90_yen": 4605790,
+        "lower_10_yen": 218616
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 932294,
-        "upper_90_yen": 5453452,
-        "lower_10_yen": 222498
+        "median_yen": 962226,
+        "upper_90_yen": 5679022,
+        "lower_10_yen": 227247
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1019716,
-        "upper_90_yen": 6573518,
-        "lower_10_yen": 229332
+        "median_yen": 1055933,
+        "upper_90_yen": 6878666,
+        "lower_10_yen": 234578
       }
     ]
   },
   "seo": {
     "seo_title": "ラストワンマイル(9252)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ラストワンマイル(9252)を1株(3,990円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ラストワンマイル(9252)を1株(3,985円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,990円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは64.42%、幾何成長率は-4.07%",
-      "新NISAで月1万円の配当金を得るには4,000株（約15,960,000円）が必要"
+      "最小3,985円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは64.4%、幾何成長率は-3.35%",
+      "新NISAで月1万円の配当金を得るには4,000株（約15,940,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ラストワンマイルは単元未満株（S株・かぶミニ等）を利用することで1株（約3,990円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,019,716円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り0.75%）です。月次95%VaR（最大想定損失率）は-25.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ラストワンマイルは単元未満株（S株・かぶミニ等）を利用することで1株（約3,985円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,055,933円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り0.75%）です。月次95%VaR（最大想定損失率）は-25.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ラストワンマイルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,990円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,985円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約15,960,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約15,940,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3990.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3985.0
   }
 }

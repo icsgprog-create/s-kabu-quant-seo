@@ -3,152 +3,152 @@
     "code": "6859",
     "name": "エスペック",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3915.0,
-    "min_s_kabu_yen": 3915,
-    "unit_lot_yen": 391500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3950.0,
+    "min_s_kabu_yen": 3950,
+    "unit_lot_yen": 395000,
     "dps_yen": 115.0,
-    "dividend_yield_pct": 2.94,
-    "raw_annual_return_pct": 15.63,
-    "capped_annual_return_pct": 15.63,
-    "geometric_growth_pct": 10.78,
-    "annual_volatility_pct": 31.15,
+    "dividend_yield_pct": 2.91,
+    "raw_annual_return_pct": 15.35,
+    "capped_annual_return_pct": 15.35,
+    "geometric_growth_pct": 10.5,
+    "annual_volatility_pct": 31.14,
     "max_drawdown_pct": -39.26,
     "monthly_var_95_pct": -12.99,
-    "sharpe_ratio": 0.41,
-    "quant_score": 52.5,
+    "sharpe_ratio": 0.4,
+    "quant_score": 52.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 105,
-        "nisa_required_capital_yen": 411075,
+        "nisa_required_capital_yen": 414750,
         "specific_required_shares": 131,
-        "specific_required_capital_yen": 512865
+        "specific_required_capital_yen": 517450
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 2043630,
+        "nisa_required_capital_yen": 2061900,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 2564325
+        "specific_required_capital_yen": 2587250
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1044,
-        "nisa_required_capital_yen": 4087260,
+        "nisa_required_capital_yen": 4123800,
         "specific_required_shares": 1310,
-        "specific_required_capital_yen": 5128650
+        "specific_required_capital_yen": 5174500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3131,
-        "nisa_required_capital_yen": 12257865,
+        "nisa_required_capital_yen": 12367450,
         "specific_required_shares": 3929,
-        "specific_required_capital_yen": 15382035
+        "specific_required_capital_yen": 15519550
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 20428470,
+        "nisa_required_capital_yen": 20611100,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 25635420
+        "specific_required_capital_yen": 25864600
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129353,
-        "upper_90_yen": 172507,
-        "lower_10_yen": 97709
+        "median_yen": 129139,
+        "upper_90_yen": 172186,
+        "lower_10_yen": 97566
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277718,
-        "upper_90_yen": 416249,
-        "lower_10_yen": 188214
+        "median_yen": 276813,
+        "upper_90_yen": 414732,
+        "lower_10_yen": 187673
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 447889,
-        "upper_90_yen": 738186,
-        "lower_10_yen": 278281
+        "median_yen": 445684,
+        "upper_90_yen": 734109,
+        "lower_10_yen": 277079
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 643071,
-        "upper_90_yen": 1152379,
-        "lower_10_yen": 370343
+        "median_yen": 638793,
+        "upper_90_yen": 1143760,
+        "lower_10_yen": 368196
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 866939,
-        "upper_90_yen": 1677118,
-        "lower_10_yen": 465921
+        "median_yen": 859620,
+        "upper_90_yen": 1661164,
+        "lower_10_yen": 462513
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1123710,
-        "upper_90_yen": 2334973,
-        "lower_10_yen": 566202
+        "median_yen": 1112143,
+        "upper_90_yen": 2307856,
+        "lower_10_yen": 561178
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1418220,
-        "upper_90_yen": 3153368,
-        "lower_10_yen": 672239
+        "median_yen": 1400912,
+        "upper_90_yen": 3109923,
+        "lower_10_yen": 665196
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1756016,
-        "upper_90_yen": 4165385,
-        "lower_10_yen": 785039
+        "median_yen": 1731128,
+        "upper_90_yen": 4098742,
+        "lower_10_yen": 775520
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2143459,
-        "upper_90_yen": 5410790,
-        "lower_10_yen": 905619
+        "median_yen": 2108743,
+        "upper_90_yen": 5311912,
+        "lower_10_yen": 893102
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2587847,
-        "upper_90_yen": 6937270,
-        "lower_10_yen": 1035033
+        "median_yen": 2540557,
+        "upper_90_yen": 6794381,
+        "lower_10_yen": 1018925
       }
     ]
   },
   "seo": {
     "seo_title": "エスペック(6859)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エスペック(6859)を1株(3,915円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エスペック(6859)を1株(3,950円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,915円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.15%、幾何成長率は10.78%",
-      "新NISAで月1万円の配当金を得るには1,044株（約4,087,260円）が必要"
+      "最小3,950円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.14%、幾何成長率は10.5%",
+      "新NISAで月1万円の配当金を得るには1,044株（約4,123,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "エスペックは単元未満株（S株・かぶミニ等）を利用することで1株（約3,915円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,587,847円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り2.94%）です。月次95%VaR（最大想定損失率）は-12.99%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エスペックは単元未満株（S株・かぶミニ等）を利用することで1株（約3,950円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,540,557円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り2.91%）です。月次95%VaR（最大想定損失率）は-12.99%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エスペックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,915円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,950円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約4,087,260円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約4,123,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3915.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3950.0
   }
 }

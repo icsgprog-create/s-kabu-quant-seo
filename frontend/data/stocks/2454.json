@@ -3,13 +3,13 @@
     "code": "2454",
     "name": "オールアバウト",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 274.0,
     "min_s_kabu_yen": 274,
     "unit_lot_yen": 27400,
     "dps_yen": 1.0,
     "dividend_yield_pct": 0.36,
-    "raw_annual_return_pct": -17.03,
+    "raw_annual_return_pct": -16.97,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -17.58,
     "annual_volatility_pct": 22.7,
@@ -67,63 +67,63 @@
         "principal_yen": 240000,
         "median_yen": 201598,
         "upper_90_yen": 266046,
-        "lower_10_yen": 154104
+        "lower_10_yen": 154105
       },
       {
         "year": 3,
         "principal_yen": 360000,
         "median_yen": 279173,
-        "upper_90_yen": 389191,
-        "lower_10_yen": 203007
+        "upper_90_yen": 389190,
+        "lower_10_yen": 203008
       },
       {
         "year": 4,
         "principal_yen": 480000,
         "median_yen": 344483,
-        "upper_90_yen": 501959,
-        "lower_10_yen": 240850
+        "upper_90_yen": 501957,
+        "lower_10_yen": 240851
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 399465,
-        "upper_90_yen": 604056,
-        "lower_10_yen": 270472
+        "median_yen": 399466,
+        "upper_90_yen": 604054,
+        "lower_10_yen": 270473
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 445754,
-        "upper_90_yen": 695782,
-        "lower_10_yen": 293838
+        "median_yen": 445755,
+        "upper_90_yen": 695780,
+        "lower_10_yen": 293840
       },
       {
         "year": 7,
         "principal_yen": 840000,
         "median_yen": 484724,
-        "upper_90_yen": 777724,
-        "lower_10_yen": 312376
+        "upper_90_yen": 777722,
+        "lower_10_yen": 312378
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 517531,
-        "upper_90_yen": 850605,
-        "lower_10_yen": 327148
+        "median_yen": 517532,
+        "upper_90_yen": 850602,
+        "lower_10_yen": 327150
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 545152,
-        "upper_90_yen": 915197,
-        "lower_10_yen": 338961
+        "median_yen": 545153,
+        "upper_90_yen": 915194,
+        "lower_10_yen": 338963
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 568405,
-        "upper_90_yen": 972274,
-        "lower_10_yen": 348436
+        "median_yen": 568406,
+        "upper_90_yen": 972271,
+        "lower_10_yen": 348438
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは22.7%、幾何成長率は-17.58%",
       "新NISAで月1万円の配当金を得るには120,000株（約32,880,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "オールアバウトは単元未満株（S株・かぶミニ等）を利用することで1株（約274円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は568,405円となっています。",
+    "accumulation_strategy_analysis": "オールアバウトは単元未満株（S株・かぶミニ等）を利用することで1株（約274円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は568,406円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.36%）です。月次95%VaR（最大想定損失率）は-12.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 274.0
   }
 }

@@ -3,19 +3,19 @@
     "code": "4558",
     "name": "中京医薬品",
     "sector": "医薬品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 175.0,
     "min_s_kabu_yen": 175,
     "unit_lot_yen": 17500,
     "dps_yen": 5.0,
     "dividend_yield_pct": 2.86,
-    "raw_annual_return_pct": -6.25,
-    "capped_annual_return_pct": -6.25,
-    "geometric_growth_pct": -9.97,
+    "raw_annual_return_pct": -6.1,
+    "capped_annual_return_pct": -6.1,
+    "geometric_growth_pct": -9.82,
     "annual_volatility_pct": 27.27,
     "max_drawdown_pct": -43.58,
     "monthly_var_95_pct": -7.78,
-    "sharpe_ratio": -0.3,
+    "sharpe_ratio": -0.29,
     "quant_score": 40.6,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115490,
-        "upper_90_yen": 147884,
-        "lower_10_yen": 90709
+        "median_yen": 115583,
+        "upper_90_yen": 148006,
+        "lower_10_yen": 90781
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 223053,
-        "upper_90_yen": 313578,
-        "lower_10_yen": 160652
+        "median_yen": 223396,
+        "upper_90_yen": 314082,
+        "lower_10_yen": 160888
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323233,
-        "upper_90_yen": 488295,
-        "lower_10_yen": 218152
+        "median_yen": 323960,
+        "upper_90_yen": 489465,
+        "lower_10_yen": 218609
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 416537,
-        "upper_90_yen": 668289,
-        "lower_10_yen": 266552
+        "median_yen": 417763,
+        "upper_90_yen": 670415,
+        "lower_10_yen": 267270
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 503436,
-        "upper_90_yen": 851212,
-        "lower_10_yen": 307858
+        "median_yen": 505260,
+        "upper_90_yen": 854588,
+        "lower_10_yen": 308861
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 584371,
-        "upper_90_yen": 1035405,
-        "lower_10_yen": 343437
+        "median_yen": 586874,
+        "upper_90_yen": 1040318,
+        "lower_10_yen": 344741
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 659751,
-        "upper_90_yen": 1219620,
-        "lower_10_yen": 374294
+        "median_yen": 663001,
+        "upper_90_yen": 1226348,
+        "lower_10_yen": 375905
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 729957,
-        "upper_90_yen": 1402885,
-        "lower_10_yen": 401197
+        "median_yen": 734010,
+        "upper_90_yen": 1411699,
+        "lower_10_yen": 403118
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 795343,
-        "upper_90_yen": 1584433,
-        "lower_10_yen": 424754
+        "median_yen": 800245,
+        "upper_90_yen": 1595590,
+        "lower_10_yen": 426982
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 856242,
-        "upper_90_yen": 1763647,
-        "lower_10_yen": 445454
+        "median_yen": 862027,
+        "upper_90_yen": 1777390,
+        "lower_10_yen": 447983
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "中京医薬品(4558)を1株(175円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小175円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.27%、幾何成長率は-9.97%",
+      "過去5年の年率ボラティリティは27.27%、幾何成長率は-9.82%",
       "新NISAで月1万円の配当金を得るには24,000株（約4,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "中京医薬品は単元未満株（S株・かぶミニ等）を利用することで1株（約175円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は856,242円となっています。",
+    "accumulation_strategy_analysis": "中京医薬品は単元未満株（S株・かぶミニ等）を利用することで1株（約175円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は862,027円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.86%）です。月次95%VaR（最大想定損失率）は-7.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 175.0
   }
 }

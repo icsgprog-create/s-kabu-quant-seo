@@ -3,20 +3,20 @@
     "code": "2932",
     "name": "ＳＴＩフードホールディングス",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1159.0,
     "min_s_kabu_yen": 1159,
     "unit_lot_yen": 115900,
     "dps_yen": 40.0,
     "dividend_yield_pct": 3.45,
-    "raw_annual_return_pct": 6.97,
-    "capped_annual_return_pct": 6.97,
-    "geometric_growth_pct": 2.06,
+    "raw_annual_return_pct": 7.26,
+    "capped_annual_return_pct": 7.26,
+    "geometric_growth_pct": 2.35,
     "annual_volatility_pct": 31.31,
     "max_drawdown_pct": -47.06,
-    "monthly_var_95_pct": -14.64,
-    "sharpe_ratio": 0.14,
-    "quant_score": 49.9,
+    "monthly_var_95_pct": -14.47,
+    "sharpe_ratio": 0.15,
+    "quant_score": 50.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123655,
-        "upper_90_yen": 164827,
-        "lower_10_yen": 93462
+        "median_yen": 123851,
+        "upper_90_yen": 165090,
+        "lower_10_yen": 93609
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254320,
-        "upper_90_yen": 379804,
-        "lower_10_yen": 173057
+        "median_yen": 255106,
+        "upper_90_yen": 381021,
+        "lower_10_yen": 173568
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 392395,
-        "upper_90_yen": 641653,
-        "lower_10_yen": 245960
+        "median_yen": 394206,
+        "upper_90_yen": 644786,
+        "lower_10_yen": 247022
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 538299,
-        "upper_90_yen": 952249,
-        "lower_10_yen": 314564
+        "median_yen": 541622,
+        "upper_90_yen": 958556,
+        "lower_10_yen": 316346
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 692476,
-        "upper_90_yen": 1314985,
-        "lower_10_yen": 380143
+        "median_yen": 697850,
+        "upper_90_yen": 1326057,
+        "lower_10_yen": 382809
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 855394,
-        "upper_90_yen": 1734166,
-        "lower_10_yen": 443501
+        "median_yen": 863417,
+        "upper_90_yen": 1751971,
+        "lower_10_yen": 447209
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1027551,
-        "upper_90_yen": 2214821,
-        "lower_10_yen": 505194
+        "median_yen": 1038881,
+        "upper_90_yen": 2241759,
+        "lower_10_yen": 510100
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1209469,
-        "upper_90_yen": 2762644,
-        "lower_10_yen": 565631
+        "median_yen": 1224833,
+        "upper_90_yen": 2801606,
+        "lower_10_yen": 571891
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1401701,
-        "upper_90_yen": 3383986,
-        "lower_10_yen": 625128
+        "median_yen": 1421902,
+        "upper_90_yen": 3438424,
+        "lower_10_yen": 632899
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1604834,
-        "upper_90_yen": 4085875,
-        "lower_10_yen": 683937
+        "median_yen": 1630751,
+        "upper_90_yen": 4159879,
+        "lower_10_yen": 693379
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ＳＴＩフードホールディングス(2932)を1株(1,159円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,159円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.31%、幾何成長率は2.06%",
+      "過去5年の年率ボラティリティは31.31%、幾何成長率は2.35%",
       "新NISAで月1万円の配当金を得るには3,000株（約3,477,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＳＴＩフードホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,159円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,604,834円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り3.45%）です。月次95%VaR（最大想定損失率）は-14.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＳＴＩフードホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,159円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,630,751円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り3.45%）です。月次95%VaR（最大想定損失率）は-14.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＳＴＩフードホールディングスは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1159.0
   }
 }

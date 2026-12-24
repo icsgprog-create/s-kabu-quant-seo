@@ -3,152 +3,152 @@
     "code": "7552",
     "name": "ハピネット",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 7010.0,
-    "min_s_kabu_yen": 7010,
-    "unit_lot_yen": 701000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 6850.0,
+    "min_s_kabu_yen": 6850,
+    "unit_lot_yen": 685000,
     "dps_yen": 95.0,
-    "dividend_yield_pct": 1.36,
-    "raw_annual_return_pct": 48.66,
+    "dividend_yield_pct": 1.39,
+    "raw_annual_return_pct": 48.24,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 13.53,
-    "annual_volatility_pct": 35.97,
+    "geometric_growth_pct": 13.52,
+    "annual_volatility_pct": 35.99,
     "max_drawdown_pct": -30.21,
     "monthly_var_95_pct": -8.48,
     "sharpe_ratio": 0.39,
-    "quant_score": 34.5,
+    "quant_score": 34.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 127,
-        "nisa_required_capital_yen": 890270,
+        "nisa_required_capital_yen": 869950,
         "specific_required_shares": 159,
-        "specific_required_capital_yen": 1114590
+        "specific_required_capital_yen": 1089150
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 632,
-        "nisa_required_capital_yen": 4430320,
+        "nisa_required_capital_yen": 4329200,
         "specific_required_shares": 793,
-        "specific_required_capital_yen": 5558930
+        "specific_required_capital_yen": 5432050
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1264,
-        "nisa_required_capital_yen": 8860640,
+        "nisa_required_capital_yen": 8658400,
         "specific_required_shares": 1586,
-        "specific_required_capital_yen": 11117860
+        "specific_required_capital_yen": 10864100
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3790,
-        "nisa_required_capital_yen": 26567900,
+        "nisa_required_capital_yen": 25961500,
         "specific_required_shares": 4756,
-        "specific_required_capital_yen": 33339560
+        "specific_required_capital_yen": 32578600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6316,
-        "nisa_required_capital_yen": 44275160,
+        "nisa_required_capital_yen": 43264600,
         "specific_required_shares": 7926,
-        "specific_required_capital_yen": 55561260
+        "specific_required_capital_yen": 54293100
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130195,
-        "upper_90_yen": 181713,
-        "lower_10_yen": 94199
+        "median_yen": 130213,
+        "upper_90_yen": 181769,
+        "lower_10_yen": 94197
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281285,
-        "upper_90_yen": 449854,
-        "lower_10_yen": 179580
+        "median_yen": 281363,
+        "upper_90_yen": 450091,
+        "lower_10_yen": 179589
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 456624,
-        "upper_90_yen": 816057,
-        "lower_10_yen": 263679
+        "median_yen": 456816,
+        "upper_90_yen": 816662,
+        "lower_10_yen": 263713
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 660103,
-        "upper_90_yen": 1301278,
-        "lower_10_yen": 349115
+        "median_yen": 660480,
+        "upper_90_yen": 1302525,
+        "lower_10_yen": 349191
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 896239,
-        "upper_90_yen": 1932868,
-        "lower_10_yen": 437486
+        "median_yen": 896891,
+        "upper_90_yen": 1935146,
+        "lower_10_yen": 437623
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1170273,
-        "upper_90_yen": 2745102,
-        "lower_10_yen": 530014
+        "median_yen": 1171313,
+        "upper_90_yen": 2748954,
+        "lower_10_yen": 530234
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1488288,
-        "upper_90_yen": 3780374,
-        "lower_10_yen": 627767
+        "median_yen": 1489860,
+        "upper_90_yen": 3786541,
+        "lower_10_yen": 628096
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1857341,
-        "upper_90_yen": 5090818,
-        "lower_10_yen": 731762
+        "median_yen": 1859625,
+        "upper_90_yen": 5100305,
+        "lower_10_yen": 732228
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2285624,
-        "upper_90_yen": 6740330,
-        "lower_10_yen": 843019
+        "median_yen": 2288843,
+        "upper_90_yen": 6754483,
+        "lower_10_yen": 843657
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2782644,
-        "upper_90_yen": 8807053,
-        "lower_10_yen": 962601
+        "median_yen": 2787075,
+        "upper_90_yen": 8827655,
+        "lower_10_yen": 963449
       }
     ]
   },
   "seo": {
     "seo_title": "ハピネット(7552)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ハピネット(7552)を1株(7,010円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ハピネット(7552)を1株(6,850円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小7,010円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.97%、幾何成長率は13.53%",
-      "新NISAで月1万円の配当金を得るには1,264株（約8,860,640円）が必要"
+      "最小6,850円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.99%、幾何成長率は13.52%",
+      "新NISAで月1万円の配当金を得るには1,264株（約8,658,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "ハピネットは単元未満株（S株・かぶミニ等）を利用することで1株（約7,010円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,782,644円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり95.0円（利回り1.36%）です。月次95%VaR（最大想定損失率）は-8.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ハピネットは単元未満株（S株・かぶミニ等）を利用することで1株（約6,850円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,787,075円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり95.0円（利回り1.39%）です。月次95%VaR（最大想定損失率）は-8.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ハピネットは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約7,010円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,850円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,264株（元本目安：約8,860,640円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,264株（元本目安：約8,658,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 7010.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 6850.0
   }
 }

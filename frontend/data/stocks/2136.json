@@ -3,152 +3,153 @@
     "code": "2136",
     "name": "ヒップ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1380.0,
-    "min_s_kabu_yen": 1380,
-    "unit_lot_yen": 138000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1378.0,
+    "min_s_kabu_yen": 1378,
+    "unit_lot_yen": 137800,
     "dps_yen": 70.0,
-    "dividend_yield_pct": 5.07,
-    "raw_annual_return_pct": 17.55,
-    "capped_annual_return_pct": 17.55,
-    "geometric_growth_pct": 14.88,
+    "dividend_yield_pct": 5.08,
+    "raw_annual_return_pct": 17.33,
+    "capped_annual_return_pct": 17.33,
+    "geometric_growth_pct": 14.66,
     "annual_volatility_pct": 23.1,
     "max_drawdown_pct": -34.98,
     "monthly_var_95_pct": -6.46,
-    "sharpe_ratio": 0.82,
-    "quant_score": 87.4,
+    "sharpe_ratio": 0.81,
+    "quant_score": 87.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 237360,
+        "nisa_required_capital_yen": 237016,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 298080
+        "specific_required_capital_yen": 297648
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 1184040,
+        "nisa_required_capital_yen": 1182324,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 1484880
+        "specific_required_capital_yen": 1482728
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2366700,
+        "nisa_required_capital_yen": 2363270,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2969760
+        "specific_required_capital_yen": 2965456
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 7097340,
+        "nisa_required_capital_yen": 7087054,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 8906520
+        "specific_required_capital_yen": 8893612
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 11829360,
+        "nisa_required_capital_yen": 11812216,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 14844660
+        "specific_required_capital_yen": 14823146
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133917,
-        "upper_90_yen": 165856,
-        "lower_10_yen": 108564
+        "median_yen": 133756,
+        "upper_90_yen": 165645,
+        "lower_10_yen": 108440
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 297410,
-        "upper_90_yen": 402201,
-        "lower_10_yen": 221795
+        "median_yen": 296699,
+        "upper_90_yen": 401177,
+        "lower_10_yen": 221299
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 497008,
-        "upper_90_yen": 722550,
-        "lower_10_yen": 346246
+        "median_yen": 495196,
+        "upper_90_yen": 719734,
+        "lower_10_yen": 345075
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 740686,
-        "upper_90_yen": 1148397,
-        "lower_10_yen": 485755
+        "median_yen": 737008,
+        "upper_90_yen": 1142279,
+        "lower_10_yen": 483528
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1038178,
-        "upper_90_yen": 1708056,
-        "lower_10_yen": 643953
+        "median_yen": 1031584,
+        "upper_90_yen": 1696395,
+        "lower_10_yen": 640192
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1401370,
-        "upper_90_yen": 2437885,
-        "lower_10_yen": 824750
+        "median_yen": 1390439,
+        "upper_90_yen": 2417430,
+        "lower_10_yen": 818850
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1844769,
-        "upper_90_yen": 3384195,
-        "lower_10_yen": 1032565
+        "median_yen": 1827599,
+        "upper_90_yen": 3350312,
+        "lower_10_yen": 1023765
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2386090,
-        "upper_90_yen": 4605749,
-        "lower_10_yen": 1272505
+        "median_yen": 2360151,
+        "upper_90_yen": 4551924,
+        "lower_10_yen": 1259847
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3046958,
-        "upper_90_yen": 6176959,
-        "lower_10_yen": 1550531
+        "median_yen": 3008908,
+        "upper_90_yen": 6094137,
+        "lower_10_yen": 1532816
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3853774,
-        "upper_90_yen": 8191913,
-        "lower_10_yen": 1873653
+        "median_yen": 3799230,
+        "upper_90_yen": 8067621,
+        "lower_10_yen": 1849376
       }
     ]
   },
   "seo": {
-    "seo_title": "ヒップ(2136)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヒップ(2136)を1株(1,380円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2136",
+    "seo_title": "ヒップ(2136)の配当利回り5.08%と1株積立シミュレーション",
+    "meta_description": "ヒップ(2136)の単元未満株投資指標。配当利回り5.08%、年間配当70円。1株1,378円から始める新NISA積立分析とリスクリターン検証。",
     "summary_points": [
-      "最小1,380円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.1%、幾何成長率は14.88%",
-      "新NISAで月1万円の配当金を得るには1,715株（約2,366,700円）が必要"
+      "配当利回り5.08%、年間配当金70円",
+      "1株約1,378円と手頃で新NISA積立を継続しやすい",
+      "幾何平均成長率14.66%、10年積立中央値379万9,230円"
     ],
-    "accumulation_strategy_analysis": "ヒップは単元未満株（S株・かぶミニ等）を利用することで1株（約1,380円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,853,774円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り5.07%）です。月次95%VaR（最大想定損失率）は-6.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株約1,378円と少額資金で投資を始められます。幾何平均成長率は14.66%、10年積立シミュレーション中央値は379万9,230円です。月1万円の配当金を得るには1,715株（元本約236万3,270円）が必要となります。",
+    "dividend_and_risk_commentary": "5%超の高利回りを達成しています。年率ボラティリティは23.10%、月次VaR(95%)は-6.46%です。技術者派遣サービスを展開しているため、主要顧客である製造業各社の研究開発投資動向が業績に影響します。",
     "faqs": [
       {
-        "question": "ヒップは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,380円から購入可能です。"
+        "question": "ヒップの事業概要は何ですか？",
+        "answer": "機械・電子・情報分野に特化した技術者派遣やエンジニアリングサービスを提供している企業です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約2,366,700円）が必要です。"
+        "question": "単元未満株で少額から買うメリットは？",
+        "answer": "景気の影響を受けやすい中小型株でも、毎月コツコツ1株ずつ買い集めることで高値掴みのリスクを軽減できます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1380.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1378.0
   }
 }

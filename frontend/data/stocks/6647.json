@@ -3,152 +3,152 @@
     "code": "6647",
     "name": "森尾電機",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3210.0,
-    "min_s_kabu_yen": 3210,
-    "unit_lot_yen": 321000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3200.0,
+    "min_s_kabu_yen": 3200,
+    "unit_lot_yen": 320000,
     "dps_yen": 65.0,
-    "dividend_yield_pct": 2.02,
-    "raw_annual_return_pct": 14.38,
-    "capped_annual_return_pct": 14.38,
-    "geometric_growth_pct": 9.67,
+    "dividend_yield_pct": 2.03,
+    "raw_annual_return_pct": 14.5,
+    "capped_annual_return_pct": 14.5,
+    "geometric_growth_pct": 9.79,
     "annual_volatility_pct": 30.69,
     "max_drawdown_pct": -24.68,
     "monthly_var_95_pct": -8.6,
     "sharpe_ratio": 0.35,
-    "quant_score": 44.2,
+    "quant_score": 44.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 185,
-        "nisa_required_capital_yen": 593850,
+        "nisa_required_capital_yen": 592000,
         "specific_required_shares": 232,
-        "specific_required_capital_yen": 744720
+        "specific_required_capital_yen": 742400
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 2966040,
+        "nisa_required_capital_yen": 2956800,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 3720390
+        "specific_required_capital_yen": 3708800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1847,
-        "nisa_required_capital_yen": 5928870,
+        "nisa_required_capital_yen": 5910400,
         "specific_required_shares": 2317,
-        "specific_required_capital_yen": 7437570
+        "specific_required_capital_yen": 7414400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5539,
-        "nisa_required_capital_yen": 17780190,
+        "nisa_required_capital_yen": 17724800,
         "specific_required_shares": 6951,
-        "specific_required_capital_yen": 22312710
+        "specific_required_capital_yen": 22243200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 29631510,
+        "nisa_required_capital_yen": 29539200,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 37187850
+        "specific_required_capital_yen": 37072000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127923,
-        "upper_90_yen": 169786,
-        "lower_10_yen": 97072
+        "median_yen": 128011,
+        "upper_90_yen": 169904,
+        "lower_10_yen": 97138
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 271723,
-        "upper_90_yen": 404239,
-        "lower_10_yen": 185457
+        "median_yen": 272089,
+        "upper_90_yen": 404805,
+        "lower_10_yen": 185696
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 433370,
-        "upper_90_yen": 707121,
-        "lower_10_yen": 271836
+        "median_yen": 434252,
+        "upper_90_yen": 708640,
+        "lower_10_yen": 272354
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 615080,
-        "upper_90_yen": 1088399,
-        "lower_10_yen": 358514
+        "median_yen": 616767,
+        "upper_90_yen": 1091590,
+        "lower_10_yen": 359421
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 819342,
-        "upper_90_yen": 1561124,
-        "lower_10_yen": 446837
+        "median_yen": 822191,
+        "upper_90_yen": 1566976,
+        "lower_10_yen": 448251
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1048955,
-        "upper_90_yen": 2141205,
-        "lower_10_yen": 537777
+        "median_yen": 1053399,
+        "upper_90_yen": 2151046,
+        "lower_10_yen": 539829
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1307066,
-        "upper_90_yen": 2847623,
-        "lower_10_yen": 632132
+        "median_yen": 1313627,
+        "upper_90_yen": 2863203,
+        "lower_10_yen": 634965
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1597212,
-        "upper_90_yen": 3702816,
-        "lower_10_yen": 730613
+        "median_yen": 1606517,
+        "upper_90_yen": 3726413,
+        "lower_10_yen": 734386
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1923368,
-        "upper_90_yen": 4733189,
-        "lower_10_yen": 833894
+        "median_yen": 1936168,
+        "upper_90_yen": 4767737,
+        "lower_10_yen": 838782
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2290004,
-        "upper_90_yen": 5969729,
-        "lower_10_yen": 942638
+        "median_yen": 2307196,
+        "upper_90_yen": 6018970,
+        "lower_10_yen": 948840
       }
     ]
   },
   "seo": {
     "seo_title": "森尾電機(6647)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "森尾電機(6647)を1株(3,210円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "森尾電機(6647)を1株(3,200円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,210円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.69%、幾何成長率は9.67%",
-      "新NISAで月1万円の配当金を得るには1,847株（約5,928,870円）が必要"
+      "最小3,200円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.69%、幾何成長率は9.79%",
+      "新NISAで月1万円の配当金を得るには1,847株（約5,910,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "森尾電機は単元未満株（S株・かぶミニ等）を利用することで1株（約3,210円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,290,004円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り2.02%）です。月次95%VaR（最大想定損失率）は-8.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "森尾電機は単元未満株（S株・かぶミニ等）を利用することで1株（約3,200円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,307,196円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り2.03%）です。月次95%VaR（最大想定損失率）は-8.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "森尾電機は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,210円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,200円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約5,928,870円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約5,910,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3210.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3200.0
   }
 }

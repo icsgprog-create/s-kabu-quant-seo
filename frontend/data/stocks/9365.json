@@ -3,20 +3,20 @@
     "code": "9365",
     "name": "トレーディア",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1620.0,
     "min_s_kabu_yen": 1620,
     "unit_lot_yen": 162000,
     "dps_yen": 50.0,
     "dividend_yield_pct": 3.09,
-    "raw_annual_return_pct": 6.83,
-    "capped_annual_return_pct": 6.83,
-    "geometric_growth_pct": 2.65,
+    "raw_annual_return_pct": 6.73,
+    "capped_annual_return_pct": 6.73,
+    "geometric_growth_pct": 2.55,
     "annual_volatility_pct": 28.91,
     "max_drawdown_pct": -27.74,
     "monthly_var_95_pct": -7.92,
     "sharpe_ratio": 0.16,
-    "quant_score": 49.9,
+    "quant_score": 49.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123806,
-        "upper_90_yen": 161394,
-        "lower_10_yen": 95578
+        "median_yen": 123738,
+        "upper_90_yen": 161300,
+        "lower_10_yen": 95529
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254925,
-        "upper_90_yen": 369018,
-        "lower_10_yen": 178538
+        "median_yen": 254653,
+        "upper_90_yen": 368596,
+        "lower_10_yen": 178362
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 393790,
-        "upper_90_yen": 619734,
-        "lower_10_yen": 255538
+        "median_yen": 393162,
+        "upper_90_yen": 618664,
+        "lower_10_yen": 255166
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 540857,
-        "upper_90_yen": 915161,
-        "lower_10_yen": 328809
+        "median_yen": 539706,
+        "upper_90_yen": 913031,
+        "lower_10_yen": 328178
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 696612,
-        "upper_90_yen": 1258313,
-        "lower_10_yen": 399550
+        "median_yen": 694750,
+        "upper_90_yen": 1254606,
+        "lower_10_yen": 398598
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 861568,
-        "upper_90_yen": 1653032,
-        "lower_10_yen": 468521
+        "median_yen": 858787,
+        "upper_90_yen": 1647116,
+        "lower_10_yen": 467187
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1036268,
-        "upper_90_yen": 2103818,
-        "lower_10_yen": 536254
+        "median_yen": 1032339,
+        "upper_90_yen": 2094927,
+        "lower_10_yen": 534478
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1221287,
-        "upper_90_yen": 2615769,
-        "lower_10_yen": 603145
+        "median_yen": 1215959,
+        "upper_90_yen": 2602988,
+        "lower_10_yen": 600865
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1417236,
-        "upper_90_yen": 3194575,
-        "lower_10_yen": 669504
+        "median_yen": 1410229,
+        "upper_90_yen": 3176816,
+        "lower_10_yen": 666657
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1624759,
-        "upper_90_yen": 3846533,
-        "lower_10_yen": 735580
+        "median_yen": 1615768,
+        "upper_90_yen": 3822516,
+        "lower_10_yen": 732104
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "トレーディア(9365)を1株(1,620円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,620円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.91%、幾何成長率は2.65%",
+      "過去5年の年率ボラティリティは28.91%、幾何成長率は2.55%",
       "新NISAで月1万円の配当金を得るには2,400株（約3,888,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "トレーディアは単元未満株（S株・かぶミニ等）を利用することで1株（約1,620円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,624,759円となっています。",
+    "accumulation_strategy_analysis": "トレーディアは単元未満株（S株・かぶミニ等）を利用することで1株（約1,620円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,615,768円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.09%）です。月次95%VaR（最大想定損失率）は-7.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1620.0
   }
 }

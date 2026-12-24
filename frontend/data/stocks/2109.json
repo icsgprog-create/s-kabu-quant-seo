@@ -3,152 +3,153 @@
     "code": "2109",
     "name": "ＤＭ三井製糖",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3535.0,
-    "min_s_kabu_yen": 3535,
-    "unit_lot_yen": 353500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3560.0,
+    "min_s_kabu_yen": 3560,
+    "unit_lot_yen": 356000,
     "dps_yen": 135.0,
-    "dividend_yield_pct": 3.82,
-    "raw_annual_return_pct": 16.68,
-    "capped_annual_return_pct": 16.68,
-    "geometric_growth_pct": 15.18,
+    "dividend_yield_pct": 3.79,
+    "raw_annual_return_pct": 16.91,
+    "capped_annual_return_pct": 16.91,
+    "geometric_growth_pct": 15.42,
     "annual_volatility_pct": 17.3,
     "max_drawdown_pct": -15.73,
     "monthly_var_95_pct": -5.79,
-    "sharpe_ratio": 1.04,
-    "quant_score": 88.3,
+    "sharpe_ratio": 1.05,
+    "quant_score": 88.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 89,
-        "nisa_required_capital_yen": 314615,
+        "nisa_required_capital_yen": 316840,
         "specific_required_shares": 112,
-        "specific_required_capital_yen": 395920
+        "specific_required_capital_yen": 398720
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 1573075,
+        "nisa_required_capital_yen": 1584200,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 1972530
+        "specific_required_capital_yen": 1986480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 889,
-        "nisa_required_capital_yen": 3142615,
+        "nisa_required_capital_yen": 3164840,
         "specific_required_shares": 1116,
-        "specific_required_capital_yen": 3945060
+        "specific_required_capital_yen": 3972960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2667,
-        "nisa_required_capital_yen": 9427845,
+        "nisa_required_capital_yen": 9494520,
         "specific_required_shares": 3347,
-        "specific_required_capital_yen": 11831645
+        "specific_required_capital_yen": 11915320
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 15713075,
+        "nisa_required_capital_yen": 15824200,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 19718230
+        "specific_required_capital_yen": 19857680
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133207,
-        "upper_90_yen": 156269,
-        "lower_10_yen": 113804
+        "median_yen": 133362,
+        "upper_90_yen": 156457,
+        "lower_10_yen": 113933
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 294286,
-        "upper_90_yen": 368502,
-        "lower_10_yen": 236141
+        "median_yen": 294970,
+        "upper_90_yen": 369391,
+        "lower_10_yen": 236668
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 489071,
-        "upper_90_yen": 646068,
-        "lower_10_yen": 372889
+        "median_yen": 490803,
+        "upper_90_yen": 648457,
+        "lower_10_yen": 374148
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 724615,
-        "upper_90_yen": 1003816,
-        "lower_10_yen": 528016
+        "median_yen": 728112,
+        "upper_90_yen": 1008896,
+        "lower_10_yen": 530434
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1009445,
-        "upper_90_yen": 1460978,
-        "lower_10_yen": 705517
+        "median_yen": 1015680,
+        "upper_90_yen": 1470465,
+        "lower_10_yen": 709636
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1353876,
-        "upper_90_yen": 2041791,
-        "lower_10_yen": 909807
+        "median_yen": 1364152,
+        "upper_90_yen": 2058108,
+        "lower_10_yen": 916317
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1770378,
-        "upper_90_yen": 2776538,
-        "lower_10_yen": 1145943
+        "median_yen": 1786426,
+        "upper_90_yen": 2803060,
+        "lower_10_yen": 1155720
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2274032,
-        "upper_90_yen": 3702926,
-        "lower_10_yen": 1419804
+        "median_yen": 2298133,
+        "upper_90_yen": 3744288,
+        "lower_10_yen": 1433951
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2883074,
-        "upper_90_yen": 4867803,
-        "lower_10_yen": 1738272
+        "median_yen": 2918213,
+        "upper_90_yen": 4930314,
+        "lower_10_yen": 1758181
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3619557,
-        "upper_90_yen": 6329310,
-        "lower_10_yen": 2109440
+        "median_yen": 3669620,
+        "upper_90_yen": 6421482,
+        "lower_10_yen": 2136858
       }
     ]
   },
   "seo": {
-    "seo_title": "ＤＭ三井製糖(2109)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＤＭ三井製糖(2109)を1株(3,535円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2109",
+    "seo_title": "ＤＭ三井製糖(2109)の配当利回りと新NISA1株積立解説",
+    "meta_description": "ＤＭ三井製糖(2109)の定量的投資指標。配当利回り3.79%、年間配当135円。年率ボラティリティ17.3%と低リスクな1株積立シミュレーション。",
     "summary_points": [
-      "最小3,535円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.3%、幾何成長率は15.18%",
-      "新NISAで月1万円の配当金を得るには889株（約3,142,615円）が必要"
+      "低めの年率ボラティリティ17.30%、月次VaR(95%)は-5.79%",
+      "配当利回り3.79%、年間配当金135円",
+      "1株約3,560円から分散積立が可能"
     ],
-    "accumulation_strategy_analysis": "ＤＭ三井製糖は単元未満株（S株・かぶミニ等）を利用することで1株（約3,535円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,619,557円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり135.0円（利回り3.82%）です。月次95%VaR（最大想定損失率）は-5.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株あたり約3,560円から購入可能です。過去の幾何平均成長率は15.42%、10年積立中央値は366万9,620円となっています。月1万円の配当金受取を目指す場合、889株（約316万4,840円）の保有が必要となります。",
+    "dividend_and_risk_commentary": "配当利回りは3.79%と群内では控えめですが、年率ボラティリティ17.30%は今回対象の10銘柄の中で最も低く、月次VaR(95%)も-5.79%とディフェンシブです。景気後退局面でも安定した業績が期待できるリスク特性を持ちます。",
     "faqs": [
       {
-        "question": "ＤＭ三井製糖は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,535円から購入可能です。"
+        "question": "製糖業界の株価リスクは何ですか？",
+        "answer": "砂糖の国際相場や為替レート、エネルギー価格の変動が製造コストに与える影響が主なリスク要因です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、889株（元本目安：約3,142,615円）が必要です。"
+        "question": "新NISAでのポートフォリオ上の役割は？",
+        "answer": "低ボラティリティかつ安定配当であるため、ポートフォリオ全体の価格変動を抑えるクッションとしての役割が期待されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3535.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3560.0
   }
 }

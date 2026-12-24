@@ -3,19 +3,19 @@
     "code": "7494",
     "name": "コナカ",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 201.0,
     "min_s_kabu_yen": 201,
     "unit_lot_yen": 20100,
     "dps_yen": 5.0,
     "dividend_yield_pct": 2.49,
-    "raw_annual_return_pct": -5.91,
-    "capped_annual_return_pct": -5.91,
-    "geometric_growth_pct": -7.95,
+    "raw_annual_return_pct": -6.03,
+    "capped_annual_return_pct": -6.03,
+    "geometric_growth_pct": -8.08,
     "annual_volatility_pct": 20.23,
     "max_drawdown_pct": -54.8,
     "monthly_var_95_pct": -10.15,
-    "sharpe_ratio": -0.32,
+    "sharpe_ratio": -0.33,
     "quant_score": 44.7,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116513,
-        "upper_90_yen": 139924,
-        "lower_10_yen": 97325
+        "median_yen": 116435,
+        "upper_90_yen": 139825,
+        "lower_10_yen": 97264
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 226829,
-        "upper_90_yen": 291908,
-        "lower_10_yen": 177470
+        "median_yen": 226540,
+        "upper_90_yen": 291511,
+        "lower_10_yen": 177258
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 331276,
-        "upper_90_yen": 449690,
-        "lower_10_yen": 246649
+        "median_yen": 330657,
+        "upper_90_yen": 448786,
+        "lower_10_yen": 246223
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 430167,
-        "upper_90_yen": 610683,
-        "lower_10_yen": 307418
+        "median_yen": 429113,
+        "upper_90_yen": 609062,
+        "lower_10_yen": 306727
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 523798,
-        "upper_90_yen": 773304,
-        "lower_10_yen": 361343
+        "median_yen": 522216,
+        "upper_90_yen": 770755,
+        "lower_10_yen": 360352
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 612448,
-        "upper_90_yen": 936447,
-        "lower_10_yen": 409527
+        "median_yen": 610256,
+        "upper_90_yen": 932765,
+        "lower_10_yen": 408207
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 696382,
-        "upper_90_yen": 1099290,
-        "lower_10_yen": 452798
+        "median_yen": 693508,
+        "upper_90_yen": 1094274,
+        "lower_10_yen": 451130
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 775852,
-        "upper_90_yen": 1261199,
-        "lower_10_yen": 491811
+        "median_yen": 772234,
+        "upper_90_yen": 1254656,
+        "lower_10_yen": 489781
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 851094,
-        "upper_90_yen": 1421673,
-        "lower_10_yen": 527096
+        "median_yen": 846680,
+        "upper_90_yen": 1413417,
+        "lower_10_yen": 524695
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 922333,
-        "upper_90_yen": 1580308,
-        "lower_10_yen": 559092
+        "median_yen": 917077,
+        "upper_90_yen": 1570163,
+        "lower_10_yen": 556316
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "コナカ(7494)を1株(201円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小201円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.23%、幾何成長率は-7.95%",
+      "過去5年の年率ボラティリティは20.23%、幾何成長率は-8.08%",
       "新NISAで月1万円の配当金を得るには24,000株（約4,824,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "コナカは単元未満株（S株・かぶミニ等）を利用することで1株（約201円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は922,333円となっています。",
+    "accumulation_strategy_analysis": "コナカは単元未満株（S株・かぶミニ等）を利用することで1株（約201円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は917,077円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.49%）です。月次95%VaR（最大想定損失率）は-10.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 201.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8174",
     "name": "日本瓦斯",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 938.9,
-    "min_s_kabu_yen": 939,
-    "unit_lot_yen": 93890,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 940.0,
+    "min_s_kabu_yen": 940,
+    "unit_lot_yen": 94000,
     "dps_yen": 35.5,
     "dividend_yield_pct": 3.78,
-    "raw_annual_return_pct": 15.92,
-    "capped_annual_return_pct": 15.92,
-    "geometric_growth_pct": 12.41,
+    "raw_annual_return_pct": 16.13,
+    "capped_annual_return_pct": 16.13,
+    "geometric_growth_pct": 12.62,
     "annual_volatility_pct": 26.5,
     "max_drawdown_pct": -23.19,
     "monthly_var_95_pct": -7.53,
-    "sharpe_ratio": 0.57,
-    "quant_score": 68.1,
+    "sharpe_ratio": 0.58,
+    "quant_score": 68.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 339,
-        "nisa_required_capital_yen": 318287,
+        "nisa_required_capital_yen": 318660,
         "specific_required_shares": 425,
-        "specific_required_capital_yen": 399033
+        "specific_required_capital_yen": 399500
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1691,
-        "nisa_required_capital_yen": 1587680,
+        "nisa_required_capital_yen": 1589540,
         "specific_required_shares": 2122,
-        "specific_required_capital_yen": 1992346
+        "specific_required_capital_yen": 1994680
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3381,
-        "nisa_required_capital_yen": 3174421,
+        "nisa_required_capital_yen": 3178140,
         "specific_required_shares": 4243,
-        "specific_required_capital_yen": 3983753
+        "specific_required_capital_yen": 3988420
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10141,
-        "nisa_required_capital_yen": 9521385,
+        "nisa_required_capital_yen": 9532540,
         "specific_required_shares": 12727,
-        "specific_required_capital_yen": 11949381
+        "specific_required_capital_yen": 11963380
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16902,
-        "nisa_required_capital_yen": 15869288,
+        "nisa_required_capital_yen": 15887880,
         "specific_required_shares": 21211,
-        "specific_required_capital_yen": 19915008
+        "specific_required_capital_yen": 19938340
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131143,
-        "upper_90_yen": 167539,
-        "lower_10_yen": 103199
+        "median_yen": 131293,
+        "upper_90_yen": 167732,
+        "lower_10_yen": 103316
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285339,
-        "upper_90_yen": 402785,
-        "lower_10_yen": 204428
+        "median_yen": 285984,
+        "upper_90_yen": 403725,
+        "lower_10_yen": 204874
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 466640,
-        "upper_90_yen": 714655,
-        "lower_10_yen": 309923
+        "median_yen": 468242,
+        "upper_90_yen": 717224,
+        "lower_10_yen": 310933
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 679810,
-        "upper_90_yen": 1118972,
-        "lower_10_yen": 422390
+        "median_yen": 682980,
+        "upper_90_yen": 1124485,
+        "lower_10_yen": 424234
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 930451,
-        "upper_90_yen": 1636315,
-        "lower_10_yen": 543884
+        "median_yen": 935986,
+        "upper_90_yen": 1646662,
+        "lower_10_yen": 546886
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1225150,
-        "upper_90_yen": 2292406,
-        "lower_10_yen": 676312
+        "median_yen": 1234080,
+        "upper_90_yen": 2310242,
+        "lower_10_yen": 680853
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1571653,
-        "upper_90_yen": 3119005,
-        "lower_10_yen": 821615
+        "median_yen": 1585296,
+        "upper_90_yen": 3147995,
+        "lower_10_yen": 828149
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1979064,
-        "upper_90_yen": 4155123,
-        "lower_10_yen": 981864
+        "median_yen": 1999102,
+        "upper_90_yen": 4200249,
+        "lower_10_yen": 990932
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2458090,
-        "upper_90_yen": 5448531,
-        "lower_10_yen": 1159325
+        "median_yen": 2486651,
+        "upper_90_yen": 5516498,
+        "lower_10_yen": 1171575
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3021320,
-        "upper_90_yen": 7057621,
-        "lower_10_yen": 1356522
+        "median_yen": 3061086,
+        "upper_90_yen": 7157370,
+        "lower_10_yen": 1372722
       }
     ]
   },
   "seo": {
     "seo_title": "日本瓦斯(8174)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本瓦斯(8174)を1株(939円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本瓦斯(8174)を1株(940円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小939円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.5%、幾何成長率は12.41%",
-      "新NISAで月1万円の配当金を得るには3,381株（約3,174,421円）が必要"
+      "最小940円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.5%、幾何成長率は12.62%",
+      "新NISAで月1万円の配当金を得るには3,381株（約3,178,140円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本瓦斯は単元未満株（S株・かぶミニ等）を利用することで1株（約939円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,021,320円となっています。",
+    "accumulation_strategy_analysis": "日本瓦斯は単元未満株（S株・かぶミニ等）を利用することで1株（約940円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,061,086円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.5円（利回り3.78%）です。月次95%VaR（最大想定損失率）は-7.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本瓦斯は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約939円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約940円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,381株（元本目安：約3,174,421円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,381株（元本目安：約3,178,140円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 938.9
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 940.0
   }
 }

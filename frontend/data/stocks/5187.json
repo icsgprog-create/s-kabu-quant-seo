@@ -3,152 +3,153 @@
     "code": "5187",
     "name": "クリエートメディック",
     "sector": "精密機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1071.0,
-    "min_s_kabu_yen": 1071,
-    "unit_lot_yen": 107100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1081.0,
+    "min_s_kabu_yen": 1081,
+    "unit_lot_yen": 108100,
     "dps_yen": 48.0,
-    "dividend_yield_pct": 4.48,
-    "raw_annual_return_pct": 5.87,
-    "capped_annual_return_pct": 5.87,
-    "geometric_growth_pct": 4.79,
+    "dividend_yield_pct": 4.44,
+    "raw_annual_return_pct": 5.95,
+    "capped_annual_return_pct": 5.95,
+    "geometric_growth_pct": 4.88,
     "annual_volatility_pct": 14.66,
     "max_drawdown_pct": -16.78,
     "monthly_var_95_pct": -4.67,
-    "sharpe_ratio": 0.56,
-    "quant_score": 85.0,
+    "sharpe_ratio": 0.57,
+    "quant_score": 84.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 250,
-        "nisa_required_capital_yen": 267750,
+        "nisa_required_capital_yen": 270250,
         "specific_required_shares": 314,
-        "specific_required_capital_yen": 336294
+        "specific_required_capital_yen": 339434
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1250,
-        "nisa_required_capital_yen": 1338750,
+        "nisa_required_capital_yen": 1351250,
         "specific_required_shares": 1569,
-        "specific_required_capital_yen": 1680399
+        "specific_required_capital_yen": 1696089
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 2677500,
+        "nisa_required_capital_yen": 2702500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 3360798
+        "specific_required_capital_yen": 3392178
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 8032500,
+        "nisa_required_capital_yen": 8107500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 10081323
+        "specific_required_capital_yen": 10175453
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12500,
-        "nisa_required_capital_yen": 13387500,
+        "nisa_required_capital_yen": 13512500,
         "specific_required_shares": 15687,
-        "specific_required_capital_yen": 16800777
+        "specific_required_capital_yen": 16957647
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126228,
-        "upper_90_yen": 144337,
-        "lower_10_yen": 110572
+        "median_yen": 126258,
+        "upper_90_yen": 144377,
+        "lower_10_yen": 110593
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 264726,
-        "upper_90_yen": 319181,
-        "lower_10_yen": 220331
+        "median_yen": 264847,
+        "upper_90_yen": 319348,
+        "lower_10_yen": 220417
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 416684,
-        "upper_90_yen": 524225,
-        "lower_10_yen": 332980
+        "median_yen": 416970,
+        "upper_90_yen": 524632,
+        "lower_10_yen": 333180
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 583413,
-        "upper_90_yen": 761710,
-        "lower_10_yen": 450058
+        "median_yen": 583951,
+        "upper_90_yen": 762499,
+        "lower_10_yen": 450423
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 766347,
-        "upper_90_yen": 1034771,
-        "lower_10_yen": 572632
+        "median_yen": 767240,
+        "upper_90_yen": 1036121,
+        "lower_10_yen": 573222
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 967062,
-        "upper_90_yen": 1347190,
-        "lower_10_yen": 701599
+        "median_yen": 968430,
+        "upper_90_yen": 1349318,
+        "lower_10_yen": 702478
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1187286,
-        "upper_90_yen": 1703340,
-        "lower_10_yen": 837789
+        "median_yen": 1189269,
+        "upper_90_yen": 1706510,
+        "lower_10_yen": 839030
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1428914,
-        "upper_90_yen": 2108193,
-        "lower_10_yen": 982014
+        "median_yen": 1431676,
+        "upper_90_yen": 2112725,
+        "lower_10_yen": 983699
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1694028,
-        "upper_90_yen": 2567361,
-        "lower_10_yen": 1135099
+        "median_yen": 1697758,
+        "upper_90_yen": 2573638,
+        "lower_10_yen": 1137319
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1984911,
-        "upper_90_yen": 3087147,
-        "lower_10_yen": 1297895
+        "median_yen": 1989826,
+        "upper_90_yen": 3095627,
+        "lower_10_yen": 1300753
       }
     ]
   },
   "seo": {
-    "seo_title": "クリエートメディック(5187)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クリエートメディック(5187)を1株(1,071円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5187",
+    "seo_title": "クリエートメディック(5187)の1株投資データと配当利回り4.44%分析",
+    "meta_description": "クリエートメディック(5187)の単元未満株・新NISA積立データ。医療機器セクターの配当利回り4.44%、ボラティリティ14.66%の安定度を解説。",
     "summary_points": [
-      "最小1,071円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは14.66%、幾何成長率は4.79%",
-      "新NISAで月1万円の配当金を得るには2,500株（約2,677,500円）が必要"
+      "配当利回り4.44%、1株あたり年間配当金は48.0円",
+      "年率ボラティリティ14.66%、月次VaR-4.67%の堅実な値動き",
+      "最低投資金額は約1,081円から1株単位で積立可能"
     ],
-    "accumulation_strategy_analysis": "クリエートメディックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,071円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,984,911円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り4.48%）です。月次95%VaR（最大想定損失率）は-4.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クリエートメディックは1株あたり約1,081円で購入でき、1,000円前後の端数資金を活用した積立に向いています。幾何平均成長率は4.88%、年率ボラティリティは14.66%とディフェンシブな水準です。10年積立シミュレーション中央値は約199万円(元本約270万円)であり、医療用カテーテルなど医療機器需要の安定性を背景に、着実な長期保有を検討しやすいデータ傾向を示しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.44%と医療セクターの中では比較的高めの水準です。月次VaR(95%)は-4.67%と下落リスクの振れ幅は限定的ですが、診療報酬改定の影響や海外展開における為替リスク、原材料コストなどが業績に与える影響には注意が必要です。",
     "faqs": [
       {
-        "question": "クリエートメディックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,071円から購入可能です。"
+        "question": "クリエートメディックは何株から購入できますか？",
+        "answer": "単元未満株(S株・プチ株等)に対応した証券会社を利用することで、1株(約1,081円)から購入できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約2,677,500円）が必要です。"
+        "question": "業績や株価の安定性はどう評価されますか？",
+        "answer": "医療機器分野特有の底堅い需要があり、年率ボラティリティは14.66%、月次VaR(95%)は-4.67%と比較的安定した水準を維持しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1071.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1081.0
   }
 }

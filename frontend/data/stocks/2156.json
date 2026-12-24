@@ -3,152 +3,152 @@
     "code": "2156",
     "name": "セーラー広告",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 250.0,
-    "min_s_kabu_yen": 250,
-    "unit_lot_yen": 25000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 251.0,
+    "min_s_kabu_yen": 251,
+    "unit_lot_yen": 25100,
     "dps_yen": 6.0,
-    "dividend_yield_pct": 2.4,
-    "raw_annual_return_pct": 0.75,
-    "capped_annual_return_pct": 0.75,
-    "geometric_growth_pct": -9.85,
+    "dividend_yield_pct": 2.39,
+    "raw_annual_return_pct": 0.68,
+    "capped_annual_return_pct": 0.68,
+    "geometric_growth_pct": -9.92,
     "annual_volatility_pct": 46.04,
     "max_drawdown_pct": -72.23,
     "monthly_var_95_pct": -12.23,
-    "sharpe_ratio": -0.18,
-    "quant_score": 19.6,
+    "sharpe_ratio": -0.19,
+    "quant_score": 19.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 500000,
+        "nisa_required_capital_yen": 502000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 627500
+        "specific_required_capital_yen": 630010
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 2500000,
+        "nisa_required_capital_yen": 2510000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 3137500
+        "specific_required_capital_yen": 3150050
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 5000000,
+        "nisa_required_capital_yen": 5020000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 6274750
+        "specific_required_capital_yen": 6299849
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 15000000,
+        "nisa_required_capital_yen": 15060000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 18824250
+        "specific_required_capital_yen": 18899547
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 25000000,
+        "nisa_required_capital_yen": 25100000,
         "specific_required_shares": 125495,
-        "specific_required_capital_yen": 31373750
+        "specific_required_capital_yen": 31499245
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115281,
-        "upper_90_yen": 175534,
-        "lower_10_yen": 76953
+        "median_yen": 115231,
+        "upper_90_yen": 175451,
+        "lower_10_yen": 76922
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 222285,
-        "upper_90_yen": 397633,
-        "lower_10_yen": 128752
+        "median_yen": 222102,
+        "upper_90_yen": 397267,
+        "lower_10_yen": 128659
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 321608,
-        "upper_90_yen": 651752,
-        "lower_10_yen": 167684
+        "median_yen": 321221,
+        "upper_90_yen": 650856,
+        "lower_10_yen": 167511
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 413801,
-        "upper_90_yen": 931366,
-        "lower_10_yen": 198143
+        "median_yen": 413149,
+        "upper_90_yen": 929661,
+        "lower_10_yen": 197884
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 499375,
-        "upper_90_yen": 1232068,
-        "lower_10_yen": 222534
+        "median_yen": 498409,
+        "upper_90_yen": 1229248,
+        "lower_10_yen": 222187
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 578806,
-        "upper_90_yen": 1550456,
-        "lower_10_yen": 242376
+        "median_yen": 577484,
+        "upper_90_yen": 1546198,
+        "lower_10_yen": 241941
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 652534,
-        "upper_90_yen": 1883731,
-        "lower_10_yen": 258705
+        "median_yen": 650823,
+        "upper_90_yen": 1877699,
+        "lower_10_yen": 258184
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 720970,
-        "upper_90_yen": 2229497,
-        "lower_10_yen": 272263
+        "median_yen": 718842,
+        "upper_90_yen": 2221345,
+        "lower_10_yen": 271660
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 784493,
-        "upper_90_yen": 2585658,
-        "lower_10_yen": 283602
+        "median_yen": 781926,
+        "upper_90_yen": 2575034,
+        "lower_10_yen": 282921
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 843455,
-        "upper_90_yen": 2950354,
-        "lower_10_yen": 293142
+        "median_yen": 840434,
+        "upper_90_yen": 2936905,
+        "lower_10_yen": 292388
       }
     ]
   },
   "seo": {
     "seo_title": "セーラー広告(2156)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セーラー広告(2156)を1株(250円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セーラー広告(2156)を1株(251円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小250円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.04%、幾何成長率は-9.85%",
-      "新NISAで月1万円の配当金を得るには20,000株（約5,000,000円）が必要"
+      "最小251円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは46.04%、幾何成長率は-9.92%",
+      "新NISAで月1万円の配当金を得るには20,000株（約5,020,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "セーラー広告は単元未満株（S株・かぶミニ等）を利用することで1株（約250円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は843,455円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り2.4%）です。月次95%VaR（最大想定損失率）は-12.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セーラー広告は単元未満株（S株・かぶミニ等）を利用することで1株（約251円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は840,434円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り2.39%）です。月次95%VaR（最大想定損失率）は-12.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セーラー広告は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約250円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約251円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約5,000,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約5,020,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 250.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 251.0
   }
 }

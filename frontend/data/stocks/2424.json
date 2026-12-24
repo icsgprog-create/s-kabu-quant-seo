@@ -3,19 +3,19 @@
     "code": "2424",
     "name": "ブラス",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 631.0,
     "min_s_kabu_yen": 631,
     "unit_lot_yen": 63100,
     "dps_yen": 8.0,
     "dividend_yield_pct": 1.27,
-    "raw_annual_return_pct": -3.54,
-    "capped_annual_return_pct": -3.54,
-    "geometric_growth_pct": -10.48,
-    "annual_volatility_pct": 37.26,
+    "raw_annual_return_pct": -3.99,
+    "capped_annual_return_pct": -3.99,
+    "geometric_growth_pct": -10.93,
+    "annual_volatility_pct": 37.25,
     "max_drawdown_pct": -59.39,
     "monthly_var_95_pct": -16.37,
-    "sharpe_ratio": -0.27,
+    "sharpe_ratio": -0.29,
     "quant_score": 17.9,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114200,
-        "upper_90_yen": 160216,
-        "lower_10_yen": 82275
+        "median_yen": 113927,
+        "upper_90_yen": 159791,
+        "lower_10_yen": 82099
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 218351,
-        "upper_90_yen": 348172,
-        "lower_10_yen": 140168
+        "median_yen": 217364,
+        "upper_90_yen": 346405,
+        "lower_10_yen": 139612
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 313337,
-        "upper_90_yen": 551253,
-        "lower_10_yen": 184678
+        "median_yen": 311277,
+        "upper_90_yen": 547124,
+        "lower_10_yen": 183635
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 399966,
-        "upper_90_yen": 763822,
-        "lower_10_yen": 220029
+        "median_yen": 396544,
+        "upper_90_yen": 756270,
+        "lower_10_yen": 218443
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 478971,
-        "upper_90_yen": 982226,
-        "lower_10_yen": 248638
+        "median_yen": 473959,
+        "upper_90_yen": 970189,
+        "lower_10_yen": 246488
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 551024,
-        "upper_90_yen": 1203816,
-        "lower_10_yen": 272088
+        "median_yen": 544247,
+        "upper_90_yen": 1186250,
+        "lower_10_yen": 269373
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 616738,
-        "upper_90_yen": 1426560,
-        "lower_10_yen": 291488
+        "median_yen": 608063,
+        "upper_90_yen": 1402456,
+        "lower_10_yen": 288223
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 676668,
-        "upper_90_yen": 1648855,
-        "lower_10_yen": 307656
+        "median_yen": 666003,
+        "upper_90_yen": 1617255,
+        "lower_10_yen": 303862
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 731326,
-        "upper_90_yen": 1869417,
-        "lower_10_yen": 321208
+        "median_yen": 718609,
+        "upper_90_yen": 1829420,
+        "lower_10_yen": 316912
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 781174,
-        "upper_90_yen": 2087209,
-        "lower_10_yen": 332622
+        "median_yen": 766371,
+        "upper_90_yen": 2037978,
+        "lower_10_yen": 327856
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ブラス(2424)を1株(631円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小631円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.26%、幾何成長率は-10.48%",
+      "過去5年の年率ボラティリティは37.25%、幾何成長率は-10.93%",
       "新NISAで月1万円の配当金を得るには15,000株（約9,465,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ブラスは単元未満株（S株・かぶミニ等）を利用することで1株（約631円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は781,174円となっています。",
+    "accumulation_strategy_analysis": "ブラスは単元未満株（S株・かぶミニ等）を利用することで1株（約631円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は766,371円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り1.27%）です。月次95%VaR（最大想定損失率）は-16.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 631.0
   }
 }

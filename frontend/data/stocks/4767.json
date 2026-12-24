@@ -3,152 +3,153 @@
     "code": "4767",
     "name": "テー・オー・ダブリュー",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 353.0,
-    "min_s_kabu_yen": 353,
-    "unit_lot_yen": 35300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 357.0,
+    "min_s_kabu_yen": 357,
+    "unit_lot_yen": 35700,
     "dps_yen": 18.3,
-    "dividend_yield_pct": 5.18,
-    "raw_annual_return_pct": 7.24,
-    "capped_annual_return_pct": 7.24,
-    "geometric_growth_pct": 5.11,
+    "dividend_yield_pct": 5.13,
+    "raw_annual_return_pct": 7.59,
+    "capped_annual_return_pct": 7.59,
+    "geometric_growth_pct": 5.47,
     "annual_volatility_pct": 20.61,
     "max_drawdown_pct": -24.65,
     "monthly_var_95_pct": -6.45,
-    "sharpe_ratio": 0.45,
-    "quant_score": 80.7,
+    "sharpe_ratio": 0.47,
+    "quant_score": 81.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 656,
-        "nisa_required_capital_yen": 231568,
+        "nisa_required_capital_yen": 234192,
         "specific_required_shares": 823,
-        "specific_required_capital_yen": 290519
+        "specific_required_capital_yen": 293811
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3279,
-        "nisa_required_capital_yen": 1157487,
+        "nisa_required_capital_yen": 1170603,
         "specific_required_shares": 4115,
-        "specific_required_capital_yen": 1452595
+        "specific_required_capital_yen": 1469055
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6558,
-        "nisa_required_capital_yen": 2314974,
+        "nisa_required_capital_yen": 2341206,
         "specific_required_shares": 8230,
-        "specific_required_capital_yen": 2905190
+        "specific_required_capital_yen": 2938110
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 19673,
-        "nisa_required_capital_yen": 6944569,
+        "nisa_required_capital_yen": 7023261,
         "specific_required_shares": 24688,
-        "specific_required_capital_yen": 8714864
+        "specific_required_capital_yen": 8813616
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 32787,
-        "nisa_required_capital_yen": 11573811,
+        "nisa_required_capital_yen": 11704959,
         "specific_required_shares": 41146,
-        "specific_required_capital_yen": 14524538
+        "specific_required_capital_yen": 14689122
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126939,
-        "upper_90_yen": 153359,
-        "lower_10_yen": 105409
+        "median_yen": 127146,
+        "upper_90_yen": 153622,
+        "lower_10_yen": 105573
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267645,
-        "upper_90_yen": 348651,
-        "lower_10_yen": 206883
+        "median_yen": 268502,
+        "upper_90_yen": 349833,
+        "lower_10_yen": 207507
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 423612,
-        "upper_90_yen": 586342,
-        "lower_10_yen": 309283
+        "median_yen": 425655,
+        "upper_90_yen": 589354,
+        "lower_10_yen": 310676
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 596495,
-        "upper_90_yen": 870630,
-        "lower_10_yen": 414461
+        "median_yen": 600370,
+        "upper_90_yen": 876685,
+        "lower_10_yen": 416957
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 788128,
-        "upper_90_yen": 1207190,
-        "lower_10_yen": 523609
+        "median_yen": 794611,
+        "upper_90_yen": 1217863,
+        "lower_10_yen": 527578
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1000546,
-        "upper_90_yen": 1602875,
-        "lower_10_yen": 637672
+        "median_yen": 1010559,
+        "upper_90_yen": 1620174,
+        "lower_10_yen": 643522
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1236001,
-        "upper_90_yen": 2065696,
-        "lower_10_yen": 757484
+        "median_yen": 1250640,
+        "upper_90_yen": 2092150,
+        "lower_10_yen": 765672
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1496994,
-        "upper_90_yen": 2604896,
-        "lower_10_yen": 883838
+        "median_yen": 1517551,
+        "upper_90_yen": 2643655,
+        "lower_10_yen": 894873
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1786293,
-        "upper_90_yen": 3231069,
-        "lower_10_yen": 1017520
+        "median_yen": 1814291,
+        "upper_90_yen": 3286028,
+        "lower_10_yen": 1031973
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2106968,
-        "upper_90_yen": 3956317,
-        "lower_10_yen": 1159331
+        "median_yen": 2144193,
+        "upper_90_yen": 4032257,
+        "lower_10_yen": 1177842
       }
     ]
   },
   "seo": {
-    "seo_title": "テー・オー・ダブリュー(4767)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テー・オー・ダブリュー(4767)を1株(353円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4767",
+    "seo_title": "テー・オー・ダブリュー(4767)の1株投資・配当利回り5.13%のデータ解説",
+    "meta_description": "テー・オー・ダブリュー(4767)の配当利回り5.13%、年間配当18.3円、最低投資額約357円。新NISAでの単元未満株積立シミュレーションやリスク指標を整理。",
     "summary_points": [
-      "最小353円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.61%、幾何成長率は5.11%",
-      "新NISAで月1万円の配当金を得るには6,558株（約2,314,974円）が必要"
+      "1株あたり約357円から投資可能な低単価銘柄",
+      "配当利回り5.13%、1株配当金18.3円の高配当水準",
+      "年率ボラティリティ20.61%、月次VaR(95%)は-6.45%"
     ],
-    "accumulation_strategy_analysis": "テー・オー・ダブリューは単元未満株（S株・かぶミニ等）を利用することで1株（約353円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,106,968円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.3円（利回り5.18%）です。月次95%VaR（最大想定損失率）は-6.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "単元未満株取引を活用すれば約357円という少額から積立買付が可能です。月1万円の配当金受取を目指す場合、約6,558株（買付想定元本約234万円）の保有が目安となります。幾何平均成長率は年率5.47%となっており、10年間の積立資産中央値シミュレーションは約214万円となっています。価格変動リスクを分散しながら定額買付を行う戦略に適した水準です。",
+    "dividend_and_risk_commentary": "配当利回りは5.13%と東証プライム平均を大きく上回る水準ですが、イベントプロモーション業界の特性上、景気動向や企業の販促需要に業績が左右される傾向があります。月次VaR(95%)は-6.45%であり、市場急変時の下値変動を考慮したリスク管理が求められます。",
     "faqs": [
       {
-        "question": "テー・オー・ダブリューは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約353円から購入可能です。"
+        "question": "テー・オー・ダブリューはいくらから買えますか？",
+        "answer": "単元未満株（1株単位）を利用した場合、約357円（直近株価ベース）から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,558株（元本目安：約2,314,974円）が必要です。"
+        "question": "月1万円の配当を得るにはいくらの投資が必要ですか？",
+        "answer": "年間配当18.3円を前提とすると約6,558株が必要となり、投資元本はおよそ2,341,206円が目安です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 353.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 357.0
   }
 }

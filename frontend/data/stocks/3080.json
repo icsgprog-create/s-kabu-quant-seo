@@ -3,152 +3,152 @@
     "code": "3080",
     "name": "ジェーソン",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 834.0,
-    "min_s_kabu_yen": 834,
-    "unit_lot_yen": 83400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 837.0,
+    "min_s_kabu_yen": 837,
+    "unit_lot_yen": 83700,
     "dps_yen": 13.0,
-    "dividend_yield_pct": 1.56,
-    "raw_annual_return_pct": 13.71,
-    "capped_annual_return_pct": 13.71,
-    "geometric_growth_pct": 11.18,
-    "annual_volatility_pct": 22.52,
+    "dividend_yield_pct": 1.55,
+    "raw_annual_return_pct": 13.23,
+    "capped_annual_return_pct": 13.23,
+    "geometric_growth_pct": 10.71,
+    "annual_volatility_pct": 22.49,
     "max_drawdown_pct": -26.28,
     "monthly_var_95_pct": -8.02,
-    "sharpe_ratio": 0.52,
-    "quant_score": 53.0,
+    "sharpe_ratio": 0.5,
+    "quant_score": 52.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 770616,
+        "nisa_required_capital_yen": 773388,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 966606
+        "specific_required_capital_yen": 970083
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 3849744,
+        "nisa_required_capital_yen": 3863592,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 4831362
+        "specific_required_capital_yen": 4848741
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 7698654,
+        "nisa_required_capital_yen": 7726347,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 9661890
+        "specific_required_capital_yen": 9696645
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 27693,
-        "nisa_required_capital_yen": 23095962,
+        "nisa_required_capital_yen": 23179041,
         "specific_required_shares": 34753,
-        "specific_required_capital_yen": 28984002
+        "specific_required_capital_yen": 29088261
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 46154,
-        "nisa_required_capital_yen": 38492436,
+        "nisa_required_capital_yen": 38630898,
         "specific_required_shares": 57921,
-        "specific_required_capital_yen": 48306114
+        "specific_required_capital_yen": 48479877
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128655,
-        "upper_90_yen": 158280,
-        "lower_10_yen": 104977
+        "median_yen": 128318,
+        "upper_90_yen": 157806,
+        "lower_10_yen": 104741
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274782,
-        "upper_90_yen": 367430,
-        "lower_10_yen": 207188
+        "median_yen": 273371,
+        "upper_90_yen": 365304,
+        "lower_10_yen": 206256
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 440754,
-        "upper_90_yen": 630523,
-        "lower_10_yen": 311962
+        "median_yen": 437341,
+        "upper_90_yen": 625046,
+        "lower_10_yen": 309837
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 629264,
-        "upper_90_yen": 955230,
-        "lower_10_yen": 421456
+        "median_yen": 622695,
+        "upper_90_yen": 944063,
+        "lower_10_yen": 417583
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 843375,
-        "upper_90_yen": 1351531,
-        "lower_10_yen": 537178
+        "median_yen": 832221,
+        "upper_90_yen": 1331534,
+        "lower_10_yen": 530928
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1086562,
-        "upper_90_yen": 1831557,
-        "lower_10_yen": 660418
+        "median_yen": 1069073,
+        "upper_90_yen": 1798597,
+        "lower_10_yen": 651075
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1362774,
-        "upper_90_yen": 2409755,
-        "lower_10_yen": 792403
+        "median_yen": 1336814,
+        "upper_90_yen": 2358468,
+        "lower_10_yen": 779147
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1676496,
-        "upper_90_yen": 3103184,
-        "lower_10_yen": 934370
+        "median_yen": 1639472,
+        "upper_90_yen": 3026683,
+        "lower_10_yen": 916263
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2032823,
-        "upper_90_yen": 3931901,
-        "lower_10_yen": 1087612
+        "median_yen": 1981601,
+        "upper_90_yen": 3821423,
+        "lower_10_yen": 1063577
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2437539,
-        "upper_90_yen": 4919432,
-        "lower_10_yen": 1253505
+        "median_yen": 2368349,
+        "upper_90_yen": 4763911,
+        "lower_10_yen": 1222306
       }
     ]
   },
   "seo": {
     "seo_title": "ジェーソン(3080)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジェーソン(3080)を1株(834円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ジェーソン(3080)を1株(837円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小834円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.52%、幾何成長率は11.18%",
-      "新NISAで月1万円の配当金を得るには9,231株（約7,698,654円）が必要"
+      "最小837円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.49%、幾何成長率は10.71%",
+      "新NISAで月1万円の配当金を得るには9,231株（約7,726,347円）が必要"
     ],
-    "accumulation_strategy_analysis": "ジェーソンは単元未満株（S株・かぶミニ等）を利用することで1株（約834円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,437,539円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り1.56%）です。月次95%VaR（最大想定損失率）は-8.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ジェーソンは単元未満株（S株・かぶミニ等）を利用することで1株（約837円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,368,349円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り1.55%）です。月次95%VaR（最大想定損失率）は-8.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ジェーソンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約834円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約837円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約7,698,654円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約7,726,347円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 834.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 837.0
   }
 }

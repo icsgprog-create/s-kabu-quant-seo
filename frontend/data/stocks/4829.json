@@ -3,19 +3,19 @@
     "code": "4829",
     "name": "日本エンタープライズ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 100.0,
     "min_s_kabu_yen": 100,
     "unit_lot_yen": 10000,
     "dps_yen": 3.0,
     "dividend_yield_pct": 3.0,
-    "raw_annual_return_pct": -11.05,
-    "capped_annual_return_pct": -11.05,
-    "geometric_growth_pct": -16.77,
-    "annual_volatility_pct": 33.83,
-    "max_drawdown_pct": -46.32,
-    "monthly_var_95_pct": -11.88,
-    "sharpe_ratio": -0.44,
+    "raw_annual_return_pct": -10.52,
+    "capped_annual_return_pct": -10.52,
+    "geometric_growth_pct": -16.24,
+    "annual_volatility_pct": 33.81,
+    "max_drawdown_pct": -45.75,
+    "monthly_var_95_pct": -11.86,
+    "sharpe_ratio": -0.42,
     "quant_score": 35.2,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111460,
-        "upper_90_yen": 151327,
-        "lower_10_yen": 82825
+        "median_yen": 111778,
+        "upper_90_yen": 151752,
+        "lower_10_yen": 83064
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 208578,
-        "upper_90_yen": 317191,
-        "lower_10_yen": 139837
+        "median_yen": 209697,
+        "upper_90_yen": 318944,
+        "lower_10_yen": 140559
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 293200,
-        "upper_90_yen": 485792,
-        "lower_10_yen": 182374
+        "median_yen": 295476,
+        "upper_90_yen": 489791,
+        "lower_10_yen": 183693
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 366933,
-        "upper_90_yen": 652291,
-        "lower_10_yen": 215063
+        "median_yen": 370619,
+        "upper_90_yen": 659401,
+        "lower_10_yen": 217021
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 431178,
-        "upper_90_yen": 813957,
-        "lower_10_yen": 240615
+        "median_yen": 436446,
+        "upper_90_yen": 824963,
+        "lower_10_yen": 243216
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 487157,
-        "upper_90_yen": 969142,
-        "lower_10_yen": 260822
+        "median_yen": 494111,
+        "upper_90_yen": 984733,
+        "lower_10_yen": 264043
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 535933,
-        "upper_90_yen": 1116853,
-        "lower_10_yen": 276938
+        "median_yen": 544626,
+        "upper_90_yen": 1137619,
+        "lower_10_yen": 280744
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 578432,
-        "upper_90_yen": 1256532,
-        "lower_10_yen": 289876
+        "median_yen": 588878,
+        "upper_90_yen": 1282961,
+        "lower_10_yen": 294224
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 615463,
-        "upper_90_yen": 1387920,
-        "lower_10_yen": 300318
+        "median_yen": 627644,
+        "upper_90_yen": 1420405,
+        "lower_10_yen": 305163
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 647729,
-        "upper_90_yen": 1510970,
-        "lower_10_yen": 308782
+        "median_yen": 661603,
+        "upper_90_yen": 1549814,
+        "lower_10_yen": 314078
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "日本エンタープライズ(4829)を1株(100円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小100円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.83%、幾何成長率は-16.77%",
+      "過去5年の年率ボラティリティは33.81%、幾何成長率は-16.24%",
       "新NISAで月1万円の配当金を得るには40,000株（約4,000,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本エンタープライズは単元未満株（S株・かぶミニ等）を利用することで1株（約100円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は647,729円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り3.0%）です。月次95%VaR（最大想定損失率）は-11.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本エンタープライズは単元未満株（S株・かぶミニ等）を利用することで1株（約100円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は661,603円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り3.0%）です。月次95%VaR（最大想定損失率）は-11.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本エンタープライズは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 100.0
   }
 }

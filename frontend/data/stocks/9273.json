@@ -3,20 +3,20 @@
     "code": "9273",
     "name": "コーア商事ホールディングス",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 824.0,
     "min_s_kabu_yen": 824,
     "unit_lot_yen": 82400,
     "dps_yen": 18.0,
     "dividend_yield_pct": 2.18,
-    "raw_annual_return_pct": 6.44,
-    "capped_annual_return_pct": 6.44,
-    "geometric_growth_pct": 2.69,
+    "raw_annual_return_pct": 6.29,
+    "capped_annual_return_pct": 6.29,
+    "geometric_growth_pct": 2.53,
     "annual_volatility_pct": 27.4,
     "max_drawdown_pct": -38.99,
     "monthly_var_95_pct": -13.24,
     "sharpe_ratio": 0.14,
-    "quant_score": 43.6,
+    "quant_score": 43.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123220,
-        "upper_90_yen": 158373,
-        "lower_10_yen": 96419
+        "median_yen": 123118,
+        "upper_90_yen": 158235,
+        "lower_10_yen": 96344
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252588,
-        "upper_90_yen": 358351,
-        "lower_10_yen": 180251
+        "median_yen": 252185,
+        "upper_90_yen": 357737,
+        "lower_10_yen": 179985
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 388413,
-        "upper_90_yen": 596123,
-        "lower_10_yen": 257918
+        "median_yen": 387489,
+        "upper_90_yen": 594584,
+        "lower_10_yen": 257358
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 531016,
-        "upper_90_yen": 872340,
-        "lower_10_yen": 331593
+        "median_yen": 529331,
+        "upper_90_yen": 869309,
+        "lower_10_yen": 330644
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 680736,
-        "upper_90_yen": 1188878,
-        "lower_10_yen": 402449
+        "median_yen": 678026,
+        "upper_90_yen": 1183662,
+        "lower_10_yen": 401019
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 837927,
-        "upper_90_yen": 1548287,
-        "lower_10_yen": 471230
+        "median_yen": 833906,
+        "upper_90_yen": 1540048,
+        "lower_10_yen": 469231
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1002963,
-        "upper_90_yen": 1953601,
-        "lower_10_yen": 538455
+        "median_yen": 997318,
+        "upper_90_yen": 1941346,
+        "lower_10_yen": 535800
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1176235,
-        "upper_90_yen": 2408272,
-        "lower_10_yen": 604510
+        "median_yen": 1168626,
+        "upper_90_yen": 2390831,
+        "lower_10_yen": 601112
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1358154,
-        "upper_90_yen": 2916139,
-        "lower_10_yen": 669693
+        "median_yen": 1348212,
+        "upper_90_yen": 2892145,
+        "lower_10_yen": 665464
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1549151,
-        "upper_90_yen": 3481426,
-        "lower_10_yen": 734244
+        "median_yen": 1536476,
+        "upper_90_yen": 3449293,
+        "lower_10_yen": 729096
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "コーア商事ホールディングス(9273)を1株(824円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小824円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.4%、幾何成長率は2.69%",
+      "過去5年の年率ボラティリティは27.4%、幾何成長率は2.53%",
       "新NISAで月1万円の配当金を得るには6,667株（約5,493,608円）が必要"
     ],
-    "accumulation_strategy_analysis": "コーア商事ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約824円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,549,151円となっています。",
+    "accumulation_strategy_analysis": "コーア商事ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約824円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,536,476円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.0円（利回り2.18%）です。月次95%VaR（最大想定損失率）は-13.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 824.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "2695",
     "name": "くら寿司",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1615.0,
-    "min_s_kabu_yen": 1615,
-    "unit_lot_yen": 161500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1620.0,
+    "min_s_kabu_yen": 1620,
+    "unit_lot_yen": 162000,
     "dps_yen": 15.0,
     "dividend_yield_pct": 0.93,
-    "raw_annual_return_pct": -1.38,
-    "capped_annual_return_pct": -1.38,
-    "geometric_growth_pct": -6.08,
+    "raw_annual_return_pct": -1.18,
+    "capped_annual_return_pct": -1.18,
+    "geometric_growth_pct": -5.88,
     "annual_volatility_pct": 30.65,
     "max_drawdown_pct": -51.7,
     "monthly_var_95_pct": -14.48,
-    "sharpe_ratio": -0.2,
-    "quant_score": 21.8,
+    "sharpe_ratio": -0.19,
+    "quant_score": 21.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 1292000,
+        "nisa_required_capital_yen": 1296000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 1621460
+        "specific_required_capital_yen": 1626480
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 6460000,
+        "nisa_required_capital_yen": 6480000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 8107300
+        "specific_required_capital_yen": 8132400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 12920000,
+        "nisa_required_capital_yen": 12960000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 16214600
+        "specific_required_capital_yen": 16264800
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 38760000,
+        "nisa_required_capital_yen": 38880000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 48642185
+        "specific_required_capital_yen": 48792780
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 64600000,
+        "nisa_required_capital_yen": 64800000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 81069770
+        "specific_required_capital_yen": 81320760
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116712,
-        "upper_90_yen": 154231,
-        "lower_10_yen": 88959
+        "median_yen": 116837,
+        "upper_90_yen": 154403,
+        "lower_10_yen": 89051
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 227566,
-        "upper_90_yen": 334457,
-        "lower_10_yen": 157288
+        "median_yen": 228033,
+        "upper_90_yen": 335184,
+        "lower_10_yen": 157590
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 332856,
-        "upper_90_yen": 531245,
-        "lower_10_yen": 213694
+        "median_yen": 333859,
+        "upper_90_yen": 532973,
+        "lower_10_yen": 214284
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 432862,
-        "upper_90_yen": 740583,
-        "lower_10_yen": 261513
+        "median_yen": 434574,
+        "upper_90_yen": 743794,
+        "lower_10_yen": 262442
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 527849,
-        "upper_90_yen": 959895,
-        "lower_10_yen": 302681
+        "median_yen": 530426,
+        "upper_90_yen": 965100,
+        "lower_10_yen": 303987
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 618068,
-        "upper_90_yen": 1187286,
-        "lower_10_yen": 338497
+        "median_yen": 621650,
+        "upper_90_yen": 1195017,
+        "lower_10_yen": 340202
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 703759,
-        "upper_90_yen": 1421261,
-        "lower_10_yen": 369896
+        "median_yen": 708468,
+        "upper_90_yen": 1432064,
+        "lower_10_yen": 372015
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 785149,
-        "upper_90_yen": 1660587,
-        "lower_10_yen": 397587
+        "median_yen": 791094,
+        "upper_90_yen": 1675016,
+        "lower_10_yen": 400127
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 862454,
-        "upper_90_yen": 1904220,
-        "lower_10_yen": 422125
+        "median_yen": 869730,
+        "upper_90_yen": 1922834,
+        "lower_10_yen": 425089
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 935879,
-        "upper_90_yen": 2151257,
-        "lower_10_yen": 443956
+        "median_yen": 944569,
+        "upper_90_yen": 2174617,
+        "lower_10_yen": 447341
       }
     ]
   },
   "seo": {
     "seo_title": "くら寿司(2695)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "くら寿司(2695)を1株(1,615円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "くら寿司(2695)を1株(1,620円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,615円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.65%、幾何成長率は-6.08%",
-      "新NISAで月1万円の配当金を得るには8,000株（約12,920,000円）が必要"
+      "最小1,620円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.65%、幾何成長率は-5.88%",
+      "新NISAで月1万円の配当金を得るには8,000株（約12,960,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "くら寿司は単元未満株（S株・かぶミニ等）を利用することで1株（約1,615円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は935,879円となっています。",
+    "accumulation_strategy_analysis": "くら寿司は単元未満株（S株・かぶミニ等）を利用することで1株（約1,620円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は944,569円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り0.93%）です。月次95%VaR（最大想定損失率）は-14.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "くら寿司は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,615円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,620円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約12,920,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約12,960,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1615.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1620.0
   }
 }

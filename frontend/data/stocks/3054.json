@@ -3,152 +3,152 @@
     "code": "3054",
     "name": "ハイパー",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 412.0,
-    "min_s_kabu_yen": 412,
-    "unit_lot_yen": 41200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 411.0,
+    "min_s_kabu_yen": 411,
+    "unit_lot_yen": 41100,
     "dps_yen": 7.0,
     "dividend_yield_pct": 1.7,
-    "raw_annual_return_pct": -3.83,
-    "capped_annual_return_pct": -3.83,
-    "geometric_growth_pct": -9.73,
+    "raw_annual_return_pct": -3.92,
+    "capped_annual_return_pct": -3.92,
+    "geometric_growth_pct": -9.82,
     "annual_volatility_pct": 34.35,
     "max_drawdown_pct": -55.24,
-    "monthly_var_95_pct": -13.09,
-    "sharpe_ratio": -0.26,
-    "quant_score": 24.2,
+    "monthly_var_95_pct": -13.01,
+    "sharpe_ratio": -0.27,
+    "quant_score": 24.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 706580,
+        "nisa_required_capital_yen": 704865,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 886624
+        "specific_required_capital_yen": 884472
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 3531664,
+        "nisa_required_capital_yen": 3523092,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 4431884
+        "specific_required_capital_yen": 4421127
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 7062916,
+        "nisa_required_capital_yen": 7045773,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 8863768
+        "specific_required_capital_yen": 8842254
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 21188748,
+        "nisa_required_capital_yen": 21137319,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 26590480
+        "specific_required_capital_yen": 26525940
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 35314580,
+        "nisa_required_capital_yen": 35228865,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 44317604
+        "specific_required_capital_yen": 44210037
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114921,
-        "upper_90_yen": 157007,
-        "lower_10_yen": 84883
+        "median_yen": 114872,
+        "upper_90_yen": 156936,
+        "lower_10_yen": 84849
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 220972,
-        "upper_90_yen": 339771,
-        "lower_10_yen": 146584
+        "median_yen": 220791,
+        "upper_90_yen": 339471,
+        "lower_10_yen": 146473
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 318837,
-        "upper_90_yen": 536953,
-        "lower_10_yen": 195234
+        "median_yen": 318456,
+        "upper_90_yen": 536247,
+        "lower_10_yen": 195024
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 409149,
-        "upper_90_yen": 743554,
-        "lower_10_yen": 234756
+        "median_yen": 408509,
+        "upper_90_yen": 742257,
+        "lower_10_yen": 234434
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 492489,
-        "upper_90_yen": 956351,
-        "lower_10_yen": 267425
+        "median_yen": 491544,
+        "upper_90_yen": 954273,
+        "lower_10_yen": 266983
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 569397,
-        "upper_90_yen": 1172996,
-        "lower_10_yen": 294747
+        "median_yen": 568109,
+        "upper_90_yen": 1169949,
+        "lower_10_yen": 294183
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 640369,
-        "upper_90_yen": 1391679,
-        "lower_10_yen": 317794
+        "median_yen": 638706,
+        "upper_90_yen": 1387478,
+        "lower_10_yen": 317108
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 705862,
-        "upper_90_yen": 1610958,
-        "lower_10_yen": 337366
+        "median_yen": 703801,
+        "upper_90_yen": 1605423,
+        "lower_10_yen": 336561
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 766301,
-        "upper_90_yen": 1829659,
-        "lower_10_yen": 354076
+        "median_yen": 763824,
+        "upper_90_yen": 1822619,
+        "lower_10_yen": 353157
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 822074,
-        "upper_90_yen": 2046819,
-        "lower_10_yen": 368406
+        "median_yen": 819169,
+        "upper_90_yen": 2038109,
+        "lower_10_yen": 367377
       }
     ]
   },
   "seo": {
     "seo_title": "ハイパー(3054)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ハイパー(3054)を1株(412円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ハイパー(3054)を1株(411円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小412円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.35%、幾何成長率は-9.73%",
-      "新NISAで月1万円の配当金を得るには17,143株（約7,062,916円）が必要"
+      "最小411円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.35%、幾何成長率は-9.82%",
+      "新NISAで月1万円の配当金を得るには17,143株（約7,045,773円）が必要"
     ],
-    "accumulation_strategy_analysis": "ハイパーは単元未満株（S株・かぶミニ等）を利用することで1株（約412円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は822,074円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り1.7%）です。月次95%VaR（最大想定損失率）は-13.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ハイパーは単元未満株（S株・かぶミニ等）を利用することで1株（約411円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は819,169円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り1.7%）です。月次95%VaR（最大想定損失率）は-13.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ハイパーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約412円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約411円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約7,062,916円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約7,045,773円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 412.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 411.0
   }
 }

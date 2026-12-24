@@ -3,152 +3,153 @@
     "code": "2114",
     "name": "フジ日本",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 644.0,
-    "min_s_kabu_yen": 644,
-    "unit_lot_yen": 64400,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 654.0,
+    "min_s_kabu_yen": 654,
+    "unit_lot_yen": 65400,
     "dps_yen": 18.5,
-    "dividend_yield_pct": 2.87,
-    "raw_annual_return_pct": 19.83,
-    "capped_annual_return_pct": 19.83,
-    "geometric_growth_pct": 17.74,
-    "annual_volatility_pct": 20.41,
+    "dividend_yield_pct": 2.83,
+    "raw_annual_return_pct": 20.14,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 17.91,
+    "annual_volatility_pct": 20.42,
     "max_drawdown_pct": -25.65,
     "monthly_var_95_pct": -6.93,
-    "sharpe_ratio": 0.96,
-    "quant_score": 76.6,
+    "sharpe_ratio": 0.97,
+    "quant_score": 76.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 649,
-        "nisa_required_capital_yen": 417956,
+        "nisa_required_capital_yen": 424446,
         "specific_required_shares": 815,
-        "specific_required_capital_yen": 524860
+        "specific_required_capital_yen": 533010
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 2089136,
+        "nisa_required_capital_yen": 2121576,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 2621724
+        "specific_required_capital_yen": 2662434
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6487,
-        "nisa_required_capital_yen": 4177628,
+        "nisa_required_capital_yen": 4242498,
         "specific_required_shares": 8141,
-        "specific_required_capital_yen": 5242804
+        "specific_required_capital_yen": 5324214
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 19460,
-        "nisa_required_capital_yen": 12532240,
+        "nisa_required_capital_yen": 12726840,
         "specific_required_shares": 24421,
-        "specific_required_capital_yen": 15727124
+        "specific_required_capital_yen": 15971334
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 32433,
-        "nisa_required_capital_yen": 20886852,
+        "nisa_required_capital_yen": 21211182,
         "specific_required_shares": 40701,
-        "specific_required_capital_yen": 26211444
+        "specific_required_capital_yen": 26618454
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134414,
-        "upper_90_yen": 162361,
-        "lower_10_yen": 111626
+        "median_yen": 134509,
+        "upper_90_yen": 162495,
+        "lower_10_yen": 111693
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299603,
-        "upper_90_yen": 391128,
-        "lower_10_yen": 231018
+        "median_yen": 300025,
+        "upper_90_yen": 391755,
+        "lower_10_yen": 231299
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 502614,
-        "upper_90_yen": 699494,
-        "lower_10_yen": 364743
+        "median_yen": 503696,
+        "upper_90_yen": 701193,
+        "lower_10_yen": 365429
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 752106,
-        "upper_90_yen": 1108069,
-        "lower_10_yen": 517154
+        "median_yen": 754316,
+        "upper_90_yen": 1111722,
+        "lower_10_yen": 518490
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1058722,
-        "upper_90_yen": 1643980,
-        "lower_10_yen": 692635
+        "median_yen": 1062710,
+        "upper_90_yen": 1650898,
+        "lower_10_yen": 694937
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1435540,
-        "upper_90_yen": 2342107,
-        "lower_10_yen": 896077
+        "median_yen": 1442193,
+        "upper_90_yen": 2354190,
+        "lower_10_yen": 899751
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1898634,
-        "upper_90_yen": 3246962,
-        "lower_10_yen": 1133134
+        "median_yen": 1909155,
+        "upper_90_yen": 3266920,
+        "lower_10_yen": 1138705
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2467757,
-        "upper_90_yen": 4415160,
-        "lower_10_yen": 1410452
+        "median_yen": 2483759,
+        "upper_90_yen": 4446809,
+        "lower_10_yen": 1418590
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3167187,
-        "upper_90_yen": 5918570,
-        "lower_10_yen": 1735901
+        "median_yen": 3190821,
+        "upper_90_yen": 5967226,
+        "lower_10_yen": 1747459
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4026758,
-        "upper_90_yen": 7848303,
-        "lower_10_yen": 2118840
+        "median_yen": 4060874,
+        "upper_90_yen": 7921310,
+        "lower_10_yen": 2134907
       }
     ]
   },
   "seo": {
-    "seo_title": "フジ日本(2114)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フジ日本(2114)を1株(644円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2114",
+    "seo_title": "フジ日本(2114)の株価・新NISA少額積立と成長性データ解説",
+    "meta_description": "フジ日本(2114)は1株654円から購入可能。幾何平均成長率17.91%、配当利回り2.83%のデータ分析と新NISA10年積立シミュレーション結果。",
     "summary_points": [
-      "最小644円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.41%、幾何成長率は17.74%",
-      "新NISAで月1万円の配当金を得るには6,487株（約4,177,628円）が必要"
+      "1株654円と少額から参入しやすい製糖大手企業",
+      "幾何平均成長率17.91%と高い資本成長トラックレコード",
+      "10年積立シミュレーション中央値は4,060,874円"
     ],
-    "accumulation_strategy_analysis": "フジ日本は単元未満株（S株・かぶミニ等）を利用することで1株（約644円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,026,758円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.5円（利回り2.87%）です。月次95%VaR（最大想定損失率）は-6.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フジ日本は最低投資額が654円と非常に安価で、初心者でも新NISA積立を組みやすい銘柄です。月1万円積立では元本4,242,498円で約6,487株というまとまった株数を保有できます。幾何平均成長率は17.91%と高水準で、10年後の評価額中央値は4,060,874円と算出されます。",
+    "dividend_and_risk_commentary": "配当利回りは2.83%（DPS 18.5円）と他の高配当株よりやや控えめですが、年率ボラティリティは20.42%、月次VaR（95%）は-6.93%と比較的安定しています。キャピタルとインカムのバランスを取りやすいリスク特性です。",
     "faqs": [
       {
-        "question": "フジ日本は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約644円から購入可能です。"
+        "question": "フジ日本は1株数百円から投資できますか？",
+        "answer": "はい、1株あたり約654円から購入可能で、単元未満株を活用した小口分散投資に向いています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,487株（元本目安：約4,177,628円）が必要です。"
+        "question": "配当金と株価リスクの特性は？",
+        "answer": "配当利回りは2.83%、年間配当は18.5円です。月次VaRは-6.93%と下落リスクは比較的マイルドに抑えられています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 644.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 654.0
   }
 }

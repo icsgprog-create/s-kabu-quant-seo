@@ -3,152 +3,152 @@
     "code": "9661",
     "name": "歌舞伎座",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3670.0,
-    "min_s_kabu_yen": 3670,
-    "unit_lot_yen": 367000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3675.0,
+    "min_s_kabu_yen": 3675,
+    "unit_lot_yen": 367500,
     "dps_yen": 5.0,
     "dividend_yield_pct": 0.14,
-    "raw_annual_return_pct": -4.97,
-    "capped_annual_return_pct": -4.97,
-    "geometric_growth_pct": -5.32,
+    "raw_annual_return_pct": -4.77,
+    "capped_annual_return_pct": -4.77,
+    "geometric_growth_pct": -5.12,
     "annual_volatility_pct": 8.41,
     "max_drawdown_pct": -29.21,
     "monthly_var_95_pct": -4.26,
-    "sharpe_ratio": -0.74,
+    "sharpe_ratio": -0.71,
     "quant_score": 31.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 8808000,
+        "nisa_required_capital_yen": 8820000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 11054040
+        "specific_required_capital_yen": 11069100
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 44040000,
+        "nisa_required_capital_yen": 44100000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 55270200
+        "specific_required_capital_yen": 55345500
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 88080000,
+        "nisa_required_capital_yen": 88200000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 110536730
+        "specific_required_capital_yen": 110687325
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 264240000,
+        "nisa_required_capital_yen": 264600000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 331606520
+        "specific_required_capital_yen": 332058300
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 440400000,
+        "nisa_required_capital_yen": 441000000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 552676310
+        "specific_required_capital_yen": 553429275
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116689,
-        "upper_90_yen": 125878,
-        "lower_10_yen": 108229
+        "median_yen": 116813,
+        "upper_90_yen": 126005,
+        "lower_10_yen": 108351
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 227480,
-        "upper_90_yen": 252453,
-        "lower_10_yen": 205220
+        "median_yen": 227943,
+        "upper_90_yen": 252952,
+        "lower_10_yen": 205650
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 332672,
-        "upper_90_yen": 377329,
-        "lower_10_yen": 293839
+        "median_yen": 333666,
+        "upper_90_yen": 378439,
+        "lower_10_yen": 294730
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 432547,
-        "upper_90_yen": 499644,
-        "lower_10_yen": 375397
+        "median_yen": 434246,
+        "upper_90_yen": 501594,
+        "lower_10_yen": 376878
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 527374,
-        "upper_90_yen": 618948,
-        "lower_10_yen": 450774
+        "median_yen": 529931,
+        "upper_90_yen": 621951,
+        "lower_10_yen": 452953
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 617409,
-        "upper_90_yen": 734981,
-        "lower_10_yen": 520638
+        "median_yen": 620961,
+        "upper_90_yen": 739240,
+        "lower_10_yen": 523607
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 702893,
-        "upper_90_yen": 847599,
-        "lower_10_yen": 585528
+        "median_yen": 707562,
+        "upper_90_yen": 853299,
+        "lower_10_yen": 589362
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 784057,
-        "upper_90_yen": 956722,
-        "lower_10_yen": 645898
+        "median_yen": 789950,
+        "upper_90_yen": 964038,
+        "lower_10_yen": 650659
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 861119,
-        "upper_90_yen": 1062322,
-        "lower_10_yen": 702136
+        "median_yen": 868329,
+        "upper_90_yen": 1071411,
+        "lower_10_yen": 707875
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 934286,
-        "upper_90_yen": 1164400,
-        "lower_10_yen": 754581
+        "median_yen": 942895,
+        "upper_90_yen": 1175408,
+        "lower_10_yen": 761340
       }
     ]
   },
   "seo": {
     "seo_title": "歌舞伎座(9661)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "歌舞伎座(9661)を1株(3,670円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "歌舞伎座(9661)を1株(3,675円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,670円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは8.41%、幾何成長率は-5.32%",
-      "新NISAで月1万円の配当金を得るには24,000株（約88,080,000円）が必要"
+      "最小3,675円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは8.41%、幾何成長率は-5.12%",
+      "新NISAで月1万円の配当金を得るには24,000株（約88,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "歌舞伎座は単元未満株（S株・かぶミニ等）を利用することで1株（約3,670円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は934,286円となっています。",
+    "accumulation_strategy_analysis": "歌舞伎座は単元未満株（S株・かぶミニ等）を利用することで1株（約3,675円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は942,895円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.14%）です。月次95%VaR（最大想定損失率）は-4.26%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "歌舞伎座は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,670円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,675円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約88,080,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約88,200,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3670.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3675.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8142",
     "name": "トーホー",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1358.0,
-    "min_s_kabu_yen": 1358,
-    "unit_lot_yen": 135800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1361.0,
+    "min_s_kabu_yen": 1361,
+    "unit_lot_yen": 136100,
     "dps_yen": 55.0,
-    "dividend_yield_pct": 4.05,
-    "raw_annual_return_pct": 27.07,
+    "dividend_yield_pct": 4.04,
+    "raw_annual_return_pct": 27.45,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 12.57,
     "annual_volatility_pct": 38.54,
     "max_drawdown_pct": -39.41,
-    "monthly_var_95_pct": -12.55,
+    "monthly_var_95_pct": -12.48,
     "sharpe_ratio": 0.41,
-    "quant_score": 54.0,
+    "quant_score": 53.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 297402,
+        "nisa_required_capital_yen": 298059,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 372092
+        "specific_required_capital_yen": 372914
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 1481578,
+        "nisa_required_capital_yen": 1484851,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 1860460
+        "specific_required_capital_yen": 1864570
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 2963156,
+        "nisa_required_capital_yen": 2969702,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 3719562
+        "specific_required_capital_yen": 3727779
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 8889468,
+        "nisa_required_capital_yen": 8909106,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 11155970
+        "specific_required_capital_yen": 11180615
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 14815780,
+        "nisa_required_capital_yen": 14848510,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 18592378
+        "specific_required_capital_yen": 18633451
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131455,
-        "upper_90_yen": 188060,
-        "lower_10_yen": 92923
+        "median_yen": 131451,
+        "upper_90_yen": 188039,
+        "lower_10_yen": 92927
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286682,
-        "upper_90_yen": 475180,
-        "lower_10_yen": 177122
+        "median_yen": 286664,
+        "upper_90_yen": 475094,
+        "lower_10_yen": 177131
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 469978,
-        "upper_90_yen": 878800,
-        "lower_10_yen": 260528
+        "median_yen": 469933,
+        "upper_90_yen": 878586,
+        "lower_10_yen": 260539
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 686418,
-        "upper_90_yen": 1428121,
-        "lower_10_yen": 345931
+        "median_yen": 686330,
+        "upper_90_yen": 1427683,
+        "lower_10_yen": 345942
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 941998,
-        "upper_90_yen": 2161645,
-        "lower_10_yen": 435081
+        "median_yen": 941844,
+        "upper_90_yen": 2160847,
+        "lower_10_yen": 435089
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1243793,
-        "upper_90_yen": 3128544,
-        "lower_10_yen": 529365
+        "median_yen": 1243544,
+        "upper_90_yen": 3127195,
+        "lower_10_yen": 529367
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1600161,
-        "upper_90_yen": 4390960,
-        "lower_10_yen": 630042
+        "median_yen": 1599780,
+        "upper_90_yen": 4388791,
+        "lower_10_yen": 630035
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2020971,
-        "upper_90_yen": 6027023,
-        "lower_10_yen": 738350
+        "median_yen": 2020410,
+        "upper_90_yen": 6023666,
+        "lower_10_yen": 738329
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2517876,
-        "upper_90_yen": 8134677,
-        "lower_10_yen": 855570
+        "median_yen": 2517073,
+        "upper_90_yen": 8129629,
+        "lower_10_yen": 855530
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3104634,
-        "upper_90_yen": 10836425,
-        "lower_10_yen": 983068
+        "median_yen": 3103514,
+        "upper_90_yen": 10829008,
+        "lower_10_yen": 983002
       }
     ]
   },
   "seo": {
     "seo_title": "トーホー(8142)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トーホー(8142)を1株(1,358円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トーホー(8142)を1株(1,361円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,358円（1株）から単元未満株で購入可能",
+      "最小1,361円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは38.54%、幾何成長率は12.57%",
-      "新NISAで月1万円の配当金を得るには2,182株（約2,963,156円）が必要"
+      "新NISAで月1万円の配当金を得るには2,182株（約2,969,702円）が必要"
     ],
-    "accumulation_strategy_analysis": "トーホーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,358円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,104,634円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り4.05%）です。月次95%VaR（最大想定損失率）は-12.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トーホーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,361円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,103,514円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り4.04%）です。月次95%VaR（最大想定損失率）は-12.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トーホーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,358円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,361円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約2,963,156円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約2,969,702円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1358.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1361.0
   }
 }

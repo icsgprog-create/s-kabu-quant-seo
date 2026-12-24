@@ -3,152 +3,152 @@
     "code": "9974",
     "name": "ベルク",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 6530.0,
-    "min_s_kabu_yen": 6530,
-    "unit_lot_yen": 653000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 6600.0,
+    "min_s_kabu_yen": 6600,
+    "unit_lot_yen": 660000,
     "dps_yen": 128.0,
-    "dividend_yield_pct": 1.96,
-    "raw_annual_return_pct": 5.39,
-    "capped_annual_return_pct": 5.39,
-    "geometric_growth_pct": 2.15,
+    "dividend_yield_pct": 1.94,
+    "raw_annual_return_pct": 5.53,
+    "capped_annual_return_pct": 5.53,
+    "geometric_growth_pct": 2.29,
     "annual_volatility_pct": 25.45,
     "max_drawdown_pct": -36.14,
     "monthly_var_95_pct": -8.51,
-    "sharpe_ratio": 0.12,
-    "quant_score": 43.3,
+    "sharpe_ratio": 0.13,
+    "quant_score": 43.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 94,
-        "nisa_required_capital_yen": 613820,
+        "nisa_required_capital_yen": 620400,
         "specific_required_shares": 118,
-        "specific_required_capital_yen": 770540
+        "specific_required_capital_yen": 778800
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 469,
-        "nisa_required_capital_yen": 3062570,
+        "nisa_required_capital_yen": 3095400,
         "specific_required_shares": 589,
-        "specific_required_capital_yen": 3846170
+        "specific_required_capital_yen": 3887400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 938,
-        "nisa_required_capital_yen": 6125140,
+        "nisa_required_capital_yen": 6190800,
         "specific_required_shares": 1177,
-        "specific_required_capital_yen": 7685810
+        "specific_required_capital_yen": 7768200
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2813,
-        "nisa_required_capital_yen": 18368890,
+        "nisa_required_capital_yen": 18565800,
         "specific_required_shares": 3530,
-        "specific_required_capital_yen": 23050900
+        "specific_required_capital_yen": 23298000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4688,
-        "nisa_required_capital_yen": 30612640,
+        "nisa_required_capital_yen": 30940800,
         "specific_required_shares": 5883,
-        "specific_required_capital_yen": 38415990
+        "specific_required_capital_yen": 38827800
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122709,
-        "upper_90_yen": 154863,
-        "lower_10_yen": 97712
+        "median_yen": 122788,
+        "upper_90_yen": 154973,
+        "lower_10_yen": 97770
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250564,
-        "upper_90_yen": 346423,
-        "lower_10_yen": 183172
+        "median_yen": 250879,
+        "upper_90_yen": 346898,
+        "lower_10_yen": 183381
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 383782,
-        "upper_90_yen": 570468,
-        "lower_10_yen": 262453
+        "median_yen": 384500,
+        "upper_90_yen": 571641,
+        "lower_10_yen": 262894
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 522586,
-        "upper_90_yen": 826908,
-        "lower_10_yen": 337631
+        "median_yen": 523890,
+        "upper_90_yen": 829191,
+        "lower_10_yen": 338382
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 667212,
-        "upper_90_yen": 1116741,
-        "lower_10_yen": 409834
+        "median_yen": 669299,
+        "upper_90_yen": 1120625,
+        "lower_10_yen": 410968
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 817904,
-        "upper_90_yen": 1441511,
-        "lower_10_yen": 479782
+        "median_yen": 820987,
+        "upper_90_yen": 1447581,
+        "lower_10_yen": 481370
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 974915,
-        "upper_90_yen": 1803135,
-        "lower_10_yen": 547977
+        "median_yen": 979224,
+        "upper_90_yen": 1812076,
+        "lower_10_yen": 550088
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1138512,
-        "upper_90_yen": 2203820,
-        "lower_10_yen": 614791
+        "median_yen": 1144293,
+        "upper_90_yen": 2216427,
+        "lower_10_yen": 617494
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1308969,
-        "upper_90_yen": 2646032,
-        "lower_10_yen": 680514
+        "median_yen": 1316490,
+        "upper_90_yen": 2663217,
+        "lower_10_yen": 683878
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1486576,
-        "upper_90_yen": 3132474,
-        "lower_10_yen": 745375
+        "median_yen": 1496122,
+        "upper_90_yen": 3155284,
+        "lower_10_yen": 749469
       }
     ]
   },
   "seo": {
     "seo_title": "ベルク(9974)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ベルク(9974)を1株(6,530円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ベルク(9974)を1株(6,600円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,530円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.45%、幾何成長率は2.15%",
-      "新NISAで月1万円の配当金を得るには938株（約6,125,140円）が必要"
+      "最小6,600円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.45%、幾何成長率は2.29%",
+      "新NISAで月1万円の配当金を得るには938株（約6,190,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベルクは単元未満株（S株・かぶミニ等）を利用することで1株（約6,530円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,486,576円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり128.0円（利回り1.96%）です。月次95%VaR（最大想定損失率）は-8.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ベルクは単元未満株（S株・かぶミニ等）を利用することで1株（約6,600円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,496,122円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり128.0円（利回り1.94%）です。月次95%VaR（最大想定損失率）は-8.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ベルクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,530円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,600円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、938株（元本目安：約6,125,140円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、938株（元本目安：約6,190,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 6530.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 6600.0
   }
 }

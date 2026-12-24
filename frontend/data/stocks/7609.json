@@ -3,152 +3,152 @@
     "code": "7609",
     "name": "ダイトロン",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4000.0,
-    "min_s_kabu_yen": 4000,
-    "unit_lot_yen": 400000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4085.0,
+    "min_s_kabu_yen": 4085,
+    "unit_lot_yen": 408500,
     "dps_yen": 115.0,
-    "dividend_yield_pct": 2.88,
-    "raw_annual_return_pct": 31.38,
+    "dividend_yield_pct": 2.82,
+    "raw_annual_return_pct": 31.6,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 14.04,
-    "annual_volatility_pct": 34.52,
+    "annual_volatility_pct": 34.53,
     "max_drawdown_pct": -32.49,
     "monthly_var_95_pct": -11.46,
     "sharpe_ratio": 0.46,
-    "quant_score": 50.0,
+    "quant_score": 49.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 105,
-        "nisa_required_capital_yen": 420000,
+        "nisa_required_capital_yen": 428925,
         "specific_required_shares": 131,
-        "specific_required_capital_yen": 524000
+        "specific_required_capital_yen": 535135
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 2088000,
+        "nisa_required_capital_yen": 2132370,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 2620000
+        "specific_required_capital_yen": 2675675
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1044,
-        "nisa_required_capital_yen": 4176000,
+        "nisa_required_capital_yen": 4264740,
         "specific_required_shares": 1310,
-        "specific_required_capital_yen": 5240000
+        "specific_required_capital_yen": 5351350
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3131,
-        "nisa_required_capital_yen": 12524000,
+        "nisa_required_capital_yen": 12790135,
         "specific_required_shares": 3929,
-        "specific_required_capital_yen": 15716000
+        "specific_required_capital_yen": 16049965
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 20872000,
+        "nisa_required_capital_yen": 21315530,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 26192000
+        "specific_required_capital_yen": 26748580
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131672,
-        "upper_90_yen": 181376,
-        "lower_10_yen": 96450
+        "median_yen": 131626,
+        "upper_90_yen": 181325,
+        "lower_10_yen": 96411
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287613,
-        "upper_90_yen": 451844,
-        "lower_10_yen": 186600
+        "median_yen": 287415,
+        "upper_90_yen": 451564,
+        "lower_10_yen": 186460
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 472299,
-        "upper_90_yen": 826319,
-        "lower_10_yen": 277830
+        "median_yen": 471804,
+        "upper_90_yen": 825503,
+        "lower_10_yen": 277528
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 691027,
-        "upper_90_yen": 1329967,
-        "lower_10_yen": 372929
+        "median_yen": 690043,
+        "upper_90_yen": 1328132,
+        "lower_10_yen": 372395
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 950072,
-        "upper_90_yen": 1995895,
-        "lower_10_yen": 473787
+        "median_yen": 948346,
+        "upper_90_yen": 1992313,
+        "lower_10_yen": 472940
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1256864,
-        "upper_90_yen": 2866239,
-        "lower_10_yen": 582009
+        "median_yen": 1254069,
+        "upper_90_yen": 2859851,
+        "lower_10_yen": 580756
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1620207,
-        "upper_90_yen": 3994060,
-        "lower_10_yen": 699137
+        "median_yen": 1615916,
+        "upper_90_yen": 3983355,
+        "lower_10_yen": 697368
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2050522,
-        "upper_90_yen": 5445846,
-        "lower_10_yen": 826752
+        "median_yen": 2044190,
+        "upper_90_yen": 5428706,
+        "lower_10_yen": 824339
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2560154,
-        "upper_90_yen": 7304667,
-        "lower_10_yen": 966544
+        "median_yen": 2551087,
+        "upper_90_yen": 7278161,
+        "lower_10_yen": 963334
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3163724,
-        "upper_90_yen": 9674094,
-        "lower_10_yen": 1120359
+        "median_yen": 3151040,
+        "upper_90_yen": 9634213,
+        "lower_10_yen": 1116173
       }
     ]
   },
   "seo": {
     "seo_title": "ダイトロン(7609)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ダイトロン(7609)を1株(4,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ダイトロン(7609)を1株(4,085円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,000円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.52%、幾何成長率は14.04%",
-      "新NISAで月1万円の配当金を得るには1,044株（約4,176,000円）が必要"
+      "最小4,085円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.53%、幾何成長率は14.04%",
+      "新NISAで月1万円の配当金を得るには1,044株（約4,264,740円）が必要"
     ],
-    "accumulation_strategy_analysis": "ダイトロンは単元未満株（S株・かぶミニ等）を利用することで1株（約4,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,163,724円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り2.88%）です。月次95%VaR（最大想定損失率）は-11.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ダイトロンは単元未満株（S株・かぶミニ等）を利用することで1株（約4,085円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,151,040円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り2.82%）です。月次95%VaR（最大想定損失率）は-11.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ダイトロンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,000円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,085円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約4,176,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約4,264,740円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4000.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4085.0
   }
 }

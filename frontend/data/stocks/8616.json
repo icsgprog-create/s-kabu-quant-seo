@@ -3,152 +3,153 @@
     "code": "8616",
     "name": "東海東京フィナンシャル・ホールディングス",
     "sector": "証券、商品先物取引業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 683.0,
-    "min_s_kabu_yen": 683,
-    "unit_lot_yen": 68300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 690.0,
+    "min_s_kabu_yen": 690,
+    "unit_lot_yen": 69000,
     "dps_yen": 53.0,
-    "dividend_yield_pct": 7.76,
-    "raw_annual_return_pct": 16.2,
-    "capped_annual_return_pct": 16.2,
-    "geometric_growth_pct": 13.02,
-    "annual_volatility_pct": 25.2,
+    "dividend_yield_pct": 7.68,
+    "raw_annual_return_pct": 16.75,
+    "capped_annual_return_pct": 16.75,
+    "geometric_growth_pct": 13.58,
+    "annual_volatility_pct": 25.19,
     "max_drawdown_pct": -30.88,
     "monthly_var_95_pct": -9.31,
-    "sharpe_ratio": 0.79,
-    "quant_score": 84.4,
+    "sharpe_ratio": 0.8,
+    "quant_score": 84.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 227,
-        "nisa_required_capital_yen": 155041,
+        "nisa_required_capital_yen": 156630,
         "specific_required_shares": 285,
-        "specific_required_capital_yen": 194655
+        "specific_required_capital_yen": 196650
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1133,
-        "nisa_required_capital_yen": 773839,
+        "nisa_required_capital_yen": 781770,
         "specific_required_shares": 1421,
-        "specific_required_capital_yen": 970543
+        "specific_required_capital_yen": 980490
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2265,
-        "nisa_required_capital_yen": 1546995,
+        "nisa_required_capital_yen": 1562850,
         "specific_required_shares": 2842,
-        "specific_required_capital_yen": 1941086
+        "specific_required_capital_yen": 1960980
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6793,
-        "nisa_required_capital_yen": 4639619,
+        "nisa_required_capital_yen": 4687170,
         "specific_required_shares": 8525,
-        "specific_required_capital_yen": 5822575
+        "specific_required_capital_yen": 5882250
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 11321,
-        "nisa_required_capital_yen": 7732243,
+        "nisa_required_capital_yen": 7811490,
         "specific_required_shares": 14207,
-        "specific_required_capital_yen": 9703381
+        "specific_required_capital_yen": 9802830
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134537,
-        "upper_90_yen": 169950,
-        "lower_10_yen": 107012
+        "median_yen": 134897,
+        "upper_90_yen": 170406,
+        "lower_10_yen": 107298
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300149,
-        "upper_90_yen": 417536,
-        "lower_10_yen": 217948
+        "median_yen": 301749,
+        "upper_90_yen": 419821,
+        "lower_10_yen": 219075
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 504012,
-        "upper_90_yen": 759119,
-        "lower_10_yen": 339721
+        "median_yen": 508125,
+        "upper_90_yen": 765560,
+        "lower_10_yen": 342367
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 754963,
-        "upper_90_yen": 1220502,
-        "lower_10_yen": 476298
+        "median_yen": 763386,
+        "upper_90_yen": 1234777,
+        "lower_10_yen": 481318
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1063876,
-        "upper_90_yen": 1835991,
-        "lower_10_yen": 631416
+        "median_yen": 1079114,
+        "upper_90_yen": 1863698,
+        "lower_10_yen": 639893
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1444141,
-        "upper_90_yen": 2650137,
-        "lower_10_yen": 809096
+        "median_yen": 1469631,
+        "upper_90_yen": 2699577,
+        "lower_10_yen": 822411
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1912237,
-        "upper_90_yen": 3720358,
-        "lower_10_yen": 1013900
+        "median_yen": 1952653,
+        "upper_90_yen": 3803609,
+        "lower_10_yen": 1033806
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2488451,
-        "upper_90_yen": 5120390,
-        "lower_10_yen": 1251121
+        "median_yen": 2550092,
+        "upper_90_yen": 5254763,
+        "lower_10_yen": 1279842
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3197755,
-        "upper_90_yen": 6944720,
-        "lower_10_yen": 1526970
+        "median_yen": 3289053,
+        "upper_90_yen": 7154738,
+        "lower_10_yen": 1567320
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4070890,
-        "upper_90_yen": 9314246,
-        "lower_10_yen": 1848779
+        "median_yen": 4203058,
+        "upper_90_yen": 9634298,
+        "lower_10_yen": 1904312
       }
     ]
   },
   "seo": {
-    "seo_title": "東海東京フィナンシャル・ホールディングス(8616)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東海東京フィナンシャル・ホールディングス(8616)を1株(683円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8616",
+    "seo_title": "東海東京フィナンシャルHD(8616)の配当7.68%と新NISA積立リスク分析",
+    "meta_description": "東海東京フィナンシャル・ホールディングス(8616)の投資指標データ。配当利回り7.68%、1株約690円。高還元と高ボラティリティの定量的検証。",
     "summary_points": [
-      "最小683円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.2%、幾何成長率は13.02%",
-      "新NISAで月1万円の配当金を得るには2,265株（約1,546,995円）が必要"
+      "配当利回り7.68%、年間配当53.0円の卓越した高利回り",
+      "最低投資金額は約690円と手軽な単元未満株取引が可能",
+      "幾何平均成長率13.58%、月次VaR-9.31%と振れ幅が大きい"
     ],
-    "accumulation_strategy_analysis": "東海東京フィナンシャル・ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約683円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,070,890円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり53.0円（利回り7.76%）です。月次95%VaR（最大想定損失率）は-9.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東海東京フィナンシャル・ホールディングスは1株約690円とワンコイン台から積立が可能です。幾何平均成長率は13.58%、10年積立シミュレーション中央値は420万3,058円(元本約156万円)と試算されています。ただし証券セクター特有の相場追随性があり、年率ボラティリティは25.19%に上るため、株価変動に振り回されない積立ペースの維持が前提となります。",
+    "dividend_and_risk_commentary": "配当利回りは7.68%と高水準ですが、証券市場の出来高や株式相場環境によって収益および配当原資が大きく上下します。月次VaR(95%)は-9.31%と今回の対象銘柄中最も下落時の振れ幅が大きく、業績連動配当による減配リスクを十分に織り込む必要があります。",
     "faqs": [
       {
-        "question": "東海東京フィナンシャル・ホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約683円から購入可能です。"
+        "question": "東海東京FHの配当利回りが高い理由は？",
+        "answer": "市場環境による業績の好不調を受けやすい証券業であり、高い株主還元方針を掲げている一方で、利益変動リスクを織り込んだ株価水準となっているためです。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,265株（元本目安：約1,546,995円）が必要です。"
+        "question": "単元未満株で積立を行うメリットは？",
+        "answer": "1株約690円と低位なため、市場下落時にも少額ずつ買い増しやすく、取得単価を分散させやすい利点があります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 683.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 690.0
   }
 }

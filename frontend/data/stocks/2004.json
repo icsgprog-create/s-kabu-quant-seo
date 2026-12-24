@@ -3,152 +3,153 @@
     "code": "2004",
     "name": "昭和産業",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3935.0,
-    "min_s_kabu_yen": 3935,
-    "unit_lot_yen": 393500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3970.0,
+    "min_s_kabu_yen": 3970,
+    "unit_lot_yen": 397000,
     "dps_yen": 135.0,
-    "dividend_yield_pct": 3.43,
-    "raw_annual_return_pct": 11.15,
-    "capped_annual_return_pct": 11.15,
-    "geometric_growth_pct": 9.62,
+    "dividend_yield_pct": 3.4,
+    "raw_annual_return_pct": 11.37,
+    "capped_annual_return_pct": 11.37,
+    "geometric_growth_pct": 9.84,
     "annual_volatility_pct": 17.51,
     "max_drawdown_pct": -24.74,
     "monthly_var_95_pct": -5.88,
-    "sharpe_ratio": 0.69,
+    "sharpe_ratio": 0.7,
     "quant_score": 77.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 89,
-        "nisa_required_capital_yen": 350215,
+        "nisa_required_capital_yen": 353330,
         "specific_required_shares": 112,
-        "specific_required_capital_yen": 440720
+        "specific_required_capital_yen": 444640
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 1751075,
+        "nisa_required_capital_yen": 1766650,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 2195730
+        "specific_required_capital_yen": 2215260
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 889,
-        "nisa_required_capital_yen": 3498215,
+        "nisa_required_capital_yen": 3529330,
         "specific_required_shares": 1116,
-        "specific_required_capital_yen": 4391460
+        "specific_required_capital_yen": 4430520
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2667,
-        "nisa_required_capital_yen": 10494645,
+        "nisa_required_capital_yen": 10587990,
         "specific_required_shares": 3347,
-        "specific_required_capital_yen": 13170445
+        "specific_required_capital_yen": 13287590
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 17491075,
+        "nisa_required_capital_yen": 17646650,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 21949430
+        "specific_required_capital_yen": 22144660
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128881,
-        "upper_90_yen": 151364,
-        "lower_10_yen": 109993
+        "median_yen": 129013,
+        "upper_90_yen": 151528,
+        "lower_10_yen": 110099
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 275731,
-        "upper_90_yen": 345402,
-        "lower_10_yen": 221206
+        "median_yen": 276286,
+        "upper_90_yen": 346139,
+        "lower_10_yen": 221625
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 443054,
-        "upper_90_yen": 584764,
-        "lower_10_yen": 338219
+        "median_yen": 444402,
+        "upper_90_yen": 586657,
+        "lower_10_yen": 339182
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 633704,
-        "upper_90_yen": 875695,
-        "lower_10_yen": 463191
+        "median_yen": 636312,
+        "upper_90_yen": 879539,
+        "lower_10_yen": 464967
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 850934,
-        "upper_90_yen": 1226245,
-        "lower_10_yen": 597836
+        "median_yen": 855382,
+        "upper_90_yen": 1233098,
+        "lower_10_yen": 600738
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1098450,
-        "upper_90_yen": 1646150,
-        "lower_10_yen": 743763
+        "median_yen": 1105458,
+        "upper_90_yen": 1657397,
+        "lower_10_yen": 748156
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1380473,
-        "upper_90_yen": 2146948,
-        "lower_10_yen": 902609
+        "median_yen": 1390926,
+        "upper_90_yen": 2164378,
+        "lower_10_yen": 908922
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1701815,
-        "upper_90_yen": 2742210,
-        "lower_10_yen": 1076104
+        "median_yen": 1716797,
+        "upper_90_yen": 2768112,
+        "lower_10_yen": 1084838
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2067957,
-        "upper_90_yen": 3447830,
-        "lower_10_yen": 1266116
+        "median_yen": 2088788,
+        "upper_90_yen": 3485109,
+        "lower_10_yen": 1277857
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2485146,
-        "upper_90_yen": 4282384,
-        "lower_10_yen": 1474689
+        "median_yen": 2513428,
+        "upper_90_yen": 4334697,
+        "lower_10_yen": 1490123
       }
     ]
   },
   "seo": {
-    "seo_title": "昭和産業(2004)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "昭和産業(2004)を1株(3,935円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2004",
+    "seo_title": "昭和産業(2004)の単元未満株・新NISA積立データと利回り分析",
+    "meta_description": "昭和産業(2004)の投資指標。1株約3,970円、配当利回り3.40%、年率ボラティリティ17.51%とディフェンシブな特性を持つ同社データの解説。",
     "summary_points": [
-      "最小3,935円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.51%、幾何成長率は9.62%",
-      "新NISAで月1万円の配当金を得るには889株（約3,498,215円）が必要"
+      "1株投資の最低投資金額は約3,970円",
+      "配当利回り3.40%（年間配当金135.0円）",
+      "年率ボラティリティ17.51%、月次VaR(95%)は-5.88%とディフェンシブ"
     ],
-    "accumulation_strategy_analysis": "昭和産業は単元未満株（S株・かぶミニ等）を利用することで1株（約3,935円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,485,146円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり135.0円（利回り3.43%）です。月次95%VaR（最大想定損失率）は-5.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率は年率9.84%、月1万円の10年積立試算では約889株（元本352.9万円）に対して中央値約251.3万円となっています。食料品セクター特有の安定感があり、価格変動を抑えた積立投資のベースとして機能しやすい特性を持ちます。",
+    "dividend_and_risk_commentary": "配当利回りは3.40%で、年率ボラティリティ17.51%、月次VaR-5.88%と下振れリスクが相対的に低い点が強みです。穀物相場や為替の変動による原材料コストの推移が業績の変動要因となります。",
     "faqs": [
       {
-        "question": "昭和産業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,935円から購入可能です。"
+        "question": "昭和産業の1株配当金はいくらですか？",
+        "answer": "1株あたり年間135.0円の配当が予定されており、利回りは約3.40%です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、889株（元本目安：約3,498,215円）が必要です。"
+        "question": "初心者でも買いやすい銘柄ですか？",
+        "answer": "食料品セクターのためボラティリティが17.51%と低く、価格の乱高下が少ないディフェンシブ銘柄として検討しやすい水準です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3935.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3970.0
   }
 }

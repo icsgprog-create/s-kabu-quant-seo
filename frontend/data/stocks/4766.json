@@ -3,152 +3,152 @@
     "code": "4766",
     "name": "ピーエイ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 218.0,
-    "min_s_kabu_yen": 218,
-    "unit_lot_yen": 21800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 216.0,
+    "min_s_kabu_yen": 216,
+    "unit_lot_yen": 21600,
     "dps_yen": 8.2,
-    "dividend_yield_pct": 3.76,
-    "raw_annual_return_pct": 5.38,
-    "capped_annual_return_pct": 5.38,
-    "geometric_growth_pct": -0.72,
+    "dividend_yield_pct": 3.8,
+    "raw_annual_return_pct": 5.43,
+    "capped_annual_return_pct": 5.43,
+    "geometric_growth_pct": -0.67,
     "annual_volatility_pct": 34.92,
     "max_drawdown_pct": -54.78,
     "monthly_var_95_pct": -15.72,
     "sharpe_ratio": 0.06,
-    "quant_score": 46.6,
+    "quant_score": 47.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1464,
-        "nisa_required_capital_yen": 319152,
+        "nisa_required_capital_yen": 316224,
         "specific_required_shares": 1837,
-        "specific_required_capital_yen": 400466
+        "specific_required_capital_yen": 396792
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 7318,
-        "nisa_required_capital_yen": 1595324,
+        "nisa_required_capital_yen": 1580688,
         "specific_required_shares": 9183,
-        "specific_required_capital_yen": 2001894
+        "specific_required_capital_yen": 1983528
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 14635,
-        "nisa_required_capital_yen": 3190430,
+        "nisa_required_capital_yen": 3161160,
         "specific_required_shares": 18365,
-        "specific_required_capital_yen": 4003570
+        "specific_required_capital_yen": 3966840
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 43903,
-        "nisa_required_capital_yen": 9570854,
+        "nisa_required_capital_yen": 9483048,
         "specific_required_shares": 55095,
-        "specific_required_capital_yen": 12010710
+        "specific_required_capital_yen": 11900520
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 73171,
-        "nisa_required_capital_yen": 15951278,
+        "nisa_required_capital_yen": 15804936,
         "specific_required_shares": 91825,
-        "specific_required_capital_yen": 20017850
+        "specific_required_capital_yen": 19834200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121999,
-        "upper_90_yen": 168058,
-        "lower_10_yen": 89391
+        "median_yen": 122054,
+        "upper_90_yen": 168135,
+        "lower_10_yen": 89430
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247769,
-        "upper_90_yen": 387137,
-        "lower_10_yen": 161790
+        "median_yen": 247983,
+        "upper_90_yen": 387491,
+        "lower_10_yen": 161922
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 377424,
-        "upper_90_yen": 651769,
-        "lower_10_yen": 225419
+        "median_yen": 377911,
+        "upper_90_yen": 652672,
+        "lower_10_yen": 225686
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 511087,
-        "upper_90_yen": 962109,
-        "lower_10_yen": 283055
+        "median_yen": 511964,
+        "upper_90_yen": 963912,
+        "lower_10_yen": 283492
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 648879,
-        "upper_90_yen": 1319800,
-        "lower_10_yen": 336185
+        "median_yen": 650274,
+        "upper_90_yen": 1322933,
+        "lower_10_yen": 336823
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 790930,
-        "upper_90_yen": 1727239,
-        "lower_10_yen": 385747
+        "median_yen": 792975,
+        "upper_90_yen": 1732223,
+        "lower_10_yen": 386614
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 937370,
-        "upper_90_yen": 2187335,
-        "lower_10_yen": 432386
+        "median_yen": 940207,
+        "upper_90_yen": 2194788,
+        "lower_10_yen": 433507
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1088336,
-        "upper_90_yen": 2703402,
-        "lower_10_yen": 476572
+        "median_yen": 1092114,
+        "upper_90_yen": 2714050,
+        "lower_10_yen": 477970
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1243966,
-        "upper_90_yen": 3279112,
-        "lower_10_yen": 518664
+        "median_yen": 1248844,
+        "upper_90_yen": 3293800,
+        "lower_10_yen": 520362
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1404406,
-        "upper_90_yen": 3918475,
-        "lower_10_yen": 558942
+        "median_yen": 1410551,
+        "upper_90_yen": 3938177,
+        "lower_10_yen": 560960
       }
     ]
   },
   "seo": {
     "seo_title": "ピーエイ(4766)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ピーエイ(4766)を1株(218円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ピーエイ(4766)を1株(216円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小218円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.92%、幾何成長率は-0.72%",
-      "新NISAで月1万円の配当金を得るには14,635株（約3,190,430円）が必要"
+      "最小216円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.92%、幾何成長率は-0.67%",
+      "新NISAで月1万円の配当金を得るには14,635株（約3,161,160円）が必要"
     ],
-    "accumulation_strategy_analysis": "ピーエイは単元未満株（S株・かぶミニ等）を利用することで1株（約218円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,404,406円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.2円（利回り3.76%）です。月次95%VaR（最大想定損失率）は-15.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ピーエイは単元未満株（S株・かぶミニ等）を利用することで1株（約216円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,410,551円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.2円（利回り3.8%）です。月次95%VaR（最大想定損失率）は-15.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ピーエイは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約218円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約216円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、14,635株（元本目安：約3,190,430円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、14,635株（元本目安：約3,161,160円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 218.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 216.0
   }
 }

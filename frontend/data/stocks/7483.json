@@ -3,152 +3,153 @@
     "code": "7483",
     "name": "ドウシシャ",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3355.0,
-    "min_s_kabu_yen": 3355,
-    "unit_lot_yen": 335500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3365.0,
+    "min_s_kabu_yen": 3365,
+    "unit_lot_yen": 336500,
     "dps_yen": 120.0,
-    "dividend_yield_pct": 3.58,
-    "raw_annual_return_pct": 18.97,
-    "capped_annual_return_pct": 18.97,
-    "geometric_growth_pct": 16.95,
-    "annual_volatility_pct": 20.08,
+    "dividend_yield_pct": 3.57,
+    "raw_annual_return_pct": 19.36,
+    "capped_annual_return_pct": 19.36,
+    "geometric_growth_pct": 17.35,
+    "annual_volatility_pct": 20.06,
     "max_drawdown_pct": -23.12,
     "monthly_var_95_pct": -5.79,
-    "sharpe_ratio": 0.97,
-    "quant_score": 82.9,
+    "sharpe_ratio": 0.99,
+    "quant_score": 83.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 100,
-        "nisa_required_capital_yen": 335500,
+        "nisa_required_capital_yen": 336500,
         "specific_required_shares": 126,
-        "specific_required_capital_yen": 422730
+        "specific_required_capital_yen": 423990
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 1677500,
+        "nisa_required_capital_yen": 1682500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 2106940
+        "specific_required_capital_yen": 2113220
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 3355000,
+        "nisa_required_capital_yen": 3365000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 4210525
+        "specific_required_capital_yen": 4223075
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 10065000,
+        "nisa_required_capital_yen": 10095000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 12631575
+        "specific_required_capital_yen": 12669225
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 16775000,
+        "nisa_required_capital_yen": 16825000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 21052625
+        "specific_required_capital_yen": 21115375
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134347,
-        "upper_90_yen": 161775,
-        "lower_10_yen": 111908
+        "median_yen": 134638,
+        "upper_90_yen": 162112,
+        "lower_10_yen": 112159
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299308,
-        "upper_90_yen": 389014,
-        "lower_10_yen": 231767
+        "median_yen": 300597,
+        "upper_90_yen": 390678,
+        "lower_10_yen": 232767
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501858,
-        "upper_90_yen": 694589,
-        "lower_10_yen": 366100
+        "median_yen": 505162,
+        "upper_90_yen": 699207,
+        "lower_10_yen": 368474
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 750564,
-        "upper_90_yen": 1098612,
-        "lower_10_yen": 519255
+        "median_yen": 757315,
+        "upper_90_yen": 1108691,
+        "lower_10_yen": 523805
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1055941,
-        "upper_90_yen": 1627522,
-        "lower_10_yen": 695624
+        "median_yen": 1068126,
+        "upper_90_yen": 1646800,
+        "lower_10_yen": 703383
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1430905,
-        "upper_90_yen": 2315265,
-        "lower_10_yen": 900108
+        "median_yen": 1451240,
+        "upper_90_yen": 2349186,
+        "lower_10_yen": 912403
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1891311,
-        "upper_90_yen": 3205098,
-        "lower_10_yen": 1138375
+        "median_yen": 1923478,
+        "upper_90_yen": 3261451,
+        "lower_10_yen": 1156910
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2456629,
-        "upper_90_yen": 4351963,
-        "lower_10_yen": 1417085
+        "median_yen": 2505571,
+        "upper_90_yen": 4441741,
+        "lower_10_yen": 1444037
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3150766,
-        "upper_90_yen": 5825502,
-        "lower_10_yen": 1744123
+        "median_yen": 3223075,
+        "upper_90_yen": 5964049,
+        "lower_10_yen": 1782270
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4003075,
-        "upper_90_yen": 7713879,
-        "lower_10_yen": 2128864
+        "median_yen": 4107492,
+        "upper_90_yen": 7922424,
+        "lower_10_yen": 2181737
       }
     ]
   },
   "seo": {
-    "seo_title": "ドウシシャ(7483)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ドウシシャ(7483)を1株(3,355円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7483",
+    "seo_title": "ドウシシャ(7483)の1株投資・配当シミュレーションとリスク分析【新NISA】",
+    "meta_description": "ドウシシャ(7483)の単元未満株(S株)投資データを分析。配当利回り3.57%、幾何平均成長率17.35%、月次VaR-5.79%など新NISAでの長期積立に役立つ客観指標を解説します。",
     "summary_points": [
-      "最小3,355円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.08%、幾何成長率は16.95%",
-      "新NISAで月1万円の配当金を得るには1,000株（約3,355,000円）が必要"
+      "1株投資に必要な最低資金は3,365円、年間配当は1株あたり120円",
+      "配当利回り3.57%、年率幾何平均成長率は17.35%を記録",
+      "10年積立シミュレーション中央値は4,107,492円（月1万円配当受取想定の必要元本約336.5万円）"
     ],
-    "accumulation_strategy_analysis": "ドウシシャは単元未満株（S株・かぶミニ等）を利用することで1株（約3,355円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,003,075円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り3.58%）です。月次95%VaR（最大想定損失率）は-5.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ドウシシャは卸売業に属し、最低投資金額3,365円から1株積立を開始できます。年率幾何平均成長率17.35%、年率ボラティリティ20.06%という過去実績を持ち、10年間の積立シミュレーション中央値は4,107,492円となっています。月1万円の配当獲得を目指す場合、必要株数は1,000株、元本換算で約3,365,000円が試算上の目安です。新NISAの成長投資枠を活用した単元未満株の定期積立に適した値動き特性を示しています。",
+    "dividend_and_risk_commentary": "配当利回りは3.57%（1株配当120.0円）と中水準の利回りを維持しています。リスク面では年率ボラティリティが20.06%、月次VaR(95%)が-5.79%となっており、月次の最大損失リスクが一定範囲に収まりやすい傾向があります。ただし卸売業としての市況変動や為替変動による業績への影響には留意が必要です。",
     "faqs": [
       {
-        "question": "ドウシシャは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,355円から購入可能です。"
+        "question": "ドウシシャは1株いくらから購入できますか？",
+        "answer": "単元未満株取引を利用することで、現在の株価水準である約3,365円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,355,000円）が必要です。"
+        "question": "新NISAで月1万円の配当金を得るには何株必要ですか？",
+        "answer": "年間12万円の配当金を得るには、1株あたり120.0円換算で1,000株（投資金額約3,365,000円）が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3355.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3365.0
   }
 }

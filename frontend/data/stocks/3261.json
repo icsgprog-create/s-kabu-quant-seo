@@ -3,17 +3,17 @@
     "code": "3261",
     "name": "グランディーズ",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 373.0,
-    "min_s_kabu_yen": 373,
-    "unit_lot_yen": 37300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 372.0,
+    "min_s_kabu_yen": 372,
+    "unit_lot_yen": 37200,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 4.02,
-    "raw_annual_return_pct": -0.66,
-    "capped_annual_return_pct": -0.66,
-    "geometric_growth_pct": -8.39,
+    "dividend_yield_pct": 4.03,
+    "raw_annual_return_pct": -0.85,
+    "capped_annual_return_pct": -0.85,
+    "geometric_growth_pct": -8.58,
     "annual_volatility_pct": 39.33,
-    "max_drawdown_pct": -73.49,
+    "max_drawdown_pct": -73.56,
     "monthly_var_95_pct": -13.55,
     "sharpe_ratio": -0.14,
     "quant_score": 39.4,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 298400,
+        "nisa_required_capital_yen": 297600,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 374492
+        "specific_required_capital_yen": 373488
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 1492000,
+        "nisa_required_capital_yen": 1488000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 1872460
+        "specific_required_capital_yen": 1867440
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 2984000,
+        "nisa_required_capital_yen": 2976000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 3744920
+        "specific_required_capital_yen": 3734880
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 8952000,
+        "nisa_required_capital_yen": 8928000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 11234387
+        "specific_required_capital_yen": 11204268
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 14920000,
+        "nisa_required_capital_yen": 14880000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 18723854
+        "specific_required_capital_yen": 18673656
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117201,
-        "upper_90_yen": 167841,
-        "lower_10_yen": 82816
+        "median_yen": 117089,
+        "upper_90_yen": 167671,
+        "lower_10_yen": 82742
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 229388,
-        "upper_90_yen": 377229,
-        "lower_10_yen": 143133
+        "median_yen": 228971,
+        "upper_90_yen": 376479,
+        "lower_10_yen": 142898
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 336775,
-        "upper_90_yen": 616871,
-        "lower_10_yen": 191355
+        "median_yen": 335877,
+        "upper_90_yen": 615038,
+        "lower_10_yen": 190906
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 439569,
-        "upper_90_yen": 882135,
-        "lower_10_yen": 231249
+        "median_yen": 438029,
+        "upper_90_yen": 878633,
+        "lower_10_yen": 230552
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 537964,
-        "upper_90_yen": 1170069,
-        "lower_10_yen": 264913
+        "median_yen": 535637,
+        "upper_90_yen": 1164251,
+        "lower_10_yen": 263948
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 632151,
-        "upper_90_yen": 1478488,
-        "lower_10_yen": 293703
+        "median_yen": 628905,
+        "upper_90_yen": 1469647,
+        "lower_10_yen": 292459
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 722308,
-        "upper_90_yen": 1805631,
-        "lower_10_yen": 318569
+        "median_yen": 718024,
+        "upper_90_yen": 1793010,
+        "lower_10_yen": 317040
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 808609,
-        "upper_90_yen": 2150008,
-        "lower_10_yen": 340211
+        "median_yen": 803181,
+        "upper_90_yen": 2132805,
+        "lower_10_yen": 338396
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 891217,
-        "upper_90_yen": 2510311,
-        "lower_10_yen": 359163
+        "median_yen": 884550,
+        "upper_90_yen": 2487686,
+        "lower_10_yen": 357065
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 970291,
-        "upper_90_yen": 2885370,
-        "lower_10_yen": 375843
+        "median_yen": 962300,
+        "upper_90_yen": 2856445,
+        "lower_10_yen": 373467
       }
     ]
   },
   "seo": {
     "seo_title": "グランディーズ(3261)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "グランディーズ(3261)を1株(373円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "グランディーズ(3261)を1株(372円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小373円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.33%、幾何成長率は-8.39%",
-      "新NISAで月1万円の配当金を得るには8,000株（約2,984,000円）が必要"
+      "最小372円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.33%、幾何成長率は-8.58%",
+      "新NISAで月1万円の配当金を得るには8,000株（約2,976,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "グランディーズは単元未満株（S株・かぶミニ等）を利用することで1株（約373円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は970,291円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り4.02%）です。月次95%VaR（最大想定損失率）は-13.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "グランディーズは単元未満株（S株・かぶミニ等）を利用することで1株（約372円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は962,300円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り4.03%）です。月次95%VaR（最大想定損失率）は-13.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "グランディーズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約373円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約372円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約2,984,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約2,976,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 373.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 372.0
   }
 }

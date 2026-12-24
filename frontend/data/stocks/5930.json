@@ -3,152 +3,153 @@
     "code": "5930",
     "name": "文化シヤッター",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1813.0,
-    "min_s_kabu_yen": 1813,
-    "unit_lot_yen": 181300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1829.0,
+    "min_s_kabu_yen": 1829,
+    "unit_lot_yen": 182900,
     "dps_yen": 74.0,
-    "dividend_yield_pct": 4.08,
-    "raw_annual_return_pct": 15.17,
-    "capped_annual_return_pct": 15.17,
-    "geometric_growth_pct": 12.62,
-    "annual_volatility_pct": 22.58,
+    "dividend_yield_pct": 4.05,
+    "raw_annual_return_pct": 15.62,
+    "capped_annual_return_pct": 15.62,
+    "geometric_growth_pct": 13.07,
+    "annual_volatility_pct": 22.57,
     "max_drawdown_pct": -33.06,
     "monthly_var_95_pct": -6.97,
-    "sharpe_ratio": 0.7,
-    "quant_score": 77.5,
+    "sharpe_ratio": 0.71,
+    "quant_score": 77.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 163,
-        "nisa_required_capital_yen": 295519,
+        "nisa_required_capital_yen": 298127,
         "specific_required_shares": 204,
-        "specific_required_capital_yen": 369852
+        "specific_required_capital_yen": 373116
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 811,
-        "nisa_required_capital_yen": 1470343,
+        "nisa_required_capital_yen": 1483319,
         "specific_required_shares": 1018,
-        "specific_required_capital_yen": 1845634
+        "specific_required_capital_yen": 1861922
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1622,
-        "nisa_required_capital_yen": 2940686,
+        "nisa_required_capital_yen": 2966638,
         "specific_required_shares": 2036,
-        "specific_required_capital_yen": 3691268
+        "specific_required_capital_yen": 3723844
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4865,
-        "nisa_required_capital_yen": 8820245,
+        "nisa_required_capital_yen": 8898085,
         "specific_required_shares": 6106,
-        "specific_required_capital_yen": 11070178
+        "specific_required_capital_yen": 11167874
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8109,
-        "nisa_required_capital_yen": 14701617,
+        "nisa_required_capital_yen": 14831361,
         "specific_required_shares": 10176,
-        "specific_required_capital_yen": 18449088
+        "specific_required_capital_yen": 18611904
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131513,
-        "upper_90_yen": 161995,
-        "lower_10_yen": 107178
+        "median_yen": 131818,
+        "upper_90_yen": 162373,
+        "lower_10_yen": 107424
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286930,
-        "upper_90_yen": 384731,
-        "lower_10_yen": 215746
+        "median_yen": 288245,
+        "upper_90_yen": 386544,
+        "lower_10_yen": 216704
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 470596,
-        "upper_90_yen": 676304,
-        "lower_10_yen": 331519
+        "median_yen": 473876,
+        "upper_90_yen": 681208,
+        "lower_10_yen": 333726
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 687645,
-        "upper_90_yen": 1050784,
-        "lower_10_yen": 457382
+        "median_yen": 694162,
+        "upper_90_yen": 1061227,
+        "lower_10_yen": 461483
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 944145,
-        "upper_90_yen": 1526400,
-        "lower_10_yen": 595766
+        "median_yen": 955575,
+        "upper_90_yen": 1545882,
+        "lower_10_yen": 602537
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1247267,
-        "upper_90_yen": 2125895,
-        "lower_10_yen": 749080
+        "median_yen": 1265791,
+        "upper_90_yen": 2159307,
+        "lower_10_yen": 759465
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1605484,
-        "upper_90_yen": 2877314,
-        "lower_10_yen": 919895
+        "median_yen": 1633922,
+        "upper_90_yen": 2931382,
+        "lower_10_yen": 935039
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2028811,
-        "upper_90_yen": 3815070,
-        "lower_10_yen": 1111039
+        "median_yen": 2070780,
+        "upper_90_yen": 3898920,
+        "lower_10_yen": 1132332
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2529082,
-        "upper_90_yen": 4981271,
-        "lower_10_yen": 1325687
+        "median_yen": 2589195,
+        "upper_90_yen": 5107162,
+        "lower_10_yen": 1354812
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3120283,
-        "upper_90_yen": 6427358,
-        "lower_10_yen": 1567430
+        "median_yen": 3204395,
+        "upper_90_yen": 6611610,
+        "lower_10_yen": 1606426
       }
     ]
   },
   "seo": {
-    "seo_title": "文化シヤッター(5930)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "文化シヤッター(5930)を1株(1,813円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5930",
+    "seo_title": "文化シヤッター(5930)の配当利回り4.05%・新NISA1株積立シミュレーション",
+    "meta_description": "文化シヤッター(5930)の単元未満株投資データ。利回り4.05%、1株1,829円。月1万円配当を目指す新NISA積立モデルと過去の成長率・ボラティリティを検証。",
     "summary_points": [
-      "最小1,813円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.58%、幾何成長率は12.62%",
-      "新NISAで月1万円の配当金を得るには1,622株（約2,940,686円）が必要"
+      "1株あたり約1,829円から単元未満株で積立可能",
+      "配当利回り4.05%、年間配当金は1株あたり74.0円",
+      "月1万円配当には約1,622株（約296.7万円）が必要"
     ],
-    "accumulation_strategy_analysis": "文化シヤッターは単元未満株（S株・かぶミニ等）を利用することで1株（約1,813円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,120,283円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり74.0円（利回り4.08%）です。月次95%VaR（最大想定損失率）は-6.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率13.07%、年次ボラティリティ22.57%、10年積立資産中央値は3,204,395円となっています。月次95%VaRは-6.97%であり、中長期で均等に資金を投入していくことで、建材需要サイクルの波を平準化する運用が狙えます。",
+    "dividend_and_risk_commentary": "4%を超える4.05%の配当利回りが特徴的です。住宅・ビル建設市況の変動を受けやすい金属製品業種ですが、リニューアル需要や防災関連需要に支えられています。月1万円の配当を得るための元本が300万円を下回る（約296.7万円）ため、インカム重視のポートフォリオで検討余地があります。",
     "faqs": [
       {
-        "question": "文化シヤッターは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,813円から購入可能です。"
+        "question": "文化シヤッターの配当利回りは何％ですか？",
+        "answer": "直近データに基づく配当利回りは4.05%、年間1株あたり74.0円です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,622株（元本目安：約2,940,686円）が必要です。"
+        "question": "1株投資をするメリットは？",
+        "answer": "単元（100株＝約18.3万円）に縛られず、約1,829円から少額で配当再投資やドルコスト積立を実行できます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1813.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1829.0
   }
 }

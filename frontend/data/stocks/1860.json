@@ -3,152 +3,153 @@
     "code": "1860",
     "name": "戸田建設",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1549.0,
-    "min_s_kabu_yen": 1549,
-    "unit_lot_yen": 154900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1550.5,
+    "min_s_kabu_yen": 1551,
+    "unit_lot_yen": 155050,
     "dps_yen": 68.0,
     "dividend_yield_pct": 4.39,
-    "raw_annual_return_pct": 18.93,
-    "capped_annual_return_pct": 18.93,
-    "geometric_growth_pct": 15.66,
+    "raw_annual_return_pct": 19.03,
+    "capped_annual_return_pct": 19.03,
+    "geometric_growth_pct": 15.76,
     "annual_volatility_pct": 25.57,
     "max_drawdown_pct": -27.66,
     "monthly_var_95_pct": -7.33,
-    "sharpe_ratio": 0.74,
+    "sharpe_ratio": 0.75,
     "quant_score": 78.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 177,
-        "nisa_required_capital_yen": 274173,
+        "nisa_required_capital_yen": 274438,
         "specific_required_shares": 222,
-        "specific_required_capital_yen": 343878
+        "specific_required_capital_yen": 344211
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 883,
-        "nisa_required_capital_yen": 1367767,
+        "nisa_required_capital_yen": 1369092,
         "specific_required_shares": 1108,
-        "specific_required_capital_yen": 1716292
+        "specific_required_capital_yen": 1717954
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 2733985,
+        "nisa_required_capital_yen": 2736632,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 3431035
+        "specific_required_capital_yen": 3434358
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5295,
-        "nisa_required_capital_yen": 8201955,
+        "nisa_required_capital_yen": 8209898,
         "specific_required_shares": 6644,
-        "specific_required_capital_yen": 10291556
+        "specific_required_capital_yen": 10301522
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8824,
-        "nisa_required_capital_yen": 13668376,
+        "nisa_required_capital_yen": 13681612,
         "specific_required_shares": 11074,
-        "specific_required_capital_yen": 17153626
+        "specific_required_capital_yen": 17170237
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133986,
-        "upper_90_yen": 169829,
-        "lower_10_yen": 106230
+        "median_yen": 134060,
+        "upper_90_yen": 169924,
+        "lower_10_yen": 106287
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 297713,
-        "upper_90_yen": 416059,
-        "lower_10_yen": 215256
+        "median_yen": 298039,
+        "upper_90_yen": 416531,
+        "lower_10_yen": 215481
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 497783,
-        "upper_90_yen": 753866,
-        "lower_10_yen": 333853
+        "median_yen": 498612,
+        "upper_90_yen": 755187,
+        "lower_10_yen": 334378
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 742261,
-        "upper_90_yen": 1207445,
-        "lower_10_yen": 465709
+        "median_yen": 743949,
+        "upper_90_yen": 1210351,
+        "lower_10_yen": 466699
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1041006,
-        "upper_90_yen": 1808822,
-        "lower_10_yen": 614188
+        "median_yen": 1044038,
+        "upper_90_yen": 1814421,
+        "lower_10_yen": 615849
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1406062,
-        "upper_90_yen": 2599336,
-        "lower_10_yen": 782838
+        "median_yen": 1411098,
+        "upper_90_yen": 2609256,
+        "lower_10_yen": 785428
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1852150,
-        "upper_90_yen": 3631908,
-        "lower_10_yen": 975620
+        "median_yen": 1860075,
+        "upper_90_yen": 3648491,
+        "lower_10_yen": 979464
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2397255,
-        "upper_90_yen": 4974030,
-        "lower_10_yen": 1197080
+        "median_yen": 2409252,
+        "upper_90_yen": 5000601,
+        "lower_10_yen": 1202585
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3063356,
-        "upper_90_yen": 6711590,
-        "lower_10_yen": 1452499
+        "median_yen": 3080990,
+        "upper_90_yen": 6752812,
+        "lower_10_yen": 1460174
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3877310,
-        "upper_90_yen": 8953707,
-        "lower_10_yen": 1748057
+        "median_yen": 3902641,
+        "upper_90_yen": 9016058,
+        "lower_10_yen": 1758536
       }
     ]
   },
   "seo": {
-    "seo_title": "戸田建設(1860)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "戸田建設(1860)を1株(1,549円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1860",
+    "seo_title": "戸田建設(1860)の1株投資・配当利回り4.39%と新NISA長期運用のポイント",
+    "meta_description": "戸田建設(1860)の単元未満株(S株)投資データを解説。配当利回り4.39%、DPS68.0円、幾何成長率15.76%、ボラティリティ25.57%から見る新NISA戦略。",
     "summary_points": [
-      "最小1,549円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.57%、幾何成長率は15.66%",
-      "新NISAで月1万円の配当金を得るには1,765株（約2,733,985円）が必要"
+      "大手ゼネコンの一角で配当利回り4.39%（DPS 68.0円）の高利回り",
+      "幾何平均成長率15.76%と株価パフォーマンスも好調に推移",
+      "年率ボラティリティ25.57%、月次VaR-7.33%と相応の価格変動あり"
     ],
-    "accumulation_strategy_analysis": "戸田建設は単元未満株（S株・かぶミニ等）を利用することで1株（約1,549円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,877,310円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.0円（利回り4.39%）です。月次95%VaR（最大想定損失率）は-7.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "戸田建設の1株購入金額は約1,551円と積立を始めやすい水準です。過去の幾何成長率は15.76%と高く、10年シミュレーション中央値は3,902,641円となっています。ボラティリティは25.57%と建設セクター特有の循環性が見られるため、高値掴みを避ける意味でも新NISAでの単元未満株毎月積立が有効に機能しやすい銘柄です。",
+    "dividend_and_risk_commentary": "4.39%の配当利回りはインカム狙いの投資家にとって魅力的な水準です。一方で資材価格高騰や建設需要の波が収益に与える影響がリスク要因となります。月次VaR-7.33%を踏まえ、下落局面でも淡々と積み立てを継続できる長期目線が重要です。",
     "faqs": [
       {
-        "question": "戸田建設は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,549円から購入可能です。"
+        "question": "戸田建設は1株何円から買えますか？",
+        "answer": "単元未満株取扱業者を通じて約1,551円から投資が可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,765株（元本目安：約2,733,985円）が必要です。"
+        "question": "配当金月1万円に必要な株数と資金は？",
+        "answer": "年間12万円の配当を受け取るには約1,765株、約2,736,632円の投資資金が必要です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1549.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1550.5
   }
 }

@@ -3,152 +3,152 @@
     "code": "2120",
     "name": "ＬＩＦＵＬＬ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 281.0,
-    "min_s_kabu_yen": 281,
-    "unit_lot_yen": 28100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 285.0,
+    "min_s_kabu_yen": 285,
+    "unit_lot_yen": 28500,
     "dps_yen": 7.47,
-    "dividend_yield_pct": 2.66,
-    "raw_annual_return_pct": 5.49,
-    "capped_annual_return_pct": 5.49,
-    "geometric_growth_pct": -3.65,
+    "dividend_yield_pct": 2.62,
+    "raw_annual_return_pct": 6.03,
+    "capped_annual_return_pct": 6.03,
+    "geometric_growth_pct": -3.11,
     "annual_volatility_pct": 42.76,
     "max_drawdown_pct": -61.17,
     "monthly_var_95_pct": -19.05,
-    "sharpe_ratio": -0.05,
+    "sharpe_ratio": -0.03,
     "quant_score": 27.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1607,
-        "nisa_required_capital_yen": 451567,
+        "nisa_required_capital_yen": 457995,
         "specific_required_shares": 2016,
-        "specific_required_capital_yen": 566496
+        "specific_required_capital_yen": 574560
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8033,
-        "nisa_required_capital_yen": 2257273,
+        "nisa_required_capital_yen": 2289405,
         "specific_required_shares": 10080,
-        "specific_required_capital_yen": 2832480
+        "specific_required_capital_yen": 2872800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 16065,
-        "nisa_required_capital_yen": 4514265,
+        "nisa_required_capital_yen": 4578525,
         "specific_required_shares": 20160,
-        "specific_required_capital_yen": 5664960
+        "specific_required_capital_yen": 5745600
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 48193,
-        "nisa_required_capital_yen": 13542233,
+        "nisa_required_capital_yen": 13735005,
         "specific_required_shares": 60480,
-        "specific_required_capital_yen": 16994880
+        "specific_required_capital_yen": 17236800
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 80322,
-        "nisa_required_capital_yen": 22570482,
+        "nisa_required_capital_yen": 22891770,
         "specific_required_shares": 100799,
-        "specific_required_capital_yen": 28324519
+        "specific_required_capital_yen": 28727715
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119358,
-        "upper_90_yen": 176669,
-        "lower_10_yen": 81774
+        "median_yen": 119680,
+        "upper_90_yen": 177176,
+        "lower_10_yen": 81981
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237540,
-        "upper_90_yen": 409781,
-        "lower_10_yen": 141936
+        "median_yen": 238772,
+        "upper_90_yen": 412107,
+        "lower_10_yen": 142599
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354556,
-        "upper_90_yen": 690034,
-        "lower_10_yen": 190915
+        "median_yen": 357278,
+        "upper_90_yen": 695951,
+        "lower_10_yen": 192197
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 470419,
-        "upper_90_yen": 1014982,
-        "lower_10_yen": 232300
+        "median_yen": 475201,
+        "upper_90_yen": 1026703,
+        "lower_10_yen": 234315
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 585140,
-        "upper_90_yen": 1383837,
-        "lower_10_yen": 268029
+        "median_yen": 592544,
+        "upper_90_yen": 1404019,
+        "lower_10_yen": 270858
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 698729,
-        "upper_90_yen": 1796537,
-        "lower_10_yen": 299328
+        "median_yen": 709311,
+        "upper_90_yen": 1828291,
+        "lower_10_yen": 303030
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 811199,
-        "upper_90_yen": 2253411,
-        "lower_10_yen": 327041
+        "median_yen": 825503,
+        "upper_90_yen": 2300317,
+        "lower_10_yen": 331659
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 922560,
-        "upper_90_yen": 2755026,
-        "lower_10_yen": 351784
+        "median_yen": 941123,
+        "upper_90_yen": 2821154,
+        "lower_10_yen": 357346
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1032823,
-        "upper_90_yen": 3302111,
-        "lower_10_yen": 374023
+        "median_yen": 1056176,
+        "upper_90_yen": 3392038,
+        "lower_10_yen": 380550
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1141999,
-        "upper_90_yen": 3895505,
-        "lower_10_yen": 394123
+        "median_yen": 1170662,
+        "upper_90_yen": 4014335,
+        "lower_10_yen": 401626
       }
     ]
   },
   "seo": {
     "seo_title": "ＬＩＦＵＬＬ(2120)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＬＩＦＵＬＬ(2120)を1株(281円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＬＩＦＵＬＬ(2120)を1株(285円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小281円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.76%、幾何成長率は-3.65%",
-      "新NISAで月1万円の配当金を得るには16,065株（約4,514,265円）が必要"
+      "最小285円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.76%、幾何成長率は-3.11%",
+      "新NISAで月1万円の配当金を得るには16,065株（約4,578,525円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＬＩＦＵＬＬは単元未満株（S株・かぶミニ等）を利用することで1株（約281円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,141,999円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.47円（利回り2.66%）です。月次95%VaR（最大想定損失率）は-19.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＬＩＦＵＬＬは単元未満株（S株・かぶミニ等）を利用することで1株（約285円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,170,662円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.47円（利回り2.62%）です。月次95%VaR（最大想定損失率）は-19.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＬＩＦＵＬＬは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約281円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約285円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、16,065株（元本目安：約4,514,265円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、16,065株（元本目安：約4,578,525円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 281.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 285.0
   }
 }

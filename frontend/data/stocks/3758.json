@@ -3,20 +3,20 @@
     "code": "3758",
     "name": "アエリア",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 239.0,
     "min_s_kabu_yen": 239,
     "unit_lot_yen": 23900,
     "dps_yen": 5.0,
     "dividend_yield_pct": 2.09,
-    "raw_annual_return_pct": -8.53,
-    "capped_annual_return_pct": -8.53,
-    "geometric_growth_pct": -14.41,
-    "annual_volatility_pct": 34.3,
+    "raw_annual_return_pct": -9.13,
+    "capped_annual_return_pct": -9.13,
+    "geometric_growth_pct": -15.0,
+    "annual_volatility_pct": 34.28,
     "max_drawdown_pct": -58.71,
     "monthly_var_95_pct": -12.68,
-    "sharpe_ratio": -0.39,
-    "quant_score": 27.4,
+    "sharpe_ratio": -0.41,
+    "quant_score": 27.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112323,
-        "upper_90_yen": 153216,
-        "lower_10_yen": 83095
+        "median_yen": 111971,
+        "upper_90_yen": 152675,
+        "lower_10_yen": 82867
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 211625,
-        "upper_90_yen": 324115,
-        "lower_10_yen": 140948
+        "median_yen": 210380,
+        "upper_90_yen": 321950,
+        "lower_10_yen": 140228
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 299415,
-        "upper_90_yen": 500744,
-        "lower_10_yen": 184651
+        "median_yen": 296868,
+        "upper_90_yen": 495852,
+        "lower_10_yen": 183310
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 377028,
-        "upper_90_yen": 678025,
-        "lower_10_yen": 218669
+        "median_yen": 372880,
+        "upper_90_yen": 669354,
+        "lower_10_yen": 216649
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 445644,
-        "upper_90_yen": 852939,
-        "lower_10_yen": 245609
+        "median_yen": 439685,
+        "upper_90_yen": 839518,
+        "lower_10_yen": 242899
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 506306,
-        "upper_90_yen": 1023525,
-        "lower_10_yen": 267197
+        "median_yen": 498397,
+        "upper_90_yen": 1004483,
+        "lower_10_yen": 263811
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 559935,
-        "upper_90_yen": 1188471,
-        "lower_10_yen": 284644
+        "median_yen": 549998,
+        "upper_90_yen": 1163045,
+        "lower_10_yen": 280614
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 607347,
-        "upper_90_yen": 1346909,
-        "lower_10_yen": 298840
+        "median_yen": 595349,
+        "upper_90_yen": 1314445,
+        "lower_10_yen": 294205
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 649263,
-        "upper_90_yen": 1498283,
-        "lower_10_yen": 310452
+        "median_yen": 635206,
+        "upper_90_yen": 1458235,
+        "lower_10_yen": 305258
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 686320,
-        "upper_90_yen": 1642269,
-        "lower_10_yen": 319993
+        "median_yen": 670236,
+        "upper_90_yen": 1594194,
+        "lower_10_yen": 314287
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "アエリア(3758)を1株(239円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小239円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.3%、幾何成長率は-14.41%",
+      "過去5年の年率ボラティリティは34.28%、幾何成長率は-15.0%",
       "新NISAで月1万円の配当金を得るには24,000株（約5,736,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アエリアは単元未満株（S株・かぶミニ等）を利用することで1株（約239円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は686,320円となっています。",
+    "accumulation_strategy_analysis": "アエリアは単元未満株（S株・かぶミニ等）を利用することで1株（約239円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は670,236円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.09%）です。月次95%VaR（最大想定損失率）は-12.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 239.0
   }
 }

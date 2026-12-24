@@ -3,16 +3,16 @@
     "code": "9220",
     "name": "エフビー介護サービス",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1260.0,
     "min_s_kabu_yen": 1260,
     "unit_lot_yen": 126000,
     "dps_yen": 43.0,
     "dividend_yield_pct": 3.41,
-    "raw_annual_return_pct": -3.86,
-    "capped_annual_return_pct": -3.86,
-    "geometric_growth_pct": -7.06,
-    "annual_volatility_pct": 25.31,
+    "raw_annual_return_pct": -3.85,
+    "capped_annual_return_pct": -3.85,
+    "geometric_growth_pct": -7.05,
+    "annual_volatility_pct": 25.3,
     "max_drawdown_pct": -49.28,
     "monthly_var_95_pct": -10.33,
     "sharpe_ratio": -0.18,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117660,
-        "upper_90_yen": 148076,
-        "lower_10_yen": 93953
+        "median_yen": 117664,
+        "upper_90_yen": 148066,
+        "lower_10_yen": 93965
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 231109,
-        "upper_90_yen": 317533,
-        "lower_10_yen": 170013
+        "median_yen": 231123,
+        "upper_90_yen": 317510,
+        "lower_10_yen": 170046
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 340496,
-        "upper_90_yen": 500861,
-        "lower_10_yen": 235339
+        "median_yen": 340528,
+        "upper_90_yen": 500825,
+        "lower_10_yen": 235396
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 445968,
-        "upper_90_yen": 694962,
-        "lower_10_yen": 292686
+        "median_yen": 446022,
+        "upper_90_yen": 694916,
+        "lower_10_yen": 292770
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 547664,
-        "upper_90_yen": 897893,
-        "lower_10_yen": 343674
+        "median_yen": 547746,
+        "upper_90_yen": 897844,
+        "lower_10_yen": 343788
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 645719,
-        "upper_90_yen": 1108249,
-        "lower_10_yen": 389399
+        "median_yen": 645835,
+        "upper_90_yen": 1108201,
+        "lower_10_yen": 389544
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 740265,
-        "upper_90_yen": 1324929,
-        "lower_10_yen": 430667
+        "median_yen": 740419,
+        "upper_90_yen": 1324890,
+        "lower_10_yen": 430843
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 831426,
-        "upper_90_yen": 1547035,
-        "lower_10_yen": 468094
+        "median_yen": 831622,
+        "upper_90_yen": 1547012,
+        "lower_10_yen": 468302
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 919324,
-        "upper_90_yen": 1773805,
-        "lower_10_yen": 502173
+        "median_yen": 919566,
+        "upper_90_yen": 1773808,
+        "lower_10_yen": 502413
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1004075,
-        "upper_90_yen": 2004582,
-        "lower_10_yen": 533304
+        "median_yen": 1004367,
+        "upper_90_yen": 2004620,
+        "lower_10_yen": 533576
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "エフビー介護サービス(9220)を1株(1,260円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,260円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.31%、幾何成長率は-7.06%",
+      "過去5年の年率ボラティリティは25.3%、幾何成長率は-7.05%",
       "新NISAで月1万円の配当金を得るには2,791株（約3,516,660円）が必要"
     ],
-    "accumulation_strategy_analysis": "エフビー介護サービスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,260円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,004,075円となっています。",
+    "accumulation_strategy_analysis": "エフビー介護サービスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,260円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,004,367円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り3.41%）です。月次95%VaR（最大想定損失率）は-10.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1260.0
   }
 }

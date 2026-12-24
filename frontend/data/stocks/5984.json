@@ -3,152 +3,152 @@
     "code": "5984",
     "name": "兼房",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 719.0,
-    "min_s_kabu_yen": 719,
-    "unit_lot_yen": 71900,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 714.0,
+    "min_s_kabu_yen": 714,
+    "unit_lot_yen": 71400,
     "dps_yen": 26.0,
-    "dividend_yield_pct": 3.62,
-    "raw_annual_return_pct": 4.89,
-    "capped_annual_return_pct": 4.89,
-    "geometric_growth_pct": 3.0,
+    "dividend_yield_pct": 3.64,
+    "raw_annual_return_pct": 4.87,
+    "capped_annual_return_pct": 4.87,
+    "geometric_growth_pct": 2.98,
     "annual_volatility_pct": 19.44,
     "max_drawdown_pct": -29.68,
     "monthly_var_95_pct": -7.4,
     "sharpe_ratio": 0.29,
-    "quant_score": 66.7,
+    "quant_score": 66.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 332178,
+        "nisa_required_capital_yen": 329868,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 417020
+        "specific_required_capital_yen": 414120
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2308,
-        "nisa_required_capital_yen": 1659452,
+        "nisa_required_capital_yen": 1647912,
         "specific_required_shares": 2897,
-        "specific_required_capital_yen": 2082943
+        "specific_required_capital_yen": 2068458
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 3318904,
+        "nisa_required_capital_yen": 3295824,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 4165167
+        "specific_required_capital_yen": 4136202
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13847,
-        "nisa_required_capital_yen": 9955993,
+        "nisa_required_capital_yen": 9886758,
         "specific_required_shares": 17377,
-        "specific_required_capital_yen": 12494063
+        "specific_required_capital_yen": 12407178
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 23077,
-        "nisa_required_capital_yen": 16592363,
+        "nisa_required_capital_yen": 16476978,
         "specific_required_shares": 28961,
-        "specific_required_capital_yen": 20822959
+        "specific_required_capital_yen": 20678154
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124400,
-        "upper_90_yen": 148601,
-        "lower_10_yen": 104441
+        "median_yen": 124403,
+        "upper_90_yen": 148605,
+        "lower_10_yen": 104443
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257307,
-        "upper_90_yen": 329625,
-        "lower_10_yen": 202103
+        "median_yen": 257320,
+        "upper_90_yen": 329645,
+        "lower_10_yen": 202110
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 399303,
-        "upper_90_yen": 540884,
-        "lower_10_yen": 297593
+        "median_yen": 399332,
+        "upper_90_yen": 540932,
+        "lower_10_yen": 297610
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 551009,
-        "upper_90_yen": 783390,
-        "lower_10_yen": 392531
+        "median_yen": 551063,
+        "upper_90_yen": 783482,
+        "lower_10_yen": 392562
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 713090,
-        "upper_90_yen": 1059087,
-        "lower_10_yen": 487844
+        "median_yen": 713177,
+        "upper_90_yen": 1059241,
+        "lower_10_yen": 487893
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 886254,
-        "upper_90_yen": 1370469,
-        "lower_10_yen": 584166
+        "median_yen": 886386,
+        "upper_90_yen": 1370709,
+        "lower_10_yen": 584238
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1071260,
-        "upper_90_yen": 1720456,
-        "lower_10_yen": 681981
+        "median_yen": 1071447,
+        "upper_90_yen": 1720809,
+        "lower_10_yen": 682079
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1268918,
-        "upper_90_yen": 2112363,
-        "lower_10_yen": 781686
+        "median_yen": 1269173,
+        "upper_90_yen": 2112861,
+        "lower_10_yen": 781817
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1480092,
-        "upper_90_yen": 2549883,
-        "lower_10_yen": 883628
+        "median_yen": 1480430,
+        "upper_90_yen": 2550564,
+        "lower_10_yen": 883795
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1705708,
-        "upper_90_yen": 3037102,
-        "lower_10_yen": 988117
+        "median_yen": 1706144,
+        "upper_90_yen": 3038010,
+        "lower_10_yen": 988327
       }
     ]
   },
   "seo": {
     "seo_title": "兼房(5984)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "兼房(5984)を1株(719円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "兼房(5984)を1株(714円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小719円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.44%、幾何成長率は3.0%",
-      "新NISAで月1万円の配当金を得るには4,616株（約3,318,904円）が必要"
+      "最小714円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは19.44%、幾何成長率は2.98%",
+      "新NISAで月1万円の配当金を得るには4,616株（約3,295,824円）が必要"
     ],
-    "accumulation_strategy_analysis": "兼房は単元未満株（S株・かぶミニ等）を利用することで1株（約719円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,705,708円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り3.62%）です。月次95%VaR（最大想定損失率）は-7.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "兼房は単元未満株（S株・かぶミニ等）を利用することで1株（約714円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,706,144円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り3.64%）です。月次95%VaR（最大想定損失率）は-7.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "兼房は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約719円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約714円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,616株（元本目安：約3,318,904円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,616株（元本目安：約3,295,824円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 719.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 714.0
   }
 }

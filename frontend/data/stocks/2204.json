@@ -3,152 +3,152 @@
     "code": "2204",
     "name": "中村屋",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3095.0,
-    "min_s_kabu_yen": 3095,
-    "unit_lot_yen": 309500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3120.0,
+    "min_s_kabu_yen": 3120,
+    "unit_lot_yen": 312000,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 2.42,
-    "raw_annual_return_pct": -1.26,
-    "capped_annual_return_pct": -1.26,
-    "geometric_growth_pct": -2.1,
+    "dividend_yield_pct": 2.4,
+    "raw_annual_return_pct": -1.04,
+    "capped_annual_return_pct": -1.04,
+    "geometric_growth_pct": -1.88,
     "annual_volatility_pct": 12.95,
     "max_drawdown_pct": -16.31,
     "monthly_var_95_pct": -4.67,
-    "sharpe_ratio": -0.05,
-    "quant_score": 53.1,
+    "sharpe_ratio": -0.04,
+    "quant_score": 53.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 495200,
+        "nisa_required_capital_yen": 499200,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 622095
+        "specific_required_capital_yen": 627120
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 2476000,
+        "nisa_required_capital_yen": 2496000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 3107380
+        "specific_required_capital_yen": 3132480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 4952000,
+        "nisa_required_capital_yen": 4992000,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 6214760
+        "specific_required_capital_yen": 6264960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 14856000,
+        "nisa_required_capital_yen": 14976000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 18644280
+        "specific_required_capital_yen": 18794880
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 24760000,
+        "nisa_required_capital_yen": 24960000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 31073800
+        "specific_required_capital_yen": 31324800
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120211,
-        "upper_90_yen": 135192,
-        "lower_10_yen": 107028
+        "median_yen": 120340,
+        "upper_90_yen": 135344,
+        "lower_10_yen": 107136
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 240814,
-        "upper_90_yen": 283286,
-        "lower_10_yen": 205280
+        "median_yen": 241310,
+        "upper_90_yen": 283902,
+        "lower_10_yen": 205679
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 361810,
-        "upper_90_yen": 440881,
-        "lower_10_yen": 298197
+        "median_yen": 362913,
+        "upper_90_yen": 442304,
+        "lower_10_yen": 299053
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 483199,
-        "upper_90_yen": 606742,
-        "lower_10_yen": 387052
+        "median_yen": 485153,
+        "upper_90_yen": 609347,
+        "lower_10_yen": 388521
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 604983,
-        "upper_90_yen": 780180,
-        "lower_10_yen": 472578
+        "median_yen": 608032,
+        "upper_90_yen": 784367,
+        "lower_10_yen": 474804
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 727164,
-        "upper_90_yen": 960747,
-        "lower_10_yen": 555260
+        "median_yen": 731555,
+        "upper_90_yen": 966943,
+        "lower_10_yen": 558383
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 849743,
-        "upper_90_yen": 1148131,
-        "lower_10_yen": 635452
+        "median_yen": 855725,
+        "upper_90_yen": 1156788,
+        "lower_10_yen": 639604
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 972720,
-        "upper_90_yen": 1342102,
-        "lower_10_yen": 713426
+        "median_yen": 980544,
+        "upper_90_yen": 1353697,
+        "lower_10_yen": 718732
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1096098,
-        "upper_90_yen": 1542488,
-        "lower_10_yen": 789395
+        "median_yen": 1106017,
+        "upper_90_yen": 1557521,
+        "lower_10_yen": 795977
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1219877,
-        "upper_90_yen": 1749155,
-        "lower_10_yen": 863535
+        "median_yen": 1232146,
+        "upper_90_yen": 1768150,
+        "lower_10_yen": 871511
       }
     ]
   },
   "seo": {
     "seo_title": "中村屋(2204)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中村屋(2204)を1株(3,095円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "中村屋(2204)を1株(3,120円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,095円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは12.95%、幾何成長率は-2.1%",
-      "新NISAで月1万円の配当金を得るには1,600株（約4,952,000円）が必要"
+      "最小3,120円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは12.95%、幾何成長率は-1.88%",
+      "新NISAで月1万円の配当金を得るには1,600株（約4,992,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "中村屋は単元未満株（S株・かぶミニ等）を利用することで1株（約3,095円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,219,877円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り2.42%）です。月次95%VaR（最大想定損失率）は-4.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中村屋は単元未満株（S株・かぶミニ等）を利用することで1株（約3,120円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,232,146円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り2.4%）です。月次95%VaR（最大想定損失率）は-4.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "中村屋は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,095円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,120円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約4,952,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約4,992,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3095.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3120.0
   }
 }

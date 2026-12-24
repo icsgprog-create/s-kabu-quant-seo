@@ -3,152 +3,153 @@
     "code": "7208",
     "name": "カネミツ",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1301.0,
-    "min_s_kabu_yen": 1301,
-    "unit_lot_yen": 130100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1338.0,
+    "min_s_kabu_yen": 1338,
+    "unit_lot_yen": 133800,
     "dps_yen": 41.0,
-    "dividend_yield_pct": 3.15,
-    "raw_annual_return_pct": 15.46,
-    "capped_annual_return_pct": 15.46,
-    "geometric_growth_pct": 13.66,
-    "annual_volatility_pct": 18.98,
+    "dividend_yield_pct": 3.06,
+    "raw_annual_return_pct": 15.89,
+    "capped_annual_return_pct": 15.89,
+    "geometric_growth_pct": 14.08,
+    "annual_volatility_pct": 19.02,
     "max_drawdown_pct": -23.87,
     "monthly_var_95_pct": -6.72,
-    "sharpe_ratio": 0.83,
-    "quant_score": 77.1,
+    "sharpe_ratio": 0.85,
+    "quant_score": 76.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 293,
-        "nisa_required_capital_yen": 381193,
+        "nisa_required_capital_yen": 392034,
         "specific_required_shares": 368,
-        "specific_required_capital_yen": 478768
+        "specific_required_capital_yen": 492384
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1464,
-        "nisa_required_capital_yen": 1904664,
+        "nisa_required_capital_yen": 1958832,
         "specific_required_shares": 1837,
-        "specific_required_capital_yen": 2389937
+        "specific_required_capital_yen": 2457906
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2927,
-        "nisa_required_capital_yen": 3808027,
+        "nisa_required_capital_yen": 3916326,
         "specific_required_shares": 3673,
-        "specific_required_capital_yen": 4778573
+        "specific_required_capital_yen": 4914474
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8781,
-        "nisa_required_capital_yen": 11424081,
+        "nisa_required_capital_yen": 11748978,
         "specific_required_shares": 11019,
-        "specific_required_capital_yen": 14335719
+        "specific_required_capital_yen": 14743422
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14635,
-        "nisa_required_capital_yen": 19040135,
+        "nisa_required_capital_yen": 19581630,
         "specific_required_shares": 18365,
-        "specific_required_capital_yen": 23892865
+        "specific_required_capital_yen": 24572370
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131596,
-        "upper_90_yen": 156766,
-        "lower_10_yen": 110767
+        "median_yen": 131837,
+        "upper_90_yen": 157116,
+        "lower_10_yen": 110927
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287286,
-        "upper_90_yen": 367451,
-        "lower_10_yen": 225911
+        "median_yen": 288327,
+        "upper_90_yen": 369016,
+        "lower_10_yen": 226590
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 471483,
-        "upper_90_yen": 639105,
-        "lower_10_yen": 350867
+        "median_yen": 474080,
+        "upper_90_yen": 643182,
+        "lower_10_yen": 352503
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 689406,
-        "upper_90_yen": 983801,
-        "lower_10_yen": 488689
+        "median_yen": 694570,
+        "upper_90_yen": 992261,
+        "lower_10_yen": 491819
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 947229,
-        "upper_90_yen": 1417085,
-        "lower_10_yen": 642148
+        "median_yen": 956291,
+        "upper_90_yen": 1432554,
+        "lower_10_yen": 647435
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1252260,
-        "upper_90_yen": 1958256,
-        "lower_10_yen": 814115
+        "median_yen": 1266953,
+        "upper_90_yen": 1984351,
+        "lower_10_yen": 822376
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1613140,
-        "upper_90_yen": 2631003,
-        "lower_10_yen": 1007738
+        "median_yen": 1635708,
+        "upper_90_yen": 2672637,
+        "lower_10_yen": 1019978
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2040096,
-        "upper_90_yen": 3464261,
-        "lower_10_yen": 1226543
+        "median_yen": 2073421,
+        "upper_90_yen": 3528031,
+        "lower_10_yen": 1243996
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2545227,
-        "upper_90_yen": 4493286,
-        "lower_10_yen": 1474539
+        "median_yen": 2592986,
+        "upper_90_yen": 4587965,
+        "lower_10_yen": 1498716
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3142846,
-        "upper_90_yen": 5760970,
-        "lower_10_yen": 1756307
+        "median_yen": 3209709,
+        "upper_90_yen": 5898139,
+        "lower_10_yen": 1789056
       }
     ]
   },
   "seo": {
-    "seo_title": "カネミツ(7208)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "カネミツ(7208)を1株(1,301円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7208",
+    "seo_title": "カネミツ(7208)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "カネミツ(7208)の単元未満株購入・新NISA試算。配当利回り3.06%、ボラティリティ19.02%の安定成長データを解説。",
     "summary_points": [
-      "最小1,301円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.98%、幾何成長率は13.66%",
-      "新NISAで月1万円の配当金を得るには2,927株（約3,808,027円）が必要"
+      "最低投資金額は約1,338円で始めやすい価格設定",
+      "幾何平均成長率14.08%、年率ボラティリティ19.02%の好バランス",
+      "月次VaR(95%)は-6.72%と下落耐性に強み"
     ],
-    "accumulation_strategy_analysis": "カネミツは単元未満株（S株・かぶミニ等）を利用することで1株（約1,301円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,142,846円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり41.0円（利回り3.15%）です。月次95%VaR（最大想定損失率）は-6.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株あたり約1,338円で購入でき、少額積立に極めて適した銘柄です。幾何平均成長率は14.08%、10年シミュレーション中央値は3,209,709円です。月1万円積立では想定株数2,927株、投資元本約391万6,326円に達します。年率ボラティリティ19.02%、月次VaR-6.72%と下落耐性が高く、安定した積立資産形成に向いています。",
+    "dividend_and_risk_commentary": "配当利回りは3.06%、年間配当金は41.0円と堅実な水準です。自動車用プーリで高いシェアを持ち、業績の安定性が低ボラティリティに寄与しています。リスク面としては、世界的な自動車生産台数の変動やEVシフトに伴うエンジン関連部品の需要構造変化が挙げられます。",
     "faqs": [
       {
-        "question": "カネミツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,301円から購入可能です。"
+        "question": "カネミツの事業の特色と安定性の背景は何ですか？",
+        "answer": "独自の回転成形加工技術による自動車用プーリで高シェアを誇り、高い技術参入障壁が安定収益の源泉となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,927株（元本目安：約3,808,027円）が必要です。"
+        "question": "単元未満株で積立を行う場合の取引手数料はどうなりますか？",
+        "answer": "SBI証券や楽天証券など主要ネット証券では、新NISA口座における単元未満株の売買手数料が無料化されているケースが主流です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1301.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1338.0
   }
 }

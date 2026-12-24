@@ -3,152 +3,152 @@
     "code": "7122",
     "name": "近畿車輛",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2158.0,
-    "min_s_kabu_yen": 2158,
-    "unit_lot_yen": 215800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2169.0,
+    "min_s_kabu_yen": 2169,
+    "unit_lot_yen": 216900,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 2.32,
-    "raw_annual_return_pct": 18.42,
-    "capped_annual_return_pct": 18.42,
-    "geometric_growth_pct": 12.99,
+    "dividend_yield_pct": 2.31,
+    "raw_annual_return_pct": 18.54,
+    "capped_annual_return_pct": 18.54,
+    "geometric_growth_pct": 13.11,
     "annual_volatility_pct": 32.95,
     "max_drawdown_pct": -52.79,
     "monthly_var_95_pct": -10.65,
-    "sharpe_ratio": 0.43,
+    "sharpe_ratio": 0.44,
     "quant_score": 46.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 517920,
+        "nisa_required_capital_yen": 520560,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 651716
+        "specific_required_capital_yen": 655038
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2589600,
+        "nisa_required_capital_yen": 2602800,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3249948
+        "specific_required_capital_yen": 3266514
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 5179200,
+        "nisa_required_capital_yen": 5205600,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 6499896
+        "specific_required_capital_yen": 6533028
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 15537600,
+        "nisa_required_capital_yen": 15616800,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 19499688
+        "specific_required_capital_yen": 19599084
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 25896000,
+        "nisa_required_capital_yen": 26028000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 32499480
+        "specific_required_capital_yen": 32665140
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130498,
-        "upper_90_yen": 177059,
-        "lower_10_yen": 96972
+        "median_yen": 130578,
+        "upper_90_yen": 177174,
+        "lower_10_yen": 97028
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282576,
-        "upper_90_yen": 434241,
-        "lower_10_yen": 187119
+        "median_yen": 282918,
+        "upper_90_yen": 434804,
+        "lower_10_yen": 187328
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 459804,
-        "upper_90_yen": 782172,
-        "lower_10_yen": 277526
+        "median_yen": 460647,
+        "upper_90_yen": 783726,
+        "lower_10_yen": 277988
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 666340,
-        "upper_90_yen": 1239999,
-        "lower_10_yen": 370796
+        "median_yen": 667996,
+        "upper_90_yen": 1243365,
+        "lower_10_yen": 371624
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 907031,
-        "upper_90_yen": 1832695,
-        "lower_10_yen": 468619
+        "median_yen": 909901,
+        "upper_90_yen": 1839066,
+        "lower_10_yen": 469938
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1187525,
-        "upper_90_yen": 2591542,
-        "lower_10_yen": 572367
+        "median_yen": 1192123,
+        "upper_90_yen": 2602603,
+        "lower_10_yen": 574323
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1514405,
-        "upper_90_yen": 3555211,
-        "lower_10_yen": 683308
+        "median_yen": 1521379,
+        "upper_90_yen": 3573302,
+        "lower_10_yen": 686068
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1895341,
-        "upper_90_yen": 4771244,
-        "lower_10_yen": 802699
+        "median_yen": 1905510,
+        "upper_90_yen": 4799560,
+        "lower_10_yen": 806458
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2339273,
-        "upper_90_yen": 6297893,
-        "lower_10_yen": 931845
+        "median_yen": 2353659,
+        "upper_90_yen": 6340750,
+        "lower_10_yen": 936827
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2856618,
-        "upper_90_yen": 8206391,
-        "lower_10_yen": 1072138
+        "median_yen": 2876496,
+        "upper_90_yen": 8269559,
+        "lower_10_yen": 1078606
       }
     ]
   },
   "seo": {
     "seo_title": "近畿車輛(7122)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "近畿車輛(7122)を1株(2,158円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "近畿車輛(7122)を1株(2,169円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,158円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.95%、幾何成長率は12.99%",
-      "新NISAで月1万円の配当金を得るには2,400株（約5,179,200円）が必要"
+      "最小2,169円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.95%、幾何成長率は13.11%",
+      "新NISAで月1万円の配当金を得るには2,400株（約5,205,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "近畿車輛は単元未満株（S株・かぶミニ等）を利用することで1株（約2,158円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,856,618円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り2.32%）です。月次95%VaR（最大想定損失率）は-10.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "近畿車輛は単元未満株（S株・かぶミニ等）を利用することで1株（約2,169円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,876,496円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り2.31%）です。月次95%VaR（最大想定損失率）は-10.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "近畿車輛は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,158円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,169円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約5,179,200円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約5,205,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2158.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2169.0
   }
 }

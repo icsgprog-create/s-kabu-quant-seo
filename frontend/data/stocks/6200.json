@@ -3,152 +3,152 @@
     "code": "6200",
     "name": "インソース",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 647.0,
-    "min_s_kabu_yen": 647,
-    "unit_lot_yen": 64700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 655.0,
+    "min_s_kabu_yen": 655,
+    "unit_lot_yen": 65500,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 5.41,
-    "raw_annual_return_pct": -12.78,
-    "capped_annual_return_pct": -12.78,
-    "geometric_growth_pct": -21.74,
-    "annual_volatility_pct": 42.33,
+    "dividend_yield_pct": 5.34,
+    "raw_annual_return_pct": -13.08,
+    "capped_annual_return_pct": -13.08,
+    "geometric_growth_pct": -22.03,
+    "annual_volatility_pct": 42.31,
     "max_drawdown_pct": -66.14,
-    "monthly_var_95_pct": -18.34,
-    "sharpe_ratio": -0.41,
+    "monthly_var_95_pct": -18.31,
+    "sharpe_ratio": -0.42,
     "quant_score": 42.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 221921,
+        "nisa_required_capital_yen": 224665,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 278857
+        "specific_required_capital_yen": 282305
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1109605,
+        "nisa_required_capital_yen": 1123325,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 1392344
+        "specific_required_capital_yen": 1409560
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 2218563,
+        "nisa_required_capital_yen": 2245995,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 2784041
+        "specific_required_capital_yen": 2818465
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 6655042,
+        "nisa_required_capital_yen": 6737330,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 8351476
+        "specific_required_capital_yen": 8454740
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 11091521,
+        "nisa_required_capital_yen": 11228665,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 13919558
+        "specific_required_capital_yen": 14091670
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109963,
-        "upper_90_yen": 161288,
-        "lower_10_yen": 76016
+        "median_yen": 109754,
+        "upper_90_yen": 160941,
+        "lower_10_yen": 75890
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 203359,
-        "upper_90_yen": 343726,
-        "lower_10_yen": 124021
+        "median_yen": 202637,
+        "upper_90_yen": 342323,
+        "lower_10_yen": 123645
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 282683,
-        "upper_90_yen": 531615,
-        "lower_10_yen": 157592
+        "median_yen": 281242,
+        "upper_90_yen": 528444,
+        "lower_10_yen": 156923
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 350057,
-        "upper_90_yen": 718251,
-        "lower_10_yen": 181955
+        "median_yen": 347764,
+        "upper_90_yen": 712650,
+        "lower_10_yen": 180988
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 407280,
-        "upper_90_yen": 899766,
-        "lower_10_yen": 200019
+        "median_yen": 404061,
+        "upper_90_yen": 891149,
+        "lower_10_yen": 198767
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 455882,
-        "upper_90_yen": 1073787,
-        "lower_10_yen": 213608
+        "median_yen": 451704,
+        "upper_90_yen": 1061657,
+        "lower_10_yen": 212094
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 497161,
-        "upper_90_yen": 1238871,
-        "lower_10_yen": 223939
+        "median_yen": 492023,
+        "upper_90_yen": 1222820,
+        "lower_10_yen": 222190
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 532221,
-        "upper_90_yen": 1394197,
-        "lower_10_yen": 231859
+        "median_yen": 526145,
+        "upper_90_yen": 1373908,
+        "lower_10_yen": 229902
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 562000,
-        "upper_90_yen": 1539381,
-        "lower_10_yen": 237971
+        "median_yen": 555021,
+        "upper_90_yen": 1514617,
+        "lower_10_yen": 235833
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 587291,
-        "upper_90_yen": 1674344,
-        "lower_10_yen": 242714
+        "median_yen": 579459,
+        "upper_90_yen": 1644946,
+        "lower_10_yen": 240418
       }
     ]
   },
   "seo": {
     "seo_title": "インソース(6200)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "インソース(6200)を1株(647円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "インソース(6200)を1株(655円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小647円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.33%、幾何成長率は-21.74%",
-      "新NISAで月1万円の配当金を得るには3,429株（約2,218,563円）が必要"
+      "最小655円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.31%、幾何成長率は-22.03%",
+      "新NISAで月1万円の配当金を得るには3,429株（約2,245,995円）が必要"
     ],
-    "accumulation_strategy_analysis": "インソースは単元未満株（S株・かぶミニ等）を利用することで1株（約647円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は587,291円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り5.41%）です。月次95%VaR（最大想定損失率）は-18.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "インソースは単元未満株（S株・かぶミニ等）を利用することで1株（約655円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は579,459円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り5.34%）です。月次95%VaR（最大想定損失率）は-18.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "インソースは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約647円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約655円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約2,218,563円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約2,245,995円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 647.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 655.0
   }
 }

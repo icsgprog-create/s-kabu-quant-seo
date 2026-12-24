@@ -3,152 +3,152 @@
     "code": "7805",
     "name": "プリントネット",
     "sector": "その他製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 635.0,
-    "min_s_kabu_yen": 635,
-    "unit_lot_yen": 63500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 639.0,
+    "min_s_kabu_yen": 639,
+    "unit_lot_yen": 63900,
     "dps_yen": 13.0,
-    "dividend_yield_pct": 2.05,
-    "raw_annual_return_pct": 4.18,
-    "capped_annual_return_pct": 4.18,
-    "geometric_growth_pct": 1.37,
-    "annual_volatility_pct": 23.72,
+    "dividend_yield_pct": 2.03,
+    "raw_annual_return_pct": 4.49,
+    "capped_annual_return_pct": 4.49,
+    "geometric_growth_pct": 1.67,
+    "annual_volatility_pct": 23.71,
     "max_drawdown_pct": -31.6,
     "monthly_var_95_pct": -9.17,
-    "sharpe_ratio": 0.1,
-    "quant_score": 45.2,
+    "sharpe_ratio": 0.11,
+    "quant_score": 45.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 586740,
+        "nisa_required_capital_yen": 590436,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 735965
+        "specific_required_capital_yen": 740601
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 2931160,
+        "nisa_required_capital_yen": 2949624,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 3678555
+        "specific_required_capital_yen": 3701727
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 5861685,
+        "nisa_required_capital_yen": 5898609,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 7356475
+        "specific_required_capital_yen": 7402815
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 27693,
-        "nisa_required_capital_yen": 17585055,
+        "nisa_required_capital_yen": 17695827,
         "specific_required_shares": 34753,
-        "specific_required_capital_yen": 22068155
+        "specific_required_capital_yen": 22207167
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 46154,
-        "nisa_required_capital_yen": 29307790,
+        "nisa_required_capital_yen": 29492406,
         "specific_required_shares": 57921,
-        "specific_required_capital_yen": 36779835
+        "specific_required_capital_yen": 37011519
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122246,
-        "upper_90_yen": 151813,
-        "lower_10_yen": 98861
+        "median_yen": 122441,
+        "upper_90_yen": 152061,
+        "lower_10_yen": 99015
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248738,
-        "upper_90_yen": 336167,
-        "lower_10_yen": 185761
+        "median_yen": 249508,
+        "upper_90_yen": 337251,
+        "lower_10_yen": 186310
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 379624,
-        "upper_90_yen": 548623,
-        "lower_10_yen": 266456
+        "median_yen": 381374,
+        "upper_90_yen": 551296,
+        "lower_10_yen": 267610
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 515056,
-        "upper_90_yen": 788584,
-        "lower_10_yen": 342934
+        "median_yen": 518221,
+        "upper_90_yen": 793757,
+        "lower_10_yen": 344890
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 655193,
-        "upper_90_yen": 1056431,
-        "lower_10_yen": 416284
+        "median_yen": 660237,
+        "upper_90_yen": 1065187,
+        "lower_10_yen": 419226
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 800197,
-        "upper_90_yen": 1353022,
-        "lower_10_yen": 487201
+        "median_yen": 807618,
+        "upper_90_yen": 1366626,
+        "lower_10_yen": 491309
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 950238,
-        "upper_90_yen": 1679508,
-        "lower_10_yen": 556175
+        "median_yen": 960566,
+        "upper_90_yen": 1699422,
+        "lower_10_yen": 561622
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1105490,
-        "upper_90_yen": 2037261,
-        "lower_10_yen": 623566
+        "median_yen": 1119291,
+        "upper_90_yen": 2065157,
+        "lower_10_yen": 630525
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1266135,
-        "upper_90_yen": 2427830,
-        "lower_10_yen": 689656
+        "median_yen": 1284012,
+        "upper_90_yen": 2465611,
+        "lower_10_yen": 698295
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1432361,
-        "upper_90_yen": 2852923,
-        "lower_10_yen": 754668
+        "median_yen": 1454955,
+        "upper_90_yen": 2902739,
+        "lower_10_yen": 765157
       }
     ]
   },
   "seo": {
     "seo_title": "プリントネット(7805)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "プリントネット(7805)を1株(635円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "プリントネット(7805)を1株(639円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小635円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.72%、幾何成長率は1.37%",
-      "新NISAで月1万円の配当金を得るには9,231株（約5,861,685円）が必要"
+      "最小639円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.71%、幾何成長率は1.67%",
+      "新NISAで月1万円の配当金を得るには9,231株（約5,898,609円）が必要"
     ],
-    "accumulation_strategy_analysis": "プリントネットは単元未満株（S株・かぶミニ等）を利用することで1株（約635円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,432,361円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-9.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "プリントネットは単元未満株（S株・かぶミニ等）を利用することで1株（約639円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,454,955円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り2.03%）です。月次95%VaR（最大想定損失率）は-9.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "プリントネットは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約635円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約639円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約5,861,685円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約5,898,609円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 635.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 639.0
   }
 }

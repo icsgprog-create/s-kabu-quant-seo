@@ -3,152 +3,152 @@
     "code": "6488",
     "name": "ヨシタケ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1017.0,
-    "min_s_kabu_yen": 1017,
-    "unit_lot_yen": 101700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1011.0,
+    "min_s_kabu_yen": 1011,
+    "unit_lot_yen": 101100,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 3.44,
-    "raw_annual_return_pct": 16.61,
-    "capped_annual_return_pct": 16.61,
-    "geometric_growth_pct": 14.04,
+    "dividend_yield_pct": 3.46,
+    "raw_annual_return_pct": 16.3,
+    "capped_annual_return_pct": 16.3,
+    "geometric_growth_pct": 13.74,
     "annual_volatility_pct": 22.65,
     "max_drawdown_pct": -39.6,
     "monthly_var_95_pct": -7.88,
-    "sharpe_ratio": 0.73,
-    "quant_score": 73.1,
+    "sharpe_ratio": 0.72,
+    "quant_score": 72.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 348831,
+        "nisa_required_capital_yen": 346773,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 438327
+        "specific_required_capital_yen": 435741
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1744155,
+        "nisa_required_capital_yen": 1733865,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2188584
+        "specific_required_capital_yen": 2175672
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 3487293,
+        "nisa_required_capital_yen": 3466719,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 4376151
+        "specific_required_capital_yen": 4350333
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 10460862,
+        "nisa_required_capital_yen": 10399146,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 13127436
+        "specific_required_capital_yen": 13049988
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 17434431,
+        "nisa_required_capital_yen": 17331573,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 21879738
+        "specific_required_capital_yen": 21750654
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132088,
-        "upper_90_yen": 162833,
-        "lower_10_yen": 107563
+        "median_yen": 131880,
+        "upper_90_yen": 162566,
+        "lower_10_yen": 107400
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289415,
-        "upper_90_yen": 388578,
-        "lower_10_yen": 217333
+        "median_yen": 288512,
+        "upper_90_yen": 387304,
+        "lower_10_yen": 216691
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 476803,
-        "upper_90_yen": 686509,
-        "lower_10_yen": 335275
+        "median_yen": 474544,
+        "upper_90_yen": 683064,
+        "lower_10_yen": 333785
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 699996,
-        "upper_90_yen": 1072269,
-        "lower_10_yen": 464473
+        "median_yen": 695492,
+        "upper_90_yen": 1064925,
+        "lower_10_yen": 461690
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 965835,
-        "upper_90_yen": 1566180,
-        "lower_10_yen": 607611
+        "median_yen": 957911,
+        "upper_90_yen": 1552455,
+        "lower_10_yen": 602995
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1282469,
-        "upper_90_yen": 2193765,
-        "lower_10_yen": 767412
+        "median_yen": 1269584,
+        "upper_90_yen": 2170174,
+        "lower_10_yen": 760300
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1659603,
-        "upper_90_yen": 2986738,
-        "lower_10_yen": 946824
+        "median_yen": 1639757,
+        "upper_90_yen": 2948463,
+        "lower_10_yen": 936410
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2108798,
-        "upper_90_yen": 3984317,
-        "lower_10_yen": 1149136
+        "median_yen": 2079408,
+        "upper_90_yen": 3924789,
+        "lower_10_yen": 1134436
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2643823,
-        "upper_90_yen": 5234890,
-        "lower_10_yen": 1378079
+        "median_yen": 2601579,
+        "upper_90_yen": 5145241,
+        "lower_10_yen": 1357892
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3281077,
-        "upper_90_yen": 6798052,
-        "lower_10_yen": 1637915
+        "median_yen": 3221758,
+        "upper_90_yen": 6666421,
+        "lower_10_yen": 1610783
       }
     ]
   },
   "seo": {
     "seo_title": "ヨシタケ(6488)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヨシタケ(6488)を1株(1,017円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ヨシタケ(6488)を1株(1,011円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,017円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.65%、幾何成長率は14.04%",
-      "新NISAで月1万円の配当金を得るには3,429株（約3,487,293円）が必要"
+      "最小1,011円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.65%、幾何成長率は13.74%",
+      "新NISAで月1万円の配当金を得るには3,429株（約3,466,719円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヨシタケは単元未満株（S株・かぶミニ等）を利用することで1株（約1,017円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,281,077円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り3.44%）です。月次95%VaR（最大想定損失率）は-7.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ヨシタケは単元未満株（S株・かぶミニ等）を利用することで1株（約1,011円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,221,758円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り3.46%）です。月次95%VaR（最大想定損失率）は-7.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ヨシタケは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,017円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,011円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約3,487,293円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約3,466,719円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1017.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1011.0
   }
 }

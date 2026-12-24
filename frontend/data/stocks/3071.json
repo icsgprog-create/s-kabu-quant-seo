@@ -3,20 +3,20 @@
     "code": "3071",
     "name": "ストリーム",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 104.0,
     "min_s_kabu_yen": 104,
     "unit_lot_yen": 10400,
     "dps_yen": 3.0,
     "dividend_yield_pct": 2.88,
-    "raw_annual_return_pct": 3.81,
-    "capped_annual_return_pct": 3.81,
-    "geometric_growth_pct": 1.15,
+    "raw_annual_return_pct": 3.6,
+    "capped_annual_return_pct": 3.6,
+    "geometric_growth_pct": 0.94,
     "annual_volatility_pct": 23.07,
     "max_drawdown_pct": -29.97,
     "monthly_var_95_pct": -6.7,
-    "sharpe_ratio": 0.13,
-    "quant_score": 53.3,
+    "sharpe_ratio": 0.12,
+    "quant_score": 53.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122657,
-        "upper_90_yen": 151439,
-        "lower_10_yen": 99749
+        "median_yen": 122521,
+        "upper_90_yen": 151260,
+        "lower_10_yen": 99646
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250357,
-        "upper_90_yen": 335671,
-        "lower_10_yen": 188370
+        "median_yen": 249822,
+        "upper_90_yen": 334899,
+        "lower_10_yen": 187998
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 383310,
-        "upper_90_yen": 548673,
-        "lower_10_yen": 271416
+        "median_yen": 382090,
+        "upper_90_yen": 546782,
+        "lower_10_yen": 270625
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 521729,
-        "upper_90_yen": 790160,
-        "lower_10_yen": 350799
+        "median_yen": 519518,
+        "upper_90_yen": 786510,
+        "lower_10_yen": 349448
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 665842,
-        "upper_90_yen": 1060818,
-        "lower_10_yen": 427562
+        "median_yen": 662307,
+        "upper_90_yen": 1054649,
+        "lower_10_yen": 425517
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 815880,
-        "upper_90_yen": 1361817,
-        "lower_10_yen": 502376
+        "median_yen": 810668,
+        "upper_90_yen": 1352238,
+        "lower_10_yen": 499505
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 972089,
-        "upper_90_yen": 1694642,
-        "lower_10_yen": 575712
+        "median_yen": 964816,
+        "upper_90_yen": 1680623,
+        "lower_10_yen": 571884
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1134722,
-        "upper_90_yen": 2061022,
-        "lower_10_yen": 647921
+        "median_yen": 1124978,
+        "upper_90_yen": 2041379,
+        "lower_10_yen": 643007
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1304043,
-        "upper_90_yen": 2462893,
-        "lower_10_yen": 719276
+        "median_yen": 1291389,
+        "upper_90_yen": 2436276,
+        "lower_10_yen": 713148
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1480327,
-        "upper_90_yen": 2902385,
-        "lower_10_yen": 789998
+        "median_yen": 1464293,
+        "upper_90_yen": 2867262,
+        "lower_10_yen": 782527
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ストリーム(3071)を1株(104円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小104円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.07%、幾何成長率は1.15%",
+      "過去5年の年率ボラティリティは23.07%、幾何成長率は0.94%",
       "新NISAで月1万円の配当金を得るには40,000株（約4,160,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ストリームは単元未満株（S株・かぶミニ等）を利用することで1株（約104円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,480,327円となっています。",
+    "accumulation_strategy_analysis": "ストリームは単元未満株（S株・かぶミニ等）を利用することで1株（約104円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,464,293円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り2.88%）です。月次95%VaR（最大想定損失率）は-6.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 104.0
   }
 }

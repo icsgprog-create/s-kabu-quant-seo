@@ -3,18 +3,18 @@
     "code": "4772",
     "name": "ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 61.0,
     "min_s_kabu_yen": 61,
     "unit_lot_yen": 6100,
     "dps_yen": 2.0,
     "dividend_yield_pct": 3.28,
-    "raw_annual_return_pct": -19.18,
+    "raw_annual_return_pct": -17.64,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -31.65,
-    "annual_volatility_pct": 57.71,
+    "geometric_growth_pct": -31.59,
+    "annual_volatility_pct": 57.61,
     "max_drawdown_pct": -83.61,
-    "monthly_var_95_pct": -23.21,
+    "monthly_var_95_pct": -22.96,
     "sharpe_ratio": -0.51,
     "quant_score": 26.2,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103249,
-        "upper_90_yen": 173692,
-        "lower_10_yen": 62984
+        "median_yen": 103280,
+        "upper_90_yen": 173589,
+        "lower_10_yen": 63054
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 180994,
-        "upper_90_yen": 366998,
-        "lower_10_yen": 94486
+        "median_yen": 181092,
+        "upper_90_yen": 366760,
+        "lower_10_yen": 94632
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 239534,
-        "upper_90_yen": 556349,
-        "lower_10_yen": 112666
+        "median_yen": 239718,
+        "upper_90_yen": 556003,
+        "lower_10_yen": 112875
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 283614,
-        "upper_90_yen": 732896,
-        "lower_10_yen": 123707
+        "median_yen": 283887,
+        "upper_90_yen": 732484,
+        "lower_10_yen": 123965
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 316805,
-        "upper_90_yen": 892821,
-        "lower_10_yen": 130613
+        "median_yen": 317165,
+        "upper_90_yen": 892391,
+        "lower_10_yen": 130908
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 341798,
-        "upper_90_yen": 1034880,
-        "lower_10_yen": 135019
+        "median_yen": 342237,
+        "upper_90_yen": 1034474,
+        "lower_10_yen": 135341
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 360617,
-        "upper_90_yen": 1159262,
-        "lower_10_yen": 137871
+        "median_yen": 361127,
+        "upper_90_yen": 1158918,
+        "lower_10_yen": 138213
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 374788,
-        "upper_90_yen": 1266955,
-        "lower_10_yen": 139739
+        "median_yen": 375359,
+        "upper_90_yen": 1266699,
+        "lower_10_yen": 140095
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 385458,
-        "upper_90_yen": 1359361,
-        "lower_10_yen": 140972
+        "median_yen": 386082,
+        "upper_90_yen": 1359214,
+        "lower_10_yen": 141340
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 393492,
-        "upper_90_yen": 1438061,
-        "lower_10_yen": 141794
+        "median_yen": 394160,
+        "upper_90_yen": 1438035,
+        "lower_10_yen": 142169
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮ(4772)を1株(61円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小61円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは57.71%、幾何成長率は-31.65%",
+      "過去5年の年率ボラティリティは57.61%、幾何成長率は-31.59%",
       "新NISAで月1万円の配当金を得るには60,000株（約3,660,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮは単元未満株（S株・かぶミニ等）を利用することで1株（約61円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は393,492円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り3.28%）です。月次95%VaR（最大想定損失率）は-23.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮは単元未満株（S株・かぶミニ等）を利用することで1株（約61円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は394,160円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り3.28%）です。月次95%VaR（最大想定損失率）は-22.96%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 61.0
   }
 }

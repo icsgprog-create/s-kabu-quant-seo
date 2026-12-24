@@ -3,152 +3,152 @@
     "code": "4095",
     "name": "日本パーカライジング",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1800.0,
-    "min_s_kabu_yen": 1800,
-    "unit_lot_yen": 180000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1814.0,
+    "min_s_kabu_yen": 1814,
+    "unit_lot_yen": 181400,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 2.78,
-    "raw_annual_return_pct": 13.65,
-    "capped_annual_return_pct": 13.65,
-    "geometric_growth_pct": 10.81,
+    "dividend_yield_pct": 2.76,
+    "raw_annual_return_pct": 13.71,
+    "capped_annual_return_pct": 13.71,
+    "geometric_growth_pct": 10.88,
     "annual_volatility_pct": 23.81,
     "max_drawdown_pct": -25.09,
     "monthly_var_95_pct": -8.03,
     "sharpe_ratio": 0.53,
-    "quant_score": 61.6,
+    "quant_score": 61.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 432000,
+        "nisa_required_capital_yen": 435360,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 543600
+        "specific_required_capital_yen": 547828
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2160000,
+        "nisa_required_capital_yen": 2176800,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 2710800
+        "specific_required_capital_yen": 2731884
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 4320000,
+        "nisa_required_capital_yen": 4353600,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 5421600
+        "specific_required_capital_yen": 5463768
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 12960000,
+        "nisa_required_capital_yen": 13060800,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 16264800
+        "specific_required_capital_yen": 16391304
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 21600000,
+        "nisa_required_capital_yen": 21768000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 27108000
+        "specific_required_capital_yen": 27318840
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129267,
-        "upper_90_yen": 160972,
-        "lower_10_yen": 104252
+        "median_yen": 129298,
+        "upper_90_yen": 161014,
+        "lower_10_yen": 104274
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277353,
-        "upper_90_yen": 377344,
-        "lower_10_yen": 205732
+        "median_yen": 277483,
+        "upper_90_yen": 377537,
+        "lower_10_yen": 205819
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 446999,
-        "upper_90_yen": 653466,
-        "lower_10_yen": 310039
+        "median_yen": 447315,
+        "upper_90_yen": 653972,
+        "lower_10_yen": 310238
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 641343,
-        "upper_90_yen": 998821,
-        "lower_10_yen": 419464
+        "median_yen": 641957,
+        "upper_90_yen": 999869,
+        "lower_10_yen": 419825
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 863982,
-        "upper_90_yen": 1425703,
-        "lower_10_yen": 535629
+        "median_yen": 865032,
+        "upper_90_yen": 1427607,
+        "lower_10_yen": 536214
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1119033,
-        "upper_90_yen": 1949144,
-        "lower_10_yen": 659948
+        "median_yen": 1120694,
+        "upper_90_yen": 1952326,
+        "lower_10_yen": 660825
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1411217,
-        "upper_90_yen": 2587204,
-        "lower_10_yen": 793786
+        "median_yen": 1413704,
+        "upper_90_yen": 2592222,
+        "lower_10_yen": 795034
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1745940,
-        "upper_90_yen": 3361421,
-        "lower_10_yen": 938536
+        "median_yen": 1749516,
+        "upper_90_yen": 3369002,
+        "lower_10_yen": 940247
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2129393,
-        "upper_90_yen": 4297376,
-        "lower_10_yen": 1095670
+        "median_yen": 2134384,
+        "upper_90_yen": 4308465,
+        "lower_10_yen": 1097951
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2568673,
-        "upper_90_yen": 5425395,
-        "lower_10_yen": 1266771
+        "median_yen": 2575474,
+        "upper_90_yen": 5441202,
+        "lower_10_yen": 1269746
       }
     ]
   },
   "seo": {
     "seo_title": "日本パーカライジング(4095)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本パーカライジング(4095)を1株(1,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本パーカライジング(4095)を1株(1,814円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,800円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.81%、幾何成長率は10.81%",
-      "新NISAで月1万円の配当金を得るには2,400株（約4,320,000円）が必要"
+      "最小1,814円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.81%、幾何成長率は10.88%",
+      "新NISAで月1万円の配当金を得るには2,400株（約4,353,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本パーカライジングは単元未満株（S株・かぶミニ等）を利用することで1株（約1,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,568,673円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り2.78%）です。月次95%VaR（最大想定損失率）は-8.03%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本パーカライジングは単元未満株（S株・かぶミニ等）を利用することで1株（約1,814円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,575,474円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り2.76%）です。月次95%VaR（最大想定損失率）は-8.03%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本パーカライジングは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,800円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,814円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約4,320,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約4,353,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1800.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1814.0
   }
 }

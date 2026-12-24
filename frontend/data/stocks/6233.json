@@ -3,152 +3,152 @@
     "code": "6233",
     "name": "ＫＬＡＳＳ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 323.0,
-    "min_s_kabu_yen": 323,
-    "unit_lot_yen": 32300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 322.0,
+    "min_s_kabu_yen": 322,
+    "unit_lot_yen": 32200,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 3.1,
-    "raw_annual_return_pct": -7.87,
-    "capped_annual_return_pct": -7.87,
-    "geometric_growth_pct": -12.72,
+    "dividend_yield_pct": 3.11,
+    "raw_annual_return_pct": -7.93,
+    "capped_annual_return_pct": -7.93,
+    "geometric_growth_pct": -12.78,
     "annual_volatility_pct": 31.15,
     "max_drawdown_pct": -52.06,
-    "monthly_var_95_pct": -10.55,
+    "monthly_var_95_pct": -10.59,
     "sharpe_ratio": -0.34,
-    "quant_score": 38.6,
+    "quant_score": 38.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 387600,
+        "nisa_required_capital_yen": 386400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 486438
+        "specific_required_capital_yen": 484932
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 1938000,
+        "nisa_required_capital_yen": 1932000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 2432190
+        "specific_required_capital_yen": 2424660
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3876000,
+        "nisa_required_capital_yen": 3864000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 4864380
+        "specific_required_capital_yen": 4849320
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 11628000,
+        "nisa_required_capital_yen": 11592000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 14592494
+        "specific_required_capital_yen": 14547316
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 19380000,
+        "nisa_required_capital_yen": 19320000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 24320931
+        "specific_required_capital_yen": 24245634
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113947,
-        "upper_90_yen": 151109,
-        "lower_10_yen": 86569
+        "median_yen": 113915,
+        "upper_90_yen": 151065,
+        "lower_10_yen": 86546
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 217438,
-        "upper_90_yen": 320603,
-        "lower_10_yen": 149897
+        "median_yen": 217322,
+        "upper_90_yen": 320421,
+        "lower_10_yen": 149823
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 311432,
-        "upper_90_yen": 497998,
-        "lower_10_yen": 199765
+        "median_yen": 311190,
+        "upper_90_yen": 497579,
+        "lower_10_yen": 199624
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 396800,
-        "upper_90_yen": 678791,
-        "lower_10_yen": 240113
+        "median_yen": 396399,
+        "upper_90_yen": 678036,
+        "lower_10_yen": 239896
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 474333,
-        "upper_90_yen": 860205,
-        "lower_10_yen": 273274
+        "median_yen": 473748,
+        "upper_90_yen": 859017,
+        "lower_10_yen": 272978
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 544752,
-        "upper_90_yen": 1040331,
-        "lower_10_yen": 300820
+        "median_yen": 543962,
+        "upper_90_yen": 1038619,
+        "lower_10_yen": 300444
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 608709,
-        "upper_90_yen": 1217795,
-        "lower_10_yen": 323881
+        "median_yen": 607698,
+        "upper_90_yen": 1215474,
+        "lower_10_yen": 323426
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 666796,
-        "upper_90_yen": 1391585,
-        "lower_10_yen": 343304
+        "median_yen": 665556,
+        "upper_90_yen": 1388576,
+        "lower_10_yen": 342772
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 719553,
-        "upper_90_yen": 1560952,
-        "lower_10_yen": 359744
+        "median_yen": 718076,
+        "upper_90_yen": 1557183,
+        "lower_10_yen": 359138
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 767469,
-        "upper_90_yen": 1725345,
-        "lower_10_yen": 373715
+        "median_yen": 765751,
+        "upper_90_yen": 1720753,
+        "lower_10_yen": 373039
       }
     ]
   },
   "seo": {
     "seo_title": "ＫＬＡＳＳ(6233)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＫＬＡＳＳ(6233)を1株(323円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＫＬＡＳＳ(6233)を1株(322円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小323円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.15%、幾何成長率は-12.72%",
-      "新NISAで月1万円の配当金を得るには12,000株（約3,876,000円）が必要"
+      "最小322円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.15%、幾何成長率は-12.78%",
+      "新NISAで月1万円の配当金を得るには12,000株（約3,864,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＫＬＡＳＳは単元未満株（S株・かぶミニ等）を利用することで1株（約323円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は767,469円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り3.1%）です。月次95%VaR（最大想定損失率）は-10.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＫＬＡＳＳは単元未満株（S株・かぶミニ等）を利用することで1株（約322円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は765,751円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り3.11%）です。月次95%VaR（最大想定損失率）は-10.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＫＬＡＳＳは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約323円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約322円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約3,876,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約3,864,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 323.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 322.0
   }
 }

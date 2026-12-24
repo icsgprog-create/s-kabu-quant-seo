@@ -3,152 +3,152 @@
     "code": "8075",
     "name": "神鋼商事",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3140.0,
-    "min_s_kabu_yen": 3140,
-    "unit_lot_yen": 314000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3200.0,
+    "min_s_kabu_yen": 3200,
+    "unit_lot_yen": 320000,
     "dps_yen": 110.0,
-    "dividend_yield_pct": 3.5,
-    "raw_annual_return_pct": 26.17,
+    "dividend_yield_pct": 3.44,
+    "raw_annual_return_pct": 26.28,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.99,
     "annual_volatility_pct": 28.31,
     "max_drawdown_pct": -44.62,
     "monthly_var_95_pct": -10.81,
     "sharpe_ratio": 0.65,
-    "quant_score": 66.1,
+    "quant_score": 65.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 110,
-        "nisa_required_capital_yen": 345400,
+        "nisa_required_capital_yen": 352000,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 430180
+        "specific_required_capital_yen": 438400
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 1714440,
+        "nisa_required_capital_yen": 1747200,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 2150900
+        "specific_required_capital_yen": 2192000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 3425740,
+        "nisa_required_capital_yen": 3491200,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 4301800
+        "specific_required_capital_yen": 4384000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3273,
-        "nisa_required_capital_yen": 10277220,
+        "nisa_required_capital_yen": 10473600,
         "specific_required_shares": 4108,
-        "specific_required_capital_yen": 12899120
+        "specific_required_capital_yen": 13145600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 17128700,
+        "nisa_required_capital_yen": 17456000,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 21496440
+        "specific_required_capital_yen": 21907200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133576,
-        "upper_90_yen": 173681,
-        "lower_10_yen": 103353
+        "median_yen": 133526,
+        "upper_90_yen": 173623,
+        "lower_10_yen": 103310
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 295907,
-        "upper_90_yen": 428698,
-        "lower_10_yen": 206869
+        "median_yen": 295687,
+        "upper_90_yen": 428395,
+        "lower_10_yen": 206709
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 493184,
-        "upper_90_yen": 780968,
-        "lower_10_yen": 317466
+        "median_yen": 492624,
+        "upper_90_yen": 780099,
+        "lower_10_yen": 317102
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 732928,
-        "upper_90_yen": 1256129,
-        "lower_10_yen": 438523
+        "median_yen": 731794,
+        "upper_90_yen": 1254189,
+        "lower_10_yen": 437853
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1024282,
-        "upper_90_yen": 1888155,
-        "lower_10_yen": 572913
+        "median_yen": 1022255,
+        "upper_90_yen": 1884376,
+        "lower_10_yen": 571810
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1378357,
-        "upper_90_yen": 2720872,
-        "lower_10_yen": 723541
+        "median_yen": 1375006,
+        "upper_90_yen": 2714127,
+        "lower_10_yen": 721848
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1808653,
-        "upper_90_yen": 3810342,
-        "lower_10_yen": 893561
+        "median_yen": 1803406,
+        "upper_90_yen": 3799002,
+        "lower_10_yen": 891087
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2331580,
-        "upper_90_yen": 5227980,
-        "lower_10_yen": 1086524
+        "median_yen": 2323677,
+        "upper_90_yen": 5209731,
+        "lower_10_yen": 1083030
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2967078,
-        "upper_90_yen": 7064548,
-        "lower_10_yen": 1306492
+        "median_yen": 2955521,
+        "upper_90_yen": 7036143,
+        "lower_10_yen": 1301685
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3739381,
-        "upper_90_yen": 9435197,
-        "lower_10_yen": 1558162
+        "median_yen": 3722867,
+        "upper_90_yen": 9392124,
+        "lower_10_yen": 1551681
       }
     ]
   },
   "seo": {
     "seo_title": "神鋼商事(8075)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "神鋼商事(8075)を1株(3,140円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "神鋼商事(8075)を1株(3,200円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,140円（1株）から単元未満株で購入可能",
+      "最小3,200円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは28.31%、幾何成長率は15.99%",
-      "新NISAで月1万円の配当金を得るには1,091株（約3,425,740円）が必要"
+      "新NISAで月1万円の配当金を得るには1,091株（約3,491,200円）が必要"
     ],
-    "accumulation_strategy_analysis": "神鋼商事は単元未満株（S株・かぶミニ等）を利用することで1株（約3,140円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,739,381円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.5%）です。月次95%VaR（最大想定損失率）は-10.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "神鋼商事は単元未満株（S株・かぶミニ等）を利用することで1株（約3,200円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,722,867円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.44%）です。月次95%VaR（最大想定損失率）は-10.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "神鋼商事は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,140円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,200円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約3,425,740円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約3,491,200円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3140.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3200.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6387",
     "name": "サムコ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 6740.0,
-    "min_s_kabu_yen": 6740,
-    "unit_lot_yen": 674000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 6880.0,
+    "min_s_kabu_yen": 6880,
+    "unit_lot_yen": 688000,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 1.11,
-    "raw_annual_return_pct": 19.42,
-    "capped_annual_return_pct": 19.42,
-    "geometric_growth_pct": 2.19,
+    "dividend_yield_pct": 1.09,
+    "raw_annual_return_pct": 19.48,
+    "capped_annual_return_pct": 19.48,
+    "geometric_growth_pct": 2.24,
     "annual_volatility_pct": 58.71,
     "max_drawdown_pct": -70.2,
     "monthly_var_95_pct": -22.58,
     "sharpe_ratio": 0.04,
-    "quant_score": 14.9,
+    "quant_score": 14.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 1078400,
+        "nisa_required_capital_yen": 1100800,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 1354740
+        "specific_required_capital_yen": 1382880
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 5392000,
+        "nisa_required_capital_yen": 5504000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 6766960
+        "specific_required_capital_yen": 6907520
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 10784000,
+        "nisa_required_capital_yen": 11008000,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 13533920
+        "specific_required_capital_yen": 13815040
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 32352000,
+        "nisa_required_capital_yen": 33024000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 40601760
+        "specific_required_capital_yen": 41445120
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 53920000,
+        "nisa_required_capital_yen": 55040000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 67669600
+        "specific_required_capital_yen": 69075200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122169,
-        "upper_90_yen": 210434,
-        "lower_10_yen": 72812
+        "median_yen": 122190,
+        "upper_90_yen": 210477,
+        "lower_10_yen": 72823
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248434,
-        "upper_90_yen": 531988,
-        "lower_10_yen": 122778
+        "median_yen": 248517,
+        "upper_90_yen": 532199,
+        "lower_10_yen": 122811
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 378934,
-        "upper_90_yen": 965520,
-        "lower_10_yen": 162243
+        "median_yen": 379122,
+        "upper_90_yen": 966097,
+        "lower_10_yen": 162306
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 513810,
-        "upper_90_yen": 1521875,
-        "lower_10_yen": 195049
+        "median_yen": 514149,
+        "upper_90_yen": 1523101,
+        "lower_10_yen": 195147
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 653209,
-        "upper_90_yen": 2215425,
-        "lower_10_yen": 223140
+        "median_yen": 653748,
+        "upper_90_yen": 2217682,
+        "lower_10_yen": 223277
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 797283,
-        "upper_90_yen": 3063098,
-        "lower_10_yen": 247679
+        "median_yen": 798074,
+        "upper_90_yen": 3066888,
+        "lower_10_yen": 247858
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 946188,
-        "upper_90_yen": 4084167,
-        "lower_10_yen": 269433
+        "median_yen": 947287,
+        "upper_90_yen": 4090130,
+        "lower_10_yen": 269656
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1100087,
-        "upper_90_yen": 5300258,
-        "lower_10_yen": 288940
+        "median_yen": 1101553,
+        "upper_90_yen": 5309199,
+        "lower_10_yen": 289207
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1259147,
-        "upper_90_yen": 6735463,
-        "lower_10_yen": 306592
+        "median_yen": 1261042,
+        "upper_90_yen": 6748377,
+        "lower_10_yen": 306906
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1423540,
-        "upper_90_yen": 8416503,
-        "lower_10_yen": 322688
+        "median_yen": 1425931,
+        "upper_90_yen": 8434609,
+        "lower_10_yen": 323050
       }
     ]
   },
   "seo": {
     "seo_title": "サムコ(6387)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サムコ(6387)を1株(6,740円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サムコ(6387)を1株(6,880円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,740円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは58.71%、幾何成長率は2.19%",
-      "新NISAで月1万円の配当金を得るには1,600株（約10,784,000円）が必要"
+      "最小6,880円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは58.71%、幾何成長率は2.24%",
+      "新NISAで月1万円の配当金を得るには1,600株（約11,008,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サムコは単元未満株（S株・かぶミニ等）を利用することで1株（約6,740円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,423,540円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.11%）です。月次95%VaR（最大想定損失率）は-22.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サムコは単元未満株（S株・かぶミニ等）を利用することで1株（約6,880円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,425,931円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.09%）です。月次95%VaR（最大想定損失率）は-22.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サムコは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,740円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,880円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約10,784,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約11,008,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 6740.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 6880.0
   }
 }

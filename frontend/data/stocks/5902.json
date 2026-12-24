@@ -3,152 +3,153 @@
     "code": "5902",
     "name": "ホッカン",
     "sector": "金属製品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2640.0,
-    "min_s_kabu_yen": 2640,
-    "unit_lot_yen": 264000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2667.0,
+    "min_s_kabu_yen": 2667,
+    "unit_lot_yen": 266700,
     "dps_yen": 94.0,
-    "dividend_yield_pct": 3.56,
-    "raw_annual_return_pct": 16.59,
-    "capped_annual_return_pct": 16.59,
-    "geometric_growth_pct": 14.4,
-    "annual_volatility_pct": 20.97,
+    "dividend_yield_pct": 3.52,
+    "raw_annual_return_pct": 16.77,
+    "capped_annual_return_pct": 16.77,
+    "geometric_growth_pct": 14.57,
+    "annual_volatility_pct": 20.98,
     "max_drawdown_pct": -26.98,
     "monthly_var_95_pct": -5.98,
     "sharpe_ratio": 0.81,
-    "quant_score": 77.7,
+    "quant_score": 77.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 128,
-        "nisa_required_capital_yen": 337920,
+        "nisa_required_capital_yen": 341376,
         "specific_required_shares": 161,
-        "specific_required_capital_yen": 425040
+        "specific_required_capital_yen": 429387
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 639,
-        "nisa_required_capital_yen": 1686960,
+        "nisa_required_capital_yen": 1704213,
         "specific_required_shares": 802,
-        "specific_required_capital_yen": 2117280
+        "specific_required_capital_yen": 2138934
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1277,
-        "nisa_required_capital_yen": 3371280,
+        "nisa_required_capital_yen": 3405759,
         "specific_required_shares": 1603,
-        "specific_required_capital_yen": 4231920
+        "specific_required_capital_yen": 4275201
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3830,
-        "nisa_required_capital_yen": 10111200,
+        "nisa_required_capital_yen": 10214610,
         "specific_required_shares": 4807,
-        "specific_required_capital_yen": 12690480
+        "specific_required_capital_yen": 12820269
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6383,
-        "nisa_required_capital_yen": 16851120,
+        "nisa_required_capital_yen": 17023461,
         "specific_required_shares": 8011,
-        "specific_required_capital_yen": 21149040
+        "specific_required_capital_yen": 21365337
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132434,
-        "upper_90_yen": 160739,
-        "lower_10_yen": 109475
+        "median_yen": 132537,
+        "upper_90_yen": 160874,
+        "lower_10_yen": 109553
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 290916,
-        "upper_90_yen": 382140,
-        "lower_10_yen": 223031
+        "median_yen": 291362,
+        "upper_90_yen": 382772,
+        "lower_10_yen": 223345
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 480570,
-        "upper_90_yen": 673493,
-        "lower_10_yen": 346557
+        "median_yen": 481690,
+        "upper_90_yen": 675190,
+        "lower_10_yen": 347299
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 707526,
-        "upper_90_yen": 1050176,
-        "lower_10_yen": 483358
+        "median_yen": 709771,
+        "upper_90_yen": 1053782,
+        "lower_10_yen": 484763
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 979121,
-        "upper_90_yen": 1532151,
-        "lower_10_yen": 636454
+        "median_yen": 983091,
+        "upper_90_yen": 1538878,
+        "lower_10_yen": 638811
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1304136,
-        "upper_90_yen": 2144515,
-        "lower_10_yen": 809003
+        "median_yen": 1310624,
+        "upper_90_yen": 2156073,
+        "lower_10_yen": 812674
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1693076,
-        "upper_90_yen": 2918508,
-        "lower_10_yen": 1004495
+        "median_yen": 1703125,
+        "upper_90_yen": 2937263,
+        "lower_10_yen": 1009926
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2158516,
-        "upper_90_yen": 3892842,
-        "lower_10_yen": 1226880
+        "median_yen": 2173477,
+        "upper_90_yen": 3922036,
+        "lower_10_yen": 1234623
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2715502,
-        "upper_90_yen": 5115387,
-        "lower_10_yen": 1480685
+        "median_yen": 2737125,
+        "upper_90_yen": 5159408,
+        "lower_10_yen": 1491421
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3382040,
-        "upper_90_yen": 6645237,
-        "lower_10_yen": 1771133
+        "median_yen": 3412573,
+        "upper_90_yen": 6709980,
+        "lower_10_yen": 1785700
       }
     ]
   },
   "seo": {
-    "seo_title": "ホッカン(5902)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ホッカン(5902)を1株(2,640円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5902",
+    "seo_title": "ホッカン(5902)の配当利回り3.52%と1株投資・新NISA長期積立データ",
+    "meta_description": "金属製品大手のホッカン(5902)を分析。配当利回り3.52%、1株2,667円から始める単元未満株。月次VaR-5.98%の安定感と10年積立中央値341万円の試算。",
     "summary_points": [
-      "最小2,640円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.97%、幾何成長率は14.4%",
-      "新NISAで月1万円の配当金を得るには1,277株（約3,371,280円）が必要"
+      "1株約2,667円から単元未満株取引が可能",
+      "配当利回り3.52%、1株あたり年間配当金は94.0円",
+      "10年積立シミュレーション中央値は341.2万円"
     ],
-    "accumulation_strategy_analysis": "ホッカンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,640円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,382,040円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり94.0円（利回り3.56%）です。月次95%VaR（最大想定損失率）は-5.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率14.57%、年次ボラティリティ20.98%のバランス型推移となっています。月次95%VaRは-5.98%に留まり、10年積立中央値は3,412,573円です。包装容器など生活必需関連の需要を支えとするため、着実な積立運用に適したプロファイルです。",
+    "dividend_and_risk_commentary": "年間配当は1株あたり94.0円、利回り3.52%と安定した配当利回りを提供しています。新NISAで月1万円の配当収入を得るには約1,277株（約340.6万円）が必要になります。金属製品セクター特有の原材料費変動リスクはあるものの、月次VaRは比較的抑制されています。",
     "faqs": [
       {
-        "question": "ホッカンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,640円から購入可能です。"
+        "question": "ホッカンの株は1株から購入できますか？",
+        "answer": "主要ネット証券等の単元未満株取引サービスにより、1株約2,667円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,277株（元本目安：約3,371,280円）が必要です。"
+        "question": "月1万円の配当金を得るための条件は？",
+        "answer": "1株配当94.0円の現水準では、約1,277株、金額にして約340.6万円の保有が目安となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2640.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2667.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "9087",
     "name": "タカセ",
     "sector": "陸運業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2000.0,
-    "min_s_kabu_yen": 2000,
-    "unit_lot_yen": 200000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2003.0,
+    "min_s_kabu_yen": 2003,
+    "unit_lot_yen": 200300,
     "dps_yen": 35.0,
     "dividend_yield_pct": 1.75,
-    "raw_annual_return_pct": 16.55,
-    "capped_annual_return_pct": 16.55,
-    "geometric_growth_pct": 11.93,
-    "annual_volatility_pct": 30.39,
+    "raw_annual_return_pct": 16.19,
+    "capped_annual_return_pct": 16.19,
+    "geometric_growth_pct": 11.57,
+    "annual_volatility_pct": 30.38,
     "max_drawdown_pct": -37.29,
     "monthly_var_95_pct": -7.41,
-    "sharpe_ratio": 0.42,
-    "quant_score": 44.0,
+    "sharpe_ratio": 0.41,
+    "quant_score": 43.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 686000,
+        "nisa_required_capital_yen": 687029,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 862000
+        "specific_required_capital_yen": 863293
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 3430000,
+        "nisa_required_capital_yen": 3435145,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 4304000
+        "specific_required_capital_yen": 4310456
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 6858000,
+        "nisa_required_capital_yen": 6868287,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 8606000
+        "specific_required_capital_yen": 8618909
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 20572000,
+        "nisa_required_capital_yen": 20602858,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 25816000
+        "specific_required_capital_yen": 25854724
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 34286000,
+        "nisa_required_capital_yen": 34337429,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 43028000
+        "specific_required_capital_yen": 43092542
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129333,
-        "upper_90_yen": 171255,
-        "lower_10_yen": 98358
+        "median_yen": 129073,
+        "upper_90_yen": 170877,
+        "lower_10_yen": 98179
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277634,
-        "upper_90_yen": 411948,
-        "lower_10_yen": 189921
+        "median_yen": 276536,
+        "upper_90_yen": 410153,
+        "lower_10_yen": 189247
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 447684,
-        "upper_90_yen": 728676,
-        "lower_10_yen": 281333
+        "median_yen": 445011,
+        "upper_90_yen": 723859,
+        "lower_10_yen": 279838
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 642673,
-        "upper_90_yen": 1134916,
-        "lower_10_yen": 375008
+        "median_yen": 637490,
+        "upper_90_yen": 1124742,
+        "lower_10_yen": 372336
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 866257,
-        "upper_90_yen": 1648187,
-        "lower_10_yen": 472470
+        "median_yen": 857394,
+        "upper_90_yen": 1629384,
+        "lower_10_yen": 468228
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1122632,
-        "upper_90_yen": 2290092,
-        "lower_10_yen": 574923
+        "median_yen": 1108630,
+        "upper_90_yen": 2258181,
+        "lower_10_yen": 568666
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1416605,
-        "upper_90_yen": 3086839,
-        "lower_10_yen": 683442
+        "median_yen": 1395663,
+        "upper_90_yen": 3035795,
+        "lower_10_yen": 674667
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1753691,
-        "upper_90_yen": 4070004,
-        "lower_10_yen": 799062
+        "median_yen": 1723593,
+        "upper_90_yen": 3991831,
+        "lower_10_yen": 787197
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2140212,
-        "upper_90_yen": 5277487,
-        "lower_10_yen": 922835
+        "median_yen": 2098247,
+        "upper_90_yen": 5161694,
+        "lower_10_yen": 907225
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2583419,
-        "upper_90_yen": 6754679,
-        "lower_10_yen": 1055856
+        "median_yen": 2526283,
+        "upper_90_yen": 6587618,
+        "lower_10_yen": 1035756
       }
     ]
   },
   "seo": {
     "seo_title": "タカセ(9087)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "タカセ(9087)を1株(2,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "タカセ(9087)を1株(2,003円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,000円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.39%、幾何成長率は11.93%",
-      "新NISAで月1万円の配当金を得るには3,429株（約6,858,000円）が必要"
+      "最小2,003円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.38%、幾何成長率は11.57%",
+      "新NISAで月1万円の配当金を得るには3,429株（約6,868,287円）が必要"
     ],
-    "accumulation_strategy_analysis": "タカセは単元未満株（S株・かぶミニ等）を利用することで1株（約2,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,583,419円となっています。",
+    "accumulation_strategy_analysis": "タカセは単元未満株（S株・かぶミニ等）を利用することで1株（約2,003円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,526,283円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り1.75%）です。月次95%VaR（最大想定損失率）は-7.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "タカセは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,000円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,003円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約6,858,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約6,868,287円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2000.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2003.0
   }
 }

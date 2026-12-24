@@ -3,152 +3,153 @@
     "code": "8005",
     "name": "スクロール",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1755.0,
-    "min_s_kabu_yen": 1755,
-    "unit_lot_yen": 175500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1778.0,
+    "min_s_kabu_yen": 1778,
+    "unit_lot_yen": 177800,
     "dps_yen": 80.5,
-    "dividend_yield_pct": 4.59,
-    "raw_annual_return_pct": 21.61,
+    "dividend_yield_pct": 4.53,
+    "raw_annual_return_pct": 21.6,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.56,
     "annual_volatility_pct": 26.22,
     "max_drawdown_pct": -28.73,
     "monthly_var_95_pct": -8.58,
     "sharpe_ratio": 0.77,
-    "quant_score": 79.7,
+    "quant_score": 79.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 263250,
+        "nisa_required_capital_yen": 266700,
         "specific_required_shares": 188,
-        "specific_required_capital_yen": 329940
+        "specific_required_capital_yen": 334264
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 746,
-        "nisa_required_capital_yen": 1309230,
+        "nisa_required_capital_yen": 1326388,
         "specific_required_shares": 936,
-        "specific_required_capital_yen": 1642680
+        "specific_required_capital_yen": 1664208
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1491,
-        "nisa_required_capital_yen": 2616705,
+        "nisa_required_capital_yen": 2650998,
         "specific_required_shares": 1871,
-        "specific_required_capital_yen": 3283605
+        "specific_required_capital_yen": 3326638
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4473,
-        "nisa_required_capital_yen": 7850115,
+        "nisa_required_capital_yen": 7952994,
         "specific_required_shares": 5613,
-        "specific_required_capital_yen": 9850815
+        "specific_required_capital_yen": 9979914
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7454,
-        "nisa_required_capital_yen": 13081770,
+        "nisa_required_capital_yen": 13253212,
         "specific_required_shares": 9354,
-        "specific_required_capital_yen": 16416270
+        "specific_required_capital_yen": 16631412
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134815,
-        "upper_90_yen": 171954,
-        "lower_10_yen": 106244
+        "median_yen": 134770,
+        "upper_90_yen": 171895,
+        "lower_10_yen": 106210
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 301381,
-        "upper_90_yen": 425087,
-        "lower_10_yen": 216015
+        "median_yen": 301183,
+        "upper_90_yen": 424790,
+        "lower_10_yen": 215882
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 507177,
-        "upper_90_yen": 777234,
-        "lower_10_yen": 336394
+        "median_yen": 506667,
+        "upper_90_yen": 776399,
+        "lower_10_yen": 336081
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 761443,
-        "upper_90_yen": 1256442,
-        "lower_10_yen": 471396
+        "median_yen": 760398,
+        "upper_90_yen": 1254589,
+        "lower_10_yen": 470800
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1075593,
-        "upper_90_yen": 1900165,
-        "lower_10_yen": 624787
+        "median_yen": 1073702,
+        "upper_90_yen": 1896565,
+        "lower_10_yen": 623781
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1463733,
-        "upper_90_yen": 2757301,
-        "lower_10_yen": 800623
+        "median_yen": 1460566,
+        "upper_90_yen": 2750869,
+        "lower_10_yen": 799043
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1943288,
-        "upper_90_yen": 3891215,
-        "lower_10_yen": 1003509
+        "median_yen": 1938263,
+        "upper_90_yen": 3880365,
+        "lower_10_yen": 1001147
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2535788,
-        "upper_90_yen": 5383728,
-        "lower_10_yen": 1238793
+        "median_yen": 2528118,
+        "upper_90_yen": 5366182,
+        "lower_10_yen": 1235386
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3267835,
-        "upper_90_yen": 7340267,
-        "lower_10_yen": 1512766
+        "median_yen": 3256465,
+        "upper_90_yen": 7312789,
+        "lower_10_yen": 1507980
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4172294,
-        "upper_90_yen": 9896463,
-        "lower_10_yen": 1832869
+        "median_yen": 4155821,
+        "upper_90_yen": 9854501,
+        "lower_10_yen": 1826285
       }
     ]
   },
   "seo": {
-    "seo_title": "スクロール(8005)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スクロール(8005)を1株(1,755円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8005",
+    "seo_title": "【スクロール(8005)】配当利回り4.53%・1株新NISA運用の定量評価",
+    "meta_description": "スクロール(8005)の単元未満株投資分析。最低投資1,778円、配当利回り4.53%、10年シミュレーション中央値415万円の数値を解説。",
     "summary_points": [
-      "最小1,755円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.22%、幾何成長率は16.56%",
-      "新NISAで月1万円の配当金を得るには1,491株（約2,616,705円）が必要"
+      "最低投資金額は約1,778円と少額からの参入が容易",
+      "1株あたり配当金80.5円、配当利回りは4.53%",
+      "10年積立シミュレーション中央値は4,155,821円(元本2,650,998円)"
     ],
-    "accumulation_strategy_analysis": "スクロールは単元未満株（S株・かぶミニ等）を利用することで1株（約1,755円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,172,294円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.5円（利回り4.59%）です。月次95%VaR（最大想定損失率）は-8.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "通販・EC支援のスクロール(8005)は1株約1,778円で単元未満株投資が始められます。幾何平均成長率は16.56%と力強く、月1万円の10年間積立シミュレーションでは1,491株に達し、投資元本2,650,998円に対して評価額中央値は4,155,821円となる計算です。継続的な積立による複利成長の恩恵を受けやすいデータとなっています。",
+    "dividend_and_risk_commentary": "配当利回りは4.53%、1株配当は80.5円です。一方、年率ボラティリティは26.22%、月次VaR(95%)は-8.58%とやや高く、EC市場の競争環境や消費マインドの変化が株価のボラティリティに影響を与えやすい点に留意が必要です。",
     "faqs": [
       {
-        "question": "スクロールは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,755円から購入可能です。"
+        "question": "少額での積立に適した理由は何ですか？",
+        "answer": "2,000円以下で購入でき、配当利回りも4.5%を超えているため、限られた予算でも複数回に分けて買付を行いやすいためです。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,491株（元本目安：約2,616,705円）が必要です。"
+        "question": "成長率16.56%とボラティリティ26.22%のバランスは？",
+        "answer": "リターンが大きい反面で下振れリスクも大きいため、特定銘柄への集中を避けセクター分散を意識することが推奨されます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1755.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1778.0
   }
 }

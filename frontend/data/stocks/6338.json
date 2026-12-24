@@ -3,152 +3,152 @@
     "code": "6338",
     "name": "タカトリ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1230.0,
-    "min_s_kabu_yen": 1230,
-    "unit_lot_yen": 123000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1239.0,
+    "min_s_kabu_yen": 1239,
+    "unit_lot_yen": 123900,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 2.44,
-    "raw_annual_return_pct": -0.82,
-    "capped_annual_return_pct": -0.82,
-    "geometric_growth_pct": -19.0,
-    "annual_volatility_pct": 60.29,
+    "dividend_yield_pct": 2.42,
+    "raw_annual_return_pct": -1.09,
+    "capped_annual_return_pct": -1.09,
+    "geometric_growth_pct": -19.26,
+    "annual_volatility_pct": 60.28,
     "max_drawdown_pct": -88.71,
-    "monthly_var_95_pct": -25.49,
-    "sharpe_ratio": -0.29,
-    "quant_score": 19.5,
+    "monthly_var_95_pct": -25.46,
+    "sharpe_ratio": -0.3,
+    "quant_score": 19.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 492000,
+        "nisa_required_capital_yen": 495600,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 617460
+        "specific_required_capital_yen": 621978
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 2460000,
+        "nisa_required_capital_yen": 2478000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 3087300
+        "specific_required_capital_yen": 3109890
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 4920000,
+        "nisa_required_capital_yen": 4956000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 6174600
+        "specific_required_capital_yen": 6219780
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 14760000,
+        "nisa_required_capital_yen": 14868000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 18523800
+        "specific_required_capital_yen": 18659340
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 24600000,
+        "nisa_required_capital_yen": 24780000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 30871770
+        "specific_required_capital_yen": 31097661
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109831,
-        "upper_90_yen": 190274,
-        "lower_10_yen": 65202
+        "median_yen": 109666,
+        "upper_90_yen": 189951,
+        "lower_10_yen": 65116
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 202903,
-        "upper_90_yen": 432101,
-        "lower_10_yen": 101316
+        "median_yen": 202333,
+        "upper_90_yen": 430683,
+        "lower_10_yen": 101080
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 281774,
-        "upper_90_yen": 701640,
-        "lower_10_yen": 124508
+        "median_yen": 280637,
+        "upper_90_yen": 698235,
+        "lower_10_yen": 124109
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 348610,
-        "upper_90_yen": 987074,
-        "lower_10_yen": 140213
+        "median_yen": 346803,
+        "upper_90_yen": 980752,
+        "lower_10_yen": 139660
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 405248,
-        "upper_90_yen": 1280402,
-        "lower_10_yen": 151179
+        "median_yen": 402714,
+        "upper_90_yen": 1270251,
+        "lower_10_yen": 150487
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 453244,
-        "upper_90_yen": 1575762,
-        "lower_10_yen": 158996
+        "median_yen": 449958,
+        "upper_90_yen": 1560920,
+        "lower_10_yen": 158183
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 493916,
-        "upper_90_yen": 1868732,
-        "lower_10_yen": 164653
+        "median_yen": 489879,
+        "upper_90_yen": 1848413,
+        "lower_10_yen": 163737
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 528382,
-        "upper_90_yen": 2155963,
-        "lower_10_yen": 168795
+        "median_yen": 523613,
+        "upper_90_yen": 2129466,
+        "lower_10_yen": 167793
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 557589,
-        "upper_90_yen": 2434933,
-        "lower_10_yen": 171857
+        "median_yen": 552118,
+        "upper_90_yen": 2401654,
+        "lower_10_yen": 170782
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 582339,
-        "upper_90_yen": 2703776,
-        "lower_10_yen": 174139
+        "median_yen": 576204,
+        "upper_90_yen": 2663211,
+        "lower_10_yen": 173003
       }
     ]
   },
   "seo": {
     "seo_title": "タカトリ(6338)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "タカトリ(6338)を1株(1,230円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "タカトリ(6338)を1株(1,239円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,230円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.29%、幾何成長率は-19.0%",
-      "新NISAで月1万円の配当金を得るには4,000株（約4,920,000円）が必要"
+      "最小1,239円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.28%、幾何成長率は-19.26%",
+      "新NISAで月1万円の配当金を得るには4,000株（約4,956,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "タカトリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,230円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は582,339円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り2.44%）です。月次95%VaR（最大想定損失率）は-25.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "タカトリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,239円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は576,204円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り2.42%）です。月次95%VaR（最大想定損失率）は-25.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "タカトリは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,230円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,239円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約4,920,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約4,956,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1230.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1239.0
   }
 }

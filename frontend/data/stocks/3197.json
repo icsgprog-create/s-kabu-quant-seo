@@ -3,20 +3,20 @@
     "code": "3197",
     "name": "すかいらーくホールディングス",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 3775.0,
     "min_s_kabu_yen": 3775,
     "unit_lot_yen": 377500,
     "dps_yen": 24.0,
     "dividend_yield_pct": 0.64,
-    "raw_annual_return_pct": 18.51,
-    "capped_annual_return_pct": 18.51,
-    "geometric_growth_pct": 15.64,
+    "raw_annual_return_pct": 18.58,
+    "capped_annual_return_pct": 18.58,
+    "geometric_growth_pct": 15.72,
     "annual_volatility_pct": 23.93,
     "max_drawdown_pct": -29.11,
     "monthly_var_95_pct": -8.99,
     "sharpe_ratio": 0.64,
-    "quant_score": 47.1,
+    "quant_score": 47.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131205,
-        "upper_90_yen": 163654,
-        "lower_10_yen": 105645
+        "median_yen": 131262,
+        "upper_90_yen": 163726,
+        "lower_10_yen": 105690
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285604,
-        "upper_90_yen": 389755,
-        "lower_10_yen": 211216
+        "median_yen": 285849,
+        "upper_90_yen": 390101,
+        "lower_10_yen": 211390
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 467299,
-        "upper_90_yen": 686296,
-        "lower_10_yen": 322628
+        "median_yen": 467907,
+        "upper_90_yen": 687233,
+        "lower_10_yen": 323026
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 681112,
-        "upper_90_yen": 1067449,
-        "lower_10_yen": 442636
+        "median_yen": 682317,
+        "upper_90_yen": 1069441,
+        "lower_10_yen": 443371
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 932724,
-        "upper_90_yen": 1551586,
-        "lower_10_yen": 573458
+        "median_yen": 934827,
+        "upper_90_yen": 1555297,
+        "lower_10_yen": 574662
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1228816,
-        "upper_90_yen": 2161603,
-        "lower_10_yen": 717226
+        "median_yen": 1232208,
+        "upper_90_yen": 2167957,
+        "lower_10_yen": 719060
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1577250,
-        "upper_90_yen": 2925679,
-        "lower_10_yen": 876167
+        "median_yen": 1582435,
+        "upper_90_yen": 2935943,
+        "lower_10_yen": 878822
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1987281,
-        "upper_90_yen": 3878319,
-        "lower_10_yen": 1052695
+        "median_yen": 1994897,
+        "upper_90_yen": 3894206,
+        "lower_10_yen": 1056402
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2469797,
-        "upper_90_yen": 5061649,
-        "lower_10_yen": 1249491
+        "median_yen": 2480653,
+        "upper_90_yen": 5085449,
+        "lower_10_yen": 1254526
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3037612,
-        "upper_90_yen": 6527012,
-        "lower_10_yen": 1469559
+        "median_yen": 3052729,
+        "upper_90_yen": 6561762,
+        "lower_10_yen": 1476252
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "すかいらーくホールディングス(3197)を1株(3,775円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,775円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.93%、幾何成長率は15.64%",
+      "過去5年の年率ボラティリティは23.93%、幾何成長率は15.72%",
       "新NISAで月1万円の配当金を得るには5,000株（約18,875,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "すかいらーくホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約3,775円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,037,612円となっています。",
+    "accumulation_strategy_analysis": "すかいらーくホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約3,775円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,052,729円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り0.64%）です。月次95%VaR（最大想定損失率）は-8.99%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 3775.0
   }
 }

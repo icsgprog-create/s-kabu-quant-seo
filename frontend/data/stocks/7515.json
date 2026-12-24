@@ -3,152 +3,152 @@
     "code": "7515",
     "name": "マルヨシセンター",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4805.0,
-    "min_s_kabu_yen": 4805,
-    "unit_lot_yen": 480500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4810.0,
+    "min_s_kabu_yen": 4810,
+    "unit_lot_yen": 481000,
     "dps_yen": 30.0,
     "dividend_yield_pct": 0.62,
-    "raw_annual_return_pct": 11.56,
-    "capped_annual_return_pct": 11.56,
-    "geometric_growth_pct": 9.23,
+    "raw_annual_return_pct": 11.58,
+    "capped_annual_return_pct": 11.58,
+    "geometric_growth_pct": 9.25,
     "annual_volatility_pct": 21.6,
     "max_drawdown_pct": -22.35,
     "monthly_var_95_pct": -6.02,
     "sharpe_ratio": 0.41,
-    "quant_score": 43.6,
+    "quant_score": 43.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 1922000,
+        "nisa_required_capital_yen": 1924000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 2412110
+        "specific_required_capital_yen": 2414620
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 9610000,
+        "nisa_required_capital_yen": 9620000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 12060550
+        "specific_required_capital_yen": 12073100
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 19220000,
+        "nisa_required_capital_yen": 19240000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 24121100
+        "specific_required_capital_yen": 24146200
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 57660000,
+        "nisa_required_capital_yen": 57720000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 72363300
+        "specific_required_capital_yen": 72438600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 96100000,
+        "nisa_required_capital_yen": 96200000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 120600695
+        "specific_required_capital_yen": 120726190
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126631,
-        "upper_90_yen": 154387,
-        "lower_10_yen": 104233
+        "median_yen": 126645,
+        "upper_90_yen": 154405,
+        "lower_10_yen": 104244
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 266377,
-        "upper_90_yen": 351432,
-        "lower_10_yen": 203446
+        "median_yen": 266435,
+        "upper_90_yen": 351512,
+        "lower_10_yen": 203489
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 420598,
-        "upper_90_yen": 591276,
-        "lower_10_yen": 302673
+        "median_yen": 420735,
+        "upper_90_yen": 591480,
+        "lower_10_yen": 302766
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 590791,
-        "upper_90_yen": 877923,
-        "lower_10_yen": 403768
+        "median_yen": 591051,
+        "upper_90_yen": 878334,
+        "lower_10_yen": 403934
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 778612,
-        "upper_90_yen": 1216854,
-        "lower_10_yen": 507887
+        "median_yen": 779045,
+        "upper_90_yen": 1217578,
+        "lower_10_yen": 508149
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 985887,
-        "upper_90_yen": 1614698,
-        "lower_10_yen": 615907
+        "median_yen": 986553,
+        "upper_90_yen": 1615869,
+        "lower_10_yen": 616290
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1214629,
-        "upper_90_yen": 2079196,
-        "lower_10_yen": 728579
+        "median_yen": 1215598,
+        "upper_90_yen": 2080983,
+        "lower_10_yen": 729111
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1467063,
-        "upper_90_yen": 2619258,
-        "lower_10_yen": 846595
+        "median_yen": 1468418,
+        "upper_90_yen": 2621872,
+        "lower_10_yen": 847308
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1745642,
-        "upper_90_yen": 3245072,
-        "lower_10_yen": 970627
+        "median_yen": 1747480,
+        "upper_90_yen": 3248770,
+        "lower_10_yen": 971554
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2053075,
-        "upper_90_yen": 3968238,
-        "lower_10_yen": 1101344
+        "median_yen": 2055508,
+        "upper_90_yen": 3973336,
+        "lower_10_yen": 1102524
       }
     ]
   },
   "seo": {
     "seo_title": "マルヨシセンター(7515)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マルヨシセンター(7515)を1株(4,805円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マルヨシセンター(7515)を1株(4,810円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,805円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.6%、幾何成長率は9.23%",
-      "新NISAで月1万円の配当金を得るには4,000株（約19,220,000円）が必要"
+      "最小4,810円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.6%、幾何成長率は9.25%",
+      "新NISAで月1万円の配当金を得るには4,000株（約19,240,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "マルヨシセンターは単元未満株（S株・かぶミニ等）を利用することで1株（約4,805円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,053,075円となっています。",
+    "accumulation_strategy_analysis": "マルヨシセンターは単元未満株（S株・かぶミニ等）を利用することで1株（約4,810円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,055,508円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り0.62%）です。月次95%VaR（最大想定損失率）は-6.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マルヨシセンターは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,805円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,810円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約19,220,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約19,240,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4805.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4810.0
   }
 }

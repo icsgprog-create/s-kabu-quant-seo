@@ -3,152 +3,152 @@
     "code": "3997",
     "name": "トレードワークス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 373.0,
-    "min_s_kabu_yen": 373,
-    "unit_lot_yen": 37300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 383.0,
+    "min_s_kabu_yen": 383,
+    "unit_lot_yen": 38300,
     "dps_yen": 2.0,
-    "dividend_yield_pct": 0.54,
-    "raw_annual_return_pct": 28.75,
+    "dividend_yield_pct": 0.52,
+    "raw_annual_return_pct": 29.28,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": -2.1,
-    "annual_volatility_pct": 66.48,
+    "annual_volatility_pct": 66.49,
     "max_drawdown_pct": -52.27,
     "monthly_var_95_pct": -19.88,
     "sharpe_ratio": -0.04,
-    "quant_score": 8.3,
+    "quant_score": 8.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 2238000,
+        "nisa_required_capital_yen": 2298000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 2808690
+        "specific_required_capital_yen": 2883990
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 11190000,
+        "nisa_required_capital_yen": 11490000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 14043077
+        "specific_required_capital_yen": 14419567
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 22380000,
+        "nisa_required_capital_yen": 22980000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 28085781
+        "specific_required_capital_yen": 28838751
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 180000,
-        "nisa_required_capital_yen": 67140000,
+        "nisa_required_capital_yen": 68940000,
         "specific_required_shares": 225890,
-        "specific_required_capital_yen": 84256970
+        "specific_required_capital_yen": 86515870
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 300000,
-        "nisa_required_capital_yen": 111900000,
+        "nisa_required_capital_yen": 114900000,
         "specific_required_shares": 376483,
-        "specific_required_capital_yen": 140428159
+        "specific_required_capital_yen": 144192989
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118990,
-        "upper_90_yen": 220115,
-        "lower_10_yen": 66533
+        "median_yen": 118977,
+        "upper_90_yen": 220109,
+        "lower_10_yen": 66521
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 236137,
-        "upper_90_yen": 557445,
-        "lower_10_yen": 107620
+        "median_yen": 236087,
+        "upper_90_yen": 557383,
+        "lower_10_yen": 107589
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 351468,
-        "upper_90_yen": 1006214,
-        "lower_10_yen": 137436
+        "median_yen": 351358,
+        "upper_90_yen": 1006005,
+        "lower_10_yen": 137384
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 465012,
-        "upper_90_yen": 1570776,
-        "lower_10_yen": 160369
+        "median_yen": 464820,
+        "upper_90_yen": 1570289,
+        "lower_10_yen": 160296
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 576796,
-        "upper_90_yen": 2258038,
-        "lower_10_yen": 178612
+        "median_yen": 576501,
+        "upper_90_yen": 2257093,
+        "lower_10_yen": 178516
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 686848,
-        "upper_90_yen": 3076159,
-        "lower_10_yen": 193456
+        "median_yen": 686429,
+        "upper_90_yen": 3074525,
+        "lower_10_yen": 193339
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 795195,
-        "upper_90_yen": 4034123,
-        "lower_10_yen": 205738
+        "median_yen": 794631,
+        "upper_90_yen": 4031511,
+        "lower_10_yen": 205602
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 901863,
-        "upper_90_yen": 5141544,
-        "lower_10_yen": 216033
+        "median_yen": 901135,
+        "upper_90_yen": 5137602,
+        "lower_10_yen": 215877
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1006878,
-        "upper_90_yen": 6408574,
-        "lower_10_yen": 224752
+        "median_yen": 1005967,
+        "upper_90_yen": 6402879,
+        "lower_10_yen": 224578
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1110265,
-        "upper_90_yen": 7845854,
-        "lower_10_yen": 232201
+        "median_yen": 1109153,
+        "upper_90_yen": 7837908,
+        "lower_10_yen": 232009
       }
     ]
   },
   "seo": {
     "seo_title": "トレードワークス(3997)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トレードワークス(3997)を1株(373円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トレードワークス(3997)を1株(383円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小373円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは66.48%、幾何成長率は-2.1%",
-      "新NISAで月1万円の配当金を得るには60,000株（約22,380,000円）が必要"
+      "最小383円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは66.49%、幾何成長率は-2.1%",
+      "新NISAで月1万円の配当金を得るには60,000株（約22,980,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "トレードワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約373円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,110,265円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り0.54%）です。月次95%VaR（最大想定損失率）は-19.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トレードワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約383円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,109,153円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り0.52%）です。月次95%VaR（最大想定損失率）は-19.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トレードワークスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約373円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約383円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約22,380,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約22,980,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 373.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 383.0
   }
 }

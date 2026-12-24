@@ -3,152 +3,153 @@
     "code": "2408",
     "name": "ＫＧ情報",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 788.0,
-    "min_s_kabu_yen": 788,
-    "unit_lot_yen": 78800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 790.0,
+    "min_s_kabu_yen": 790,
+    "unit_lot_yen": 79000,
     "dps_yen": 37.0,
-    "dividend_yield_pct": 4.7,
-    "raw_annual_return_pct": 22.89,
+    "dividend_yield_pct": 4.68,
+    "raw_annual_return_pct": 22.94,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.14,
     "annual_volatility_pct": 27.79,
     "max_drawdown_pct": -28.63,
     "monthly_var_95_pct": -5.54,
     "sharpe_ratio": 0.71,
-    "quant_score": 77.6,
+    "quant_score": 77.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 325,
-        "nisa_required_capital_yen": 256100,
+        "nisa_required_capital_yen": 256750,
         "specific_required_shares": 408,
-        "specific_required_capital_yen": 321504
+        "specific_required_capital_yen": 322320
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1622,
-        "nisa_required_capital_yen": 1278136,
+        "nisa_required_capital_yen": 1281380,
         "specific_required_shares": 2036,
-        "specific_required_capital_yen": 1604368
+        "specific_required_capital_yen": 1608440
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 2556272,
+        "nisa_required_capital_yen": 2562760,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 3207948
+        "specific_required_capital_yen": 3216090
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9730,
-        "nisa_required_capital_yen": 7667240,
+        "nisa_required_capital_yen": 7686700,
         "specific_required_shares": 12211,
-        "specific_required_capital_yen": 9622268
+        "specific_required_capital_yen": 9646690
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16217,
-        "nisa_required_capital_yen": 12778996,
+        "nisa_required_capital_yen": 12811430,
         "specific_required_shares": 20351,
-        "specific_required_capital_yen": 16036588
+        "specific_required_capital_yen": 16077290
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134577,
-        "upper_90_yen": 174188,
-        "lower_10_yen": 104579
+        "median_yen": 134568,
+        "upper_90_yen": 174176,
+        "lower_10_yen": 104572
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300326,
-        "upper_90_yen": 432476,
-        "lower_10_yen": 211126
+        "median_yen": 300286,
+        "upper_90_yen": 432416,
+        "lower_10_yen": 211099
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 504466,
-        "upper_90_yen": 793213,
-        "lower_10_yen": 326768
+        "median_yen": 504364,
+        "upper_90_yen": 793043,
+        "lower_10_yen": 326706
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 755891,
-        "upper_90_yen": 1285401,
-        "lower_10_yen": 455299
+        "median_yen": 755683,
+        "upper_90_yen": 1285023,
+        "lower_10_yen": 455183
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1065553,
-        "upper_90_yen": 1947786,
-        "lower_10_yen": 600148
+        "median_yen": 1065177,
+        "upper_90_yen": 1947050,
+        "lower_10_yen": 599953
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1446941,
-        "upper_90_yen": 2830942,
-        "lower_10_yen": 764927
+        "median_yen": 1446313,
+        "upper_90_yen": 2829622,
+        "lower_10_yen": 764623
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1916670,
-        "upper_90_yen": 4000373,
-        "lower_10_yen": 953680
+        "median_yen": 1915674,
+        "upper_90_yen": 3998142,
+        "lower_10_yen": 953228
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2495200,
-        "upper_90_yen": 5540612,
-        "lower_10_yen": 1171057
+        "median_yen": 2493684,
+        "upper_90_yen": 5536998,
+        "lower_10_yen": 1170410
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3207733,
-        "upper_90_yen": 7560505,
-        "lower_10_yen": 1422487
+        "median_yen": 3205492,
+        "upper_90_yen": 7554837,
+        "lower_10_yen": 1421583
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4085309,
-        "upper_90_yen": 10199971,
-        "lower_10_yen": 1714345
+        "median_yen": 4082070,
+        "upper_90_yen": 10191306,
+        "lower_10_yen": 1713109
       }
     ]
   },
   "seo": {
-    "seo_title": "ＫＧ情報(2408)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＫＧ情報(2408)を1株(788円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2408",
+    "seo_title": "ＫＧ情報(2408)の配当利回り4.68%・1株790円からの新NISA積立検証",
+    "meta_description": "ＫＧ情報(2408)の1株投資データ。配当利回り4.68%、幾何平均成長率16.14%と10年積立中央値408万円の定量シミュレーション。ボラティリティ27.79%のリスク分析。",
     "summary_points": [
-      "最小788円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.79%、幾何成長率は16.14%",
-      "新NISAで月1万円の配当金を得るには3,244株（約2,556,272円）が必要"
+      "1株約790円から投資可能な高配当サービス業銘柄",
+      "配当利回り4.68%、1株あたり年間37.0円の配当金",
+      "幾何平均成長率16.14%、10年積立中央値408.2万円"
     ],
-    "accumulation_strategy_analysis": "ＫＧ情報は単元未満株（S株・かぶミニ等）を利用することで1株（約788円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,085,309円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり37.0円（利回り4.7%）です。月次95%VaR（最大想定損失率）は-5.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率16.14%と力強い実績値を示し、10年積立中央値は4,082,070円に達します。一方で年次ボラティリティは27.79%と高めですが、月次95%VaRは-5.54%と限定的です。価格のブレ幅を活かした継続的な積立買付が有効に機能しやすいプロファイルです。",
+    "dividend_and_risk_commentary": "配当利回りは4.68%と高水準で、新NISAで月1万円の配当を目指す場合の所要元本は約256.3万円（約3,244株）と効率的です。求人情報や生活情報サービスの業績動向によるボラティリティを意識し、時間分散を図る姿勢が求められます。",
     "faqs": [
       {
-        "question": "ＫＧ情報は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約788円から購入可能です。"
+        "question": "ＫＧ情報の最低購入金額はいくらですか？",
+        "answer": "単元未満株取引により、1株あたり約790円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,244株（元本目安：約2,556,272円）が必要です。"
+        "question": "配当利回りとリスクの特徴は？",
+        "answer": "配当利回りは4.68%と高い一方、年次ボラティリティは27.79%あり、値動きが大きめの銘柄です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 788.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 790.0
   }
 }

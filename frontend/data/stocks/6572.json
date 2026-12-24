@@ -3,15 +3,15 @@
     "code": "6572",
     "name": "オープングループ",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 204.0,
     "min_s_kabu_yen": 204,
     "unit_lot_yen": 20400,
     "dps_yen": 4.9,
     "dividend_yield_pct": 2.4,
-    "raw_annual_return_pct": -10.22,
-    "capped_annual_return_pct": -10.22,
-    "geometric_growth_pct": -21.59,
+    "raw_annual_return_pct": -9.99,
+    "capped_annual_return_pct": -9.99,
+    "geometric_growth_pct": -21.36,
     "annual_volatility_pct": 47.7,
     "max_drawdown_pct": -63.99,
     "monthly_var_95_pct": -17.28,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 108317,
-        "upper_90_yen": 166775,
-        "lower_10_yen": 71599
+        "median_yen": 108447,
+        "upper_90_yen": 166987,
+        "lower_10_yen": 71681
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 197718,
-        "upper_90_yen": 356851,
-        "lower_10_yen": 113864
+        "median_yen": 198163,
+        "upper_90_yen": 357731,
+        "lower_10_yen": 114094
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 271508,
-        "upper_90_yen": 551800,
-        "lower_10_yen": 141880
+        "median_yen": 272381,
+        "upper_90_yen": 553809,
+        "lower_10_yen": 142273
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 332412,
-        "upper_90_yen": 743768,
-        "lower_10_yen": 161245
+        "median_yen": 333780,
+        "upper_90_yen": 747331,
+        "lower_10_yen": 161796
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 382681,
-        "upper_90_yen": 928351,
-        "lower_10_yen": 174958
+        "median_yen": 384573,
+        "upper_90_yen": 933833,
+        "lower_10_yen": 175653
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 424171,
-        "upper_90_yen": 1102989,
-        "lower_10_yen": 184829
+        "median_yen": 426593,
+        "upper_90_yen": 1110689,
+        "lower_10_yen": 185650
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 458416,
-        "upper_90_yen": 1266261,
-        "lower_10_yen": 192020
+        "median_yen": 461354,
+        "upper_90_yen": 1276414,
+        "lower_10_yen": 192950
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 486681,
-        "upper_90_yen": 1417503,
-        "lower_10_yen": 197308
+        "median_yen": 490111,
+        "upper_90_yen": 1430280,
+        "lower_10_yen": 198330
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 510010,
-        "upper_90_yen": 1556563,
-        "lower_10_yen": 201225
+        "median_yen": 513901,
+        "upper_90_yen": 1572076,
+        "lower_10_yen": 202325
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 529265,
-        "upper_90_yen": 1683635,
-        "lower_10_yen": 204146
+        "median_yen": 533582,
+        "upper_90_yen": 1701945,
+        "lower_10_yen": 205310
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "オープングループ(6572)を1株(204円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小204円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.7%、幾何成長率は-21.59%",
+      "過去5年の年率ボラティリティは47.7%、幾何成長率は-21.36%",
       "新NISAで月1万円の配当金を得るには24,490株（約4,995,960円）が必要"
     ],
-    "accumulation_strategy_analysis": "オープングループは単元未満株（S株・かぶミニ等）を利用することで1株（約204円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は529,265円となっています。",
+    "accumulation_strategy_analysis": "オープングループは単元未満株（S株・かぶミニ等）を利用することで1株（約204円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は533,582円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり4.9円（利回り2.4%）です。月次95%VaR（最大想定損失率）は-17.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 204.0
   }
 }

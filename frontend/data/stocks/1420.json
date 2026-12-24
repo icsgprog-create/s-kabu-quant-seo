@@ -3,152 +3,152 @@
     "code": "1420",
     "name": "サンヨーホームズ",
     "sector": "建設業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 612.0,
-    "min_s_kabu_yen": 612,
-    "unit_lot_yen": 61200,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 613.0,
+    "min_s_kabu_yen": 613,
+    "unit_lot_yen": 61300,
     "dps_yen": 25.0,
     "dividend_yield_pct": 4.08,
-    "raw_annual_return_pct": 0.16,
-    "capped_annual_return_pct": 0.16,
-    "geometric_growth_pct": -0.7,
+    "raw_annual_return_pct": 0.22,
+    "capped_annual_return_pct": 0.22,
+    "geometric_growth_pct": -0.64,
     "annual_volatility_pct": 13.13,
     "max_drawdown_pct": -18.85,
     "monthly_var_95_pct": -4.64,
-    "sharpe_ratio": 0.18,
-    "quant_score": 72.2,
+    "sharpe_ratio": 0.19,
+    "quant_score": 72.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 293760,
+        "nisa_required_capital_yen": 294240,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 369036
+        "specific_required_capital_yen": 369639
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 1468800,
+        "nisa_required_capital_yen": 1471200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 1843344
+        "specific_required_capital_yen": 1846356
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 2937600,
+        "nisa_required_capital_yen": 2942400,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 3686688
+        "specific_required_capital_yen": 3692712
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 8812800,
+        "nisa_required_capital_yen": 8827200,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 11060064
+        "specific_required_capital_yen": 11078136
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 14688000,
+        "nisa_required_capital_yen": 14712000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 18432828
+        "specific_required_capital_yen": 18462947
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122224,
-        "upper_90_yen": 137730,
-        "lower_10_yen": 108606
+        "median_yen": 122260,
+        "upper_90_yen": 137772,
+        "lower_10_yen": 108637
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248651,
-        "upper_90_yen": 293460,
-        "lower_10_yen": 211283
+        "median_yen": 248792,
+        "upper_90_yen": 293632,
+        "lower_10_yen": 211400
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 379425,
-        "upper_90_yen": 464460,
-        "lower_10_yen": 311318
+        "median_yen": 379747,
+        "upper_90_yen": 464869,
+        "lower_10_yen": 311572
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 514697,
-        "upper_90_yen": 650138,
-        "lower_10_yen": 409884
+        "median_yen": 515278,
+        "upper_90_yen": 650904,
+        "lower_10_yen": 410327
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 654620,
-        "upper_90_yen": 850439,
-        "lower_10_yen": 507643
+        "median_yen": 655546,
+        "upper_90_yen": 851698,
+        "lower_10_yen": 508326
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 799356,
-        "upper_90_yen": 1065556,
-        "lower_10_yen": 605034
+        "median_yen": 800717,
+        "upper_90_yen": 1067462,
+        "lower_10_yen": 606010
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 949069,
-        "upper_90_yen": 1295832,
-        "lower_10_yen": 702378
+        "median_yen": 950960,
+        "upper_90_yen": 1298556,
+        "lower_10_yen": 703698
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1103930,
-        "upper_90_yen": 1541709,
-        "lower_10_yen": 799921
+        "median_yen": 1106455,
+        "upper_90_yen": 1545440,
+        "lower_10_yen": 801641
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1264116,
-        "upper_90_yen": 1803709,
-        "lower_10_yen": 897866
+        "median_yen": 1267384,
+        "upper_90_yen": 1808654,
+        "lower_10_yen": 900039
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1429812,
-        "upper_90_yen": 2082415,
-        "lower_10_yen": 996381
+        "median_yen": 1433937,
+        "upper_90_yen": 2088804,
+        "lower_10_yen": 999064
       }
     ]
   },
   "seo": {
     "seo_title": "サンヨーホームズ(1420)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サンヨーホームズ(1420)を1株(612円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サンヨーホームズ(1420)を1株(613円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小612円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは13.13%、幾何成長率は-0.7%",
-      "新NISAで月1万円の配当金を得るには4,800株（約2,937,600円）が必要"
+      "最小613円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは13.13%、幾何成長率は-0.64%",
+      "新NISAで月1万円の配当金を得るには4,800株（約2,942,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "サンヨーホームズは単元未満株（S株・かぶミニ等）を利用することで1株（約612円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,429,812円となっています。",
+    "accumulation_strategy_analysis": "サンヨーホームズは単元未満株（S株・かぶミニ等）を利用することで1株（約613円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,433,937円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り4.08%）です。月次95%VaR（最大想定損失率）は-4.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サンヨーホームズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約612円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約613円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約2,937,600円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約2,942,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 612.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 613.0
   }
 }

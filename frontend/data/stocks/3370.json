@@ -3,152 +3,152 @@
     "code": "3370",
     "name": "フジタコーポレーション",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 441.0,
-    "min_s_kabu_yen": 441,
-    "unit_lot_yen": 44100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 440.0,
+    "min_s_kabu_yen": 440,
+    "unit_lot_yen": 44000,
     "dps_yen": 3.0,
     "dividend_yield_pct": 0.68,
-    "raw_annual_return_pct": 7.36,
-    "capped_annual_return_pct": 7.36,
-    "geometric_growth_pct": -9.46,
-    "annual_volatility_pct": 58.0,
+    "raw_annual_return_pct": 7.84,
+    "capped_annual_return_pct": 7.84,
+    "geometric_growth_pct": -8.97,
+    "annual_volatility_pct": 57.98,
     "max_drawdown_pct": -50.62,
-    "monthly_var_95_pct": -18.89,
-    "sharpe_ratio": -0.17,
-    "quant_score": 6.2,
+    "monthly_var_95_pct": -18.78,
+    "sharpe_ratio": -0.16,
+    "quant_score": 6.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 1764000,
+        "nisa_required_capital_yen": 1760000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 2213820
+        "specific_required_capital_yen": 2208800
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 8820000,
+        "nisa_required_capital_yen": 8800000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 11068659
+        "specific_required_capital_yen": 11043560
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 17640000,
+        "nisa_required_capital_yen": 17600000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 22137318
+        "specific_required_capital_yen": 22087120
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 52920000,
+        "nisa_required_capital_yen": 52800000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 66411513
+        "specific_required_capital_yen": 66260920
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 200000,
-        "nisa_required_capital_yen": 88200000,
+        "nisa_required_capital_yen": 88000000,
         "specific_required_shares": 250989,
-        "specific_required_capital_yen": 110686149
+        "specific_required_capital_yen": 110435160
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114464,
-        "upper_90_yen": 194782,
-        "lower_10_yen": 69026
+        "median_yen": 114763,
+        "upper_90_yen": 195311,
+        "lower_10_yen": 69198
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 219308,
-        "upper_90_yen": 457954,
-        "lower_10_yen": 111111
+        "median_yen": 220395,
+        "upper_90_yen": 460443,
+        "lower_10_yen": 111602
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 315341,
-        "upper_90_yen": 771608,
-        "lower_10_yen": 140647
+        "median_yen": 317623,
+        "upper_90_yen": 777952,
+        "lower_10_yen": 141510
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 403303,
-        "upper_90_yen": 1127522,
-        "lower_10_yen": 162457
+        "median_yen": 407115,
+        "upper_90_yen": 1139983,
+        "lower_10_yen": 163704
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 483872,
-        "upper_90_yen": 1519925,
-        "lower_10_yen": 179042
+        "median_yen": 489488,
+        "upper_90_yen": 1541061,
+        "lower_10_yen": 180664
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 557670,
-        "upper_90_yen": 1944171,
-        "lower_10_yen": 191906
+        "median_yen": 565306,
+        "upper_90_yen": 1976792,
+        "lower_10_yen": 193884
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 625266,
-        "upper_90_yen": 2396277,
-        "lower_10_yen": 202030
+        "median_yen": 635092,
+        "upper_90_yen": 2443390,
+        "lower_10_yen": 204340
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 687182,
-        "upper_90_yen": 2872702,
-        "lower_10_yen": 210088
+        "median_yen": 699326,
+        "upper_90_yen": 2937476,
+        "lower_10_yen": 212703
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 743893,
-        "upper_90_yen": 3370241,
-        "lower_10_yen": 216561
+        "median_yen": 758449,
+        "upper_90_yen": 3455966,
+        "lower_10_yen": 219454
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 795839,
-        "upper_90_yen": 3885955,
-        "lower_10_yen": 221800
+        "median_yen": 812869,
+        "upper_90_yen": 3996010,
+        "lower_10_yen": 224944
       }
     ]
   },
   "seo": {
     "seo_title": "フジタコーポレーション(3370)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フジタコーポレーション(3370)を1株(441円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フジタコーポレーション(3370)を1株(440円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小441円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは58.0%、幾何成長率は-9.46%",
-      "新NISAで月1万円の配当金を得るには40,000株（約17,640,000円）が必要"
+      "最小440円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは57.98%、幾何成長率は-8.97%",
+      "新NISAで月1万円の配当金を得るには40,000株（約17,600,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "フジタコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約441円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は795,839円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り0.68%）です。月次95%VaR（最大想定損失率）は-18.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フジタコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約440円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は812,869円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り0.68%）です。月次95%VaR（最大想定損失率）は-18.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フジタコーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約441円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約440円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約17,640,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約17,600,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 441.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 440.0
   }
 }

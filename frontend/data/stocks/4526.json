@@ -3,152 +3,153 @@
     "code": "4526",
     "name": "理研ビタミン",
     "sector": "食料品",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 3810.0,
-    "min_s_kabu_yen": 3810,
-    "unit_lot_yen": 381000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 3820.0,
+    "min_s_kabu_yen": 3820,
+    "unit_lot_yen": 382000,
     "dps_yen": 110.0,
-    "dividend_yield_pct": 2.89,
-    "raw_annual_return_pct": 19.67,
-    "capped_annual_return_pct": 19.67,
-    "geometric_growth_pct": 17.64,
-    "annual_volatility_pct": 20.13,
+    "dividend_yield_pct": 2.88,
+    "raw_annual_return_pct": 19.87,
+    "capped_annual_return_pct": 19.87,
+    "geometric_growth_pct": 17.85,
+    "annual_volatility_pct": 20.12,
     "max_drawdown_pct": -19.09,
     "monthly_var_95_pct": -6.59,
-    "sharpe_ratio": 0.97,
-    "quant_score": 77.2,
+    "sharpe_ratio": 0.98,
+    "quant_score": 77.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 110,
-        "nisa_required_capital_yen": 419100,
+        "nisa_required_capital_yen": 420200,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 521970
+        "specific_required_capital_yen": 523340
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 2080260,
+        "nisa_required_capital_yen": 2085720,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 2609850
+        "specific_required_capital_yen": 2616700
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 4156710,
+        "nisa_required_capital_yen": 4167620,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 5219700
+        "specific_required_capital_yen": 5233400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3273,
-        "nisa_required_capital_yen": 12470130,
+        "nisa_required_capital_yen": 12502860,
         "specific_required_shares": 4108,
-        "specific_required_capital_yen": 15651480
+        "specific_required_capital_yen": 15692560
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 20783550,
+        "nisa_required_capital_yen": 20838100,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 26083260
+        "specific_required_capital_yen": 26151720
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134346,
-        "upper_90_yen": 161847,
-        "lower_10_yen": 111858
+        "median_yen": 134497,
+        "upper_90_yen": 162028,
+        "lower_10_yen": 111983
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299304,
-        "upper_90_yen": 389258,
-        "lower_10_yen": 231623
+        "median_yen": 299970,
+        "upper_90_yen": 390141,
+        "lower_10_yen": 232126
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501848,
-        "upper_90_yen": 695127,
-        "lower_10_yen": 365818
+        "median_yen": 503554,
+        "upper_90_yen": 697564,
+        "lower_10_yen": 367019
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 750542,
-        "upper_90_yen": 1099606,
-        "lower_10_yen": 518787
+        "median_yen": 754027,
+        "upper_90_yen": 1104905,
+        "lower_10_yen": 521093
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1055903,
-        "upper_90_yen": 1629188,
-        "lower_10_yen": 694913
+        "median_yen": 1062187,
+        "upper_90_yen": 1639298,
+        "lower_10_yen": 698849
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1430841,
-        "upper_90_yen": 2317892,
-        "lower_10_yen": 899084
+        "median_yen": 1441321,
+        "upper_90_yen": 2335643,
+        "lower_10_yen": 905324
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1891210,
-        "upper_90_yen": 3209070,
-        "lower_10_yen": 1136954
+        "median_yen": 1907774,
+        "upper_90_yen": 3238506,
+        "lower_10_yen": 1146363
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2456475,
-        "upper_90_yen": 4357789,
-        "lower_10_yen": 1415162
+        "median_yen": 2481659,
+        "upper_90_yen": 4404608,
+        "lower_10_yen": 1428845
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3150539,
-        "upper_90_yen": 5833853,
-        "lower_10_yen": 1741572
+        "median_yen": 3187718,
+        "upper_90_yen": 5905999,
+        "lower_10_yen": 1760937
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4002748,
-        "upper_90_yen": 7725638,
-        "lower_10_yen": 2125530
+        "median_yen": 4056393,
+        "upper_90_yen": 7834087,
+        "lower_10_yen": 2152363
       }
     ]
   },
   "seo": {
-    "seo_title": "理研ビタミン(4526)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "理研ビタミン(4526)を1株(3,810円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4526",
+    "seo_title": "理研ビタミン(4526)の配当と成長率分析｜1株3,820円からの新NISA積立シミュレーション",
+    "meta_description": "理研ビタミン(4526)の定量データ解説。幾何平均成長率17.85%、配当利回り2.88%、1株3,820円。10年積立中央値405万円の実績と新NISAでのインカム目標を試算。",
     "summary_points": [
-      "最小3,810円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.13%、幾何成長率は17.64%",
-      "新NISAで月1万円の配当金を得るには1,091株（約4,156,710円）が必要"
+      "単元未満株なら約3,820円から1株単位で投資可能",
+      "幾何平均成長率17.85%と優れた成長実績を記録",
+      "1株配当金110.0円（配当利回り2.88%）"
     ],
-    "accumulation_strategy_analysis": "理研ビタミンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,810円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,002,748円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り2.89%）です。月次95%VaR（最大想定損失率）は-6.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "幾何平均成長率は17.85%と対象銘柄中トップクラスの成長率を示し、10年積立中央値は4,056,393円に達します。年次ボラティリティ20.12%、月次95%VaR-6.59%とリスク・リターン特性が良好であり、キャピタルとインカムの双方を狙う積立戦略に適しています。",
+    "dividend_and_risk_commentary": "配当利回りは2.88%と他銘柄比で控えめですが、1株配当金は110.0円と高単価です。新NISAで月1万円の配当を確保するには約1,091株（約416.8万円）が必要となります。食料品セクター特有の内需防衛力と、海外展開による成長性の両面を併せ持っています。",
     "faqs": [
       {
-        "question": "理研ビタミンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,810円から購入可能です。"
+        "question": "理研ビタミンの成長率とボラティリティの特徴は？",
+        "answer": "幾何平均成長率17.85%、年次ボラティリティ20.12%となっており、比較的安定した推移の中で堅調な成長を示しています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約4,156,710円）が必要です。"
+        "question": "単元（100株）と単元未満株（1株）の最低投資額の違いは？",
+        "answer": "通常単元では約38.2万円が必要ですが、単元未満株なら1株約3,820円から購入可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 3810.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 3820.0
   }
 }

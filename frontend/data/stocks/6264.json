@@ -3,152 +3,152 @@
     "code": "6264",
     "name": "マルマエ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1485.0,
-    "min_s_kabu_yen": 1485,
-    "unit_lot_yen": 148500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1511.0,
+    "min_s_kabu_yen": 1511,
+    "unit_lot_yen": 151100,
     "dps_yen": 47.0,
-    "dividend_yield_pct": 3.16,
-    "raw_annual_return_pct": 1.15,
-    "capped_annual_return_pct": 1.15,
-    "geometric_growth_pct": -15.72,
-    "annual_volatility_pct": 58.09,
+    "dividend_yield_pct": 3.11,
+    "raw_annual_return_pct": 0.9,
+    "capped_annual_return_pct": 0.9,
+    "geometric_growth_pct": -15.97,
+    "annual_volatility_pct": 58.08,
     "max_drawdown_pct": -71.59,
-    "monthly_var_95_pct": -24.61,
-    "sharpe_ratio": -0.23,
-    "quant_score": 25.3,
+    "monthly_var_95_pct": -24.25,
+    "sharpe_ratio": -0.24,
+    "quant_score": 24.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 256,
-        "nisa_required_capital_yen": 380160,
+        "nisa_required_capital_yen": 386816,
         "specific_required_shares": 321,
-        "specific_required_capital_yen": 476685
+        "specific_required_capital_yen": 485031
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1277,
-        "nisa_required_capital_yen": 1896345,
+        "nisa_required_capital_yen": 1929547,
         "specific_required_shares": 1603,
-        "specific_required_capital_yen": 2380455
+        "specific_required_capital_yen": 2422133
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2554,
-        "nisa_required_capital_yen": 3792690,
+        "nisa_required_capital_yen": 3859094,
         "specific_required_shares": 3205,
-        "specific_required_capital_yen": 4759425
+        "specific_required_capital_yen": 4842755
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7660,
-        "nisa_required_capital_yen": 11375100,
+        "nisa_required_capital_yen": 11574260,
         "specific_required_shares": 9613,
-        "specific_required_capital_yen": 14275305
+        "specific_required_capital_yen": 14525243
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12766,
-        "nisa_required_capital_yen": 18957510,
+        "nisa_required_capital_yen": 19289426,
         "specific_required_shares": 16021,
-        "specific_required_capital_yen": 23791185
+        "specific_required_capital_yen": 24207731
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112183,
-        "upper_90_yen": 190737,
-        "lower_10_yen": 67718
+        "median_yen": 112005,
+        "upper_90_yen": 190390,
+        "lower_10_yen": 67626
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 211128,
-        "upper_90_yen": 439223,
-        "lower_10_yen": 107417
+        "median_yen": 210497,
+        "upper_90_yen": 437681,
+        "lower_10_yen": 107152
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 298398,
-        "upper_90_yen": 724569,
-        "lower_10_yen": 134229
+        "median_yen": 297108,
+        "upper_90_yen": 720797,
+        "lower_10_yen": 133769
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 375370,
-        "upper_90_yen": 1036495,
-        "lower_10_yen": 153285
+        "median_yen": 373271,
+        "upper_90_yen": 1029351,
+        "lower_10_yen": 152630
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 443260,
-        "upper_90_yen": 1367769,
-        "lower_10_yen": 167233
+        "median_yen": 440245,
+        "upper_90_yen": 1356054,
+        "lower_10_yen": 166394
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 503138,
-        "upper_90_yen": 1712755,
-        "lower_10_yen": 177648
+        "median_yen": 499140,
+        "upper_90_yen": 1695254,
+        "lower_10_yen": 176641
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 555951,
-        "upper_90_yen": 2066861,
-        "lower_10_yen": 185538
+        "median_yen": 550930,
+        "upper_90_yen": 2042373,
+        "lower_10_yen": 184382
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 602532,
-        "upper_90_yen": 2426271,
-        "lower_10_yen": 191585
+        "median_yen": 596472,
+        "upper_90_yen": 2393629,
+        "lower_10_yen": 190296
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 643617,
-        "upper_90_yen": 2787776,
-        "lower_10_yen": 196260
+        "median_yen": 636520,
+        "upper_90_yen": 2745869,
+        "lower_10_yen": 194855
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 679853,
-        "upper_90_yen": 3148671,
-        "lower_10_yen": 199903
+        "median_yen": 671737,
+        "upper_90_yen": 3096457,
+        "lower_10_yen": 198397
       }
     ]
   },
   "seo": {
     "seo_title": "マルマエ(6264)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マルマエ(6264)を1株(1,485円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マルマエ(6264)を1株(1,511円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,485円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは58.09%、幾何成長率は-15.72%",
-      "新NISAで月1万円の配当金を得るには2,554株（約3,792,690円）が必要"
+      "最小1,511円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは58.08%、幾何成長率は-15.97%",
+      "新NISAで月1万円の配当金を得るには2,554株（約3,859,094円）が必要"
     ],
-    "accumulation_strategy_analysis": "マルマエは単元未満株（S株・かぶミニ等）を利用することで1株（約1,485円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は679,853円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり47.0円（利回り3.16%）です。月次95%VaR（最大想定損失率）は-24.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "マルマエは単元未満株（S株・かぶミニ等）を利用することで1株（約1,511円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は671,737円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり47.0円（利回り3.11%）です。月次95%VaR（最大想定損失率）は-24.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マルマエは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,485円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,511円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,554株（元本目安：約3,792,690円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,554株（元本目安：約3,859,094円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1485.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1511.0
   }
 }

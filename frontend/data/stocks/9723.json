@@ -3,20 +3,20 @@
     "code": "9723",
     "name": "京都ホテル",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 631.0,
     "min_s_kabu_yen": 631,
     "unit_lot_yen": 63100,
     "dps_yen": 5.0,
     "dividend_yield_pct": 0.79,
-    "raw_annual_return_pct": 1.04,
-    "capped_annual_return_pct": 1.04,
-    "geometric_growth_pct": -1.84,
+    "raw_annual_return_pct": 0.9,
+    "capped_annual_return_pct": 0.9,
+    "geometric_growth_pct": -1.97,
     "annual_volatility_pct": 23.99,
     "max_drawdown_pct": -30.08,
     "monthly_var_95_pct": -8.74,
     "sharpe_ratio": -0.09,
-    "quant_score": 30.2,
+    "quant_score": 30.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119320,
-        "upper_90_yen": 148431,
-        "lower_10_yen": 96341
+        "median_yen": 119235,
+        "upper_90_yen": 148320,
+        "lower_10_yen": 96277
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237393,
-        "upper_90_yen": 321189,
-        "lower_10_yen": 177144
+        "median_yen": 237071,
+        "upper_90_yen": 320723,
+        "lower_10_yen": 176920
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354233,
-        "upper_90_yen": 511846,
-        "lower_10_yen": 248802
+        "median_yen": 353523,
+        "upper_90_yen": 510739,
+        "lower_10_yen": 248344
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 469852,
-        "upper_90_yen": 718002,
-        "lower_10_yen": 313681
+        "median_yen": 468607,
+        "upper_90_yen": 715931,
+        "lower_10_yen": 312926
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 584263,
-        "upper_90_yen": 938269,
-        "lower_10_yen": 373134
+        "median_yen": 582341,
+        "upper_90_yen": 934881,
+        "lower_10_yen": 372030
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 697479,
-        "upper_90_yen": 1171712,
-        "lower_10_yen": 428061
+        "median_yen": 694739,
+        "upper_90_yen": 1166624,
+        "lower_10_yen": 426564
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 809511,
-        "upper_90_yen": 1417646,
-        "lower_10_yen": 479112
+        "median_yen": 805817,
+        "upper_90_yen": 1410447,
+        "lower_10_yen": 477183
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 920374,
-        "upper_90_yen": 1675540,
-        "lower_10_yen": 526781
+        "median_yen": 915591,
+        "upper_90_yen": 1665791,
+        "lower_10_yen": 524388
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1030078,
-        "upper_90_yen": 1944966,
-        "lower_10_yen": 571461
+        "median_yen": 1024077,
+        "upper_90_yen": 1932205,
+        "lower_10_yen": 568574
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1138636,
-        "upper_90_yen": 2225571,
-        "lower_10_yen": 613467
+        "median_yen": 1131288,
+        "upper_90_yen": 2209308,
+        "lower_10_yen": 610063
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "京都ホテル(9723)を1株(631円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小631円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.99%、幾何成長率は-1.84%",
+      "過去5年の年率ボラティリティは23.99%、幾何成長率は-1.97%",
       "新NISAで月1万円の配当金を得るには24,000株（約15,144,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "京都ホテルは単元未満株（S株・かぶミニ等）を利用することで1株（約631円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,138,636円となっています。",
+    "accumulation_strategy_analysis": "京都ホテルは単元未満株（S株・かぶミニ等）を利用することで1株（約631円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,131,288円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.79%）です。月次95%VaR（最大想定損失率）は-8.74%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 631.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6459",
     "name": "だいわ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1635.0,
-    "min_s_kabu_yen": 1635,
-    "unit_lot_yen": 163500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1650.0,
+    "min_s_kabu_yen": 1650,
+    "unit_lot_yen": 165000,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 3.67,
-    "raw_annual_return_pct": 8.36,
-    "capped_annual_return_pct": 8.36,
-    "geometric_growth_pct": 3.66,
-    "annual_volatility_pct": 30.63,
+    "dividend_yield_pct": 3.64,
+    "raw_annual_return_pct": 8.54,
+    "capped_annual_return_pct": 8.54,
+    "geometric_growth_pct": 3.85,
+    "annual_volatility_pct": 30.64,
     "max_drawdown_pct": -26.83,
-    "monthly_var_95_pct": -10.02,
+    "monthly_var_95_pct": -9.95,
     "sharpe_ratio": 0.21,
-    "quant_score": 53.9,
+    "quant_score": 53.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 327000,
+        "nisa_required_capital_yen": 330000,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 410385
+        "specific_required_capital_yen": 414150
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 1635000,
+        "nisa_required_capital_yen": 1650000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 2051925
+        "specific_required_capital_yen": 2070750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 3270000,
+        "nisa_required_capital_yen": 3300000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 4103850
+        "specific_required_capital_yen": 4141500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 9810000,
+        "nisa_required_capital_yen": 9900000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 12311550
+        "specific_required_capital_yen": 12424500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 16350000,
+        "nisa_required_capital_yen": 16500000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 20519250
+        "specific_required_capital_yen": 20707500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124890,
-        "upper_90_yen": 165497,
-        "lower_10_yen": 94922
+        "median_yen": 124992,
+        "upper_90_yen": 165642,
+        "lower_10_yen": 94994
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 259283,
-        "upper_90_yen": 384275,
-        "lower_10_yen": 177650
+        "median_yen": 259696,
+        "upper_90_yen": 384940,
+        "lower_10_yen": 177909
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 403900,
-        "upper_90_yen": 654795,
-        "lower_10_yen": 255060
+        "median_yen": 404864,
+        "upper_90_yen": 656508,
+        "lower_10_yen": 255608
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 559521,
-        "upper_90_yen": 980734,
-        "lower_10_yen": 329428
+        "median_yen": 561311,
+        "upper_90_yen": 984202,
+        "lower_10_yen": 330366
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 726982,
-        "upper_90_yen": 1367525,
-        "lower_10_yen": 401982
+        "median_yen": 729913,
+        "upper_90_yen": 1373659,
+        "lower_10_yen": 403408
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 907185,
-        "upper_90_yen": 1821815,
-        "lower_10_yen": 473504
+        "median_yen": 911614,
+        "upper_90_yen": 1831766,
+        "lower_10_yen": 475518
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1101098,
-        "upper_90_yen": 2351338,
-        "lower_10_yen": 544550
+        "median_yen": 1107432,
+        "upper_90_yen": 2366539,
+        "lower_10_yen": 547256
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1309766,
-        "upper_90_yen": 2964915,
-        "lower_10_yen": 615544
+        "median_yen": 1318464,
+        "upper_90_yen": 2987129,
+        "lower_10_yen": 619047
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1534309,
-        "upper_90_yen": 3672510,
-        "lower_10_yen": 686826
+        "median_yen": 1545891,
+        "upper_90_yen": 3703884,
+        "lower_10_yen": 691237
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1775938,
-        "upper_90_yen": 4485313,
-        "lower_10_yen": 758681
+        "median_yen": 1790987,
+        "upper_90_yen": 4528443,
+        "lower_10_yen": 764115
       }
     ]
   },
   "seo": {
     "seo_title": "だいわ(6459)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "だいわ(6459)を1株(1,635円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "だいわ(6459)を1株(1,650円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,635円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.63%、幾何成長率は3.66%",
-      "新NISAで月1万円の配当金を得るには2,000株（約3,270,000円）が必要"
+      "最小1,650円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.64%、幾何成長率は3.85%",
+      "新NISAで月1万円の配当金を得るには2,000株（約3,300,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "だいわは単元未満株（S株・かぶミニ等）を利用することで1株（約1,635円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,775,938円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り3.67%）です。月次95%VaR（最大想定損失率）は-10.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "だいわは単元未満株（S株・かぶミニ等）を利用することで1株（約1,650円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,790,987円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り3.64%）です。月次95%VaR（最大想定損失率）は-9.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "だいわは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,635円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,650円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約3,270,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約3,300,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1635.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1650.0
   }
 }

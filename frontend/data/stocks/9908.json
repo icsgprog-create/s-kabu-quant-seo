@@ -3,152 +3,153 @@
     "code": "9908",
     "name": "日本電計",
     "sector": "卸売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2935.0,
-    "min_s_kabu_yen": 2935,
-    "unit_lot_yen": 293500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2921.0,
+    "min_s_kabu_yen": 2921,
+    "unit_lot_yen": 292100,
     "dps_yen": 108.0,
-    "dividend_yield_pct": 3.68,
-    "raw_annual_return_pct": 20.67,
+    "dividend_yield_pct": 3.7,
+    "raw_annual_return_pct": 20.55,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.55,
-    "annual_volatility_pct": 22.14,
+    "annual_volatility_pct": 22.15,
     "max_drawdown_pct": -30.93,
     "monthly_var_95_pct": -7.64,
     "sharpe_ratio": 0.91,
-    "quant_score": 80.1,
+    "quant_score": 80.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 112,
-        "nisa_required_capital_yen": 328720,
+        "nisa_required_capital_yen": 327152,
         "specific_required_shares": 140,
-        "specific_required_capital_yen": 410900
+        "specific_required_capital_yen": 408940
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 556,
-        "nisa_required_capital_yen": 1631860,
+        "nisa_required_capital_yen": 1624076,
         "specific_required_shares": 698,
-        "specific_required_capital_yen": 2048630
+        "specific_required_capital_yen": 2038858
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1112,
-        "nisa_required_capital_yen": 3263720,
+        "nisa_required_capital_yen": 3248152,
         "specific_required_shares": 1395,
-        "specific_required_capital_yen": 4094325
+        "specific_required_capital_yen": 4074795
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 9785290,
+        "nisa_required_capital_yen": 9738614,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 12280040
+        "specific_required_capital_yen": 12221464
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5556,
-        "nisa_required_capital_yen": 16306860,
+        "nisa_required_capital_yen": 16229076,
         "specific_required_shares": 6972,
-        "specific_required_capital_yen": 20462820
+        "specific_required_capital_yen": 20365212
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134874,
-        "upper_90_yen": 165592,
-        "lower_10_yen": 110259
+        "median_yen": 134887,
+        "upper_90_yen": 165610,
+        "lower_10_yen": 110268
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 301644,
-        "upper_90_yen": 403049,
-        "lower_10_yen": 227513
+        "median_yen": 301702,
+        "upper_90_yen": 403138,
+        "lower_10_yen": 227551
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 507854,
-        "upper_90_yen": 727619,
-        "lower_10_yen": 358611
+        "median_yen": 508004,
+        "upper_90_yen": 727862,
+        "lower_10_yen": 358703
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 762831,
-        "upper_90_yen": 1163067,
-        "lower_10_yen": 507984
+        "median_yen": 763138,
+        "upper_90_yen": 1163593,
+        "lower_10_yen": 508162
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1078108,
-        "upper_90_yen": 1740908,
-        "lower_10_yen": 680065
+        "median_yen": 1078664,
+        "upper_90_yen": 1741915,
+        "lower_10_yen": 680373
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1467946,
-        "upper_90_yen": 2502025,
-        "lower_10_yen": 879796
+        "median_yen": 1468877,
+        "upper_90_yen": 2503798,
+        "lower_10_yen": 880288
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1949976,
-        "upper_90_yen": 3499060,
-        "lower_10_yen": 1112900
+        "median_yen": 1951455,
+        "upper_90_yen": 3502014,
+        "lower_10_yen": 1113645
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2546003,
-        "upper_90_yen": 4799581,
-        "lower_10_yen": 1386118
+        "median_yen": 2548263,
+        "upper_90_yen": 4804306,
+        "lower_10_yen": 1387208
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3282985,
-        "upper_90_yen": 6490145,
-        "lower_10_yen": 1707460
+        "median_yen": 3286338,
+        "upper_90_yen": 6497470,
+        "lower_10_yen": 1709008
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4194257,
-        "upper_90_yen": 8681479,
-        "lower_10_yen": 2086481
+        "median_yen": 4199120,
+        "upper_90_yen": 8692560,
+        "lower_10_yen": 2088635
       }
     ]
   },
   "seo": {
-    "seo_title": "日本電計(9908)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本電計(9908)を1株(2,935円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9908",
+    "seo_title": "日本電計(9908) 配当利回り3.70%と成長率17.55%の1株投資データ",
+    "meta_description": "日本電計(9908)の1株投資(2921円〜)や配当利回り3.70%、幾何平均成長率17.55%の強みを検証。新NISA積立10年シミュレーション結果を掲載。",
     "summary_points": [
-      "最小2,935円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.14%、幾何成長率は17.55%",
-      "新NISAで月1万円の配当金を得るには1,112株（約3,263,720円）が必要"
+      "1株約2,921円から単元未満株で積立可能",
+      "配当利回り3.70%、年間配当金108.0円",
+      "幾何平均成長率17.55%と高水準で10年中央値は4,199,120円"
     ],
-    "accumulation_strategy_analysis": "日本電計は単元未満株（S株・かぶミニ等）を利用することで1株（約2,935円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,194,257円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり108.0円（利回り3.68%）です。月次95%VaR（最大想定損失率）は-7.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "電子計測器専門商社の日本電計(9908)は、1株約2,921円から取引可能です。月1万円の新NISA積立モデルでは、10年間で累計1,112株、投資元本3,248,152円を取得する計算となります。特筆すべきは幾何平均成長率17.55%という高さで、10年後の資産評価額中央値は4,199,120円と試算されており、キャピタルゲインとインカムゲインのバランスが良い成長積立モデルを描けます。",
+    "dividend_and_risk_commentary": "年間配当金は108.0円、利回りは3.70%と堅調な配当を提供しています。年率ボラティリティは22.15%、月次VaR(95%)は-7.64%となっており、製造業の設備投資意欲や半導体・自動車関連の市況変動に伴う株価の波が存在します。分散投資の一角として時間を分散したアプローチが有効です。",
     "faqs": [
       {
-        "question": "日本電計は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,935円から購入可能です。"
+        "question": "NISA成長投資枠で買付できますか？",
+        "answer": "はい、東証上場銘柄であるため新NISAの成長投資枠にて単元株・単元未満株ともに非課税で購入できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,112株（元本目安：約3,263,720円）が必要です。"
+        "question": "どのような事業を行っている企業ですか？",
+        "answer": "電子計測器・試験機などを扱う国内トップクラスの専門商社で、EVや半導体分野の研究開発支援などを展開しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2935.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2921.0
   }
 }

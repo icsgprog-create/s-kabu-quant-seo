@@ -3,152 +3,152 @@
     "code": "4627",
     "name": "ナトコ",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2041.0,
-    "min_s_kabu_yen": 2041,
-    "unit_lot_yen": 204100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2065.0,
+    "min_s_kabu_yen": 2065,
+    "unit_lot_yen": 206500,
     "dps_yen": 90.0,
-    "dividend_yield_pct": 4.41,
-    "raw_annual_return_pct": 11.56,
-    "capped_annual_return_pct": 11.56,
-    "geometric_growth_pct": 9.01,
-    "annual_volatility_pct": 22.59,
+    "dividend_yield_pct": 4.36,
+    "raw_annual_return_pct": 11.74,
+    "capped_annual_return_pct": 11.74,
+    "geometric_growth_pct": 9.18,
+    "annual_volatility_pct": 22.6,
     "max_drawdown_pct": -20.32,
-    "monthly_var_95_pct": -6.41,
-    "sharpe_ratio": 0.55,
-    "quant_score": 76.4,
+    "monthly_var_95_pct": -6.29,
+    "sharpe_ratio": 0.56,
+    "quant_score": 76.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 134,
-        "nisa_required_capital_yen": 273494,
+        "nisa_required_capital_yen": 276710,
         "specific_required_shares": 168,
-        "specific_required_capital_yen": 342888
+        "specific_required_capital_yen": 346920
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 667,
-        "nisa_required_capital_yen": 1361347,
+        "nisa_required_capital_yen": 1377355,
         "specific_required_shares": 837,
-        "specific_required_capital_yen": 1708317
+        "specific_required_capital_yen": 1728405
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1334,
-        "nisa_required_capital_yen": 2722694,
+        "nisa_required_capital_yen": 2754710,
         "specific_required_shares": 1674,
-        "specific_required_capital_yen": 3416634
+        "specific_required_capital_yen": 3456810
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 8164000,
+        "nisa_required_capital_yen": 8260000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 10245820
+        "specific_required_capital_yen": 10366300
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6667,
-        "nisa_required_capital_yen": 13607347,
+        "nisa_required_capital_yen": 13767355,
         "specific_required_shares": 8367,
-        "specific_required_capital_yen": 17077047
+        "specific_required_capital_yen": 17277855
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129142,
-        "upper_90_yen": 159001,
-        "lower_10_yen": 105296
+        "median_yen": 129231,
+        "upper_90_yen": 159122,
+        "lower_10_yen": 105361
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276826,
-        "upper_90_yen": 370629,
-        "lower_10_yen": 208475
+        "median_yen": 277200,
+        "upper_90_yen": 371179,
+        "lower_10_yen": 208729
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 445716,
-        "upper_90_yen": 638745,
-        "lower_10_yen": 314933
+        "median_yen": 446627,
+        "upper_90_yen": 640180,
+        "lower_10_yen": 315513
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 638855,
-        "upper_90_yen": 972002,
-        "lower_10_yen": 426922
+        "median_yen": 640622,
+        "upper_90_yen": 974958,
+        "lower_10_yen": 427983
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 859727,
-        "upper_90_yen": 1381615,
-        "lower_10_yen": 546066
+        "median_yen": 862747,
+        "upper_90_yen": 1386959,
+        "lower_10_yen": 547785
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1112312,
-        "upper_90_yen": 1881262,
-        "lower_10_yen": 673794
+        "median_yen": 1117082,
+        "upper_90_yen": 1890153,
+        "lower_10_yen": 676377
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1401164,
-        "upper_90_yen": 2487327,
-        "lower_10_yen": 811499
+        "median_yen": 1408298,
+        "upper_90_yen": 2501287,
+        "lower_10_yen": 815183
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1731491,
-        "upper_90_yen": 3219278,
-        "lower_10_yen": 960608
+        "median_yen": 1741742,
+        "upper_90_yen": 3240288,
+        "lower_10_yen": 965670
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2109247,
-        "upper_90_yen": 4100165,
-        "lower_10_yen": 1122637
+        "median_yen": 2123537,
+        "upper_90_yen": 4130777,
+        "lower_10_yen": 1129398
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2541244,
-        "upper_90_yen": 5157213,
-        "lower_10_yen": 1299218
+        "median_yen": 2560696,
+        "upper_90_yen": 5200687,
+        "lower_10_yen": 1308051
       }
     ]
   },
   "seo": {
     "seo_title": "ナトコ(4627)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ナトコ(4627)を1株(2,041円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ナトコ(4627)を1株(2,065円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,041円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.59%、幾何成長率は9.01%",
-      "新NISAで月1万円の配当金を得るには1,334株（約2,722,694円）が必要"
+      "最小2,065円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.6%、幾何成長率は9.18%",
+      "新NISAで月1万円の配当金を得るには1,334株（約2,754,710円）が必要"
     ],
-    "accumulation_strategy_analysis": "ナトコは単元未満株（S株・かぶミニ等）を利用することで1株（約2,041円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,541,244円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり90.0円（利回り4.41%）です。月次95%VaR（最大想定損失率）は-6.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ナトコは単元未満株（S株・かぶミニ等）を利用することで1株（約2,065円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,560,696円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり90.0円（利回り4.36%）です。月次95%VaR（最大想定損失率）は-6.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ナトコは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,041円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,065円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,334株（元本目安：約2,722,694円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,334株（元本目安：約2,754,710円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2041.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2065.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "8572",
     "name": "アコム",
     "sector": "その他金融業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 437.0,
-    "min_s_kabu_yen": 437,
-    "unit_lot_yen": 43700,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 444.4,
+    "min_s_kabu_yen": 445,
+    "unit_lot_yen": 44440,
     "dps_yen": 23.0,
-    "dividend_yield_pct": 5.26,
-    "raw_annual_return_pct": 9.08,
-    "capped_annual_return_pct": 9.08,
-    "geometric_growth_pct": 6.16,
-    "annual_volatility_pct": 24.18,
+    "dividend_yield_pct": 5.18,
+    "raw_annual_return_pct": 9.54,
+    "capped_annual_return_pct": 9.54,
+    "geometric_growth_pct": 6.61,
+    "annual_volatility_pct": 24.19,
     "max_drawdown_pct": -23.56,
     "monthly_var_95_pct": -7.61,
-    "sharpe_ratio": 0.43,
-    "quant_score": 76.6,
+    "sharpe_ratio": 0.45,
+    "quant_score": 77.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 228114,
+        "nisa_required_capital_yen": 231977,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 286235
+        "specific_required_capital_yen": 291082
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2609,
-        "nisa_required_capital_yen": 1140133,
+        "nisa_required_capital_yen": 1159440,
         "specific_required_shares": 3274,
-        "specific_required_capital_yen": 1430738
+        "specific_required_capital_yen": 1454966
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 2280266,
+        "nisa_required_capital_yen": 2318879,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 2861476
+        "specific_required_capital_yen": 2909931
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15653,
-        "nisa_required_capital_yen": 6840361,
+        "nisa_required_capital_yen": 6956193,
         "specific_required_shares": 19643,
-        "specific_required_capital_yen": 8583991
+        "specific_required_capital_yen": 8729349
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 26087,
-        "nisa_required_capital_yen": 11400019,
+        "nisa_required_capital_yen": 11593063,
         "specific_required_shares": 32738,
-        "specific_required_capital_yen": 14306506
+        "specific_required_capital_yen": 14548767
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127727,
-        "upper_90_yen": 159541,
-        "lower_10_yen": 102711
+        "median_yen": 127986,
+        "upper_90_yen": 159890,
+        "lower_10_yen": 102903
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270907,
-        "upper_90_yen": 369941,
-        "lower_10_yen": 200274
+        "median_yen": 271987,
+        "upper_90_yen": 371536,
+        "lower_10_yen": 201007
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 431409,
-        "upper_90_yen": 633132,
-        "lower_10_yen": 298231
+        "median_yen": 434004,
+        "upper_90_yen": 637270,
+        "lower_10_yen": 299866
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 611330,
-        "upper_90_yen": 955694,
-        "lower_10_yen": 398644
+        "median_yen": 616293,
+        "upper_90_yen": 964161,
+        "lower_10_yen": 401576
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 813019,
-        "upper_90_yen": 1346309,
-        "lower_10_yen": 502829
+        "median_yen": 821391,
+        "upper_90_yen": 1361490,
+        "lower_10_yen": 507492
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1039109,
-        "upper_90_yen": 1815497,
-        "lower_10_yen": 611815
+        "median_yen": 1052150,
+        "upper_90_yen": 1840515,
+        "lower_10_yen": 618695
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1292552,
-        "upper_90_yen": 2375690,
-        "lower_10_yen": 726513
+        "median_yen": 1311782,
+        "upper_90_yen": 2414576,
+        "lower_10_yen": 736155
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1576658,
-        "upper_90_yen": 3041426,
-        "lower_10_yen": 847789
+        "median_yen": 1603900,
+        "upper_90_yen": 3099326,
+        "lower_10_yen": 860807
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1895137,
-        "upper_90_yen": 3829623,
-        "lower_10_yen": 976504
+        "median_yen": 1932568,
+        "upper_90_yen": 3913041,
+        "lower_10_yen": 993590
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2252147,
-        "upper_90_yen": 4759903,
-        "lower_10_yen": 1113540
+        "median_yen": 2302358,
+        "upper_90_yen": 4877000,
+        "lower_10_yen": 1135477
       }
     ]
   },
   "seo": {
-    "seo_title": "アコム(8572)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アコム(8572)を1株(437円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8572",
+    "seo_title": "アコム(8572)の1株投資・新NISA積立シミュレーションと配当リスク分析",
+    "meta_description": "アコム(8572)の1株購入データ、新NISA積立試算、配当利回り5.18%とリスク指標(ボラティリティ24.19%)を客観的に解説。",
     "summary_points": [
-      "最小437円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.18%、幾何成長率は6.16%",
-      "新NISAで月1万円の配当金を得るには5,218株（約2,280,266円）が必要"
+      "最低投資金額は約445円と非常に手軽に1株投資が可能",
+      "配当利回り5.18%・年間配当金23.0円のインカム設計",
+      "幾何平均成長率6.61%、10年シミュレーション中央値は2,302,358円"
     ],
-    "accumulation_strategy_analysis": "アコムは単元未満株（S株・かぶミニ等）を利用することで1株（約437円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,252,147円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り5.26%）です。月次95%VaR（最大想定損失率）は-7.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アコムは1株あたり約445円とワンコイン未満から取引でき、毎月少額を積み立てる投資家にとって買い増しやすい銘柄です。月1万円を積み立てた場合、想定購入株数は5,218株、累計元本は231万8,879円に達します。幾何平均成長率は6.61%で推移しており、小刻みな単元未満株購入を通じて着実に保有株数を拡大する運用設計に適しています。",
+    "dividend_and_risk_commentary": "配当利回りは5.18%、年間配当金は23.0円です。年率ボラティリティは24.19%、月次VaR(95%)は-7.61%となっており、金融規制や利息返還請求動向などの固有リスクが株価に影響を与える可能性があります。過度な集中を避け、分散投資の一環として位置づけるのが合理的です。",
     "faqs": [
       {
-        "question": "アコムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約437円から購入可能です。"
+        "question": "アコムは1株保有でも配当金を受け取れますか？",
+        "answer": "単元未満株であっても保有比率に応じて配当金を受け取ることが可能です。配当金領収証または証券口座への入金で受領できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約2,280,266円）が必要です。"
+        "question": "毎月定額で積立投資するメリットは何ですか？",
+        "answer": "株価が下がった月には多くの株数を買い、上がった月には少なく買うドルコスト平均法が働き、平均購入単価を平準化できます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 437.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 444.4
   }
 }

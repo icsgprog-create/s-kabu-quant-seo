@@ -3,152 +3,154 @@
     "code": "4725",
     "name": "ＣＡＣ　Ｈｏｌｄｉｎｇｓ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2058.0,
-    "min_s_kabu_yen": 2058,
-    "unit_lot_yen": 205800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2069.0,
+    "min_s_kabu_yen": 2069,
+    "unit_lot_yen": 206900,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 4.86,
-    "raw_annual_return_pct": 11.26,
-    "capped_annual_return_pct": 11.26,
-    "geometric_growth_pct": 9.3,
+    "dividend_yield_pct": 4.83,
+    "raw_annual_return_pct": 11.46,
+    "capped_annual_return_pct": 11.46,
+    "geometric_growth_pct": 9.5,
     "annual_volatility_pct": 19.82,
     "max_drawdown_pct": -19.32,
-    "monthly_var_95_pct": -5.36,
-    "sharpe_ratio": 0.66,
+    "monthly_var_95_pct": -5.25,
+    "sharpe_ratio": 0.67,
     "quant_score": 85.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 246960,
+        "nisa_required_capital_yen": 248280,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 310758
+        "specific_required_capital_yen": 312419
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1234800,
+        "nisa_required_capital_yen": 1241400,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1549674
+        "specific_required_capital_yen": 1557957
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2469600,
+        "nisa_required_capital_yen": 2482800,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3099348
+        "specific_required_capital_yen": 3115914
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 7408800,
+        "nisa_required_capital_yen": 7448400,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 9298044
+        "specific_required_capital_yen": 9347742
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 12348000,
+        "nisa_required_capital_yen": 12414000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 15496740
+        "specific_required_capital_yen": 15579570
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129671,
-        "upper_90_yen": 155612,
-        "lower_10_yen": 108376
+        "median_yen": 129798,
+        "upper_90_yen": 155767,
+        "lower_10_yen": 108479
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279062,
-        "upper_90_yen": 360433,
-        "lower_10_yen": 217434
+        "median_yen": 279598,
+        "upper_90_yen": 361151,
+        "lower_10_yen": 217834
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 451172,
-        "upper_90_yen": 618586,
-        "lower_10_yen": 332240
+        "median_yen": 452483,
+        "upper_90_yen": 620470,
+        "lower_10_yen": 333156
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 649456,
-        "upper_90_yen": 938552,
-        "lower_10_yen": 455163
+        "median_yen": 652011,
+        "upper_90_yen": 942445,
+        "lower_10_yen": 456850
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 877894,
-        "upper_90_yen": 1331254,
-        "lower_10_yen": 588086
+        "median_yen": 882287,
+        "upper_90_yen": 1338309,
+        "lower_10_yen": 590842
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1141072,
-        "upper_90_yen": 1810023,
-        "lower_10_yen": 732790
+        "median_yen": 1148050,
+        "upper_90_yen": 1821782,
+        "lower_10_yen": 736966
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1444274,
-        "upper_90_yen": 2390855,
-        "lower_10_yen": 891096
+        "median_yen": 1454769,
+        "upper_90_yen": 2409354,
+        "lower_10_yen": 897109
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1793585,
-        "upper_90_yen": 3092823,
-        "lower_10_yen": 1064950
+        "median_yen": 1808755,
+        "upper_90_yen": 3120717,
+        "lower_10_yen": 1073290
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2196018,
-        "upper_90_yen": 3938578,
-        "lower_10_yen": 1256468
+        "median_yen": 2217292,
+        "upper_90_yen": 3979301,
+        "lower_10_yen": 1267713
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2659651,
-        "upper_90_yen": 4954977,
-        "lower_10_yen": 1467986
+        "median_yen": 2688788,
+        "upper_90_yen": 5012935,
+        "lower_10_yen": 1482817
       }
     ]
   },
   "seo": {
-    "seo_title": "ＣＡＣ　Ｈｏｌｄｉｎｇｓ(4725)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＣＡＣ　Ｈｏｌｄｉｎｇｓ(4725)を1株(2,058円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4725",
+    "seo_title": "CAC Holdings(4725)の配当とNISA積立シミュレーション",
+    "meta_description": "CAC Holdings(4725)の1株投資データ。配当利回り4.83%、年間配当100円。新NISA積立におけるボラティリティ、月1万円配当の目安を客観的に解説。",
     "summary_points": [
-      "最小2,058円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.82%、幾何成長率は9.3%",
-      "新NISAで月1万円の配当金を得るには1,200株（約2,469,600円）が必要"
+      "最低投資金額は約2,069円（単元未満株対応）",
+      "配当利回りは約4.83%、年間配当は1株あたり100.0円",
+      "年率ボラティリティ19.82%、幾何平均成長率9.50%",
+      "月1万円の配当金に必要な投資金額は約248.3万円（1,200株）"
     ],
-    "accumulation_strategy_analysis": "ＣＡＣ　Ｈｏｌｄｉｎｇｓは単元未満株（S株・かぶミニ等）を利用することで1株（約2,058円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,659,651円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り4.86%）です。月次95%VaR（最大想定損失率）は-5.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "独立系システムインテグレーターのCAC Holdingsは、幾何平均成長率9.50%、年率ボラティリティ19.82%と堅実なシステム開発需要を反映した数値です。月次VaR（95%）は-5.25%で、10年シミュレーション中央値は268万8,788円です。安定したITアウトソーシング収益をベースにした長期積立に適したリスクリターン特性を示しています。",
+    "dividend_and_risk_commentary": "配当利回り4.83%に対し、配当金は1株あたり100.0円が設定されています。月1万円（年12万円）の受取に必要な株数はちょうど1,200株となり、買付所要資金は約248万2,800円です。顧客企業のIT投資予算削減リスクやプロジェクト採算性の悪化が主要な懸念事項です。",
     "faqs": [
       {
-        "question": "ＣＡＣ　Ｈｏｌｄｉｎｇｓは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,058円から購入可能です。"
+        "question": "年間の配当金はいくら受け取れますか？",
+        "answer": "1株あたり年間100.0円の配当が予定されています（100株保有で10,000円）。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約2,469,600円）が必要です。"
+        "question": "月次VaR（95%）の-5.25%とはどういう意味ですか？",
+        "answer": "過去の変動に基づき、通常の市場環境下において1か月で生じうる最大下落率が約5.25%以内となる確率が95%であることを示します。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2058.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2069.0
   }
 }

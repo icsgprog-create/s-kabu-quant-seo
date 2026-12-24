@@ -3,19 +3,19 @@
     "code": "3760",
     "name": "ケイブ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 918.0,
-    "min_s_kabu_yen": 918,
-    "unit_lot_yen": 91800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 893.0,
+    "min_s_kabu_yen": 893,
+    "unit_lot_yen": 89300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 2.83,
-    "capped_annual_return_pct": 2.83,
-    "geometric_growth_pct": -11.61,
-    "annual_volatility_pct": 53.74,
+    "raw_annual_return_pct": 2.06,
+    "capped_annual_return_pct": 2.06,
+    "geometric_growth_pct": -12.39,
+    "annual_volatility_pct": 53.75,
     "max_drawdown_pct": -78.23,
-    "monthly_var_95_pct": -20.31,
-    "sharpe_ratio": -0.23,
+    "monthly_var_95_pct": -19.86,
+    "sharpe_ratio": -0.25,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112751,
-        "upper_90_yen": 184152,
-        "lower_10_yen": 70587
+        "median_yen": 112283,
+        "upper_90_yen": 183349,
+        "lower_10_yen": 70310
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 213148,
-        "upper_90_yen": 419481,
-        "lower_10_yen": 113697
+        "median_yen": 211484,
+        "upper_90_yen": 415878,
+        "lower_10_yen": 112907
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 302543,
-        "upper_90_yen": 686979,
-        "lower_10_yen": 143688
+        "median_yen": 299127,
+        "upper_90_yen": 678160,
+        "lower_10_yen": 142307
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 382142,
-        "upper_90_yen": 977488,
-        "lower_10_yen": 165559
+        "median_yen": 376558,
+        "upper_90_yen": 960804,
+        "lower_10_yen": 163578
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 453020,
-        "upper_90_yen": 1284666,
-        "lower_10_yen": 181949
+        "median_yen": 444967,
+        "upper_90_yen": 1257353,
+        "lower_10_yen": 179394
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 516131,
-        "upper_90_yen": 1603623,
-        "lower_10_yen": 194458
+        "median_yen": 505406,
+        "upper_90_yen": 1562888,
+        "lower_10_yen": 191370
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 572326,
-        "upper_90_yen": 1930410,
-        "lower_10_yen": 204137
+        "median_yen": 558803,
+        "upper_90_yen": 1873497,
+        "lower_10_yen": 200564
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 622364,
-        "upper_90_yen": 2261758,
-        "lower_10_yen": 211703
+        "median_yen": 605978,
+        "upper_90_yen": 2185999,
+        "lower_10_yen": 207694
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 666918,
-        "upper_90_yen": 2594928,
-        "lower_10_yen": 217668
+        "median_yen": 647657,
+        "upper_90_yen": 2497781,
+        "lower_10_yen": 213272
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 706591,
-        "upper_90_yen": 2927615,
-        "lower_10_yen": 222404
+        "median_yen": 684479,
+        "upper_90_yen": 2806695,
+        "lower_10_yen": 217666
       }
     ]
   },
   "seo": {
     "seo_title": "ケイブ(3760)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ケイブ(3760)を1株(918円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ケイブ(3760)を1株(893円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小918円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.74%、幾何成長率は-11.61%",
+      "最小893円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.75%、幾何成長率は-12.39%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ケイブは単元未満株（S株・かぶミニ等）を利用することで1株（約918円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は706,591円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-20.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ケイブは単元未満株（S株・かぶミニ等）を利用することで1株（約893円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は684,479円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ケイブは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約918円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約893円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 918.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 893.0
   }
 }

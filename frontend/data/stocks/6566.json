@@ -3,20 +3,20 @@
     "code": "6566",
     "name": "要興業",
     "sector": "サービス業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 1182.0,
     "min_s_kabu_yen": 1182,
     "unit_lot_yen": 118200,
     "dps_yen": 29.0,
     "dividend_yield_pct": 2.45,
-    "raw_annual_return_pct": 7.5,
-    "capped_annual_return_pct": 7.5,
-    "geometric_growth_pct": 4.87,
+    "raw_annual_return_pct": 7.41,
+    "capped_annual_return_pct": 7.41,
+    "geometric_growth_pct": 4.78,
     "annual_volatility_pct": 22.92,
     "max_drawdown_pct": -25.67,
     "monthly_var_95_pct": -7.84,
-    "sharpe_ratio": 0.28,
-    "quant_score": 53.6,
+    "sharpe_ratio": 0.27,
+    "quant_score": 53.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124885,
-        "upper_90_yen": 154062,
-        "lower_10_yen": 101638
+        "median_yen": 124825,
+        "upper_90_yen": 153986,
+        "lower_10_yen": 101592
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 259260,
-        "upper_90_yen": 347514,
-        "lower_10_yen": 195087
+        "median_yen": 259020,
+        "upper_90_yen": 347173,
+        "lower_10_yen": 194917
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 403847,
-        "upper_90_yen": 578490,
-        "lower_10_yen": 285661
+        "median_yen": 403287,
+        "upper_90_yen": 577633,
+        "lower_10_yen": 285292
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 559423,
-        "upper_90_yen": 848963,
-        "lower_10_yen": 375193
+        "median_yen": 558383,
+        "upper_90_yen": 847267,
+        "lower_10_yen": 374550
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 726821,
-        "upper_90_yen": 1162100,
-        "lower_10_yen": 464717
+        "median_yen": 725121,
+        "upper_90_yen": 1159160,
+        "lower_10_yen": 463723
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 906942,
-        "upper_90_yen": 1521840,
-        "lower_10_yen": 554932
+        "median_yen": 904375,
+        "upper_90_yen": 1517160,
+        "lower_10_yen": 553506
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1100751,
-        "upper_90_yen": 1932772,
-        "lower_10_yen": 646363
+        "median_yen": 1097084,
+        "upper_90_yen": 1925748,
+        "lower_10_yen": 644421
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1309289,
-        "upper_90_yen": 2400107,
-        "lower_10_yen": 739441
+        "median_yen": 1304257,
+        "upper_90_yen": 2390012,
+        "lower_10_yen": 736892
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1533675,
-        "upper_90_yen": 2929696,
-        "lower_10_yen": 834533
+        "median_yen": 1526981,
+        "upper_90_yen": 2915663,
+        "lower_10_yen": 831283
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1775113,
-        "upper_90_yen": 3528059,
-        "lower_10_yen": 931971
+        "median_yen": 1766424,
+        "upper_90_yen": 3509060,
+        "lower_10_yen": 927919
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "要興業(6566)を1株(1,182円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,182円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.92%、幾何成長率は4.87%",
+      "過去5年の年率ボラティリティは22.92%、幾何成長率は4.78%",
       "新NISAで月1万円の配当金を得るには4,138株（約4,891,116円）が必要"
     ],
-    "accumulation_strategy_analysis": "要興業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,182円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,775,113円となっています。",
+    "accumulation_strategy_analysis": "要興業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,182円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,766,424円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り2.45%）です。月次95%VaR（最大想定損失率）は-7.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 1182.0
   }
 }

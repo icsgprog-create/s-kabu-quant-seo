@@ -3,152 +3,152 @@
     "code": "6727",
     "name": "ワコム",
     "sector": "電気機器",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1015.0,
-    "min_s_kabu_yen": 1015,
-    "unit_lot_yen": 101500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1016.0,
+    "min_s_kabu_yen": 1016,
+    "unit_lot_yen": 101600,
     "dps_yen": 27.0,
     "dividend_yield_pct": 2.66,
-    "raw_annual_return_pct": 5.2,
-    "capped_annual_return_pct": 5.2,
-    "geometric_growth_pct": -1.95,
-    "annual_volatility_pct": 37.81,
+    "raw_annual_return_pct": 5.63,
+    "capped_annual_return_pct": 5.63,
+    "geometric_growth_pct": -1.51,
+    "annual_volatility_pct": 37.8,
     "max_drawdown_pct": -52.29,
     "monthly_var_95_pct": -17.85,
-    "sharpe_ratio": -0.01,
-    "quant_score": 33.3,
+    "sharpe_ratio": 0.0,
+    "quant_score": 33.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 451675,
+        "nisa_required_capital_yen": 452120,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 566370
+        "specific_required_capital_yen": 566928
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 2256345,
+        "nisa_required_capital_yen": 2258568,
         "specific_required_shares": 2789,
-        "specific_required_capital_yen": 2830835
+        "specific_required_capital_yen": 2833624
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 4511675,
+        "nisa_required_capital_yen": 4516120,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 5661670
+        "specific_required_capital_yen": 5667248
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 13534010,
+        "nisa_required_capital_yen": 13547344,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 16983995
+        "specific_required_capital_yen": 17000728
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 22556345,
+        "nisa_required_capital_yen": 22578568,
         "specific_required_shares": 27888,
-        "specific_required_capital_yen": 28306320
+        "specific_required_capital_yen": 28334208
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120461,
-        "upper_90_yen": 170351,
-        "lower_10_yen": 86118
+        "median_yen": 120748,
+        "upper_90_yen": 170760,
+        "lower_10_yen": 86320
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 241777,
-        "upper_90_yen": 391554,
-        "lower_10_yen": 152865
+        "median_yen": 242889,
+        "upper_90_yen": 393442,
+        "lower_10_yen": 153530
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 363954,
-        "upper_90_yen": 656039,
-        "lower_10_yen": 209413
+        "median_yen": 366439,
+        "upper_90_yen": 660848,
+        "lower_10_yen": 210723
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 486999,
-        "upper_90_yen": 962305,
-        "lower_10_yen": 258916
+        "median_yen": 491413,
+        "upper_90_yen": 971843,
+        "lower_10_yen": 261014
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 610917,
-        "upper_90_yen": 1310355,
-        "lower_10_yen": 303082
+        "median_yen": 617829,
+        "upper_90_yen": 1326809,
+        "lower_10_yen": 306083
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 735715,
-        "upper_90_yen": 1700878,
-        "lower_10_yen": 342998
+        "median_yen": 745703,
+        "upper_90_yen": 1726830,
+        "lower_10_yen": 346996
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 861399,
-        "upper_90_yen": 2134956,
-        "lower_10_yen": 379416
+        "median_yen": 875051,
+        "upper_90_yen": 2173409,
+        "lower_10_yen": 384489
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 987975,
-        "upper_90_yen": 2613938,
-        "lower_10_yen": 412887
+        "median_yen": 1005892,
+        "upper_90_yen": 2668338,
+        "lower_10_yen": 419100
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1115450,
-        "upper_90_yen": 3139366,
-        "lower_10_yen": 443831
+        "median_yen": 1138241,
+        "upper_90_yen": 3213635,
+        "lower_10_yen": 451241
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1243830,
-        "upper_90_yen": 3712941,
-        "lower_10_yen": 472580
+        "median_yen": 1272117,
+        "upper_90_yen": 3811505,
+        "lower_10_yen": 481234
       }
     ]
   },
   "seo": {
     "seo_title": "ワコム(6727)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ワコム(6727)を1株(1,015円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ワコム(6727)を1株(1,016円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,015円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.81%、幾何成長率は-1.95%",
-      "新NISAで月1万円の配当金を得るには4,445株（約4,511,675円）が必要"
+      "最小1,016円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.8%、幾何成長率は-1.51%",
+      "新NISAで月1万円の配当金を得るには4,445株（約4,516,120円）が必要"
     ],
-    "accumulation_strategy_analysis": "ワコムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,015円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,243,830円となっています。",
+    "accumulation_strategy_analysis": "ワコムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,016円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,272,117円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り2.66%）です。月次95%VaR（最大想定損失率）は-17.85%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ワコムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,015円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,016円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約4,511,675円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約4,516,120円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1015.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1016.0
   }
 }

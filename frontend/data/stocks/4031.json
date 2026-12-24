@@ -3,152 +3,152 @@
     "code": "4031",
     "name": "片倉コープアグリ",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1036.0,
-    "min_s_kabu_yen": 1036,
-    "unit_lot_yen": 103600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1017.0,
+    "min_s_kabu_yen": 1017,
+    "unit_lot_yen": 101700,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 1.93,
-    "raw_annual_return_pct": 1.58,
-    "capped_annual_return_pct": 1.58,
-    "geometric_growth_pct": -4.91,
+    "dividend_yield_pct": 1.97,
+    "raw_annual_return_pct": 1.44,
+    "capped_annual_return_pct": 1.44,
+    "geometric_growth_pct": -5.05,
     "annual_volatility_pct": 36.02,
     "max_drawdown_pct": -57.73,
     "monthly_var_95_pct": -14.43,
     "sharpe_ratio": -0.11,
-    "quant_score": 26.7,
+    "quant_score": 26.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 621600,
+        "nisa_required_capital_yen": 610200,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 780108
+        "specific_required_capital_yen": 765801
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 3108000,
+        "nisa_required_capital_yen": 3051000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 3900540
+        "specific_required_capital_yen": 3829005
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6216000,
+        "nisa_required_capital_yen": 6102000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 7801080
+        "specific_required_capital_yen": 7658010
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 18648000,
+        "nisa_required_capital_yen": 18306000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 23402204
+        "specific_required_capital_yen": 22973013
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 31080000,
+        "nisa_required_capital_yen": 30510000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 39004364
+        "specific_required_capital_yen": 38289033
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118084,
-        "upper_90_yen": 164057,
-        "lower_10_yen": 85842
+        "median_yen": 118016,
+        "upper_90_yen": 163967,
+        "lower_10_yen": 85791
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232702,
-        "upper_90_yen": 367044,
-        "lower_10_yen": 150751
+        "median_yen": 232447,
+        "upper_90_yen": 366639,
+        "lower_10_yen": 150589
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 343956,
-        "upper_90_yen": 599102,
-        "lower_10_yen": 204182
+        "median_yen": 343402,
+        "upper_90_yen": 598098,
+        "lower_10_yen": 203871
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 451945,
-        "upper_90_yen": 856405,
-        "lower_10_yen": 249561
+        "median_yen": 450987,
+        "upper_90_yen": 854471,
+        "lower_10_yen": 249074
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 556764,
-        "upper_90_yen": 1136633,
-        "lower_10_yen": 288807
+        "median_yen": 555303,
+        "upper_90_yen": 1133396,
+        "lower_10_yen": 288126
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 658508,
-        "upper_90_yen": 1438138,
-        "lower_10_yen": 323168
+        "median_yen": 656451,
+        "upper_90_yen": 1433186,
+        "lower_10_yen": 322280
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 757265,
-        "upper_90_yen": 1759642,
-        "lower_10_yen": 353524
+        "median_yen": 754526,
+        "upper_90_yen": 1752528,
+        "lower_10_yen": 352421
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 853124,
-        "upper_90_yen": 2100092,
-        "lower_10_yen": 380530
+        "median_yen": 849622,
+        "upper_90_yen": 2090335,
+        "lower_10_yen": 379207
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 946169,
-        "upper_90_yen": 2458589,
-        "lower_10_yen": 404692
+        "median_yen": 941829,
+        "upper_90_yen": 2445677,
+        "lower_10_yen": 403146
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1036484,
-        "upper_90_yen": 2834338,
-        "lower_10_yen": 426410
+        "median_yen": 1031235,
+        "upper_90_yen": 2817729,
+        "lower_10_yen": 424640
       }
     ]
   },
   "seo": {
     "seo_title": "片倉コープアグリ(4031)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "片倉コープアグリ(4031)を1株(1,036円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "片倉コープアグリ(4031)を1株(1,017円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,036円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.02%、幾何成長率は-4.91%",
-      "新NISAで月1万円の配当金を得るには6,000株（約6,216,000円）が必要"
+      "最小1,017円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.02%、幾何成長率は-5.05%",
+      "新NISAで月1万円の配当金を得るには6,000株（約6,102,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "片倉コープアグリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,036円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,036,484円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.93%）です。月次95%VaR（最大想定損失率）は-14.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "片倉コープアグリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,017円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,031,235円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.97%）です。月次95%VaR（最大想定損失率）は-14.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "片倉コープアグリは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,036円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,017円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,216,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,102,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1036.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1017.0
   }
 }

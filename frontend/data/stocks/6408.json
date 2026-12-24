@@ -3,20 +3,20 @@
     "code": "6408",
     "name": "小倉クラッチ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 4345.0,
     "min_s_kabu_yen": 4345,
     "unit_lot_yen": 434500,
     "dps_yen": 150.0,
     "dividend_yield_pct": 3.45,
-    "raw_annual_return_pct": 14.33,
-    "capped_annual_return_pct": 14.33,
-    "geometric_growth_pct": 9.27,
-    "annual_volatility_pct": 31.81,
+    "raw_annual_return_pct": 14.7,
+    "capped_annual_return_pct": 14.7,
+    "geometric_growth_pct": 9.64,
+    "annual_volatility_pct": 31.8,
     "max_drawdown_pct": -25.51,
     "monthly_var_95_pct": -7.11,
-    "sharpe_ratio": 0.37,
-    "quant_score": 55.0,
+    "sharpe_ratio": 0.38,
+    "quant_score": 55.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128648,
-        "upper_90_yen": 172580,
-        "lower_10_yen": 96637
+        "median_yen": 128913,
+        "upper_90_yen": 172933,
+        "lower_10_yen": 96836
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274752,
-        "upper_90_yen": 415102,
-        "lower_10_yen": 184854
+        "median_yen": 275866,
+        "upper_90_yen": 416831,
+        "lower_10_yen": 185578
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 440681,
-        "upper_90_yen": 733223,
-        "lower_10_yen": 271518
+        "median_yen": 443381,
+        "upper_90_yen": 737932,
+        "lower_10_yen": 273087
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 629123,
-        "upper_90_yen": 1139466,
-        "lower_10_yen": 359015
+        "median_yen": 634336,
+        "upper_90_yen": 1149493,
+        "lower_10_yen": 361773
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 843135,
-        "upper_90_yen": 1650137,
-        "lower_10_yen": 448771
+        "median_yen": 852012,
+        "upper_90_yen": 1668761,
+        "lower_10_yen": 453091
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1086185,
-        "upper_90_yen": 2285248,
-        "lower_10_yen": 541842
+        "median_yen": 1100147,
+        "upper_90_yen": 2316953,
+        "lower_10_yen": 548138
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1362214,
-        "upper_90_yen": 3068914,
-        "lower_10_yen": 639118
+        "median_yen": 1383003,
+        "upper_90_yen": 3119722,
+        "lower_10_yen": 647855
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1675696,
-        "upper_90_yen": 4029972,
-        "lower_10_yen": 741417
+        "median_yen": 1705439,
+        "upper_90_yen": 4107857,
+        "lower_10_yen": 753116
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2031714,
-        "upper_90_yen": 5202766,
-        "lower_10_yen": 849535
+        "median_yen": 2072993,
+        "upper_90_yen": 5318164,
+        "lower_10_yen": 864782
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2436038,
-        "upper_90_yen": 6628093,
-        "lower_10_yen": 964271
+        "median_yen": 2491978,
+        "upper_90_yen": 6794540,
+        "lower_10_yen": 983730
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "小倉クラッチ(6408)を1株(4,345円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小4,345円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.81%、幾何成長率は9.27%",
+      "過去5年の年率ボラティリティは31.8%、幾何成長率は9.64%",
       "新NISAで月1万円の配当金を得るには800株（約3,476,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "小倉クラッチは単元未満株（S株・かぶミニ等）を利用することで1株（約4,345円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,436,038円となっています。",
+    "accumulation_strategy_analysis": "小倉クラッチは単元未満株（S株・かぶミニ等）を利用することで1株（約4,345円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,491,978円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり150.0円（利回り3.45%）です。月次95%VaR（最大想定損失率）は-7.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 4345.0
   }
 }

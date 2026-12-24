@@ -3,152 +3,152 @@
     "code": "6237",
     "name": "イワキポンプ",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4175.0,
-    "min_s_kabu_yen": 4175,
-    "unit_lot_yen": 417500,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4255.0,
+    "min_s_kabu_yen": 4255,
+    "unit_lot_yen": 425500,
     "dps_yen": 87.0,
-    "dividend_yield_pct": 2.08,
-    "raw_annual_return_pct": 31.55,
+    "dividend_yield_pct": 2.04,
+    "raw_annual_return_pct": 31.42,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 11.79,
-    "annual_volatility_pct": 40.51,
+    "geometric_growth_pct": 11.8,
+    "annual_volatility_pct": 40.5,
     "max_drawdown_pct": -49.53,
     "monthly_var_95_pct": -12.45,
     "sharpe_ratio": 0.32,
-    "quant_score": 34.1,
+    "quant_score": 33.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 138,
-        "nisa_required_capital_yen": 576150,
+        "nisa_required_capital_yen": 587190,
         "specific_required_shares": 174,
-        "specific_required_capital_yen": 726450
+        "specific_required_capital_yen": 740370
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 690,
-        "nisa_required_capital_yen": 2880750,
+        "nisa_required_capital_yen": 2935950,
         "specific_required_shares": 866,
-        "specific_required_capital_yen": 3615550
+        "specific_required_capital_yen": 3684830
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1380,
-        "nisa_required_capital_yen": 5761500,
+        "nisa_required_capital_yen": 5871900,
         "specific_required_shares": 1731,
-        "specific_required_capital_yen": 7226925
+        "specific_required_capital_yen": 7365405
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4138,
-        "nisa_required_capital_yen": 17276150,
+        "nisa_required_capital_yen": 17607190,
         "specific_required_shares": 5193,
-        "specific_required_capital_yen": 21680775
+        "specific_required_capital_yen": 22096215
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6897,
-        "nisa_required_capital_yen": 28794975,
+        "nisa_required_capital_yen": 29346735,
         "specific_required_shares": 8655,
-        "specific_required_capital_yen": 36134625
+        "specific_required_capital_yen": 36827025
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129472,
-        "upper_90_yen": 188530,
-        "lower_10_yen": 90023
+        "median_yen": 129446,
+        "upper_90_yen": 188478,
+        "lower_10_yen": 90011
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 278219,
-        "upper_90_yen": 472322,
-        "lower_10_yen": 168274
+        "median_yen": 278108,
+        "upper_90_yen": 472078,
+        "lower_10_yen": 168226
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 449110,
-        "upper_90_yen": 863963,
-        "lower_10_yen": 243006
+        "median_yen": 448840,
+        "upper_90_yen": 863301,
+        "lower_10_yen": 242899
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 645444,
-        "upper_90_yen": 1386348,
-        "lower_10_yen": 316913
+        "median_yen": 644918,
+        "upper_90_yen": 1384924,
+        "lower_10_yen": 316721
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 871006,
-        "upper_90_yen": 2069316,
-        "lower_10_yen": 391500
+        "median_yen": 870105,
+        "upper_90_yen": 2066633,
+        "lower_10_yen": 391197
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1130149,
-        "upper_90_yen": 2950162,
-        "lower_10_yen": 467816
+        "median_yen": 1128722,
+        "upper_90_yen": 2945519,
+        "lower_10_yen": 467373
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1427872,
-        "upper_90_yen": 4074868,
-        "lower_10_yen": 546694
+        "median_yen": 1425732,
+        "upper_90_yen": 4067292,
+        "lower_10_yen": 546079
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1769919,
-        "upper_90_yen": 5499785,
-        "lower_10_yen": 628862
+        "median_yen": 1766835,
+        "upper_90_yen": 5487953,
+        "lower_10_yen": 628039
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2162888,
-        "upper_90_yen": 7293726,
-        "lower_10_yen": 715000
+        "median_yen": 2158576,
+        "upper_90_yen": 7275855,
+        "lower_10_yen": 713928
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2614360,
-        "upper_90_yen": 9540516,
-        "lower_10_yen": 805772
+        "median_yen": 2608473,
+        "upper_90_yen": 9514233,
+        "lower_10_yen": 804406
       }
     ]
   },
   "seo": {
     "seo_title": "イワキポンプ(6237)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "イワキポンプ(6237)を1株(4,175円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "イワキポンプ(6237)を1株(4,255円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,175円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.51%、幾何成長率は11.79%",
-      "新NISAで月1万円の配当金を得るには1,380株（約5,761,500円）が必要"
+      "最小4,255円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.5%、幾何成長率は11.8%",
+      "新NISAで月1万円の配当金を得るには1,380株（約5,871,900円）が必要"
     ],
-    "accumulation_strategy_analysis": "イワキポンプは単元未満株（S株・かぶミニ等）を利用することで1株（約4,175円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,614,360円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり87.0円（利回り2.08%）です。月次95%VaR（最大想定損失率）は-12.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "イワキポンプは単元未満株（S株・かぶミニ等）を利用することで1株（約4,255円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,608,473円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり87.0円（利回り2.04%）です。月次95%VaR（最大想定損失率）は-12.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "イワキポンプは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,175円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,255円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,380株（元本目安：約5,761,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,380株（元本目安：約5,871,900円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4175.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4255.0
   }
 }

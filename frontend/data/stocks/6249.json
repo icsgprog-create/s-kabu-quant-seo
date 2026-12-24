@@ -3,152 +3,152 @@
     "code": "6249",
     "name": "ゲームカードホールディングス",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2501.0,
-    "min_s_kabu_yen": 2501,
-    "unit_lot_yen": 250100,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2512.0,
+    "min_s_kabu_yen": 2512,
+    "unit_lot_yen": 251200,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 4.0,
-    "raw_annual_return_pct": 21.51,
+    "dividend_yield_pct": 3.98,
+    "raw_annual_return_pct": 21.58,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 8.91,
     "annual_volatility_pct": 47.1,
     "max_drawdown_pct": -67.86,
     "monthly_var_95_pct": -18.16,
     "sharpe_ratio": 0.25,
-    "quant_score": 43.3,
+    "quant_score": 43.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 300120,
+        "nisa_required_capital_yen": 301440,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 377651
+        "specific_required_capital_yen": 379312
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1500600,
+        "nisa_required_capital_yen": 1507200,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1883253
+        "specific_required_capital_yen": 1891536
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 3001200,
+        "nisa_required_capital_yen": 3014400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3766506
+        "specific_required_capital_yen": 3783072
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 9003600,
+        "nisa_required_capital_yen": 9043200,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 11299518
+        "specific_required_capital_yen": 11349216
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 15006000,
+        "nisa_required_capital_yen": 15072000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 18832530
+        "specific_required_capital_yen": 18915360
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128779,
-        "upper_90_yen": 199491,
-        "lower_10_yen": 84538
+        "median_yen": 128767,
+        "upper_90_yen": 199470,
+        "lower_10_yen": 84530
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 275301,
-        "upper_90_yen": 510041,
-        "lower_10_yen": 154013
+        "median_yen": 275249,
+        "upper_90_yen": 509936,
+        "lower_10_yen": 153986
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 442012,
-        "upper_90_yen": 947272,
-        "lower_10_yen": 217766
+        "median_yen": 441884,
+        "upper_90_yen": 946971,
+        "lower_10_yen": 217711
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 631691,
-        "upper_90_yen": 1539000,
-        "lower_10_yen": 278698
+        "median_yen": 631444,
+        "upper_90_yen": 1538332,
+        "lower_10_yen": 278604
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 847504,
-        "upper_90_yen": 2321415,
-        "lower_10_yen": 338325
+        "median_yen": 847085,
+        "upper_90_yen": 2320123,
+        "lower_10_yen": 338182
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1093052,
-        "upper_90_yen": 3339733,
-        "lower_10_yen": 397614
+        "median_yen": 1092392,
+        "upper_90_yen": 3337450,
+        "lower_10_yen": 397414
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1372432,
-        "upper_90_yen": 4649705,
-        "lower_10_yen": 457267
+        "median_yen": 1371450,
+        "upper_90_yen": 4645919,
+        "lower_10_yen": 456997
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1690304,
-        "upper_90_yen": 6319652,
-        "lower_10_yen": 517834
+        "median_yen": 1688899,
+        "upper_90_yen": 6313656,
+        "lower_10_yen": 517483
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2051973,
-        "upper_90_yen": 8432979,
-        "lower_10_yen": 579783
+        "median_yen": 2050023,
+        "upper_90_yen": 8423817,
+        "lower_10_yen": 579339
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2463473,
-        "upper_90_yen": 11091252,
-        "lower_10_yen": 643534
+        "median_yen": 2460830,
+        "upper_90_yen": 11077639,
+        "lower_10_yen": 642981
       }
     ]
   },
   "seo": {
     "seo_title": "ゲームカードホールディングス(6249)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ゲームカードホールディングス(6249)を1株(2,501円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ゲームカードホールディングス(6249)を1株(2,512円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,501円（1株）から単元未満株で購入可能",
+      "最小2,512円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは47.1%、幾何成長率は8.91%",
-      "新NISAで月1万円の配当金を得るには1,200株（約3,001,200円）が必要"
+      "新NISAで月1万円の配当金を得るには1,200株（約3,014,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "ゲームカードホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,501円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,463,473円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り4.0%）です。月次95%VaR（最大想定損失率）は-18.16%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ゲームカードホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,512円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,460,830円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り3.98%）です。月次95%VaR（最大想定損失率）は-18.16%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ゲームカードホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,501円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,512円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約3,001,200円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約3,014,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2501.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2512.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7564",
     "name": "ワークマン",
     "sector": "小売業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 4950.0,
-    "min_s_kabu_yen": 4950,
-    "unit_lot_yen": 495000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 4985.0,
+    "min_s_kabu_yen": 4985,
+    "unit_lot_yen": 498500,
     "dps_yen": 89.0,
-    "dividend_yield_pct": 1.8,
-    "raw_annual_return_pct": -0.39,
-    "capped_annual_return_pct": -0.39,
-    "geometric_growth_pct": -5.93,
+    "dividend_yield_pct": 1.79,
+    "raw_annual_return_pct": -0.07,
+    "capped_annual_return_pct": -0.07,
+    "geometric_growth_pct": -5.6,
     "annual_volatility_pct": 33.28,
     "max_drawdown_pct": -47.67,
     "monthly_var_95_pct": -16.6,
-    "sharpe_ratio": -0.15,
-    "quant_score": 27.2,
+    "sharpe_ratio": -0.14,
+    "quant_score": 27.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 135,
-        "nisa_required_capital_yen": 668250,
+        "nisa_required_capital_yen": 672975,
         "specific_required_shares": 170,
-        "specific_required_capital_yen": 841500
+        "specific_required_capital_yen": 847450
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 675,
-        "nisa_required_capital_yen": 3341250,
+        "nisa_required_capital_yen": 3364875,
         "specific_required_shares": 847,
-        "specific_required_capital_yen": 4192650
+        "specific_required_capital_yen": 4222295
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1349,
-        "nisa_required_capital_yen": 6677550,
+        "nisa_required_capital_yen": 6724765,
         "specific_required_shares": 1693,
-        "specific_required_capital_yen": 8380350
+        "specific_required_capital_yen": 8439605
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4045,
-        "nisa_required_capital_yen": 20022750,
+        "nisa_required_capital_yen": 20164325,
         "specific_required_shares": 5077,
-        "specific_required_capital_yen": 25131150
+        "specific_required_capital_yen": 25308845
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6742,
-        "nisa_required_capital_yen": 33372900,
+        "nisa_required_capital_yen": 33608870,
         "specific_required_shares": 8461,
-        "specific_required_capital_yen": 41881950
+        "specific_required_capital_yen": 42178085
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117352,
-        "upper_90_yen": 158918,
-        "lower_10_yen": 87397
+        "median_yen": 117551,
+        "upper_90_yen": 159199,
+        "lower_10_yen": 87538
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 229952,
-        "upper_90_yen": 349812,
-        "lower_10_yen": 153981
+        "median_yen": 230698,
+        "upper_90_yen": 351024,
+        "lower_10_yen": 154444
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 337994,
-        "upper_90_yen": 562893,
-        "lower_10_yen": 208844
+        "median_yen": 339606,
+        "upper_90_yen": 565817,
+        "lower_10_yen": 209746
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 441661,
-        "upper_90_yen": 794104,
-        "lower_10_yen": 255375
+        "median_yen": 444434,
+        "upper_90_yen": 799617,
+        "lower_10_yen": 256798
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 541132,
-        "upper_90_yen": 1040864,
-        "lower_10_yen": 295505
+        "median_yen": 545335,
+        "upper_90_yen": 1049926,
+        "lower_10_yen": 297505
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 636575,
-        "upper_90_yen": 1301274,
-        "lower_10_yen": 330510
+        "median_yen": 642456,
+        "upper_90_yen": 1314911,
+        "lower_10_yen": 333126
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 728153,
-        "upper_90_yen": 1573820,
-        "lower_10_yen": 361299
+        "median_yen": 735938,
+        "upper_90_yen": 1593119,
+        "lower_10_yen": 364555
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 816025,
-        "upper_90_yen": 1857239,
-        "lower_10_yen": 388556
+        "median_yen": 825918,
+        "upper_90_yen": 1883336,
+        "lower_10_yen": 392467
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 900338,
-        "upper_90_yen": 2150440,
-        "lower_10_yen": 412812
+        "median_yen": 912528,
+        "upper_90_yen": 2184515,
+        "lower_10_yen": 417384
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 981238,
-        "upper_90_yen": 2452460,
-        "lower_10_yen": 434491
+        "median_yen": 995892,
+        "upper_90_yen": 2495729,
+        "lower_10_yen": 439724
       }
     ]
   },
   "seo": {
     "seo_title": "ワークマン(7564)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ワークマン(7564)を1株(4,950円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ワークマン(7564)を1株(4,985円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,950円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.28%、幾何成長率は-5.93%",
-      "新NISAで月1万円の配当金を得るには1,349株（約6,677,550円）が必要"
+      "最小4,985円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.28%、幾何成長率は-5.6%",
+      "新NISAで月1万円の配当金を得るには1,349株（約6,724,765円）が必要"
     ],
-    "accumulation_strategy_analysis": "ワークマンは単元未満株（S株・かぶミニ等）を利用することで1株（約4,950円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は981,238円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり89.0円（利回り1.8%）です。月次95%VaR（最大想定損失率）は-16.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ワークマンは単元未満株（S株・かぶミニ等）を利用することで1株（約4,985円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は995,892円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり89.0円（利回り1.79%）です。月次95%VaR（最大想定損失率）は-16.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ワークマンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,950円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,985円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,349株（元本目安：約6,677,550円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,349株（元本目安：約6,724,765円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 4950.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 4985.0
   }
 }

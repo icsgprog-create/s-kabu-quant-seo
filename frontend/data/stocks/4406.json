@@ -3,20 +3,20 @@
     "code": "4406",
     "name": "新日本理化",
     "sector": "化学",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 248.0,
     "min_s_kabu_yen": 248,
     "unit_lot_yen": 24800,
     "dps_yen": 4.5,
     "dividend_yield_pct": 1.81,
-    "raw_annual_return_pct": 0.24,
-    "capped_annual_return_pct": 0.24,
-    "geometric_growth_pct": -5.47,
+    "raw_annual_return_pct": 0.09,
+    "capped_annual_return_pct": 0.09,
+    "geometric_growth_pct": -5.62,
     "annual_volatility_pct": 33.79,
     "max_drawdown_pct": -44.8,
     "monthly_var_95_pct": -11.48,
     "sharpe_ratio": -0.14,
-    "quant_score": 27.3,
+    "quant_score": 27.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117654,
-        "upper_90_yen": 160102,
-        "lower_10_yen": 87220
+        "median_yen": 117557,
+        "upper_90_yen": 159961,
+        "lower_10_yen": 87154
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 231085,
-        "upper_90_yen": 353986,
-        "lower_10_yen": 153753
+        "median_yen": 230722,
+        "upper_90_yen": 353380,
+        "lower_10_yen": 153533
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 340444,
-        "upper_90_yen": 571942,
-        "lower_10_yen": 208708
+        "median_yen": 339658,
+        "upper_90_yen": 570482,
+        "lower_10_yen": 208279
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 445878,
-        "upper_90_yen": 810022,
-        "lower_10_yen": 255451
+        "median_yen": 444524,
+        "upper_90_yen": 807265,
+        "lower_10_yen": 254772
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 547527,
-        "upper_90_yen": 1065744,
-        "lower_10_yen": 295891
+        "median_yen": 545471,
+        "upper_90_yen": 1061207,
+        "lower_10_yen": 294936
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 645528,
-        "upper_90_yen": 1337300,
-        "lower_10_yen": 331283
+        "median_yen": 642646,
+        "upper_90_yen": 1330457,
+        "lower_10_yen": 330032
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 740012,
-        "upper_90_yen": 1623252,
-        "lower_10_yen": 362521
+        "median_yen": 736191,
+        "upper_90_yen": 1613550,
+        "lower_10_yen": 360961
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 831103,
-        "upper_90_yen": 1922404,
-        "lower_10_yen": 390272
+        "median_yen": 826240,
+        "upper_90_yen": 1909256,
+        "lower_10_yen": 388397
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 918926,
-        "upper_90_yen": 2233721,
-        "lower_10_yen": 415058
+        "median_yen": 912925,
+        "upper_90_yen": 2216517,
+        "lower_10_yen": 412863
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1003596,
-        "upper_90_yen": 2556288,
-        "lower_10_yen": 437292
+        "median_yen": 996370,
+        "upper_90_yen": 2534395,
+        "lower_10_yen": 434778
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "新日本理化(4406)を1株(248円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小248円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.79%、幾何成長率は-5.47%",
+      "過去5年の年率ボラティリティは33.79%、幾何成長率は-5.62%",
       "新NISAで月1万円の配当金を得るには26,667株（約6,613,416円）が必要"
     ],
-    "accumulation_strategy_analysis": "新日本理化は単元未満株（S株・かぶミニ等）を利用することで1株（約248円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,003,596円となっています。",
+    "accumulation_strategy_analysis": "新日本理化は単元未満株（S株・かぶミニ等）を利用することで1株（約248円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は996,370円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり4.5円（利回り1.81%）です。月次95%VaR（最大想定損失率）は-11.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 248.0
   }
 }

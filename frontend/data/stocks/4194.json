@@ -3,18 +3,18 @@
     "code": "4194",
     "name": "ビジョナル",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 9776.0,
-    "min_s_kabu_yen": 9776,
-    "unit_lot_yen": 977600,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 9868.0,
+    "min_s_kabu_yen": 9868,
+    "unit_lot_yen": 986800,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -0.6,
-    "capped_annual_return_pct": -0.6,
-    "geometric_growth_pct": -10.99,
+    "raw_annual_return_pct": -0.45,
+    "capped_annual_return_pct": -0.45,
+    "geometric_growth_pct": -10.84,
     "annual_volatility_pct": 45.59,
     "max_drawdown_pct": -48.44,
-    "monthly_var_95_pct": -18.61,
+    "monthly_var_95_pct": -18.55,
     "sharpe_ratio": -0.26,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113122,
-        "upper_90_yen": 171318,
-        "lower_10_yen": 75901
+        "median_yen": 113211,
+        "upper_90_yen": 171464,
+        "lower_10_yen": 75955
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 214473,
-        "upper_90_yen": 380043,
-        "lower_10_yen": 125344
+        "median_yen": 214791,
+        "upper_90_yen": 380674,
+        "lower_10_yen": 125507
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 305277,
-        "upper_90_yen": 610126,
-        "lower_10_yen": 161280
+        "median_yen": 305934,
+        "upper_90_yen": 611632,
+        "lower_10_yen": 161576
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 386631,
-        "upper_90_yen": 854108,
-        "lower_10_yen": 188462
+        "median_yen": 387713,
+        "upper_90_yen": 856902,
+        "lower_10_yen": 188898
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 459519,
-        "upper_90_yen": 1107018,
-        "lower_10_yen": 209501
+        "median_yen": 461090,
+        "upper_90_yen": 1111525,
+        "lower_10_yen": 210076
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 524823,
-        "upper_90_yen": 1365173,
-        "lower_10_yen": 226041
+        "median_yen": 526929,
+        "upper_90_yen": 1371813,
+        "lower_10_yen": 226751
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 583330,
-        "upper_90_yen": 1625705,
-        "lower_10_yen": 239195
+        "median_yen": 586002,
+        "upper_90_yen": 1634886,
+        "lower_10_yen": 240031
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 635750,
-        "upper_90_yen": 1886328,
-        "lower_10_yen": 249748
+        "median_yen": 639007,
+        "upper_90_yen": 1898440,
+        "lower_10_yen": 250701
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 682714,
-        "upper_90_yen": 2145196,
-        "lower_10_yen": 258275
+        "median_yen": 686566,
+        "upper_90_yen": 2160605,
+        "lower_10_yen": 259335
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 724791,
-        "upper_90_yen": 2400809,
-        "lower_10_yen": 265207
+        "median_yen": 729238,
+        "upper_90_yen": 2419858,
+        "lower_10_yen": 266364
       }
     ]
   },
   "seo": {
     "seo_title": "ビジョナル(4194)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ビジョナル(4194)を1株(9,776円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ビジョナル(4194)を1株(9,868円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小9,776円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.59%、幾何成長率は-10.99%",
+      "最小9,868円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.59%、幾何成長率は-10.84%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ビジョナルは単元未満株（S株・かぶミニ等）を利用することで1株（約9,776円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は724,791円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ビジョナルは単元未満株（S株・かぶミニ等）を利用することで1株（約9,868円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は729,238円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ビジョナルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約9,776円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約9,868円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 9776.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 9868.0
   }
 }

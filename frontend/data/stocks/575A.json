@@ -3,20 +3,20 @@
     "code": "575A",
     "name": "前澤ホールディングス",
     "sector": "機械",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2013.0,
-    "min_s_kabu_yen": 2013,
-    "unit_lot_yen": 201300,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2038.0,
+    "min_s_kabu_yen": 2038,
+    "unit_lot_yen": 203800,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 31.14,
+    "raw_annual_return_pct": 33.08,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 14.85,
-    "annual_volatility_pct": 32.08,
+    "geometric_growth_pct": 14.88,
+    "annual_volatility_pct": 32.0,
     "max_drawdown_pct": -19.38,
-    "monthly_var_95_pct": -4.21,
+    "monthly_var_95_pct": -4.2,
     "sharpe_ratio": 0.43,
-    "quant_score": 28.7,
+    "quant_score": 28.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130172,
-        "upper_90_yen": 175167,
-        "lower_10_yen": 97490
+        "median_yen": 130191,
+        "upper_90_yen": 175059,
+        "lower_10_yen": 97575
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281189,
-        "upper_90_yen": 427021,
-        "lower_10_yen": 188251
+        "median_yen": 281269,
+        "upper_90_yen": 426686,
+        "lower_10_yen": 188490
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 456387,
-        "upper_90_yen": 764890,
-        "lower_10_yen": 279223
+        "median_yen": 456585,
+        "upper_90_yen": 764216,
+        "lower_10_yen": 279676
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 659639,
-        "upper_90_yen": 1206069,
-        "lower_10_yen": 372955
+        "median_yen": 660028,
+        "upper_90_yen": 1204933,
+        "lower_10_yen": 373681
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 895438,
-        "upper_90_yen": 1773077,
-        "lower_10_yen": 471091
+        "median_yen": 896109,
+        "upper_90_yen": 1771348,
+        "lower_10_yen": 472155
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1168994,
-        "upper_90_yen": 2493983,
-        "lower_10_yen": 574960
+        "median_yen": 1170065,
+        "upper_90_yen": 2491521,
+        "lower_10_yen": 576434
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1486354,
-        "upper_90_yen": 3403297,
-        "lower_10_yen": 685782
+        "median_yen": 1487973,
+        "upper_90_yen": 3399955,
+        "lower_10_yen": 687746
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1854533,
-        "upper_90_yen": 4543189,
-        "lower_10_yen": 804756
+        "median_yen": 1856884,
+        "upper_90_yen": 4538818,
+        "lower_10_yen": 807302
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2281667,
-        "upper_90_yen": 5965026,
-        "lower_10_yen": 933124
+        "median_yen": 2284980,
+        "upper_90_yen": 5959481,
+        "lower_10_yen": 936355
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2777197,
-        "upper_90_yen": 7731234,
-        "lower_10_yen": 1072202
+        "median_yen": 2781757,
+        "upper_90_yen": 7724386,
+        "lower_10_yen": 1076236
       }
     ]
   },
   "seo": {
     "seo_title": "前澤ホールディングス(575A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "前澤ホールディングス(575A)を1株(2,013円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "前澤ホールディングス(575A)を1株(2,038円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,013円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.08%、幾何成長率は14.85%",
+      "最小2,038円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.0%、幾何成長率は14.88%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "前澤ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,013円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,777,197円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-4.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "前澤ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,038円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,781,757円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-4.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "前澤ホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,013円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,038円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2013.0
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2038.0
   }
 }

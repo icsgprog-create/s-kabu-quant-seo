@@ -3,13 +3,13 @@
     "code": "8848",
     "name": "レオパレス２１",
     "sector": "不動産業",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "current_price_yen": 989.0,
     "min_s_kabu_yen": 989,
     "unit_lot_yen": 98900,
     "dps_yen": 5.0,
     "dividend_yield_pct": 0.51,
-    "raw_annual_return_pct": 34.49,
+    "raw_annual_return_pct": 34.6,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 10.51,
     "annual_volatility_pct": 43.56,
@@ -59,71 +59,71 @@
         "year": 1,
         "principal_yen": 120000,
         "median_yen": 127443,
-        "upper_90_yen": 190815,
-        "lower_10_yen": 86350
+        "upper_90_yen": 190814,
+        "lower_10_yen": 86351
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 269729,
-        "upper_90_yen": 475709,
-        "lower_10_yen": 157715
+        "median_yen": 269731,
+        "upper_90_yen": 475705,
+        "lower_10_yen": 157718
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 428588,
-        "upper_90_yen": 863119,
-        "lower_10_yen": 223021
+        "median_yen": 428591,
+        "upper_90_yen": 863112,
+        "lower_10_yen": 223026
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 605948,
-        "upper_90_yen": 1370983,
-        "lower_10_yen": 285073
+        "median_yen": 605954,
+        "upper_90_yen": 1370971,
+        "lower_10_yen": 285081
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 803965,
-        "upper_90_yen": 2022570,
-        "lower_10_yen": 345337
+        "median_yen": 803975,
+        "upper_90_yen": 2022553,
+        "lower_10_yen": 345347
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1025046,
-        "upper_90_yen": 2846401,
-        "lower_10_yen": 404734
+        "median_yen": 1025061,
+        "upper_90_yen": 2846379,
+        "lower_10_yen": 404747
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1271875,
-        "upper_90_yen": 3876820,
-        "lower_10_yen": 463918
+        "median_yen": 1271898,
+        "upper_90_yen": 3876793,
+        "lower_10_yen": 463936
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1547453,
-        "upper_90_yen": 5154859,
-        "lower_10_yen": 523391
+        "median_yen": 1547485,
+        "upper_90_yen": 5154829,
+        "lower_10_yen": 523412
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1855126,
-        "upper_90_yen": 6729334,
-        "lower_10_yen": 583560
+        "median_yen": 1855170,
+        "upper_90_yen": 6729304,
+        "lower_10_yen": 583586
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2198634,
-        "upper_90_yen": 8658154,
-        "lower_10_yen": 644777
+        "median_yen": 2198693,
+        "upper_90_yen": 8658128,
+        "lower_10_yen": 644808
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは43.56%、幾何成長率は10.51%",
       "新NISAで月1万円の配当金を得るには24,000株（約23,736,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "レオパレス２１は単元未満株（S株・かぶミニ等）を利用することで1株（約989円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,198,634円となっています。",
+    "accumulation_strategy_analysis": "レオパレス２１は単元未満株（S株・かぶミニ等）を利用することで1株（約989円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,198,693円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.51%）です。月次95%VaR（最大想定損失率）は-13.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "snapshot_price_yen": 989.0
   }
 }

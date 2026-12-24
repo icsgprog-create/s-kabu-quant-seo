@@ -3,152 +3,153 @@
     "code": "5742",
     "name": "エヌアイシ・オートテック",
     "sector": "非鉄金属",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 688.0,
-    "min_s_kabu_yen": 688,
-    "unit_lot_yen": 68800,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 691.0,
+    "min_s_kabu_yen": 691,
+    "unit_lot_yen": 69100,
     "dps_yen": 41.0,
-    "dividend_yield_pct": 5.96,
-    "raw_annual_return_pct": 1.1,
-    "capped_annual_return_pct": 1.1,
-    "geometric_growth_pct": -0.2,
-    "annual_volatility_pct": 16.13,
+    "dividend_yield_pct": 5.93,
+    "raw_annual_return_pct": 1.43,
+    "capped_annual_return_pct": 1.43,
+    "geometric_growth_pct": 0.13,
+    "annual_volatility_pct": 16.12,
     "max_drawdown_pct": -19.13,
     "monthly_var_95_pct": -6.35,
-    "sharpe_ratio": 0.3,
-    "quant_score": 81.2,
+    "sharpe_ratio": 0.31,
+    "quant_score": 81.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 293,
-        "nisa_required_capital_yen": 201584,
+        "nisa_required_capital_yen": 202463,
         "specific_required_shares": 368,
-        "specific_required_capital_yen": 253184
+        "specific_required_capital_yen": 254288
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1464,
-        "nisa_required_capital_yen": 1007232,
+        "nisa_required_capital_yen": 1011624,
         "specific_required_shares": 1837,
-        "specific_required_capital_yen": 1263856
+        "specific_required_capital_yen": 1269367
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2927,
-        "nisa_required_capital_yen": 2013776,
+        "nisa_required_capital_yen": 2022557,
         "specific_required_shares": 3673,
-        "specific_required_capital_yen": 2527024
+        "specific_required_capital_yen": 2538043
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8781,
-        "nisa_required_capital_yen": 6041328,
+        "nisa_required_capital_yen": 6067671,
         "specific_required_shares": 11019,
-        "specific_required_capital_yen": 7581072
+        "specific_required_capital_yen": 7614129
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14635,
-        "nisa_required_capital_yen": 10068880,
+        "nisa_required_capital_yen": 10112785,
         "specific_required_shares": 18365,
-        "specific_required_capital_yen": 12635120
+        "specific_required_capital_yen": 12690215
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123820,
-        "upper_90_yen": 143451,
-        "lower_10_yen": 107088
+        "median_yen": 124026,
+        "upper_90_yen": 143684,
+        "lower_10_yen": 107269
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254983,
-        "upper_90_yen": 312917,
-        "lower_10_yen": 208664
+        "median_yen": 255804,
+        "upper_90_yen": 313928,
+        "lower_10_yen": 209332
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 393923,
-        "upper_90_yen": 506083,
-        "lower_10_yen": 308635
+        "median_yen": 395820,
+        "upper_90_yen": 508563,
+        "lower_10_yen": 310092
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 541101,
-        "upper_90_yen": 723265,
-        "lower_10_yen": 408399
+        "median_yen": 544589,
+        "upper_90_yen": 728052,
+        "lower_10_yen": 410951
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 697007,
-        "upper_90_yen": 965496,
-        "lower_10_yen": 508763
+        "median_yen": 702657,
+        "upper_90_yen": 973593,
+        "lower_10_yen": 512728
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 862157,
-        "upper_90_yen": 1234197,
-        "lower_10_yen": 610284
+        "median_yen": 870606,
+        "upper_90_yen": 1246787,
+        "lower_10_yen": 615993
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1037100,
-        "upper_90_yen": 1531069,
-        "lower_10_yen": 713390
+        "median_yen": 1049053,
+        "upper_90_yen": 1549531,
+        "lower_10_yen": 721191
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1222416,
-        "upper_90_yen": 1858043,
-        "lower_10_yen": 818433
+        "median_yen": 1238656,
+        "upper_90_yen": 1883978,
+        "lower_10_yen": 828692
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1418721,
-        "upper_90_yen": 2217268,
-        "lower_10_yen": 925718
+        "median_yen": 1440111,
+        "upper_90_yen": 2252522,
+        "lower_10_yen": 938823
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1626667,
-        "upper_90_yen": 2611106,
-        "lower_10_yen": 1035523
+        "median_yen": 1654158,
+        "upper_90_yen": 2657796,
+        "lower_10_yen": 1051884
       }
     ]
   },
   "seo": {
-    "seo_title": "エヌアイシ・オートテック(5742)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エヌアイシ・オートテック(5742)を1株(688円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5742",
+    "seo_title": "エヌアイシ・オートテック(5742)の配当利回り5.93%と1株投資リスク分析",
+    "meta_description": "エヌアイシ・オートテック(5742)の定量データ解説。最低購入金額691円、配当利回り5.93%。幾何成長率0.13%とボラティリティ16.12%の特性。",
     "summary_points": [
-      "最小688円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.13%、幾何成長率は-0.2%",
-      "新NISAで月1万円の配当金を得るには2,927株（約2,013,776円）が必要"
+      "1株691円と少額での買付が非常に容易",
+      "配当利回りは5.93%、年間配当金41.0円の高配当",
+      "幾何成長率は0.13%と横ばい、年率ボラティリティは16.12%と低め"
     ],
-    "accumulation_strategy_analysis": "エヌアイシ・オートテックは単元未満株（S株・かぶミニ等）を利用することで1株（約688円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,626,667円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり41.0円（利回り5.96%）です。月次95%VaR（最大想定損失率）は-6.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "1株691円という低い最低購入金額のため、小口での積立が非常に容易です。月1万円積立モデルでは元本約202.2万円で2,927株を取得し、10年後の中央値評価額は165万4,158円と試算されます。幾何平均成長率は0.13%にとどまるため、値上がり益よりも配当受取を主目的に置いた戦略が想定されます。",
+    "dividend_and_risk_commentary": "配当利回りは5.93%と極めて高水準です。年率ボラティリティ16.12%、月次VaR(95%)は-6.35%と価格変動自体は穏やかですが、資本成長が緩慢であるため、配当方針が変更された場合のトータルリターン低下リスクには十分な配慮が必要です。",
     "faqs": [
       {
-        "question": "エヌアイシ・オートテックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約688円から購入可能です。"
+        "question": "エヌアイシ・オートテックの配当利回りはどのくらいですか？",
+        "answer": "株価691円に対して年間配当は41.0円であり、配当利回りは5.93%となります。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,927株（元本目安：約2,013,776円）が必要です。"
+        "question": "株価の上昇率はどのような傾向ですか？",
+        "answer": "過去データにおける幾何平均成長率は年率0.13%となっており、株価の成長よりも高配当の享受が特徴的な銘柄です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 688.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 691.0
   }
 }

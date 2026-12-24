@@ -3,152 +3,153 @@
     "code": "8593",
     "name": "三菱ＨＣキャピタル",
     "sector": "その他金融業",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 1287.5,
-    "min_s_kabu_yen": 1288,
-    "unit_lot_yen": 128750,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 1295.0,
+    "min_s_kabu_yen": 1295,
+    "unit_lot_yen": 129500,
     "dps_yen": 49.0,
-    "dividend_yield_pct": 3.81,
-    "raw_annual_return_pct": 20.38,
+    "dividend_yield_pct": 3.78,
+    "raw_annual_return_pct": 20.57,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.83,
     "annual_volatility_pct": 20.85,
     "max_drawdown_pct": -20.47,
     "monthly_var_95_pct": -6.05,
     "sharpe_ratio": 0.99,
-    "quant_score": 84.3,
+    "quant_score": 84.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 245,
-        "nisa_required_capital_yen": 315438,
+        "nisa_required_capital_yen": 317275,
         "specific_required_shares": 308,
-        "specific_required_capital_yen": 396550
+        "specific_required_capital_yen": 398860
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1225,
-        "nisa_required_capital_yen": 1577188,
+        "nisa_required_capital_yen": 1586375,
         "specific_required_shares": 1537,
-        "specific_required_capital_yen": 1978888
+        "specific_required_capital_yen": 1990415
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2449,
-        "nisa_required_capital_yen": 3153088,
+        "nisa_required_capital_yen": 3171455,
         "specific_required_shares": 3074,
-        "specific_required_capital_yen": 3957775
+        "specific_required_capital_yen": 3980830
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7347,
-        "nisa_required_capital_yen": 9459262,
+        "nisa_required_capital_yen": 9514365,
         "specific_required_shares": 9220,
-        "specific_required_capital_yen": 11870750
+        "specific_required_capital_yen": 11939900
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12245,
-        "nisa_required_capital_yen": 15765438,
+        "nisa_required_capital_yen": 15857275,
         "specific_required_shares": 15367,
-        "specific_required_capital_yen": 19785012
+        "specific_required_capital_yen": 19900265
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 135179,
-        "upper_90_yen": 163983,
-        "lower_10_yen": 111799
+        "median_yen": 135162,
+        "upper_90_yen": 163963,
+        "lower_10_yen": 111785
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 303004,
-        "upper_90_yen": 398061,
-        "lower_10_yen": 232240
+        "median_yen": 302929,
+        "upper_90_yen": 397960,
+        "lower_10_yen": 232184
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 511359,
-        "upper_90_yen": 717432,
-        "lower_10_yen": 368247
+        "median_yen": 511166,
+        "upper_90_yen": 717152,
+        "lower_10_yen": 368114
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 770031,
-        "upper_90_yen": 1145595,
-        "lower_10_yen": 524588
+        "median_yen": 769635,
+        "upper_90_yen": 1144980,
+        "lower_10_yen": 524331
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1091173,
-        "upper_90_yen": 1713721,
-        "lower_10_yen": 706177
+        "median_yen": 1090454,
+        "upper_90_yen": 1712538,
+        "lower_10_yen": 705736
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1489870,
-        "upper_90_yen": 2462302,
-        "lower_10_yen": 918582
+        "median_yen": 1488662,
+        "upper_90_yen": 2460206,
+        "lower_10_yen": 917878
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1984853,
-        "upper_90_yen": 3443573,
-        "lower_10_yen": 1168322
+        "median_yen": 1982928,
+        "upper_90_yen": 3440063,
+        "lower_10_yen": 1167255
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2599375,
-        "upper_90_yen": 4724709,
-        "lower_10_yen": 1463147
+        "median_yen": 2596423,
+        "upper_90_yen": 4719072,
+        "lower_10_yen": 1461585
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3362304,
-        "upper_90_yen": 6391939,
-        "lower_10_yen": 1812325
+        "median_yen": 3357910,
+        "upper_90_yen": 6383168,
+        "lower_10_yen": 1810100
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4309480,
-        "upper_90_yen": 8555809,
-        "lower_10_yen": 2226990
+        "median_yen": 4303087,
+        "upper_90_yen": 8542493,
+        "lower_10_yen": 2223886
       }
     ]
   },
   "seo": {
-    "seo_title": "三菱ＨＣキャピタル(8593)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三菱ＨＣキャピタル(8593)を1株(1,288円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8593",
+    "seo_title": "三菱ＨＣキャピタル(8593)の配当実績と新NISA1株積立データ",
+    "meta_description": "三菱ＨＣキャピタル(8593)の単元未満株投資解説。利回り3.78%、幾何平均成長率17.83%の高効率パフォーマンスと積立試算。",
     "summary_points": [
-      "最小1,288円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.85%、幾何成長率は17.83%",
-      "新NISAで月1万円の配当金を得るには2,449株（約3,153,088円）が必要"
+      "配当利回り3.78%、1株配当金49.0円",
+      "幾何平均成長率17.83%の優れた中長期パフォーマンス",
+      "10年積立シミュレーション中央値は4,303,087円"
     ],
-    "accumulation_strategy_analysis": "三菱ＨＣキャピタルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,288円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,309,480円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり49.0円（利回り3.81%）です。月次95%VaR（最大想定損失率）は-6.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "月1万円積立で10年間に約2,449株（投資元本3,171,455円）の買付規模となります。幾何平均成長率17.83%の恩恵を受け、10年資産形成中央値は4,303,087円に伸長するシミュレーションとなっています。",
+    "dividend_and_risk_commentary": "連続増配で知られる企業ですが、年率ボラティリティは20.85%、月次VaR(95%)は-6.05%と金融株相応の相場感応度を持ちます。時間分散を効かせた1株単位の積立が下落局面の緩和策となります。",
     "faqs": [
       {
-        "question": "三菱ＨＣキャピタルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,288円から購入可能です。"
+        "question": "三菱ＨＣキャピタルはいくらから買えますか？",
+        "answer": "単元未満株（S株）なら1株約1,295円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,449株（元本目安：約3,153,088円）が必要です。"
+        "question": "新NISAでの10年シミュレーション中央値は？",
+        "answer": "試算データ上の中央値は4,303,087円となっています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 1287.5
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 1295.0
   }
 }

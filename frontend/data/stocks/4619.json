@@ -3,152 +3,153 @@
     "code": "4619",
     "name": "日本特殊塗料",
     "sector": "化学",
-    "updated_at": "2026-12-23",
-    "current_price_yen": 2600.0,
-    "min_s_kabu_yen": 2600,
-    "unit_lot_yen": 260000,
+    "updated_at": "2026-12-24",
+    "current_price_yen": 2604.0,
+    "min_s_kabu_yen": 2604,
+    "unit_lot_yen": 260400,
     "dps_yen": 130.0,
-    "dividend_yield_pct": 5.0,
-    "raw_annual_return_pct": 27.62,
+    "dividend_yield_pct": 4.99,
+    "raw_annual_return_pct": 27.72,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.23,
     "annual_volatility_pct": 27.46,
     "max_drawdown_pct": -31.03,
     "monthly_var_95_pct": -7.9,
     "sharpe_ratio": 0.74,
-    "quant_score": 81.0,
+    "quant_score": 80.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 93,
-        "nisa_required_capital_yen": 241800,
+        "nisa_required_capital_yen": 242172,
         "specific_required_shares": 116,
-        "specific_required_capital_yen": 301600
+        "specific_required_capital_yen": 302064
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 1201200,
+        "nisa_required_capital_yen": 1203048,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 1508000
+        "specific_required_capital_yen": 1510320
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 2402400,
+        "nisa_required_capital_yen": 2406096,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 3013400
+        "specific_required_capital_yen": 3018036
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 7202000,
+        "nisa_required_capital_yen": 7213080,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 9037600
+        "specific_required_capital_yen": 9051504
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 12001600,
+        "nisa_required_capital_yen": 12020064,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 15061800
+        "specific_required_capital_yen": 15084972
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134875,
-        "upper_90_yen": 174050,
-        "lower_10_yen": 105111
+        "median_yen": 134869,
+        "upper_90_yen": 174041,
+        "lower_10_yen": 105107
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 301648,
-        "upper_90_yen": 432584,
-        "lower_10_yen": 212873
+        "median_yen": 301623,
+        "upper_90_yen": 432542,
+        "lower_10_yen": 212858
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 507865,
-        "upper_90_yen": 794555,
-        "lower_10_yen": 330474
+        "median_yen": 507801,
+        "upper_90_yen": 794437,
+        "lower_10_yen": 330439
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 762853,
-        "upper_90_yen": 1289779,
-        "lower_10_yen": 461861
+        "median_yen": 762721,
+        "upper_90_yen": 1289520,
+        "lower_10_yen": 461794
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1078148,
-        "upper_90_yen": 1958189,
-        "lower_10_yen": 610673
+        "median_yen": 1077909,
+        "upper_90_yen": 1957687,
+        "lower_10_yen": 610558
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1468013,
-        "upper_90_yen": 2852067,
-        "lower_10_yen": 780790
+        "median_yen": 1467612,
+        "upper_90_yen": 2851173,
+        "lower_10_yen": 780610
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1950083,
-        "upper_90_yen": 4039365,
-        "lower_10_yen": 976598
+        "median_yen": 1949447,
+        "upper_90_yen": 4037858,
+        "lower_10_yen": 976327
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2546166,
-        "upper_90_yen": 5608086,
-        "lower_10_yen": 1203175
+        "median_yen": 2545194,
+        "upper_90_yen": 5605649,
+        "lower_10_yen": 1202783
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3283228,
-        "upper_90_yen": 7671944,
-        "lower_10_yen": 1466479
+        "median_yen": 3281785,
+        "upper_90_yen": 7668127,
+        "lower_10_yen": 1465927
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4194609,
-        "upper_90_yen": 10377649,
-        "lower_10_yen": 1773548
+        "median_yen": 4192517,
+        "upper_90_yen": 10371815,
+        "lower_10_yen": 1772787
       }
     ]
   },
   "seo": {
-    "seo_title": "日本特殊塗料(4619)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本特殊塗料(4619)を1株(2,600円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4619",
+    "seo_title": "日本特殊塗料(4619)の配当利回り4.99%と1株投資・リスク指標分析",
+    "meta_description": "日本特殊塗料(4619)の配当利回り4.99%、年間配当130.0円。最低投資額約2,604円での単元未満株積立データと月次VaRなどのリスク数値を解説。",
     "summary_points": [
-      "最小2,600円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.46%、幾何成長率は16.23%",
-      "新NISAで月1万円の配当金を得るには924株（約2,402,400円）が必要"
+      "1株約2,604円から投資可能な高配当化学株",
+      "配当利回り4.99%、1株配当130.0円",
+      "年率ボラティリティ27.46%、月次VaR(95%)は-7.90%"
     ],
-    "accumulation_strategy_analysis": "日本特殊塗料は単元未満株（S株・かぶミニ等）を利用することで1株（約2,600円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,194,609円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り5.0%）です。月次95%VaR（最大想定損失率）は-7.9%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "単元（100株）では約26万円が必要ですが、1株投資なら約2,604円から購入可能です。幾何平均成長率は16.23%と比較的高く、10年積立資産中央値は約419万円と試算されます。配当月1万円到達には924株（元本約241万円）の積み上げが試算基準となります。",
+    "dividend_and_risk_commentary": "配当利回りは4.99%と高水準ですが、年率ボラティリティ27.46%、月次VaR(95%)は-7.90%と価格変動の振れ幅がやや大きい傾向にあります。自動車産業等の需要動向や原油価格の変動が収益に与える影響を把握することが大切です。",
     "faqs": [
       {
-        "question": "日本特殊塗料は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,600円から購入可能です。"
+        "question": "日本特殊塗料は少額で投資できますか？",
+        "answer": "1株単位の取引に対応した証券会社であれば、約2,604円から投資できます。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約2,402,400円）が必要です。"
+        "question": "月1万円の配当金を得る目安は何株ですか？",
+        "answer": "年間配当130円に基づく試算では、924株（買付金額約241万円）の保有が目安です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-23",
-    "snapshot_price_yen": 2600.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-24",
+    "snapshot_price_yen": 2604.0
   }
 }
