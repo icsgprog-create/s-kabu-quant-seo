@@ -3,152 +3,152 @@
     "code": "2991",
     "name": "ランドネット",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 303.0,
-    "min_s_kabu_yen": 303,
-    "unit_lot_yen": 30300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 308.0,
+    "min_s_kabu_yen": 308,
+    "unit_lot_yen": 30800,
     "dps_yen": 11.1,
-    "dividend_yield_pct": 3.66,
-    "raw_annual_return_pct": 6.37,
-    "capped_annual_return_pct": 6.37,
-    "geometric_growth_pct": -1.95,
-    "annual_volatility_pct": 40.81,
+    "dividend_yield_pct": 3.6,
+    "raw_annual_return_pct": 5.69,
+    "capped_annual_return_pct": 5.69,
+    "geometric_growth_pct": -2.61,
+    "annual_volatility_pct": 40.75,
     "max_drawdown_pct": -62.38,
-    "monthly_var_95_pct": -12.6,
-    "sharpe_ratio": 0.02,
-    "quant_score": 38.9,
+    "monthly_var_95_pct": -12.63,
+    "sharpe_ratio": -0.0,
+    "quant_score": 38.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1082,
-        "nisa_required_capital_yen": 327846,
+        "nisa_required_capital_yen": 333256,
         "specific_required_shares": 1357,
-        "specific_required_capital_yen": 411171
+        "specific_required_capital_yen": 417956
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 5406,
-        "nisa_required_capital_yen": 1638018,
+        "nisa_required_capital_yen": 1665048,
         "specific_required_shares": 6784,
-        "specific_required_capital_yen": 2055552
+        "specific_required_capital_yen": 2089472
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 10811,
-        "nisa_required_capital_yen": 3275733,
+        "nisa_required_capital_yen": 3329788,
         "specific_required_shares": 13567,
-        "specific_required_capital_yen": 4110801
+        "specific_required_capital_yen": 4178636
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 32433,
-        "nisa_required_capital_yen": 9827199,
+        "nisa_required_capital_yen": 9989364,
         "specific_required_shares": 40701,
-        "specific_required_capital_yen": 12332403
+        "specific_required_capital_yen": 12535908
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 54055,
-        "nisa_required_capital_yen": 16378665,
+        "nisa_required_capital_yen": 16648940,
         "specific_required_shares": 67835,
-        "specific_required_capital_yen": 20554005
+        "specific_required_capital_yen": 20893180
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121119,
-        "upper_90_yen": 176184,
-        "lower_10_yen": 84329
+        "median_yen": 120645,
+        "upper_90_yen": 175364,
+        "lower_10_yen": 84060
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244327,
-        "upper_90_yen": 411861,
-        "lower_10_yen": 148981
+        "median_yen": 242490,
+        "upper_90_yen": 408197,
+        "lower_10_yen": 148061
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 369662,
-        "upper_90_yen": 700362,
-        "lower_10_yen": 203553
+        "median_yen": 365547,
+        "upper_90_yen": 691105,
+        "lower_10_yen": 201707
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 497159,
-        "upper_90_yen": 1041545,
-        "lower_10_yen": 251274
+        "median_yen": 489828,
+        "upper_90_yen": 1023206,
+        "lower_10_yen": 248290
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 626855,
-        "upper_90_yen": 1436942,
-        "lower_10_yen": 293869
+        "median_yen": 615344,
+        "upper_90_yen": 1405248,
+        "lower_10_yen": 289579
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 758790,
-        "upper_90_yen": 1888908,
-        "lower_10_yen": 332422
+        "median_yen": 742108,
+        "upper_90_yen": 1838744,
+        "lower_10_yen": 326685
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 893002,
-        "upper_90_yen": 2400325,
-        "lower_10_yen": 367674
+        "median_yen": 870133,
+        "upper_90_yen": 2325667,
+        "lower_10_yen": 360376
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1029529,
-        "upper_90_yen": 2974470,
-        "lower_10_yen": 400163
+        "median_yen": 999432,
+        "upper_90_yen": 2868315,
+        "lower_10_yen": 391207
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1168411,
-        "upper_90_yen": 3614958,
-        "lower_10_yen": 430299
+        "median_yen": 1130015,
+        "upper_90_yen": 3469244,
+        "lower_10_yen": 419602
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1309691,
-        "upper_90_yen": 4325707,
-        "lower_10_yen": 458398
+        "median_yen": 1261898,
+        "upper_90_yen": 4131224,
+        "lower_10_yen": 445892
       }
     ]
   },
   "seo": {
     "seo_title": "ランドネット(2991)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ランドネット(2991)を1株(303円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ランドネット(2991)を1株(308円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小303円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.81%、幾何成長率は-1.95%",
-      "新NISAで月1万円の配当金を得るには10,811株（約3,275,733円）が必要"
+      "最小308円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.75%、幾何成長率は-2.61%",
+      "新NISAで月1万円の配当金を得るには10,811株（約3,329,788円）が必要"
     ],
-    "accumulation_strategy_analysis": "ランドネットは単元未満株（S株・かぶミニ等）を利用することで1株（約303円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,309,691円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.1円（利回り3.66%）です。月次95%VaR（最大想定損失率）は-12.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ランドネットは単元未満株（S株・かぶミニ等）を利用することで1株（約308円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,261,898円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.1円（利回り3.6%）です。月次95%VaR（最大想定損失率）は-12.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ランドネットは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約303円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約308円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、10,811株（元本目安：約3,275,733円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、10,811株（元本目安：約3,329,788円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 303.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 308.0
   }
 }

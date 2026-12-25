@@ -3,18 +3,18 @@
     "code": "323A",
     "name": "フライヤー",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 282.0,
-    "min_s_kabu_yen": 282,
-    "unit_lot_yen": 28200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 262.0,
+    "min_s_kabu_yen": 262,
+    "unit_lot_yen": 26200,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -65.23,
+    "raw_annual_return_pct": -69.09,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -32.77,
-    "annual_volatility_pct": 59.61,
+    "geometric_growth_pct": -32.87,
+    "annual_volatility_pct": 59.78,
     "max_drawdown_pct": -75.9,
-    "monthly_var_95_pct": -28.21,
+    "monthly_var_95_pct": -28.2,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100931,
-        "upper_90_yen": 172459,
-        "lower_10_yen": 60726
+        "median_yen": 100880,
+        "upper_90_yen": 172624,
+        "lower_10_yen": 60617
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 173660,
-        "upper_90_yen": 358636,
-        "lower_10_yen": 89365
+        "median_yen": 173502,
+        "upper_90_yen": 359002,
+        "lower_10_yen": 89142
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 226067,
-        "upper_90_yen": 534718,
-        "lower_10_yen": 105038
+        "median_yen": 225782,
+        "upper_90_yen": 535234,
+        "lower_10_yen": 104725
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 263832,
-        "upper_90_yen": 692961,
-        "lower_10_yen": 114081
+        "median_yen": 263417,
+        "upper_90_yen": 693554,
+        "lower_10_yen": 113703
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 291044,
-        "upper_90_yen": 830989,
-        "lower_10_yen": 119461
+        "median_yen": 290510,
+        "upper_90_yen": 831587,
+        "lower_10_yen": 119035
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 310653,
-        "upper_90_yen": 948971,
-        "lower_10_yen": 122727
+        "median_yen": 310014,
+        "upper_90_yen": 949514,
+        "lower_10_yen": 122268
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 324783,
-        "upper_90_yen": 1048326,
-        "lower_10_yen": 124740
+        "median_yen": 324055,
+        "upper_90_yen": 1048768,
+        "lower_10_yen": 124258
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 334965,
-        "upper_90_yen": 1131033,
-        "lower_10_yen": 125995
+        "median_yen": 334163,
+        "upper_90_yen": 1131344,
+        "lower_10_yen": 125497
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 342302,
-        "upper_90_yen": 1199242,
-        "lower_10_yen": 126786
+        "median_yen": 341439,
+        "upper_90_yen": 1199403,
+        "lower_10_yen": 126276
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 347589,
-        "upper_90_yen": 1255062,
-        "lower_10_yen": 127287
+        "median_yen": 346677,
+        "upper_90_yen": 1255066,
+        "lower_10_yen": 126769
       }
     ]
   },
   "seo": {
     "seo_title": "フライヤー(323A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フライヤー(323A)を1株(282円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フライヤー(323A)を1株(262円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小282円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは59.61%、幾何成長率は-32.77%",
+      "最小262円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは59.78%、幾何成長率は-32.87%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "フライヤーは単元未満株（S株・かぶミニ等）を利用することで1株（約282円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は347,589円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-28.21%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フライヤーは単元未満株（S株・かぶミニ等）を利用することで1株（約262円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は346,677円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-28.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フライヤーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約282円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約262円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 282.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 262.0
   }
 }

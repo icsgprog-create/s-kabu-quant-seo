@@ -3,152 +3,152 @@
     "code": "3467",
     "name": "アグレ都市デザイン",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2800.0,
-    "min_s_kabu_yen": 2800,
-    "unit_lot_yen": 280000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2824.0,
+    "min_s_kabu_yen": 2824,
+    "unit_lot_yen": 282400,
     "dps_yen": 118.0,
-    "dividend_yield_pct": 4.21,
-    "raw_annual_return_pct": 17.19,
-    "capped_annual_return_pct": 17.19,
-    "geometric_growth_pct": 13.3,
-    "annual_volatility_pct": 27.86,
+    "dividend_yield_pct": 4.18,
+    "raw_annual_return_pct": 17.77,
+    "capped_annual_return_pct": 17.77,
+    "geometric_growth_pct": 13.89,
+    "annual_volatility_pct": 27.85,
     "max_drawdown_pct": -25.35,
     "monthly_var_95_pct": -9.41,
-    "sharpe_ratio": 0.59,
-    "quant_score": 70.7,
+    "sharpe_ratio": 0.61,
+    "quant_score": 70.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 102,
-        "nisa_required_capital_yen": 285600,
+        "nisa_required_capital_yen": 288048,
         "specific_required_shares": 128,
-        "specific_required_capital_yen": 358400
+        "specific_required_capital_yen": 361472
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 509,
-        "nisa_required_capital_yen": 1425200,
+        "nisa_required_capital_yen": 1437416,
         "specific_required_shares": 639,
-        "specific_required_capital_yen": 1789200
+        "specific_required_capital_yen": 1804536
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1017,
-        "nisa_required_capital_yen": 2847600,
+        "nisa_required_capital_yen": 2872008,
         "specific_required_shares": 1277,
-        "specific_required_capital_yen": 3575600
+        "specific_required_capital_yen": 3606248
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3051,
-        "nisa_required_capital_yen": 8542800,
+        "nisa_required_capital_yen": 8616024,
         "specific_required_shares": 3829,
-        "specific_required_capital_yen": 10721200
+        "specific_required_capital_yen": 10813096
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5085,
-        "nisa_required_capital_yen": 14238000,
+        "nisa_required_capital_yen": 14360040,
         "specific_required_shares": 6382,
-        "specific_required_capital_yen": 17869600
+        "specific_required_capital_yen": 18022768
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132112,
-        "upper_90_yen": 170992,
-        "lower_10_yen": 102672
+        "median_yen": 132516,
+        "upper_90_yen": 171512,
+        "lower_10_yen": 102986
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289518,
-        "upper_90_yen": 416466,
-        "lower_10_yen": 203781
+        "median_yen": 291272,
+        "upper_90_yen": 419053,
+        "lower_10_yen": 204978
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 477061,
-        "upper_90_yen": 748262,
-        "lower_10_yen": 309897
+        "median_yen": 481465,
+        "upper_90_yen": 755458,
+        "lower_10_yen": 312618
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 700512,
-        "upper_90_yen": 1186335,
-        "lower_10_yen": 423958
+        "median_yen": 709318,
+        "upper_90_yen": 1202034,
+        "lower_10_yen": 428961
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 966743,
-        "upper_90_yen": 1756815,
-        "lower_10_yen": 548276
+        "median_yen": 982291,
+        "upper_90_yen": 1786757,
+        "lower_10_yen": 556470
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1283948,
-        "upper_90_yen": 2492793,
-        "lower_10_yen": 685055
+        "median_yen": 1309316,
+        "upper_90_yen": 2545230,
+        "lower_10_yen": 697538
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1661885,
-        "upper_90_yen": 3435749,
-        "lower_10_yen": 836593
+        "median_yen": 1701097,
+        "upper_90_yen": 3522315,
+        "lower_10_yen": 854693
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2112182,
-        "upper_90_yen": 4637422,
-        "lower_10_yen": 1005390
+        "median_yen": 2170458,
+        "upper_90_yen": 4774288,
+        "lower_10_yen": 1030716
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2648692,
-        "upper_90_yen": 6162184,
-        "lower_10_yen": 1194227
+        "median_yen": 2732759,
+        "upper_90_yen": 6371562,
+        "lower_10_yen": 1228729
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3287923,
-        "upper_90_yen": 8089977,
-        "lower_10_yen": 1406246
+        "median_yen": 3406405,
+        "upper_90_yen": 8402082,
+        "lower_10_yen": 1452279
       }
     ]
   },
   "seo": {
     "seo_title": "アグレ都市デザイン(3467)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アグレ都市デザイン(3467)を1株(2,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アグレ都市デザイン(3467)を1株(2,824円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,800円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.86%、幾何成長率は13.3%",
-      "新NISAで月1万円の配当金を得るには1,017株（約2,847,600円）が必要"
+      "最小2,824円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.85%、幾何成長率は13.89%",
+      "新NISAで月1万円の配当金を得るには1,017株（約2,872,008円）が必要"
     ],
-    "accumulation_strategy_analysis": "アグレ都市デザインは単元未満株（S株・かぶミニ等）を利用することで1株（約2,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,287,923円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり118.0円（利回り4.21%）です。月次95%VaR（最大想定損失率）は-9.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アグレ都市デザインは単元未満株（S株・かぶミニ等）を利用することで1株（約2,824円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,406,405円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり118.0円（利回り4.18%）です。月次95%VaR（最大想定損失率）は-9.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アグレ都市デザインは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,800円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,824円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,017株（元本目安：約2,847,600円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,017株（元本目安：約2,872,008円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2800.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2824.0
   }
 }

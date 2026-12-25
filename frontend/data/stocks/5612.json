@@ -3,152 +3,152 @@
     "code": "5612",
     "name": "日本鋳鉄管",
     "sector": "鉄鋼",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1421.0,
-    "min_s_kabu_yen": 1421,
-    "unit_lot_yen": 142100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1416.0,
+    "min_s_kabu_yen": 1416,
+    "unit_lot_yen": 141600,
     "dps_yen": 25.0,
-    "dividend_yield_pct": 1.76,
-    "raw_annual_return_pct": 9.12,
-    "capped_annual_return_pct": 9.12,
-    "geometric_growth_pct": 0.32,
+    "dividend_yield_pct": 1.77,
+    "raw_annual_return_pct": 9.29,
+    "capped_annual_return_pct": 9.29,
+    "geometric_growth_pct": 0.49,
     "annual_volatility_pct": 41.95,
     "max_drawdown_pct": -52.23,
     "monthly_var_95_pct": -14.17,
     "sharpe_ratio": 0.03,
-    "quant_score": 22.8,
+    "quant_score": 22.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 682080,
+        "nisa_required_capital_yen": 679680,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 856863
+        "specific_required_capital_yen": 853848
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 3410400,
+        "nisa_required_capital_yen": 3398400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 4280052
+        "specific_required_capital_yen": 4264992
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 6820800,
+        "nisa_required_capital_yen": 6796800,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 8560104
+        "specific_required_capital_yen": 8529984
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 20462400,
+        "nisa_required_capital_yen": 20390400,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 25680312
+        "specific_required_capital_yen": 25589952
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 34104000,
+        "nisa_required_capital_yen": 33984000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 42799099
+        "specific_required_capital_yen": 42648504
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121363,
-        "upper_90_yen": 178464,
-        "lower_10_yen": 83648
+        "median_yen": 121478,
+        "upper_90_yen": 178638,
+        "lower_10_yen": 83725
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245281,
-        "upper_90_yen": 419892,
-        "lower_10_yen": 147503
+        "median_yen": 245729,
+        "upper_90_yen": 420711,
+        "lower_10_yen": 147753
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371806,
-        "upper_90_yen": 718071,
-        "lower_10_yen": 201318
+        "median_yen": 372816,
+        "upper_90_yen": 720202,
+        "lower_10_yen": 201809
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 500993,
-        "upper_90_yen": 1073509,
-        "lower_10_yen": 248352
+        "median_yen": 502803,
+        "upper_90_yen": 1077820,
+        "lower_10_yen": 249136
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 632899,
-        "upper_90_yen": 1488476,
-        "lower_10_yen": 290336
+        "median_yen": 635757,
+        "upper_90_yen": 1496055,
+        "lower_10_yen": 291457
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 767580,
-        "upper_90_yen": 1966139,
-        "lower_10_yen": 328352
+        "median_yen": 771746,
+        "upper_90_yen": 1978315,
+        "lower_10_yen": 329845
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 905096,
-        "upper_90_yen": 2510270,
-        "lower_10_yen": 363137
+        "median_yen": 910838,
+        "upper_90_yen": 2528634,
+        "lower_10_yen": 365032
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1045505,
-        "upper_90_yen": 3125119,
-        "lower_10_yen": 395227
+        "median_yen": 1053104,
+        "upper_90_yen": 3151554,
+        "lower_10_yen": 397550
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1188869,
-        "upper_90_yen": 3815355,
-        "lower_10_yen": 425025
+        "median_yen": 1198618,
+        "upper_90_yen": 3852065,
+        "lower_10_yen": 427798
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1335250,
-        "upper_90_yen": 4586044,
-        "lower_10_yen": 452845
+        "median_yen": 1347452,
+        "upper_90_yen": 4635584,
+        "lower_10_yen": 456088
       }
     ]
   },
   "seo": {
     "seo_title": "日本鋳鉄管(5612)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本鋳鉄管(5612)を1株(1,421円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本鋳鉄管(5612)を1株(1,416円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,421円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.95%、幾何成長率は0.32%",
-      "新NISAで月1万円の配当金を得るには4,800株（約6,820,800円）が必要"
+      "最小1,416円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.95%、幾何成長率は0.49%",
+      "新NISAで月1万円の配当金を得るには4,800株（約6,796,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本鋳鉄管は単元未満株（S株・かぶミニ等）を利用することで1株（約1,421円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,335,250円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り1.76%）です。月次95%VaR（最大想定損失率）は-14.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本鋳鉄管は単元未満株（S株・かぶミニ等）を利用することで1株（約1,416円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,347,452円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り1.77%）です。月次95%VaR（最大想定損失率）は-14.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本鋳鉄管は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,421円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,416円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約6,820,800円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約6,796,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1421.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1416.0
   }
 }

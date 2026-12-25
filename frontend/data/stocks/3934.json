@@ -3,152 +3,152 @@
     "code": "3934",
     "name": "ベネフィットジャパン",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2301.0,
-    "min_s_kabu_yen": 2301,
-    "unit_lot_yen": 230100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2348.0,
+    "min_s_kabu_yen": 2348,
+    "unit_lot_yen": 234800,
     "dps_yen": 85.0,
-    "dividend_yield_pct": 3.69,
-    "raw_annual_return_pct": 1.14,
-    "capped_annual_return_pct": 1.14,
-    "geometric_growth_pct": -4.16,
-    "annual_volatility_pct": 32.57,
+    "dividend_yield_pct": 3.62,
+    "raw_annual_return_pct": 1.6,
+    "capped_annual_return_pct": 1.6,
+    "geometric_growth_pct": -3.71,
+    "annual_volatility_pct": 32.58,
     "max_drawdown_pct": -61.16,
-    "monthly_var_95_pct": -13.78,
-    "sharpe_ratio": -0.05,
-    "quant_score": 45.9,
+    "monthly_var_95_pct": -13.62,
+    "sharpe_ratio": -0.03,
+    "quant_score": 45.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 142,
-        "nisa_required_capital_yen": 326742,
+        "nisa_required_capital_yen": 333416,
         "specific_required_shares": 178,
-        "specific_required_capital_yen": 409578
+        "specific_required_capital_yen": 417944
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 1624506,
+        "nisa_required_capital_yen": 1657688,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 2038686
+        "specific_required_capital_yen": 2080328
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1412,
-        "nisa_required_capital_yen": 3249012,
+        "nisa_required_capital_yen": 3315376,
         "specific_required_shares": 1772,
-        "specific_required_capital_yen": 4077372
+        "specific_required_capital_yen": 4160656
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4236,
-        "nisa_required_capital_yen": 9747036,
+        "nisa_required_capital_yen": 9946128,
         "specific_required_shares": 5316,
-        "specific_required_capital_yen": 12232116
+        "specific_required_capital_yen": 12481968
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 16242759,
+        "nisa_required_capital_yen": 16574532,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 20384559
+        "specific_required_capital_yen": 20800932
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119696,
-        "upper_90_yen": 161182,
-        "lower_10_yen": 89612
+        "median_yen": 119941,
+        "upper_90_yen": 161546,
+        "lower_10_yen": 89777
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 238833,
-        "upper_90_yen": 360988,
-        "lower_10_yen": 160818
+        "median_yen": 239774,
+        "upper_90_yen": 362570,
+        "lower_10_yen": 161381
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 357413,
-        "upper_90_yen": 591573,
-        "lower_10_yen": 221886
+        "median_yen": 359499,
+        "upper_90_yen": 595448,
+        "lower_10_yen": 223021
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 475439,
-        "upper_90_yen": 850420,
-        "lower_10_yen": 275758
+        "median_yen": 479115,
+        "upper_90_yen": 857869,
+        "lower_10_yen": 277600
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 592914,
-        "upper_90_yen": 1136326,
-        "lower_10_yen": 324065
+        "median_yen": 598623,
+        "upper_90_yen": 1148830,
+        "lower_10_yen": 326725
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 709840,
-        "upper_90_yen": 1448663,
-        "lower_10_yen": 367865
+        "median_yen": 718023,
+        "upper_90_yen": 1467904,
+        "lower_10_yen": 371435
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 826220,
-        "upper_90_yen": 1787124,
-        "lower_10_yen": 407905
+        "median_yen": 837315,
+        "upper_90_yen": 1814985,
+        "lower_10_yen": 412458
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 942056,
-        "upper_90_yen": 2151591,
-        "lower_10_yen": 444738
+        "median_yen": 956499,
+        "upper_90_yen": 2190159,
+        "lower_10_yen": 450338
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1057351,
-        "upper_90_yen": 2542078,
-        "lower_10_yen": 478794
+        "median_yen": 1075576,
+        "upper_90_yen": 2593650,
+        "lower_10_yen": 485495
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1172107,
-        "upper_90_yen": 2958687,
-        "lower_10_yen": 510416
+        "median_yen": 1194545,
+        "upper_90_yen": 3025773,
+        "lower_10_yen": 518261
       }
     ]
   },
   "seo": {
     "seo_title": "ベネフィットジャパン(3934)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ベネフィットジャパン(3934)を1株(2,301円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ベネフィットジャパン(3934)を1株(2,348円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,301円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.57%、幾何成長率は-4.16%",
-      "新NISAで月1万円の配当金を得るには1,412株（約3,249,012円）が必要"
+      "最小2,348円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.58%、幾何成長率は-3.71%",
+      "新NISAで月1万円の配当金を得るには1,412株（約3,315,376円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベネフィットジャパンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,301円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,172,107円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり85.0円（利回り3.69%）です。月次95%VaR（最大想定損失率）は-13.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ベネフィットジャパンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,348円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,194,545円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり85.0円（利回り3.62%）です。月次95%VaR（最大想定損失率）は-13.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ベネフィットジャパンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,301円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,348円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,412株（元本目安：約3,249,012円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,412株（元本目安：約3,315,376円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2301.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2348.0
   }
 }

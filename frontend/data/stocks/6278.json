@@ -3,152 +3,152 @@
     "code": "6278",
     "name": "ユニオンツール",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 10730.0,
-    "min_s_kabu_yen": 10730,
-    "unit_lot_yen": 1073000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 10450.0,
+    "min_s_kabu_yen": 10450,
+    "unit_lot_yen": 1045000,
     "dps_yen": 145.0,
-    "dividend_yield_pct": 1.35,
-    "raw_annual_return_pct": 22.68,
+    "dividend_yield_pct": 1.39,
+    "raw_annual_return_pct": 22.07,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 7.21,
-    "annual_volatility_pct": 50.57,
+    "annual_volatility_pct": 50.58,
     "max_drawdown_pct": -65.0,
     "monthly_var_95_pct": -22.5,
     "sharpe_ratio": 0.15,
-    "quant_score": 19.6,
+    "quant_score": 19.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 83,
-        "nisa_required_capital_yen": 890590,
+        "nisa_required_capital_yen": 867350,
         "specific_required_shares": 104,
-        "specific_required_capital_yen": 1115920
+        "specific_required_capital_yen": 1086800
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 414,
-        "nisa_required_capital_yen": 4442220,
+        "nisa_required_capital_yen": 4326300,
         "specific_required_shares": 520,
-        "specific_required_capital_yen": 5579600
+        "specific_required_capital_yen": 5434000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 828,
-        "nisa_required_capital_yen": 8884440,
+        "nisa_required_capital_yen": 8652600,
         "specific_required_shares": 1039,
-        "specific_required_capital_yen": 11148470
+        "specific_required_capital_yen": 10857550
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2483,
-        "nisa_required_capital_yen": 26642590,
+        "nisa_required_capital_yen": 25947350,
         "specific_required_shares": 3116,
-        "specific_required_capital_yen": 33434680
+        "specific_required_capital_yen": 32562200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4138,
-        "nisa_required_capital_yen": 44400740,
+        "nisa_required_capital_yen": 43242100,
         "specific_required_shares": 5193,
-        "specific_required_capital_yen": 55720890
+        "specific_required_capital_yen": 54266850
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125737,
-        "upper_90_yen": 200953,
-        "lower_10_yen": 80216
+        "median_yen": 125757,
+        "upper_90_yen": 201015,
+        "lower_10_yen": 80217
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262721,
-        "upper_90_yen": 507580,
-        "lower_10_yen": 141763
+        "median_yen": 262802,
+        "upper_90_yen": 507852,
+        "lower_10_yen": 141777
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 411956,
-        "upper_90_yen": 927540,
-        "lower_10_yen": 194977
+        "median_yen": 412146,
+        "upper_90_yen": 928249,
+        "lower_10_yen": 195014
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 574538,
-        "upper_90_yen": 1478792,
-        "lower_10_yen": 243046
+        "median_yen": 574894,
+        "upper_90_yen": 1480263,
+        "lower_10_yen": 243115
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 751661,
-        "upper_90_yen": 2184526,
-        "lower_10_yen": 287585
+        "median_yen": 752250,
+        "upper_90_yen": 2187208,
+        "lower_10_yen": 287694
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 944626,
-        "upper_90_yen": 3072810,
-        "lower_10_yen": 329569
+        "median_yen": 945523,
+        "upper_90_yen": 3077309,
+        "lower_10_yen": 329727
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1154850,
-        "upper_90_yen": 4176932,
-        "lower_10_yen": 369649
+        "median_yen": 1156144,
+        "upper_90_yen": 4184051,
+        "lower_10_yen": 369863
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1383876,
-        "upper_90_yen": 5536033,
-        "lower_10_yen": 408287
+        "median_yen": 1385668,
+        "upper_90_yen": 5546816,
+        "lower_10_yen": 408565
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1633386,
-        "upper_90_yen": 7195904,
-        "lower_10_yen": 445831
+        "median_yen": 1635792,
+        "upper_90_yen": 7211697,
+        "lower_10_yen": 446181
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1905211,
-        "upper_90_yen": 9209953,
-        "lower_10_yen": 482552
+        "median_yen": 1908366,
+        "upper_90_yen": 9232469,
+        "lower_10_yen": 482981
       }
     ]
   },
   "seo": {
     "seo_title": "ユニオンツール(6278)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ユニオンツール(6278)を1株(10,730円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ユニオンツール(6278)を1株(10,450円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小10,730円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.57%、幾何成長率は7.21%",
-      "新NISAで月1万円の配当金を得るには828株（約8,884,440円）が必要"
+      "最小10,450円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは50.58%、幾何成長率は7.21%",
+      "新NISAで月1万円の配当金を得るには828株（約8,652,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユニオンツールは単元未満株（S株・かぶミニ等）を利用することで1株（約10,730円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,905,211円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり145.0円（利回り1.35%）です。月次95%VaR（最大想定損失率）は-22.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ユニオンツールは単元未満株（S株・かぶミニ等）を利用することで1株（約10,450円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,908,366円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり145.0円（利回り1.39%）です。月次95%VaR（最大想定損失率）は-22.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ユニオンツールは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約10,730円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約10,450円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、828株（元本目安：約8,884,440円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、828株（元本目安：約8,652,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 10730.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 10450.0
   }
 }

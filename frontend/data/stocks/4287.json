@@ -3,152 +3,152 @@
     "code": "4287",
     "name": "ジャストプランニング",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 506.0,
-    "min_s_kabu_yen": 506,
-    "unit_lot_yen": 50600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 503.0,
+    "min_s_kabu_yen": 503,
+    "unit_lot_yen": 50300,
     "dps_yen": 11.0,
-    "dividend_yield_pct": 2.17,
-    "raw_annual_return_pct": 10.57,
-    "capped_annual_return_pct": 10.57,
-    "geometric_growth_pct": 7.04,
+    "dividend_yield_pct": 2.19,
+    "raw_annual_return_pct": 10.69,
+    "capped_annual_return_pct": 10.69,
+    "geometric_growth_pct": 7.16,
     "annual_volatility_pct": 26.56,
     "max_drawdown_pct": -26.46,
     "monthly_var_95_pct": -8.57,
     "sharpe_ratio": 0.31,
-    "quant_score": 48.6,
+    "quant_score": 48.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 552046,
+        "nisa_required_capital_yen": 548773,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 693220
+        "specific_required_capital_yen": 689110
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 2760230,
+        "nisa_required_capital_yen": 2743865,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 3464076
+        "specific_required_capital_yen": 3443538
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 5520460,
+        "nisa_required_capital_yen": 5487730,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 6927646
+        "specific_required_capital_yen": 6886573
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 32728,
-        "nisa_required_capital_yen": 16560368,
+        "nisa_required_capital_yen": 16462184,
         "specific_required_shares": 41071,
-        "specific_required_capital_yen": 20781926
+        "specific_required_capital_yen": 20658713
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 54546,
-        "nisa_required_capital_yen": 27600276,
+        "nisa_required_capital_yen": 27436638,
         "specific_required_shares": 68452,
-        "specific_required_capital_yen": 34636712
+        "specific_required_capital_yen": 34431356
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126186,
-        "upper_90_yen": 161067,
-        "lower_10_yen": 99389
+        "median_yen": 126279,
+        "upper_90_yen": 161184,
+        "lower_10_yen": 99464
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 264551,
-        "upper_90_yen": 372199,
-        "lower_10_yen": 190210
+        "median_yen": 264933,
+        "upper_90_yen": 372745,
+        "lower_10_yen": 190479
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 416271,
-        "upper_90_yen": 633351,
-        "lower_10_yen": 278438
+        "median_yen": 417174,
+        "upper_90_yen": 634774,
+        "lower_10_yen": 279016
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 582636,
-        "upper_90_yen": 949194,
-        "lower_10_yen": 366127
+        "median_yen": 584335,
+        "upper_90_yen": 952099,
+        "lower_10_yen": 367133
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 765059,
-        "upper_90_yen": 1326183,
-        "lower_10_yen": 454447
+        "median_yen": 767877,
+        "upper_90_yen": 1331360,
+        "lower_10_yen": 456005
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 965089,
-        "upper_90_yen": 1772146,
-        "lower_10_yen": 544207
+        "median_yen": 969406,
+        "upper_90_yen": 1780609,
+        "lower_10_yen": 546447
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1184427,
-        "upper_90_yen": 2296234,
-        "lower_10_yen": 636036
+        "median_yen": 1190683,
+        "upper_90_yen": 2309264,
+        "lower_10_yen": 639101
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1424936,
-        "upper_90_yen": 2908986,
-        "lower_10_yen": 730467
+        "median_yen": 1433646,
+        "upper_90_yen": 2928179,
+        "lower_10_yen": 734509
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1688659,
-        "upper_90_yen": 3622447,
-        "lower_10_yen": 827977
+        "median_yen": 1700418,
+        "upper_90_yen": 3649779,
+        "lower_10_yen": 833161
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1977836,
-        "upper_90_yen": 4450332,
-        "lower_10_yen": 929011
+        "median_yen": 1993333,
+        "upper_90_yen": 4488226,
+        "lower_10_yen": 935518
       }
     ]
   },
   "seo": {
     "seo_title": "ジャストプランニング(4287)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジャストプランニング(4287)を1株(506円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ジャストプランニング(4287)を1株(503円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小506円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.56%、幾何成長率は7.04%",
-      "新NISAで月1万円の配当金を得るには10,910株（約5,520,460円）が必要"
+      "最小503円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.56%、幾何成長率は7.16%",
+      "新NISAで月1万円の配当金を得るには10,910株（約5,487,730円）が必要"
     ],
-    "accumulation_strategy_analysis": "ジャストプランニングは単元未満株（S株・かぶミニ等）を利用することで1株（約506円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,977,836円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.0円（利回り2.17%）です。月次95%VaR（最大想定損失率）は-8.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ジャストプランニングは単元未満株（S株・かぶミニ等）を利用することで1株（約503円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,993,333円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.0円（利回り2.19%）です。月次95%VaR（最大想定損失率）は-8.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ジャストプランニングは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約506円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約503円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、10,910株（元本目安：約5,520,460円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、10,910株（元本目安：約5,487,730円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 506.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 503.0
   }
 }

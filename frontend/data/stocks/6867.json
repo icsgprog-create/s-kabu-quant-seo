@@ -3,152 +3,152 @@
     "code": "6867",
     "name": "リーダー電子",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 353.0,
-    "min_s_kabu_yen": 353,
-    "unit_lot_yen": 35300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 365.0,
+    "min_s_kabu_yen": 365,
+    "unit_lot_yen": 36500,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 4.25,
-    "raw_annual_return_pct": -7.61,
-    "capped_annual_return_pct": -7.61,
-    "geometric_growth_pct": -14.63,
-    "annual_volatility_pct": 37.49,
+    "dividend_yield_pct": 4.11,
+    "raw_annual_return_pct": -7.01,
+    "capped_annual_return_pct": -7.01,
+    "geometric_growth_pct": -14.04,
+    "annual_volatility_pct": 37.52,
     "max_drawdown_pct": -53.42,
     "monthly_var_95_pct": -13.76,
-    "sharpe_ratio": -0.3,
-    "quant_score": 41.5,
+    "sharpe_ratio": -0.29,
+    "quant_score": 40.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 282400,
+        "nisa_required_capital_yen": 292000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 354412
+        "specific_required_capital_yen": 366460
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 1412000,
+        "nisa_required_capital_yen": 1460000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 1772060
+        "specific_required_capital_yen": 1832300
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 2824000,
+        "nisa_required_capital_yen": 2920000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 3544120
+        "specific_required_capital_yen": 3664600
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 8472000,
+        "nisa_required_capital_yen": 8760000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 10632007
+        "specific_required_capital_yen": 10993435
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 14120000,
+        "nisa_required_capital_yen": 14600000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 17719894
+        "specific_required_capital_yen": 18322270
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113486,
-        "upper_90_yen": 159490,
-        "lower_10_yen": 81631
+        "median_yen": 113760,
+        "upper_90_yen": 159940,
+        "lower_10_yen": 81796
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 215778,
-        "upper_90_yen": 344714,
-        "lower_10_yen": 138301
+        "median_yen": 216764,
+        "upper_90_yen": 346555,
+        "lower_10_yen": 138829
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 307979,
-        "upper_90_yen": 542715,
-        "lower_10_yen": 181317
+        "median_yen": 310027,
+        "upper_90_yen": 546972,
+        "lower_10_yen": 182311
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 391085,
-        "upper_90_yen": 747719,
-        "lower_10_yen": 215052
+        "median_yen": 394471,
+        "upper_90_yen": 755439,
+        "lower_10_yen": 216563
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 465993,
-        "upper_90_yen": 956045,
-        "lower_10_yen": 242015
+        "median_yen": 470930,
+        "upper_90_yen": 968262,
+        "lower_10_yen": 244061
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 533512,
-        "upper_90_yen": 1165076,
-        "lower_10_yen": 263843
+        "median_yen": 540159,
+        "upper_90_yen": 1182792,
+        "lower_10_yen": 266421
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 594370,
-        "upper_90_yen": 1372865,
-        "lower_10_yen": 281681
+        "median_yen": 602842,
+        "upper_90_yen": 1397030,
+        "lower_10_yen": 284774
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 649225,
-        "upper_90_yen": 1577926,
-        "lower_10_yen": 296364
+        "median_yen": 659598,
+        "upper_90_yen": 1609428,
+        "lower_10_yen": 299950
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 698669,
-        "upper_90_yen": 1779116,
-        "lower_10_yen": 308522
+        "median_yen": 710987,
+        "upper_90_yen": 1818774,
+        "lower_10_yen": 312572
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 743236,
-        "upper_90_yen": 1975553,
-        "lower_10_yen": 318638
+        "median_yen": 757516,
+        "upper_90_yen": 2024114,
+        "lower_10_yen": 323120
       }
     ]
   },
   "seo": {
     "seo_title": "リーダー電子(6867)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "リーダー電子(6867)を1株(353円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "リーダー電子(6867)を1株(365円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小353円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.49%、幾何成長率は-14.63%",
-      "新NISAで月1万円の配当金を得るには8,000株（約2,824,000円）が必要"
+      "最小365円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.52%、幾何成長率は-14.04%",
+      "新NISAで月1万円の配当金を得るには8,000株（約2,920,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "リーダー電子は単元未満株（S株・かぶミニ等）を利用することで1株（約353円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は743,236円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り4.25%）です。月次95%VaR（最大想定損失率）は-13.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "リーダー電子は単元未満株（S株・かぶミニ等）を利用することで1株（約365円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は757,516円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り4.11%）です。月次95%VaR（最大想定損失率）は-13.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "リーダー電子は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約353円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約365円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約2,824,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約2,920,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 353.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 365.0
   }
 }

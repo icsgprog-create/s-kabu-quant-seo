@@ -3,20 +3,20 @@
     "code": "1446",
     "name": "キャンディル",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 546.0,
     "min_s_kabu_yen": 546,
     "unit_lot_yen": 54600,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.83,
-    "raw_annual_return_pct": 3.36,
-    "capped_annual_return_pct": 3.36,
-    "geometric_growth_pct": 1.89,
-    "annual_volatility_pct": 17.14,
+    "raw_annual_return_pct": 3.9,
+    "capped_annual_return_pct": 3.9,
+    "geometric_growth_pct": 2.43,
+    "annual_volatility_pct": 17.1,
     "max_drawdown_pct": -22.0,
     "monthly_var_95_pct": -9.87,
-    "sharpe_ratio": 0.16,
-    "quant_score": 51.5,
+    "sharpe_ratio": 0.19,
+    "quant_score": 52.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122452,
-        "upper_90_yen": 143151,
-        "lower_10_yen": 104981
+        "median_yen": 122814,
+        "upper_90_yen": 143530,
+        "lower_10_yen": 105323
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249551,
-        "upper_90_yen": 310004,
-        "lower_10_yen": 201861
+        "median_yen": 250981,
+        "upper_90_yen": 311679,
+        "lower_10_yen": 203078
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 381472,
-        "upper_90_yen": 497220,
-        "lower_10_yen": 294855
+        "median_yen": 384733,
+        "upper_90_yen": 501337,
+        "lower_10_yen": 297441
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 518398,
-        "upper_90_yen": 704244,
-        "lower_10_yen": 385444
+        "median_yen": 524314,
+        "upper_90_yen": 712166,
+        "lower_10_yen": 389878
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 660520,
-        "upper_90_yen": 931226,
-        "lower_10_yen": 474452
+        "median_yen": 669978,
+        "upper_90_yen": 944543,
+        "lower_10_yen": 481206
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 808034,
-        "upper_90_yen": 1178653,
-        "lower_10_yen": 562415
+        "median_yen": 821990,
+        "upper_90_yen": 1199195,
+        "lower_10_yen": 571964
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 961146,
-        "upper_90_yen": 1447217,
-        "lower_10_yen": 649719
+        "median_yen": 980627,
+        "upper_90_yen": 1477074,
+        "lower_10_yen": 662542
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1120067,
-        "upper_90_yen": 1737762,
-        "lower_10_yen": 736656
+        "median_yen": 1146177,
+        "upper_90_yen": 1779296,
+        "lower_10_yen": 753238
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1285017,
-        "upper_90_yen": 2051247,
-        "lower_10_yen": 823461
+        "median_yen": 1318942,
+        "upper_90_yen": 2107120,
+        "lower_10_yen": 844296
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1456227,
-        "upper_90_yen": 2388738,
-        "lower_10_yen": 910325
+        "median_yen": 1499236,
+        "upper_90_yen": 2461933,
+        "lower_10_yen": 935920
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "キャンディル(1446)を1株(546円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小546円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.14%、幾何成長率は1.89%",
+      "過去5年の年率ボラティリティは17.1%、幾何成長率は2.43%",
       "新NISAで月1万円の配当金を得るには12,000株（約6,552,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "キャンディルは単元未満株（S株・かぶミニ等）を利用することで1株（約546円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,456,227円となっています。",
+    "accumulation_strategy_analysis": "キャンディルは単元未満株（S株・かぶミニ等）を利用することで1株（約546円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,499,236円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.83%）です。月次95%VaR（最大想定損失率）は-9.87%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 546.0
   }
 }

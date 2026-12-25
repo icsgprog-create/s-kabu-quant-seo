@@ -3,20 +3,20 @@
     "code": "4486",
     "name": "ユナイトアンドグロウ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 719.0,
     "min_s_kabu_yen": 719,
     "unit_lot_yen": 71900,
     "dps_yen": 13.0,
     "dividend_yield_pct": 1.81,
-    "raw_annual_return_pct": -1.12,
-    "capped_annual_return_pct": -1.12,
-    "geometric_growth_pct": -8.17,
-    "annual_volatility_pct": 37.53,
+    "raw_annual_return_pct": -0.57,
+    "capped_annual_return_pct": -0.57,
+    "geometric_growth_pct": -7.6,
+    "annual_volatility_pct": 37.51,
     "max_drawdown_pct": -44.89,
-    "monthly_var_95_pct": -14.99,
-    "sharpe_ratio": -0.2,
-    "quant_score": 22.0,
+    "monthly_var_95_pct": -14.92,
+    "sharpe_ratio": -0.18,
+    "quant_score": 22.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115957,
-        "upper_90_yen": 163221,
-        "lower_10_yen": 83275
+        "median_yen": 116308,
+        "upper_90_yen": 163711,
+        "lower_10_yen": 83528
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 224770,
-        "upper_90_yen": 360524,
-        "lower_10_yen": 143476
+        "median_yen": 226067,
+        "upper_90_yen": 362682,
+        "lower_10_yen": 144266
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 326879,
-        "upper_90_yen": 580117,
-        "lower_10_yen": 191046
+        "median_yen": 329645,
+        "upper_90_yen": 585358,
+        "lower_10_yen": 192537
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 422698,
-        "upper_90_yen": 816842,
-        "lower_10_yen": 229883
+        "median_yen": 427392,
+        "upper_90_yen": 826740,
+        "lower_10_yen": 232173
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 512614,
-        "upper_90_yen": 1067310,
-        "lower_10_yen": 262197
+        "median_yen": 519635,
+        "upper_90_yen": 1083560,
+        "lower_10_yen": 265339
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 596991,
-        "upper_90_yen": 1328978,
-        "lower_10_yen": 289428
+        "median_yen": 606684,
+        "upper_90_yen": 1353362,
+        "lower_10_yen": 293449
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 676169,
-        "upper_90_yen": 1599804,
-        "lower_10_yen": 312593
+        "median_yen": 688831,
+        "upper_90_yen": 1634169,
+        "lower_10_yen": 317498
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 750470,
-        "upper_90_yen": 1878083,
-        "lower_10_yen": 332444
+        "median_yen": 766354,
+        "upper_90_yen": 1924316,
+        "lower_10_yen": 338224
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 820193,
-        "upper_90_yen": 2162350,
-        "lower_10_yen": 349555
+        "median_yen": 839511,
+        "upper_90_yen": 2222367,
+        "lower_10_yen": 356190
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 885621,
-        "upper_90_yen": 2451332,
-        "lower_10_yen": 364376
+        "median_yen": 908549,
+        "upper_90_yen": 2527059,
+        "lower_10_yen": 371841
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ユナイトアンドグロウ(4486)を1株(719円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小719円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.53%、幾何成長率は-8.17%",
+      "過去5年の年率ボラティリティは37.51%、幾何成長率は-7.6%",
       "新NISAで月1万円の配当金を得るには9,231株（約6,637,089円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユナイトアンドグロウは単元未満株（S株・かぶミニ等）を利用することで1株（約719円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は885,621円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り1.81%）です。月次95%VaR（最大想定損失率）は-14.99%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ユナイトアンドグロウは単元未満株（S株・かぶミニ等）を利用することで1株（約719円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は908,549円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り1.81%）です。月次95%VaR（最大想定損失率）は-14.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ユナイトアンドグロウは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 719.0
   }
 }

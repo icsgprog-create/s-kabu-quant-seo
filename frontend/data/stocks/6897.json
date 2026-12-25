@@ -3,152 +3,152 @@
     "code": "6897",
     "name": "ツインバード",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 527.0,
-    "min_s_kabu_yen": 527,
-    "unit_lot_yen": 52700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 538.0,
+    "min_s_kabu_yen": 538,
+    "unit_lot_yen": 53800,
     "dps_yen": 13.0,
-    "dividend_yield_pct": 2.47,
-    "raw_annual_return_pct": -4.03,
-    "capped_annual_return_pct": -4.03,
-    "geometric_growth_pct": -7.79,
-    "annual_volatility_pct": 27.43,
+    "dividend_yield_pct": 2.42,
+    "raw_annual_return_pct": -2.74,
+    "capped_annual_return_pct": -2.74,
+    "geometric_growth_pct": -6.49,
+    "annual_volatility_pct": 27.38,
     "max_drawdown_pct": -46.47,
     "monthly_var_95_pct": -10.88,
-    "sharpe_ratio": -0.23,
+    "sharpe_ratio": -0.19,
     "quant_score": 37.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 486948,
+        "nisa_required_capital_yen": 497112,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 610793
+        "specific_required_capital_yen": 623542
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 2432632,
+        "nisa_required_capital_yen": 2483408,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 3052911
+        "specific_required_capital_yen": 3116634
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 4864737,
+        "nisa_required_capital_yen": 4966278,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 6105295
+        "specific_required_capital_yen": 6232730
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 27693,
-        "nisa_required_capital_yen": 14594211,
+        "nisa_required_capital_yen": 14898834,
         "specific_required_shares": 34753,
-        "specific_required_capital_yen": 18314831
+        "specific_required_capital_yen": 18697114
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 46154,
-        "nisa_required_capital_yen": 24323158,
+        "nisa_required_capital_yen": 24830852,
         "specific_required_shares": 57921,
-        "specific_required_capital_yen": 30524367
+        "specific_required_capital_yen": 31161498
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 116604,
-        "upper_90_yen": 149583,
-        "lower_10_yen": 91423
+        "median_yen": 117388,
+        "upper_90_yen": 150556,
+        "lower_10_yen": 92054
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 227166,
-        "upper_90_yen": 320358,
-        "lower_10_yen": 163123
+        "median_yen": 230087,
+        "upper_90_yen": 324515,
+        "lower_10_yen": 165190
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 331999,
-        "upper_90_yen": 503808,
-        "lower_10_yen": 223091
+        "median_yen": 338286,
+        "upper_90_yen": 513675,
+        "lower_10_yen": 227141
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 431399,
-        "upper_90_yen": 696317,
-        "lower_10_yen": 274453
+        "median_yen": 442163,
+        "upper_90_yen": 714622,
+        "lower_10_yen": 280878
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 525649,
-        "upper_90_yen": 895590,
-        "lower_10_yen": 319055
+        "median_yen": 541891,
+        "upper_90_yen": 925198,
+        "lower_10_yen": 328136
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 615014,
-        "upper_90_yen": 1099958,
-        "lower_10_yen": 358150
+        "median_yen": 637637,
+        "upper_90_yen": 1143830,
+        "lower_10_yen": 370085
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 699749,
-        "upper_90_yen": 1308125,
-        "lower_10_yen": 392655
+        "median_yen": 729558,
+        "upper_90_yen": 1369284,
+        "lower_10_yen": 407578
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 780092,
-        "upper_90_yen": 1519038,
-        "lower_10_yen": 423271
+        "median_yen": 817809,
+        "upper_90_yen": 1600545,
+        "lower_10_yen": 441266
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 856273,
-        "upper_90_yen": 1731821,
-        "lower_10_yen": 450553
+        "median_yen": 902534,
+        "upper_90_yen": 1836752,
+        "lower_10_yen": 471665
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 928505,
-        "upper_90_yen": 1945734,
-        "lower_10_yen": 474950
+        "median_yen": 983876,
+        "upper_90_yen": 2077159,
+        "lower_10_yen": 499195
       }
     ]
   },
   "seo": {
     "seo_title": "ツインバード(6897)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ツインバード(6897)を1株(527円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ツインバード(6897)を1株(538円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小527円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.43%、幾何成長率は-7.79%",
-      "新NISAで月1万円の配当金を得るには9,231株（約4,864,737円）が必要"
+      "最小538円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.38%、幾何成長率は-6.49%",
+      "新NISAで月1万円の配当金を得るには9,231株（約4,966,278円）が必要"
     ],
-    "accumulation_strategy_analysis": "ツインバードは単元未満株（S株・かぶミニ等）を利用することで1株（約527円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は928,505円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り2.47%）です。月次95%VaR（最大想定損失率）は-10.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ツインバードは単元未満株（S株・かぶミニ等）を利用することで1株（約538円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は983,876円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり13.0円（利回り2.42%）です。月次95%VaR（最大想定損失率）は-10.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ツインバードは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約527円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約538円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約4,864,737円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,231株（元本目安：約4,966,278円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 527.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 538.0
   }
 }

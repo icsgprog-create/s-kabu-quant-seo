@@ -3,152 +3,153 @@
     "code": "1764",
     "name": "工藤建設",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2560.0,
-    "min_s_kabu_yen": 2560,
-    "unit_lot_yen": 256000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2594.0,
+    "min_s_kabu_yen": 2594,
+    "unit_lot_yen": 259400,
     "dps_yen": 127.0,
-    "dividend_yield_pct": 4.96,
-    "raw_annual_return_pct": 7.51,
-    "capped_annual_return_pct": 7.51,
-    "geometric_growth_pct": 4.72,
+    "dividend_yield_pct": 4.9,
+    "raw_annual_return_pct": 7.98,
+    "capped_annual_return_pct": 7.98,
+    "geometric_growth_pct": 5.19,
     "annual_volatility_pct": 23.63,
     "max_drawdown_pct": -31.24,
     "monthly_var_95_pct": -8.95,
-    "sharpe_ratio": 0.37,
+    "sharpe_ratio": 0.38,
     "quant_score": 75.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 95,
-        "nisa_required_capital_yen": 243200,
+        "nisa_required_capital_yen": 246430,
         "specific_required_shares": 119,
-        "specific_required_capital_yen": 304640
+        "specific_required_capital_yen": 308686
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 473,
-        "nisa_required_capital_yen": 1210880,
+        "nisa_required_capital_yen": 1226962,
         "specific_required_shares": 593,
-        "specific_required_capital_yen": 1518080
+        "specific_required_capital_yen": 1538242
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 945,
-        "nisa_required_capital_yen": 2419200,
+        "nisa_required_capital_yen": 2451330,
         "specific_required_shares": 1186,
-        "specific_required_capital_yen": 3036160
+        "specific_required_capital_yen": 3076484
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2835,
-        "nisa_required_capital_yen": 7257600,
+        "nisa_required_capital_yen": 7353990,
         "specific_required_shares": 3558,
-        "specific_required_capital_yen": 9108480
+        "specific_required_capital_yen": 9229452
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4725,
-        "nisa_required_capital_yen": 12096000,
+        "nisa_required_capital_yen": 12256650,
         "specific_required_shares": 5929,
-        "specific_required_capital_yen": 15178240
+        "specific_required_capital_yen": 15379826
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126508,
-        "upper_90_yen": 157156,
-        "lower_10_yen": 102269
+        "median_yen": 126790,
+        "upper_90_yen": 157522,
+        "lower_10_yen": 102487
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 265872,
-        "upper_90_yen": 360108,
-        "lower_10_yen": 198088
+        "median_yen": 267033,
+        "upper_90_yen": 361769,
+        "lower_10_yen": 198903
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 419399,
-        "upper_90_yen": 608980,
-        "lower_10_yen": 292868
+        "median_yen": 422155,
+        "upper_90_yen": 613247,
+        "lower_10_yen": 294660
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 588528,
-        "upper_90_yen": 908119,
-        "lower_10_yen": 388542
+        "median_yen": 593736,
+        "upper_90_yen": 916748,
+        "lower_10_yen": 391714
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 774844,
-        "upper_90_yen": 1263488,
-        "lower_10_yen": 486267
+        "median_yen": 783521,
+        "upper_90_yen": 1278765,
+        "lower_10_yen": 491249
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 980094,
-        "upper_90_yen": 1682307,
-        "lower_10_yen": 586888
+        "median_yen": 993442,
+        "upper_90_yen": 1707154,
+        "lower_10_yen": 594151
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1206203,
-        "upper_90_yen": 2173017,
-        "lower_10_yen": 691104
+        "median_yen": 1225636,
+        "upper_90_yen": 2211118,
+        "lower_10_yen": 701162
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1455290,
-        "upper_90_yen": 2745343,
-        "lower_10_yen": 799539
+        "median_yen": 1482466,
+        "upper_90_yen": 2801293,
+        "lower_10_yen": 812956
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1729689,
-        "upper_90_yen": 3410411,
-        "lower_10_yen": 912778
+        "median_yen": 1766545,
+        "upper_90_yen": 3489893,
+        "lower_10_yen": 930177
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2031975,
-        "upper_90_yen": 4180901,
-        "lower_10_yen": 1031397
+        "median_yen": 2080764,
+        "upper_90_yen": 4290887,
+        "lower_10_yen": 1053466
       }
     ]
   },
   "seo": {
-    "seo_title": "工藤建設(1764)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "工藤建設(1764)を1株(2,560円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1764",
+    "seo_title": "工藤建設(1764)の配当利回り4.90%と1株積立シミュレーション分析",
+    "meta_description": "工藤建設(1764)の配当利回り4.90%、DPS127.0円の定量データ。1株2,594円の新NISA単元未満株投資や月次VaR-8.95%などのリスク指標を中立的に解説。",
     "summary_points": [
-      "最小2,560円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.63%、幾何成長率は4.72%",
-      "新NISAで月1万円の配当金を得るには945株（約2,419,200円）が必要"
+      "配当利回り4.90%と高水準、1株配当は127.0円",
+      "単元未満株により1株約2,594円から積立投資が可能",
+      "月次VaR95%は-8.95%と短期間での下落振れ幅に注意が必要"
     ],
-    "accumulation_strategy_analysis": "工藤建設は単元未満株（S株・かぶミニ等）を利用することで1株（約2,560円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,031,975円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり127.0円（利回り4.96%）です。月次95%VaR（最大想定損失率）は-8.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "工藤建設の1株購入価格は約2,594円です。幾何平均成長率は5.19%で推移しており、月1万円を10年間積み立てた場合の想定評価額中央値は約208.1万円（累計購入元本約245.1万円・945株）となります。建設・土木セクター特有の業績波に対応するため、単元未満株による時間分散買い付けが有効な手法の一つとなります。",
+    "dividend_and_risk_commentary": "配当利回りは4.90%とグループ内でも上位の高利回りを誇り、DPSは127.0円です。年率ボラティリティは23.63%、月次VaRは-8.95%となっており、月間で約9%程度下落する統計的リスクが存在します。資材価格や受注環境の変動に伴う配当方針の変更に注意が求められます。",
     "faqs": [
       {
-        "question": "工藤建設は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,560円から購入可能です。"
+        "question": "工藤建設の配当利回りと配当額は？",
+        "answer": "配当利回りは約4.90%で、1株あたりの配当金は127.0円となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、945株（元本目安：約2,419,200円）が必要です。"
+        "question": "新NISAで1株から買付可能ですか？",
+        "answer": "単元未満株を取り扱う証券会社を利用すれば、約2,594円から新NISA成長投資枠で買付可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2560.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2594.0
   }
 }

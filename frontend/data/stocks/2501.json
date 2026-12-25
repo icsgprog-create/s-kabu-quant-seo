@@ -3,152 +3,152 @@
     "code": "2501",
     "name": "サッポロビール",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2091.5,
-    "min_s_kabu_yen": 2092,
-    "unit_lot_yen": 209150,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2089.0,
+    "min_s_kabu_yen": 2089,
+    "unit_lot_yen": 208900,
     "dps_yen": 38.0,
     "dividend_yield_pct": 1.82,
-    "raw_annual_return_pct": 32.0,
+    "raw_annual_return_pct": 32.26,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.29,
-    "annual_volatility_pct": 30.7,
+    "annual_volatility_pct": 30.69,
     "max_drawdown_pct": -30.53,
     "monthly_var_95_pct": -10.35,
     "sharpe_ratio": 0.52,
-    "quant_score": 46.9,
+    "quant_score": 47.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 316,
-        "nisa_required_capital_yen": 660914,
+        "nisa_required_capital_yen": 660124,
         "specific_required_shares": 397,
-        "specific_required_capital_yen": 830326
+        "specific_required_capital_yen": 829333
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1579,
-        "nisa_required_capital_yen": 3302478,
+        "nisa_required_capital_yen": 3298531,
         "specific_required_shares": 1982,
-        "specific_required_capital_yen": 4145353
+        "specific_required_capital_yen": 4140398
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3158,
-        "nisa_required_capital_yen": 6604957,
+        "nisa_required_capital_yen": 6597062,
         "specific_required_shares": 3963,
-        "specific_required_capital_yen": 8288614
+        "specific_required_capital_yen": 8278707
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9474,
-        "nisa_required_capital_yen": 19814871,
+        "nisa_required_capital_yen": 19791186,
         "specific_required_shares": 11889,
-        "specific_required_capital_yen": 24865844
+        "specific_required_capital_yen": 24836121
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15790,
-        "nisa_required_capital_yen": 33024785,
+        "nisa_required_capital_yen": 32985310,
         "specific_required_shares": 19815,
-        "specific_required_capital_yen": 41443072
+        "specific_required_capital_yen": 41393535
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131808,
-        "upper_90_yen": 175178,
-        "lower_10_yen": 99883
+        "median_yen": 131812,
+        "upper_90_yen": 175170,
+        "lower_10_yen": 99892
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288205,
-        "upper_90_yen": 430378,
-        "lower_10_yen": 195930
+        "median_yen": 288219,
+        "upper_90_yen": 430356,
+        "lower_10_yen": 195958
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 473775,
-        "upper_90_yen": 778327,
-        "lower_10_yen": 295025
+        "median_yen": 473811,
+        "upper_90_yen": 778291,
+        "lower_10_yen": 295080
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 693962,
-        "upper_90_yen": 1240635,
-        "lower_10_yen": 399990
+        "median_yen": 694033,
+        "upper_90_yen": 1240588,
+        "lower_10_yen": 400081
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 955222,
-        "upper_90_yen": 1845638,
-        "lower_10_yen": 512891
+        "median_yen": 955348,
+        "upper_90_yen": 1845589,
+        "lower_10_yen": 513028
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1265219,
-        "upper_90_yen": 2629252,
-        "lower_10_yen": 635595
+        "median_yen": 1265422,
+        "upper_90_yen": 2629219,
+        "lower_10_yen": 635792
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1633042,
-        "upper_90_yen": 3636516,
-        "lower_10_yen": 769979
+        "median_yen": 1633355,
+        "upper_90_yen": 3636529,
+        "lower_10_yen": 770250
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2069480,
-        "upper_90_yen": 4923627,
-        "lower_10_yen": 918031
+        "median_yen": 2069942,
+        "upper_90_yen": 4923732,
+        "lower_10_yen": 918392
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2587330,
-        "upper_90_yen": 6560511,
-        "lower_10_yen": 1081921
+        "median_yen": 2587993,
+        "upper_90_yen": 6560780,
+        "lower_10_yen": 1082393
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3201782,
-        "upper_90_yen": 8634012,
-        "lower_10_yen": 1264066
+        "median_yen": 3202710,
+        "upper_90_yen": 8634549,
+        "lower_10_yen": 1264672
       }
     ]
   },
   "seo": {
     "seo_title": "サッポロビール(2501)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サッポロビール(2501)を1株(2,092円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サッポロビール(2501)を1株(2,089円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,092円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.7%、幾何成長率は15.29%",
-      "新NISAで月1万円の配当金を得るには3,158株（約6,604,957円）が必要"
+      "最小2,089円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.69%、幾何成長率は15.29%",
+      "新NISAで月1万円の配当金を得るには3,158株（約6,597,062円）が必要"
     ],
-    "accumulation_strategy_analysis": "サッポロビールは単元未満株（S株・かぶミニ等）を利用することで1株（約2,092円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,201,782円となっています。",
+    "accumulation_strategy_analysis": "サッポロビールは単元未満株（S株・かぶミニ等）を利用することで1株（約2,089円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,202,710円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり38.0円（利回り1.82%）です。月次95%VaR（最大想定損失率）は-10.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サッポロビールは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,092円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,089円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約6,604,957円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約6,597,062円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2091.5
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2089.0
   }
 }

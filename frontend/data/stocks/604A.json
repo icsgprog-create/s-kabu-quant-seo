@@ -3,152 +3,152 @@
     "code": "604A",
     "name": "ビーエイブル",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1095.0,
-    "min_s_kabu_yen": 1095,
-    "unit_lot_yen": 109500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1001.0,
+    "min_s_kabu_yen": 1001,
+    "unit_lot_yen": 100100,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 1.83,
-    "raw_annual_return_pct": -41.71,
+    "dividend_yield_pct": 2.0,
+    "raw_annual_return_pct": -63.28,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -59.22,
-    "annual_volatility_pct": 94.04,
+    "geometric_growth_pct": -59.72,
+    "annual_volatility_pct": 94.57,
     "max_drawdown_pct": -50.0,
-    "monthly_var_95_pct": -36.28,
+    "monthly_var_95_pct": -36.24,
     "sharpe_ratio": -0.62,
-    "quant_score": 14.6,
+    "quant_score": 16.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 657000,
+        "nisa_required_capital_yen": 600600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 824535
+        "specific_required_capital_yen": 753753
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 3285000,
+        "nisa_required_capital_yen": 3003000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 4122675
+        "specific_required_capital_yen": 3768765
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 6570000,
+        "nisa_required_capital_yen": 6006000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 8245350
+        "specific_required_capital_yen": 7537530
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 19710000,
+        "nisa_required_capital_yen": 18018000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 24734955
+        "specific_required_capital_yen": 22611589
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 32850000,
+        "nisa_required_capital_yen": 30030000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 41225655
+        "specific_required_capital_yen": 37686649
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 89141,
-        "upper_90_yen": 206322,
-        "lower_10_yen": 41271
+        "median_yen": 88995,
+        "upper_90_yen": 206956,
+        "lower_10_yen": 41042
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 139356,
-        "upper_90_yen": 426132,
-        "lower_10_yen": 52971
+        "median_yen": 138962,
+        "upper_90_yen": 427502,
+        "lower_10_yen": 52591
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 167643,
-        "upper_90_yen": 616437,
-        "lower_10_yen": 57225
+        "median_yen": 167016,
+        "upper_90_yen": 618278,
+        "lower_10_yen": 56765
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 183578,
-        "upper_90_yen": 768412,
-        "lower_10_yen": 58910
+        "median_yen": 182767,
+        "upper_90_yen": 770427,
+        "lower_10_yen": 58410
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 192554,
-        "upper_90_yen": 884176,
-        "lower_10_yen": 59611
+        "median_yen": 191610,
+        "upper_90_yen": 886138,
+        "lower_10_yen": 59090
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 197611,
-        "upper_90_yen": 969577,
-        "lower_10_yen": 59912
+        "median_yen": 196576,
+        "upper_90_yen": 971348,
+        "lower_10_yen": 59381
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 200459,
-        "upper_90_yen": 1031110,
-        "lower_10_yen": 60044
+        "median_yen": 199364,
+        "upper_90_yen": 1032626,
+        "lower_10_yen": 59509
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 202064,
-        "upper_90_yen": 1074643,
-        "lower_10_yen": 60104
+        "median_yen": 200929,
+        "upper_90_yen": 1075891,
+        "lower_10_yen": 59566
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 202968,
-        "upper_90_yen": 1104990,
-        "lower_10_yen": 60131
+        "median_yen": 201808,
+        "upper_90_yen": 1105987,
+        "lower_10_yen": 59591
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 203477,
-        "upper_90_yen": 1125888,
-        "lower_10_yen": 60143
+        "median_yen": 202301,
+        "upper_90_yen": 1126669,
+        "lower_10_yen": 59603
       }
     ]
   },
   "seo": {
     "seo_title": "ビーエイブル(604A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ビーエイブル(604A)を1株(1,095円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ビーエイブル(604A)を1株(1,001円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,095円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは94.04%、幾何成長率は-59.22%",
-      "新NISAで月1万円の配当金を得るには6,000株（約6,570,000円）が必要"
+      "最小1,001円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは94.57%、幾何成長率は-59.72%",
+      "新NISAで月1万円の配当金を得るには6,000株（約6,006,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ビーエイブルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,095円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は203,477円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.83%）です。月次95%VaR（最大想定損失率）は-36.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ビーエイブルは単元未満株（S株・かぶミニ等）を利用することで1株（約1,001円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は202,301円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り2.0%）です。月次95%VaR（最大想定損失率）は-36.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ビーエイブルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,095円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,001円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,570,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約6,006,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1095.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1001.0
   }
 }

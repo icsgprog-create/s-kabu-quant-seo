@@ -3,152 +3,152 @@
     "code": "3048",
     "name": "ビックカメラ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1721.0,
-    "min_s_kabu_yen": 1721,
-    "unit_lot_yen": 172100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1703.0,
+    "min_s_kabu_yen": 1703,
+    "unit_lot_yen": 170300,
     "dps_yen": 48.0,
-    "dividend_yield_pct": 2.79,
-    "raw_annual_return_pct": 13.82,
-    "capped_annual_return_pct": 13.82,
-    "geometric_growth_pct": 10.75,
-    "annual_volatility_pct": 24.78,
+    "dividend_yield_pct": 2.82,
+    "raw_annual_return_pct": 13.91,
+    "capped_annual_return_pct": 13.91,
+    "geometric_growth_pct": 10.84,
+    "annual_volatility_pct": 24.77,
     "max_drawdown_pct": -21.31,
     "monthly_var_95_pct": -7.43,
     "sharpe_ratio": 0.51,
-    "quant_score": 60.2,
+    "quant_score": 60.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 250,
-        "nisa_required_capital_yen": 430250,
+        "nisa_required_capital_yen": 425750,
         "specific_required_shares": 314,
-        "specific_required_capital_yen": 540394
+        "specific_required_capital_yen": 534742
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1250,
-        "nisa_required_capital_yen": 2151250,
+        "nisa_required_capital_yen": 2128750,
         "specific_required_shares": 1569,
-        "specific_required_capital_yen": 2700249
+        "specific_required_capital_yen": 2672007
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 4302500,
+        "nisa_required_capital_yen": 4257500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 5400498
+        "specific_required_capital_yen": 5344014
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 12907500,
+        "nisa_required_capital_yen": 12772500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 16199773
+        "specific_required_capital_yen": 16030339
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12500,
-        "nisa_required_capital_yen": 21512500,
+        "nisa_required_capital_yen": 21287500,
         "specific_required_shares": 15687,
-        "specific_required_capital_yen": 26997327
+        "specific_required_capital_yen": 26714961
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129231,
-        "upper_90_yen": 162381,
-        "lower_10_yen": 103327
+        "median_yen": 129314,
+        "upper_90_yen": 162481,
+        "lower_10_yen": 103395
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277202,
-        "upper_90_yen": 381944,
-        "lower_10_yen": 203187
+        "median_yen": 277551,
+        "upper_90_yen": 382426,
+        "lower_10_yen": 203440
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 446631,
-        "upper_90_yen": 663226,
-        "lower_10_yen": 305325
+        "median_yen": 447481,
+        "upper_90_yen": 664517,
+        "lower_10_yen": 305890
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 640629,
-        "upper_90_yen": 1016113,
-        "lower_10_yen": 412038
+        "median_yen": 642278,
+        "upper_90_yen": 1018821,
+        "lower_10_yen": 413053
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 862759,
-        "upper_90_yen": 1453432,
-        "lower_10_yen": 524917
+        "median_yen": 865582,
+        "upper_90_yen": 1458400,
+        "lower_10_yen": 526542
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1117101,
-        "upper_90_yen": 1990884,
-        "lower_10_yen": 645326
+        "median_yen": 1121563,
+        "upper_90_yen": 1999246,
+        "lower_10_yen": 647743
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1408325,
-        "upper_90_yen": 2647349,
-        "lower_10_yen": 774563
+        "median_yen": 1415005,
+        "upper_90_yen": 2660612,
+        "lower_10_yen": 777982
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1741781,
-        "upper_90_yen": 3445356,
-        "lower_10_yen": 913939
+        "median_yen": 1751388,
+        "upper_90_yen": 3465501,
+        "lower_10_yen": 918604
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2123593,
-        "upper_90_yen": 4411699,
-        "lower_10_yen": 1064833
+        "median_yen": 2136997,
+        "upper_90_yen": 4441294,
+        "lower_10_yen": 1071024
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2560772,
-        "upper_90_yen": 5578156,
-        "lower_10_yen": 1228720
+        "median_yen": 2579036,
+        "upper_90_yen": 5620512,
+        "lower_10_yen": 1236762
       }
     ]
   },
   "seo": {
     "seo_title": "ビックカメラ(3048)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ビックカメラ(3048)を1株(1,721円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ビックカメラ(3048)を1株(1,703円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,721円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.78%、幾何成長率は10.75%",
-      "新NISAで月1万円の配当金を得るには2,500株（約4,302,500円）が必要"
+      "最小1,703円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.77%、幾何成長率は10.84%",
+      "新NISAで月1万円の配当金を得るには2,500株（約4,257,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "ビックカメラは単元未満株（S株・かぶミニ等）を利用することで1株（約1,721円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,560,772円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り2.79%）です。月次95%VaR（最大想定損失率）は-7.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ビックカメラは単元未満株（S株・かぶミニ等）を利用することで1株（約1,703円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,579,036円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り2.82%）です。月次95%VaR（最大想定損失率）は-7.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ビックカメラは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,721円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,703円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約4,302,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約4,257,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1721.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1703.0
   }
 }

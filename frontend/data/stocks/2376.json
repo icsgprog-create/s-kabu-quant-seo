@@ -3,152 +3,152 @@
     "code": "2376",
     "name": "サイネックス",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 720.0,
-    "min_s_kabu_yen": 720,
-    "unit_lot_yen": 72000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 717.0,
+    "min_s_kabu_yen": 717,
+    "unit_lot_yen": 71700,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 2.08,
-    "raw_annual_return_pct": 5.74,
-    "capped_annual_return_pct": 5.74,
-    "geometric_growth_pct": -0.14,
+    "dividend_yield_pct": 2.09,
+    "raw_annual_return_pct": 5.56,
+    "capped_annual_return_pct": 5.56,
+    "geometric_growth_pct": -0.32,
     "annual_volatility_pct": 34.29,
     "max_drawdown_pct": -41.12,
     "monthly_var_95_pct": -9.07,
-    "sharpe_ratio": 0.03,
-    "quant_score": 33.1,
+    "sharpe_ratio": 0.02,
+    "quant_score": 33.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 576000,
+        "nisa_required_capital_yen": 573600,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 722880
+        "specific_required_capital_yen": 719868
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 2880000,
+        "nisa_required_capital_yen": 2868000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 3614400
+        "specific_required_capital_yen": 3599340
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 5760000,
+        "nisa_required_capital_yen": 5736000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 7228800
+        "specific_required_capital_yen": 7198680
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 17280000,
+        "nisa_required_capital_yen": 17208000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 21685680
+        "specific_required_capital_yen": 21595323
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 28800000,
+        "nisa_required_capital_yen": 28680000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 36142560
+        "specific_required_capital_yen": 35991966
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121274,
-        "upper_90_yen": 166043,
-        "lower_10_yen": 89375
+        "median_yen": 121159,
+        "upper_90_yen": 165877,
+        "lower_10_yen": 89294
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244934,
-        "upper_90_yen": 379281,
-        "lower_10_yen": 161276
+        "median_yen": 244483,
+        "upper_90_yen": 378530,
+        "lower_10_yen": 161002
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371025,
-        "upper_90_yen": 633338,
-        "lower_10_yen": 223956
+        "median_yen": 370011,
+        "upper_90_yen": 631447,
+        "lower_10_yen": 223403
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 499596,
-        "upper_90_yen": 927358,
-        "lower_10_yen": 280241
+        "median_yen": 497783,
+        "upper_90_yen": 923635,
+        "lower_10_yen": 279340
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 630695,
-        "upper_90_yen": 1261882,
-        "lower_10_yen": 331664
+        "median_yen": 627838,
+        "upper_90_yen": 1255490,
+        "lower_10_yen": 330355
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 764372,
-        "upper_90_yen": 1638111,
-        "lower_10_yen": 379195
+        "median_yen": 760218,
+        "upper_90_yen": 1628061,
+        "lower_10_yen": 377425
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 900678,
-        "upper_90_yen": 2057651,
-        "lower_10_yen": 423507
+        "median_yen": 894964,
+        "upper_90_yen": 2042793,
+        "lower_10_yen": 421231
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1039665,
-        "upper_90_yen": 2522401,
-        "lower_10_yen": 465094
+        "median_yen": 1032119,
+        "upper_90_yen": 2501409,
+        "lower_10_yen": 462270
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1181385,
-        "upper_90_yen": 3034492,
-        "lower_10_yen": 504333
+        "median_yen": 1171724,
+        "upper_90_yen": 3005853,
+        "lower_10_yen": 500924
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1325892,
-        "upper_90_yen": 3596255,
-        "lower_10_yen": 541521
+        "median_yen": 1313825,
+        "upper_90_yen": 3558256,
+        "lower_10_yen": 537494
       }
     ]
   },
   "seo": {
     "seo_title": "サイネックス(2376)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サイネックス(2376)を1株(720円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サイネックス(2376)を1株(717円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小720円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.29%、幾何成長率は-0.14%",
-      "新NISAで月1万円の配当金を得るには8,000株（約5,760,000円）が必要"
+      "最小717円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.29%、幾何成長率は-0.32%",
+      "新NISAで月1万円の配当金を得るには8,000株（約5,736,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サイネックスは単元未満株（S株・かぶミニ等）を利用することで1株（約720円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,325,892円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.08%）です。月次95%VaR（最大想定損失率）は-9.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サイネックスは単元未満株（S株・かぶミニ等）を利用することで1株（約717円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,313,825円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.09%）です。月次95%VaR（最大想定損失率）は-9.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サイネックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約720円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約717円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約5,760,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約5,736,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 720.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 717.0
   }
 }

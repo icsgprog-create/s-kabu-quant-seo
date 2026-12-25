@@ -3,152 +3,152 @@
     "code": "4245",
     "name": "ダイキアクシス",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 772.0,
-    "min_s_kabu_yen": 772,
-    "unit_lot_yen": 77200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 767.0,
+    "min_s_kabu_yen": 767,
+    "unit_lot_yen": 76700,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 3.11,
-    "raw_annual_return_pct": 2.49,
-    "capped_annual_return_pct": 2.49,
-    "geometric_growth_pct": 0.63,
-    "annual_volatility_pct": 19.28,
+    "dividend_yield_pct": 3.13,
+    "raw_annual_return_pct": 1.61,
+    "capped_annual_return_pct": 1.61,
+    "geometric_growth_pct": -0.24,
+    "annual_volatility_pct": 19.21,
     "max_drawdown_pct": -23.29,
-    "monthly_var_95_pct": -6.78,
-    "sharpe_ratio": 0.14,
-    "quant_score": 59.1,
+    "monthly_var_95_pct": -6.77,
+    "sharpe_ratio": 0.1,
+    "quant_score": 58.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 386000,
+        "nisa_required_capital_yen": 383500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 484816
+        "specific_required_capital_yen": 481676
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 1930000,
+        "nisa_required_capital_yen": 1917500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 2422536
+        "specific_required_capital_yen": 2406846
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 3860000,
+        "nisa_required_capital_yen": 3835000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 4844300
+        "specific_required_capital_yen": 4812925
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 11580000,
+        "nisa_required_capital_yen": 11505000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 14532900
+        "specific_required_capital_yen": 14438775
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 19300000,
+        "nisa_required_capital_yen": 19175000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 24220728
+        "specific_required_capital_yen": 24063858
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122461,
-        "upper_90_yen": 146008,
-        "lower_10_yen": 103003
+        "median_yen": 121896,
+        "upper_90_yen": 145222,
+        "lower_10_yen": 102606
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249586,
-        "upper_90_yen": 318681,
-        "lower_10_yen": 196673
+        "median_yen": 247365,
+        "upper_90_yen": 315442,
+        "lower_10_yen": 195166
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 381552,
-        "upper_90_yen": 514347,
-        "lower_10_yen": 285721
+        "median_yen": 376511,
+        "upper_90_yen": 506640,
+        "lower_10_yen": 282441
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 518543,
-        "upper_90_yen": 732463,
-        "lower_10_yen": 371792
+        "median_yen": 509442,
+        "upper_90_yen": 717919,
+        "lower_10_yen": 366107
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 660752,
-        "upper_90_yen": 973281,
-        "lower_10_yen": 455793
+        "median_yen": 646268,
+        "upper_90_yen": 949166,
+        "lower_10_yen": 447088
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 808376,
-        "upper_90_yen": 1237438,
-        "lower_10_yen": 538311
+        "median_yen": 787104,
+        "upper_90_yen": 1200630,
+        "lower_10_yen": 525983
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 961622,
-        "upper_90_yen": 1525809,
-        "lower_10_yen": 619764
+        "median_yen": 932067,
+        "upper_90_yen": 1472775,
+        "lower_10_yen": 603215
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1120704,
-        "upper_90_yen": 1839444,
-        "lower_10_yen": 700468
+        "median_yen": 1081279,
+        "upper_90_yen": 1766209,
+        "lower_10_yen": 679102
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1285843,
-        "upper_90_yen": 2179531,
-        "lower_10_yen": 780668
+        "median_yen": 1234863,
+        "upper_90_yen": 2081653,
+        "lower_10_yen": 753890
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1457272,
-        "upper_90_yen": 2547386,
-        "lower_10_yen": 860569
+        "median_yen": 1392948,
+        "upper_90_yen": 2419918,
+        "lower_10_yen": 827780
       }
     ]
   },
   "seo": {
     "seo_title": "ダイキアクシス(4245)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ダイキアクシス(4245)を1株(772円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ダイキアクシス(4245)を1株(767円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小772円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.28%、幾何成長率は0.63%",
-      "新NISAで月1万円の配当金を得るには5,000株（約3,860,000円）が必要"
+      "最小767円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは19.21%、幾何成長率は-0.24%",
+      "新NISAで月1万円の配当金を得るには5,000株（約3,835,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ダイキアクシスは単元未満株（S株・かぶミニ等）を利用することで1株（約772円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,457,272円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り3.11%）です。月次95%VaR（最大想定損失率）は-6.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ダイキアクシスは単元未満株（S株・かぶミニ等）を利用することで1株（約767円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,392,948円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り3.13%）です。月次95%VaR（最大想定損失率）は-6.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ダイキアクシスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約772円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約767円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約3,860,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約3,835,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 772.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 767.0
   }
 }

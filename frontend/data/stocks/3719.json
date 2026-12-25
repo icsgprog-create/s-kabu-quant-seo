@@ -3,16 +3,16 @@
     "code": "3719",
     "name": "ＡＩストーム",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 50.0,
-    "min_s_kabu_yen": 50,
-    "unit_lot_yen": 5000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 48.0,
+    "min_s_kabu_yen": 48,
+    "unit_lot_yen": 4800,
     "dps_yen": 3.0,
-    "dividend_yield_pct": 6.0,
-    "raw_annual_return_pct": -20.29,
+    "dividend_yield_pct": 6.25,
+    "raw_annual_return_pct": -20.68,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -34.1,
-    "annual_volatility_pct": 61.81,
+    "geometric_growth_pct": -34.12,
+    "annual_volatility_pct": 61.83,
     "max_drawdown_pct": -90.67,
     "monthly_var_95_pct": -28.77,
     "sharpe_ratio": -0.47,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 200000,
+        "nisa_required_capital_yen": 192000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 251000
+        "specific_required_capital_yen": 240960
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 1000000,
+        "nisa_required_capital_yen": 960000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 1254950
+        "specific_required_capital_yen": 1204752
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 2000000,
+        "nisa_required_capital_yen": 1920000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 2509900
+        "specific_required_capital_yen": 2409504
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 6000000,
+        "nisa_required_capital_yen": 5760000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 7529650
+        "specific_required_capital_yen": 7228464
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 200000,
-        "nisa_required_capital_yen": 10000000,
+        "nisa_required_capital_yen": 9600000,
         "specific_required_shares": 250989,
-        "specific_required_capital_yen": 12549450
+        "specific_required_capital_yen": 12047472
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103392,
-        "upper_90_yen": 180686,
-        "lower_10_yen": 60945
+        "median_yen": 103520,
+        "upper_90_yen": 180962,
+        "lower_10_yen": 61004
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 181453,
-        "upper_90_yen": 387849,
-        "lower_10_yen": 90613
+        "median_yen": 181864,
+        "upper_90_yen": 388951,
+        "lower_10_yen": 90768
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 240389,
-        "upper_90_yen": 595135,
-        "lower_10_yen": 107456
+        "median_yen": 241154,
+        "upper_90_yen": 597575,
+        "lower_10_yen": 107706
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 284885,
-        "upper_90_yen": 791878,
-        "lower_10_yen": 117556
+        "median_yen": 286026,
+        "upper_90_yen": 796074,
+        "lower_10_yen": 117886
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 318480,
-        "upper_90_yen": 972936,
-        "lower_10_yen": 123808
+        "median_yen": 319984,
+        "upper_90_yen": 979193,
+        "lower_10_yen": 124202
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 343844,
-        "upper_90_yen": 1136100,
-        "lower_10_yen": 127760
+        "median_yen": 345684,
+        "upper_90_yen": 1144617,
+        "lower_10_yen": 128204
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 362994,
-        "upper_90_yen": 1280889,
-        "lower_10_yen": 130297
+        "median_yen": 365134,
+        "upper_90_yen": 1291768,
+        "lower_10_yen": 130779
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 377452,
-        "upper_90_yen": 1407839,
-        "lower_10_yen": 131947
+        "median_yen": 379853,
+        "upper_90_yen": 1421103,
+        "lower_10_yen": 132458
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 388367,
-        "upper_90_yen": 1518080,
-        "lower_10_yen": 133029
+        "median_yen": 390993,
+        "upper_90_yen": 1533687,
+        "lower_10_yen": 133561
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 396609,
-        "upper_90_yen": 1613047,
-        "lower_10_yen": 133746
+        "median_yen": 399423,
+        "upper_90_yen": 1630909,
+        "lower_10_yen": 134293
       }
     ]
   },
   "seo": {
     "seo_title": "ＡＩストーム(3719)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＡＩストーム(3719)を1株(50円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＡＩストーム(3719)を1株(48円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小50円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは61.81%、幾何成長率は-34.1%",
-      "新NISAで月1万円の配当金を得るには40,000株（約2,000,000円）が必要"
+      "最小48円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは61.83%、幾何成長率は-34.12%",
+      "新NISAで月1万円の配当金を得るには40,000株（約1,920,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＡＩストームは単元未満株（S株・かぶミニ等）を利用することで1株（約50円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は396,609円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り6.0%）です。月次95%VaR（最大想定損失率）は-28.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＡＩストームは単元未満株（S株・かぶミニ等）を利用することで1株（約48円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は399,423円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り6.25%）です。月次95%VaR（最大想定損失率）は-28.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＡＩストームは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約50円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約48円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約2,000,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約1,920,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 50.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 48.0
   }
 }

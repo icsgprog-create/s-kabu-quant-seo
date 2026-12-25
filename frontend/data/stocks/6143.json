@@ -3,152 +3,152 @@
     "code": "6143",
     "name": "ソディック",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1485.0,
-    "min_s_kabu_yen": 1485,
-    "unit_lot_yen": 148500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1444.0,
+    "min_s_kabu_yen": 1444,
+    "unit_lot_yen": 144400,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 2.36,
-    "raw_annual_return_pct": 15.49,
-    "capped_annual_return_pct": 15.49,
-    "geometric_growth_pct": 8.91,
-    "annual_volatility_pct": 36.27,
+    "dividend_yield_pct": 2.42,
+    "raw_annual_return_pct": 15.03,
+    "capped_annual_return_pct": 15.03,
+    "geometric_growth_pct": 8.44,
+    "annual_volatility_pct": 36.29,
     "max_drawdown_pct": -42.24,
     "monthly_var_95_pct": -13.47,
-    "sharpe_ratio": 0.28,
-    "quant_score": 39.7,
+    "sharpe_ratio": 0.27,
+    "quant_score": 39.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 509355,
+        "nisa_required_capital_yen": 495292,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 640035
+        "specific_required_capital_yen": 622364
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2546775,
+        "nisa_required_capital_yen": 2476460,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 3195720
+        "specific_required_capital_yen": 3107488
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 5092065,
+        "nisa_required_capital_yen": 4951476,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 6389955
+        "specific_required_capital_yen": 6213532
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 15274710,
+        "nisa_required_capital_yen": 14852984,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 19168380
+        "specific_required_capital_yen": 18639152
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 25457355,
+        "nisa_required_capital_yen": 24754492,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 31948290
+        "specific_required_capital_yen": 31066216
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127620,
-        "upper_90_yen": 178440,
-        "lower_10_yen": 92187
+        "median_yen": 127336,
+        "upper_90_yen": 178059,
+        "lower_10_yen": 91975
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270463,
-        "upper_90_yen": 433015,
-        "lower_10_yen": 172573
+        "median_yen": 269285,
+        "upper_90_yen": 431114,
+        "lower_10_yen": 171836
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 430344,
-        "upper_90_yen": 768838,
-        "lower_10_yen": 248825
+        "median_yen": 427525,
+        "upper_90_yen": 763622,
+        "lower_10_yen": 247275
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 609296,
-        "upper_90_yen": 1198506,
-        "lower_10_yen": 323452
+        "median_yen": 603925,
+        "upper_90_yen": 1187367,
+        "lower_10_yen": 320801
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 809595,
-        "upper_90_yen": 1738461,
-        "lower_10_yen": 397826
+        "median_yen": 800569,
+        "upper_90_yen": 1717770,
+        "lower_10_yen": 393778
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1033785,
-        "upper_90_yen": 2408785,
-        "lower_10_yen": 472867
+        "median_yen": 1019781,
+        "upper_90_yen": 2373619,
+        "lower_10_yen": 467107
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1284718,
-        "upper_90_yen": 3233500,
-        "lower_10_yen": 549270
+        "median_yen": 1264151,
+        "upper_90_yen": 3177315,
+        "lower_10_yen": 541460
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1565582,
-        "upper_90_yen": 4241095,
-        "lower_10_yen": 627606
+        "median_yen": 1536565,
+        "upper_90_yen": 4155320,
+        "lower_10_yen": 617384
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1879948,
-        "upper_90_yen": 5465206,
-        "lower_10_yen": 708382
+        "median_yen": 1840242,
+        "upper_90_yen": 5338744,
+        "lower_10_yen": 695351
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2231813,
-        "upper_90_yen": 6945427,
-        "lower_10_yen": 792063
+        "median_yen": 2178770,
+        "upper_90_yen": 6764058,
+        "lower_10_yen": 775793
       }
     ]
   },
   "seo": {
     "seo_title": "ソディック(6143)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ソディック(6143)を1株(1,485円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ソディック(6143)を1株(1,444円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,485円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.27%、幾何成長率は8.91%",
-      "新NISAで月1万円の配当金を得るには3,429株（約5,092,065円）が必要"
+      "最小1,444円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.29%、幾何成長率は8.44%",
+      "新NISAで月1万円の配当金を得るには3,429株（約4,951,476円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソディックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,485円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,231,813円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り2.36%）です。月次95%VaR（最大想定損失率）は-13.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ソディックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,444円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,178,770円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り2.42%）です。月次95%VaR（最大想定損失率）は-13.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ソディックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,485円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,444円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約5,092,065円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約4,951,476円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1485.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1444.0
   }
 }

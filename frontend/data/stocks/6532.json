@@ -3,152 +3,152 @@
     "code": "6532",
     "name": "ベイカレント",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 15355.0,
-    "min_s_kabu_yen": 15355,
-    "unit_lot_yen": 1535500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 15650.0,
+    "min_s_kabu_yen": 15650,
+    "unit_lot_yen": 1565000,
     "dps_yen": 115.0,
-    "dividend_yield_pct": 0.75,
-    "raw_annual_return_pct": 25.82,
+    "dividend_yield_pct": 0.73,
+    "raw_annual_return_pct": 26.41,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 7.37,
-    "annual_volatility_pct": 50.25,
+    "annual_volatility_pct": 50.26,
     "max_drawdown_pct": -57.45,
     "monthly_var_95_pct": -20.28,
     "sharpe_ratio": 0.14,
-    "quant_score": 14.5,
+    "quant_score": 14.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 105,
-        "nisa_required_capital_yen": 1612275,
+        "nisa_required_capital_yen": 1643250,
         "specific_required_shares": 131,
-        "specific_required_capital_yen": 2011505
+        "specific_required_capital_yen": 2050150
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 8015310,
+        "nisa_required_capital_yen": 8169300,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 10057525
+        "specific_required_capital_yen": 10250750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1044,
-        "nisa_required_capital_yen": 16030620,
+        "nisa_required_capital_yen": 16338600,
         "specific_required_shares": 1310,
-        "specific_required_capital_yen": 20115050
+        "specific_required_capital_yen": 20501500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3131,
-        "nisa_required_capital_yen": 48076505,
+        "nisa_required_capital_yen": 49000150,
         "specific_required_shares": 3929,
-        "specific_required_capital_yen": 60329795
+        "specific_required_capital_yen": 61488850
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 80122390,
+        "nisa_required_capital_yen": 81661700,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 100544540
+        "specific_required_capital_yen": 102476200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125432,
-        "upper_90_yen": 199834,
-        "lower_10_yen": 80254
+        "median_yen": 125421,
+        "upper_90_yen": 199823,
+        "lower_10_yen": 80245
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261477,
-        "upper_90_yen": 502804,
-        "lower_10_yen": 141690
+        "median_yen": 261432,
+        "upper_90_yen": 502735,
+        "lower_10_yen": 141662
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 409034,
-        "upper_90_yen": 915340,
-        "lower_10_yen": 194648
+        "median_yen": 408928,
+        "upper_90_yen": 915135,
+        "lower_10_yen": 194594
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 569076,
-        "upper_90_yen": 1453834,
-        "lower_10_yen": 242329
+        "median_yen": 568879,
+        "upper_90_yen": 1453371,
+        "lower_10_yen": 242243
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 742660,
-        "upper_90_yen": 2139498,
-        "lower_10_yen": 286357
+        "median_yen": 742336,
+        "upper_90_yen": 2138606,
+        "lower_10_yen": 286234
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 930933,
-        "upper_90_yen": 2997933,
-        "lower_10_yen": 327713
+        "median_yen": 930440,
+        "upper_90_yen": 2996375,
+        "lower_10_yen": 327548
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1135136,
-        "upper_90_yen": 4059364,
-        "lower_10_yen": 367050
+        "median_yen": 1134427,
+        "upper_90_yen": 4056823,
+        "lower_10_yen": 366838
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1356617,
-        "upper_90_yen": 5359146,
-        "lower_10_yen": 404833
+        "median_yen": 1355640,
+        "upper_90_yen": 5355204,
+        "lower_10_yen": 404570
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1596840,
-        "upper_90_yen": 6938423,
-        "lower_10_yen": 441410
+        "median_yen": 1595531,
+        "upper_90_yen": 6932540,
+        "lower_10_yen": 441091
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1857389,
-        "upper_90_yen": 8844923,
-        "lower_10_yen": 477049
+        "median_yen": 1855680,
+        "upper_90_yen": 8836406,
+        "lower_10_yen": 476671
       }
     ]
   },
   "seo": {
     "seo_title": "ベイカレント(6532)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ベイカレント(6532)を1株(15,355円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ベイカレント(6532)を1株(15,650円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小15,355円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.25%、幾何成長率は7.37%",
-      "新NISAで月1万円の配当金を得るには1,044株（約16,030,620円）が必要"
+      "最小15,650円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは50.26%、幾何成長率は7.37%",
+      "新NISAで月1万円の配当金を得るには1,044株（約16,338,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベイカレントは単元未満株（S株・かぶミニ等）を利用することで1株（約15,355円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,857,389円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り0.75%）です。月次95%VaR（最大想定損失率）は-20.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ベイカレントは単元未満株（S株・かぶミニ等）を利用することで1株（約15,650円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,855,680円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり115.0円（利回り0.73%）です。月次95%VaR（最大想定損失率）は-20.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ベイカレントは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約15,355円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約15,650円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約16,030,620円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,044株（元本目安：約16,338,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 15355.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 15650.0
   }
 }

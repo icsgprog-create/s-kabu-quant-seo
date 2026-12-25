@@ -3,152 +3,152 @@
     "code": "7004",
     "name": "カナデビア",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1048.0,
-    "min_s_kabu_yen": 1048,
-    "unit_lot_yen": 104800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1033.0,
+    "min_s_kabu_yen": 1033,
+    "unit_lot_yen": 103300,
     "dps_yen": 25.0,
-    "dividend_yield_pct": 2.39,
-    "raw_annual_return_pct": 7.43,
-    "capped_annual_return_pct": 7.43,
-    "geometric_growth_pct": 1.34,
+    "dividend_yield_pct": 2.42,
+    "raw_annual_return_pct": 7.57,
+    "capped_annual_return_pct": 7.57,
+    "geometric_growth_pct": 1.49,
     "annual_volatility_pct": 34.89,
     "max_drawdown_pct": -40.16,
     "monthly_var_95_pct": -13.47,
     "sharpe_ratio": 0.08,
-    "quant_score": 36.1,
+    "quant_score": 36.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 503040,
+        "nisa_required_capital_yen": 495840,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 631944
+        "specific_required_capital_yen": 622899
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2515200,
+        "nisa_required_capital_yen": 2479200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3156576
+        "specific_required_capital_yen": 3111396
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 5030400,
+        "nisa_required_capital_yen": 4958400,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 6313152
+        "specific_required_capital_yen": 6222792
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 15091200,
+        "nisa_required_capital_yen": 14875200,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 18939456
+        "specific_required_capital_yen": 18668376
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 25152000,
+        "nisa_required_capital_yen": 24792000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 31564712
+        "specific_required_capital_yen": 31112927
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122456,
-        "upper_90_yen": 168679,
-        "lower_10_yen": 89729
+        "median_yen": 122574,
+        "upper_90_yen": 168838,
+        "lower_10_yen": 89817
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249567,
-        "upper_90_yen": 390030,
-        "lower_10_yen": 162922
+        "median_yen": 250033,
+        "upper_90_yen": 390774,
+        "lower_10_yen": 163216
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 381509,
-        "upper_90_yen": 659210,
-        "lower_10_yen": 227701
+        "median_yen": 382570,
+        "upper_90_yen": 661134,
+        "lower_10_yen": 228296
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 518465,
-        "upper_90_yen": 977027,
-        "lower_10_yen": 286788
+        "median_yen": 520388,
+        "upper_90_yen": 980899,
+        "lower_10_yen": 287764
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 660627,
-        "upper_90_yen": 1345828,
-        "lower_10_yen": 341637
+        "median_yen": 663697,
+        "upper_90_yen": 1352608,
+        "lower_10_yen": 343066
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 808193,
-        "upper_90_yen": 1768785,
-        "lower_10_yen": 393160
+        "median_yen": 812716,
+        "upper_90_yen": 1779645,
+        "lower_10_yen": 395107
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 961366,
-        "upper_90_yen": 2249664,
-        "lower_10_yen": 441981
+        "median_yen": 967673,
+        "upper_90_yen": 2266011,
+        "lower_10_yen": 444508
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1120362,
-        "upper_90_yen": 2792725,
-        "lower_10_yen": 488557
+        "median_yen": 1128804,
+        "upper_90_yen": 2816232,
+        "lower_10_yen": 491721
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1285400,
-        "upper_90_yen": 3402688,
-        "lower_10_yen": 533233
+        "median_yen": 1296355,
+        "upper_90_yen": 3435321,
+        "lower_10_yen": 537089
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1456711,
-        "upper_90_yen": 4084721,
-        "lower_10_yen": 576281
+        "median_yen": 1470583,
+        "upper_90_yen": 4128771,
+        "lower_10_yen": 580882
       }
     ]
   },
   "seo": {
     "seo_title": "カナデビア(7004)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "カナデビア(7004)を1株(1,048円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "カナデビア(7004)を1株(1,033円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,048円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.89%、幾何成長率は1.34%",
-      "新NISAで月1万円の配当金を得るには4,800株（約5,030,400円）が必要"
+      "最小1,033円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.89%、幾何成長率は1.49%",
+      "新NISAで月1万円の配当金を得るには4,800株（約4,958,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "カナデビアは単元未満株（S株・かぶミニ等）を利用することで1株（約1,048円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,456,711円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り2.39%）です。月次95%VaR（最大想定損失率）は-13.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "カナデビアは単元未満株（S株・かぶミニ等）を利用することで1株（約1,033円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,470,583円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り2.42%）です。月次95%VaR（最大想定損失率）は-13.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "カナデビアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,048円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,033円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約5,030,400円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約4,958,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1048.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1033.0
   }
 }

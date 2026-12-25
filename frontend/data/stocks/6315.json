@@ -3,152 +3,152 @@
     "code": "6315",
     "name": "ＴＯＷＡ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2499.0,
-    "min_s_kabu_yen": 2499,
-    "unit_lot_yen": 249900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2578.0,
+    "min_s_kabu_yen": 2578,
+    "unit_lot_yen": 257800,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 0.8,
-    "raw_annual_return_pct": 17.49,
-    "capped_annual_return_pct": 17.49,
-    "geometric_growth_pct": -3.47,
-    "annual_volatility_pct": 64.75,
+    "dividend_yield_pct": 0.78,
+    "raw_annual_return_pct": 18.24,
+    "capped_annual_return_pct": 18.24,
+    "geometric_growth_pct": -2.73,
+    "annual_volatility_pct": 64.76,
     "max_drawdown_pct": -77.85,
-    "monthly_var_95_pct": -24.18,
-    "sharpe_ratio": -0.06,
-    "quant_score": 10.0,
+    "monthly_var_95_pct": -23.77,
+    "sharpe_ratio": -0.05,
+    "quant_score": 10.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1499400,
+        "nisa_required_capital_yen": 1546800,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1881747
+        "specific_required_capital_yen": 1941234
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 7497000,
+        "nisa_required_capital_yen": 7734000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 9408735
+        "specific_required_capital_yen": 9706170
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 14994000,
+        "nisa_required_capital_yen": 15468000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 18817470
+        "specific_required_capital_yen": 19412340
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 44982000,
+        "nisa_required_capital_yen": 46404000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 56449911
+        "specific_required_capital_yen": 58234442
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 74970000,
+        "nisa_required_capital_yen": 77340000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 94084851
+        "specific_required_capital_yen": 97059122
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118281,
-        "upper_90_yen": 215125,
-        "lower_10_yen": 67153
+        "median_yen": 118737,
+        "upper_90_yen": 216057,
+        "lower_10_yen": 67379
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 233448,
-        "upper_90_yen": 537613,
-        "lower_10_yen": 108670
+        "median_yen": 235174,
+        "upper_90_yen": 542236,
+        "lower_10_yen": 109336
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 345583,
-        "upper_90_yen": 958653,
-        "lower_10_yen": 138703
+        "median_yen": 349354,
+        "upper_90_yen": 971145,
+        "lower_10_yen": 139905
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 454764,
-        "upper_90_yen": 1479201,
-        "lower_10_yen": 161696
+        "median_yen": 461323,
+        "upper_90_yen": 1505227,
+        "lower_10_yen": 163473
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 561071,
-        "upper_90_yen": 2102478,
-        "lower_10_yen": 179885
+        "median_yen": 571122,
+        "upper_90_yen": 2149296,
+        "lower_10_yen": 182251
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 664578,
-        "upper_90_yen": 2832666,
-        "lower_10_yen": 194595
+        "median_yen": 678795,
+        "upper_90_yen": 2909256,
+        "lower_10_yen": 197545
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 765360,
-        "upper_90_yen": 3674465,
-        "lower_10_yen": 206688
+        "median_yen": 784381,
+        "upper_90_yen": 3791662,
+        "lower_10_yen": 210207
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 863488,
-        "upper_90_yen": 4632885,
-        "lower_10_yen": 216753
+        "median_yen": 887921,
+        "upper_90_yen": 4803523,
+        "lower_10_yen": 220822
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 959032,
-        "upper_90_yen": 5713151,
-        "lower_10_yen": 225218
+        "median_yen": 989456,
+        "upper_90_yen": 5952202,
+        "lower_10_yen": 229812
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1052061,
-        "upper_90_yen": 6920635,
-        "lower_10_yen": 232396
+        "median_yen": 1089023,
+        "upper_90_yen": 7245364,
+        "lower_10_yen": 237490
       }
     ]
   },
   "seo": {
     "seo_title": "ＴＯＷＡ(6315)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＴＯＷＡ(6315)を1株(2,499円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＴＯＷＡ(6315)を1株(2,578円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,499円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは64.75%、幾何成長率は-3.47%",
-      "新NISAで月1万円の配当金を得るには6,000株（約14,994,000円）が必要"
+      "最小2,578円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは64.76%、幾何成長率は-2.73%",
+      "新NISAで月1万円の配当金を得るには6,000株（約15,468,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＴＯＷＡは単元未満株（S株・かぶミニ等）を利用することで1株（約2,499円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,052,061円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り0.8%）です。月次95%VaR（最大想定損失率）は-24.18%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＴＯＷＡは単元未満株（S株・かぶミニ等）を利用することで1株（約2,578円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,089,023円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り0.78%）です。月次95%VaR（最大想定損失率）は-23.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＴＯＷＡは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,499円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,578円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約14,994,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約15,468,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2499.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2578.0
   }
 }

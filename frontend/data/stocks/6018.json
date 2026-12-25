@@ -3,152 +3,152 @@
     "code": "6018",
     "name": "阪神内燃機工業",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 5270.0,
-    "min_s_kabu_yen": 5270,
-    "unit_lot_yen": 527000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 5010.0,
+    "min_s_kabu_yen": 5010,
+    "unit_lot_yen": 501000,
     "dps_yen": 91.0,
-    "dividend_yield_pct": 1.73,
-    "raw_annual_return_pct": 25.26,
+    "dividend_yield_pct": 1.82,
+    "raw_annual_return_pct": 24.24,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 10.44,
-    "annual_volatility_pct": 43.74,
+    "geometric_growth_pct": 10.41,
+    "annual_volatility_pct": 43.8,
     "max_drawdown_pct": -39.41,
     "monthly_var_95_pct": -14.53,
     "sharpe_ratio": 0.26,
-    "quant_score": 26.5,
+    "quant_score": 27.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 132,
-        "nisa_required_capital_yen": 695640,
+        "nisa_required_capital_yen": 661320,
         "specific_required_shares": 166,
-        "specific_required_capital_yen": 874820
+        "specific_required_capital_yen": 831660
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 660,
-        "nisa_required_capital_yen": 3478200,
+        "nisa_required_capital_yen": 3306600,
         "specific_required_shares": 828,
-        "specific_required_capital_yen": 4363560
+        "specific_required_capital_yen": 4148280
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1319,
-        "nisa_required_capital_yen": 6951130,
+        "nisa_required_capital_yen": 6608190,
         "specific_required_shares": 1655,
-        "specific_required_capital_yen": 8721850
+        "specific_required_capital_yen": 8291550
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3957,
-        "nisa_required_capital_yen": 20853390,
+        "nisa_required_capital_yen": 19824570,
         "specific_required_shares": 4965,
-        "specific_required_capital_yen": 26165550
+        "specific_required_capital_yen": 24874650
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6594,
-        "nisa_required_capital_yen": 34750380,
+        "nisa_required_capital_yen": 33035940,
         "specific_required_shares": 8275,
-        "specific_required_capital_yen": 43609250
+        "specific_required_capital_yen": 41457750
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128250,
-        "upper_90_yen": 192412,
-        "lower_10_yen": 86730
+        "median_yen": 128295,
+        "upper_90_yen": 192594,
+        "lower_10_yen": 86712
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 273087,
-        "upper_90_yen": 483283,
-        "lower_10_yen": 159159
+        "median_yen": 273273,
+        "upper_90_yen": 484037,
+        "lower_10_yen": 159141
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 436656,
-        "upper_90_yen": 883670,
-        "lower_10_yen": 226153
+        "median_yen": 437104,
+        "upper_90_yen": 885574,
+        "lower_10_yen": 226158
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 621378,
-        "upper_90_yen": 1414919,
-        "lower_10_yen": 290502
+        "median_yen": 622240,
+        "upper_90_yen": 1418800,
+        "lower_10_yen": 290555
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 829991,
-        "upper_90_yen": 2104729,
-        "lower_10_yen": 353681
+        "median_yen": 831450,
+        "upper_90_yen": 2111751,
+        "lower_10_yen": 353809
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1065584,
-        "upper_90_yen": 2987362,
-        "lower_10_yen": 416639
+        "median_yen": 1067866,
+        "upper_90_yen": 2999112,
+        "lower_10_yen": 416871
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1331646,
-        "upper_90_yen": 4104541,
-        "lower_10_yen": 480066
+        "median_yen": 1335026,
+        "upper_90_yen": 4123160,
+        "lower_10_yen": 480432
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1632117,
-        "upper_90_yen": 5506728,
-        "lower_10_yen": 544509
+        "median_yen": 1636927,
+        "upper_90_yen": 5535064,
+        "lower_10_yen": 545042
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1971449,
-        "upper_90_yen": 7254721,
-        "lower_10_yen": 610432
+        "median_yen": 1978088,
+        "upper_90_yen": 7296519,
+        "lower_10_yen": 611168
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2354666,
-        "upper_90_yen": 9421568,
-        "lower_10_yen": 678252
+        "median_yen": 2363612,
+        "upper_90_yen": 9481711,
+        "lower_10_yen": 679232
       }
     ]
   },
   "seo": {
     "seo_title": "阪神内燃機工業(6018)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "阪神内燃機工業(6018)を1株(5,270円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "阪神内燃機工業(6018)を1株(5,010円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小5,270円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは43.74%、幾何成長率は10.44%",
-      "新NISAで月1万円の配当金を得るには1,319株（約6,951,130円）が必要"
+      "最小5,010円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは43.8%、幾何成長率は10.41%",
+      "新NISAで月1万円の配当金を得るには1,319株（約6,608,190円）が必要"
     ],
-    "accumulation_strategy_analysis": "阪神内燃機工業は単元未満株（S株・かぶミニ等）を利用することで1株（約5,270円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,354,666円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり91.0円（利回り1.73%）です。月次95%VaR（最大想定損失率）は-14.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "阪神内燃機工業は単元未満株（S株・かぶミニ等）を利用することで1株（約5,010円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,363,612円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり91.0円（利回り1.82%）です。月次95%VaR（最大想定損失率）は-14.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "阪神内燃機工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約5,270円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約5,010円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,319株（元本目安：約6,951,130円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,319株（元本目安：約6,608,190円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 5270.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 5010.0
   }
 }

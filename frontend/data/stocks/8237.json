@@ -3,15 +3,15 @@
     "code": "8237",
     "name": "松屋",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3500.0,
-    "min_s_kabu_yen": 3500,
-    "unit_lot_yen": 350000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3450.0,
+    "min_s_kabu_yen": 3450,
+    "unit_lot_yen": 345000,
     "dps_yen": 12.0,
-    "dividend_yield_pct": 0.34,
-    "raw_annual_return_pct": 29.69,
+    "dividend_yield_pct": 0.35,
+    "raw_annual_return_pct": 29.25,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 10.02,
+    "geometric_growth_pct": 10.01,
     "annual_volatility_pct": 44.69,
     "max_drawdown_pct": -52.13,
     "monthly_var_95_pct": -18.76,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 3500000,
+        "nisa_required_capital_yen": 3450000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 4392500
+        "specific_required_capital_yen": 4329750
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 17500000,
+        "nisa_required_capital_yen": 17250000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 21962500
+        "specific_required_capital_yen": 21648750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 35000000,
+        "nisa_required_capital_yen": 34500000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 43925000
+        "specific_required_capital_yen": 43297500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 105000000,
+        "nisa_required_capital_yen": 103500000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 131771500
+        "specific_required_capital_yen": 129889050
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 50000,
-        "nisa_required_capital_yen": 175000000,
+        "nisa_required_capital_yen": 172500000,
         "specific_required_shares": 62748,
-        "specific_required_capital_yen": 219618000
+        "specific_required_capital_yen": 216480600
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126982,
-        "upper_90_yen": 192106,
-        "lower_10_yen": 85215
+        "median_yen": 126984,
+        "upper_90_yen": 192117,
+        "lower_10_yen": 85213
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267823,
-        "upper_90_yen": 479181,
-        "lower_10_yen": 154622
+        "median_yen": 267832,
+        "upper_90_yen": 479227,
+        "lower_10_yen": 154618
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 424036,
-        "upper_90_yen": 868974,
-        "lower_10_yen": 217394
+        "median_yen": 424056,
+        "upper_90_yen": 869086,
+        "lower_10_yen": 217388
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 597299,
-        "upper_90_yen": 1378717,
-        "lower_10_yen": 276399
+        "median_yen": 597336,
+        "upper_90_yen": 1378939,
+        "lower_10_yen": 276393
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 789472,
-        "upper_90_yen": 2030761,
-        "lower_10_yen": 333122
+        "median_yen": 789535,
+        "upper_90_yen": 2031152,
+        "lower_10_yen": 333116
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1002619,
-        "upper_90_yen": 2852393,
-        "lower_10_yen": 388484
+        "median_yen": 1002716,
+        "upper_90_yen": 2853032,
+        "lower_10_yen": 388479
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1239029,
-        "upper_90_yen": 3876316,
-        "lower_10_yen": 443125
+        "median_yen": 1239171,
+        "upper_90_yen": 3877305,
+        "lower_10_yen": 443122
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1501242,
-        "upper_90_yen": 5141395,
-        "lower_10_yen": 497522
+        "median_yen": 1501442,
+        "upper_90_yen": 5142867,
+        "lower_10_yen": 497523
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1792074,
-        "upper_90_yen": 6693613,
-        "lower_10_yen": 552057
+        "median_yen": 1792345,
+        "upper_90_yen": 6695740,
+        "lower_10_yen": 552062
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2114648,
-        "upper_90_yen": 8587220,
-        "lower_10_yen": 607047
+        "median_yen": 2115009,
+        "upper_90_yen": 8590220,
+        "lower_10_yen": 607056
       }
     ]
   },
   "seo": {
     "seo_title": "松屋(8237)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "松屋(8237)を1株(3,500円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "松屋(8237)を1株(3,450円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,500円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.69%、幾何成長率は10.02%",
-      "新NISAで月1万円の配当金を得るには10,000株（約35,000,000円）が必要"
+      "最小3,450円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.69%、幾何成長率は10.01%",
+      "新NISAで月1万円の配当金を得るには10,000株（約34,500,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "松屋は単元未満株（S株・かぶミニ等）を利用することで1株（約3,500円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,114,648円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.0円（利回り0.34%）です。月次95%VaR（最大想定損失率）は-18.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "松屋は単元未満株（S株・かぶミニ等）を利用することで1株（約3,450円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,115,009円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.0円（利回り0.35%）です。月次95%VaR（最大想定損失率）は-18.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "松屋は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,500円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,450円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、10,000株（元本目安：約35,000,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、10,000株（元本目安：約34,500,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3500.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3450.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "9337",
     "name": "トリドリ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1024.0,
-    "min_s_kabu_yen": 1024,
-    "unit_lot_yen": 102400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1015.0,
+    "min_s_kabu_yen": 1015,
+    "unit_lot_yen": 101500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -19.47,
+    "raw_annual_return_pct": -19.67,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -33.33,
-    "annual_volatility_pct": 60.55,
+    "geometric_growth_pct": -33.31,
+    "annual_volatility_pct": 60.52,
     "max_drawdown_pct": -76.82,
-    "monthly_var_95_pct": -35.84,
+    "monthly_var_95_pct": -35.81,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100640,
-        "upper_90_yen": 173401,
-        "lower_10_yen": 60102
+        "median_yen": 100649,
+        "upper_90_yen": 173371,
+        "lower_10_yen": 60122
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 172755,
-        "upper_90_yen": 360724,
-        "lower_10_yen": 88094
+        "median_yen": 172784,
+        "upper_90_yen": 360658,
+        "lower_10_yen": 88134
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 224429,
-        "upper_90_yen": 537652,
-        "lower_10_yen": 103261
+        "median_yen": 224481,
+        "upper_90_yen": 537560,
+        "lower_10_yen": 103317
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 261457,
-        "upper_90_yen": 696316,
-        "lower_10_yen": 111933
+        "median_yen": 261533,
+        "upper_90_yen": 696211,
+        "lower_10_yen": 112000
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 287990,
-        "upper_90_yen": 834350,
-        "lower_10_yen": 117047
+        "median_yen": 288087,
+        "upper_90_yen": 834246,
+        "lower_10_yen": 117122
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 307002,
-        "upper_90_yen": 951992,
-        "lower_10_yen": 120126
+        "median_yen": 307118,
+        "upper_90_yen": 951900,
+        "lower_10_yen": 120208
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 320626,
-        "upper_90_yen": 1050749,
-        "lower_10_yen": 122009
+        "median_yen": 320757,
+        "upper_90_yen": 1050676,
+        "lower_10_yen": 122095
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 330388,
-        "upper_90_yen": 1132683,
-        "lower_10_yen": 123174
+        "median_yen": 330532,
+        "upper_90_yen": 1132636,
+        "lower_10_yen": 123262
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 337383,
-        "upper_90_yen": 1200020,
-        "lower_10_yen": 123902
+        "median_yen": 337538,
+        "upper_90_yen": 1200000,
+        "lower_10_yen": 123992
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 342396,
-        "upper_90_yen": 1254928,
-        "lower_10_yen": 124360
+        "median_yen": 342559,
+        "upper_90_yen": 1254938,
+        "lower_10_yen": 124451
       }
     ]
   },
   "seo": {
     "seo_title": "トリドリ(9337)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トリドリ(9337)を1株(1,024円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トリドリ(9337)を1株(1,015円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,024円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.55%、幾何成長率は-33.33%",
+      "最小1,015円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.52%、幾何成長率は-33.31%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "トリドリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,024円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は342,396円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-35.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トリドリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,015円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は342,559円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-35.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トリドリは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,024円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,015円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1024.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1015.0
   }
 }

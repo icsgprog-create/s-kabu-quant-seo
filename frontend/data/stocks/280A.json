@@ -3,18 +3,18 @@
     "code": "280A",
     "name": "ＴＭＨ",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 768.0,
-    "min_s_kabu_yen": 768,
-    "unit_lot_yen": 76800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 749.0,
+    "min_s_kabu_yen": 749,
+    "unit_lot_yen": 74900,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -47.04,
+    "raw_annual_return_pct": -48.17,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -42.96,
-    "annual_volatility_pct": 74.78,
+    "geometric_growth_pct": -42.92,
+    "annual_volatility_pct": 74.73,
     "max_drawdown_pct": -75.92,
-    "monthly_var_95_pct": -39.36,
+    "monthly_var_95_pct": -39.2,
     "sharpe_ratio": -0.59,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 95813,
-        "upper_90_yen": 187312,
-        "lower_10_yen": 51197
+        "median_yen": 95834,
+        "upper_90_yen": 187258,
+        "lower_10_yen": 51231
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 158163,
-        "upper_90_yen": 389646,
-        "lower_10_yen": 70653
+        "median_yen": 158224,
+        "upper_90_yen": 389542,
+        "lower_10_yen": 70716
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 198737,
-        "upper_90_yen": 574887,
-        "lower_10_yen": 79607
+        "median_yen": 198842,
+        "upper_90_yen": 574767,
+        "lower_10_yen": 79690
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 225141,
-        "upper_90_yen": 733946,
-        "lower_10_yen": 84013
+        "median_yen": 225285,
+        "upper_90_yen": 733848,
+        "lower_10_yen": 84109
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 242323,
-        "upper_90_yen": 865498,
-        "lower_10_yen": 86267
+        "median_yen": 242501,
+        "upper_90_yen": 865449,
+        "lower_10_yen": 86370
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 253504,
-        "upper_90_yen": 971567,
-        "lower_10_yen": 87449
+        "median_yen": 253708,
+        "upper_90_yen": 971586,
+        "lower_10_yen": 87558
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 260780,
-        "upper_90_yen": 1055503,
-        "lower_10_yen": 88082
+        "median_yen": 261005,
+        "upper_90_yen": 1055600,
+        "lower_10_yen": 88193
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 265515,
-        "upper_90_yen": 1120968,
-        "lower_10_yen": 88425
+        "median_yen": 265755,
+        "upper_90_yen": 1121144,
+        "lower_10_yen": 88539
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 268596,
-        "upper_90_yen": 1171431,
-        "lower_10_yen": 88614
+        "median_yen": 268847,
+        "upper_90_yen": 1171683,
+        "lower_10_yen": 88728
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 270601,
-        "upper_90_yen": 1209955,
-        "lower_10_yen": 88718
+        "median_yen": 270861,
+        "upper_90_yen": 1210278,
+        "lower_10_yen": 88833
       }
     ]
   },
   "seo": {
     "seo_title": "ＴＭＨ(280A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＴＭＨ(280A)を1株(768円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＴＭＨ(280A)を1株(749円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小768円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは74.78%、幾何成長率は-42.96%",
+      "最小749円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは74.73%、幾何成長率は-42.92%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＴＭＨは単元未満株（S株・かぶミニ等）を利用することで1株（約768円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は270,601円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-39.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＴＭＨは単元未満株（S株・かぶミニ等）を利用することで1株（約749円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は270,861円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-39.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＴＭＨは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約768円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約749円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 768.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 749.0
   }
 }

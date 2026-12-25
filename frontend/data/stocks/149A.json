@@ -3,18 +3,18 @@
     "code": "149A",
     "name": "シンカ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 737.0,
-    "min_s_kabu_yen": 737,
-    "unit_lot_yen": 73700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 735.0,
+    "min_s_kabu_yen": 735,
+    "unit_lot_yen": 73500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -32.71,
+    "raw_annual_return_pct": -32.76,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -39.42,
-    "annual_volatility_pct": 69.89,
+    "geometric_growth_pct": -39.39,
+    "annual_volatility_pct": 69.84,
     "max_drawdown_pct": -67.83,
-    "monthly_var_95_pct": -18.67,
+    "monthly_var_95_pct": -18.66,
     "sharpe_ratio": -0.58,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 97550,
-        "upper_90_yen": 182643,
-        "lower_10_yen": 54125
+        "median_yen": 97568,
+        "upper_90_yen": 182593,
+        "lower_10_yen": 54157
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 163317,
-        "upper_90_yen": 380382,
-        "lower_10_yen": 76240
+        "median_yen": 163371,
+        "upper_90_yen": 380279,
+        "lower_10_yen": 76302
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 207656,
-        "upper_90_yen": 563779,
-        "lower_10_yen": 87030
+        "median_yen": 207751,
+        "upper_90_yen": 563651,
+        "lower_10_yen": 87113
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 237549,
-        "upper_90_yen": 723986,
-        "lower_10_yen": 92634
+        "median_yen": 237682,
+        "upper_90_yen": 723863,
+        "lower_10_yen": 92731
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 257703,
-        "upper_90_yen": 859118,
-        "lower_10_yen": 95651
+        "median_yen": 257869,
+        "upper_90_yen": 859025,
+        "lower_10_yen": 95757
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 271290,
-        "upper_90_yen": 970422,
-        "lower_10_yen": 97315
+        "median_yen": 271484,
+        "upper_90_yen": 970379,
+        "lower_10_yen": 97427
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 280451,
-        "upper_90_yen": 1060512,
-        "lower_10_yen": 98248
+        "median_yen": 280666,
+        "upper_90_yen": 1060529,
+        "lower_10_yen": 98364
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 286626,
-        "upper_90_yen": 1132448,
-        "lower_10_yen": 98780
+        "median_yen": 286858,
+        "upper_90_yen": 1132530,
+        "lower_10_yen": 98898
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 290790,
-        "upper_90_yen": 1189263,
-        "lower_10_yen": 99085
+        "median_yen": 291035,
+        "upper_90_yen": 1189411,
+        "lower_10_yen": 99205
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 293597,
-        "upper_90_yen": 1233731,
-        "lower_10_yen": 99263
+        "median_yen": 293852,
+        "upper_90_yen": 1233941,
+        "lower_10_yen": 99384
       }
     ]
   },
   "seo": {
     "seo_title": "シンカ(149A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "シンカ(149A)を1株(737円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "シンカ(149A)を1株(735円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小737円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは69.89%、幾何成長率は-39.42%",
+      "最小735円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは69.84%、幾何成長率は-39.39%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "シンカは単元未満株（S株・かぶミニ等）を利用することで1株（約737円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は293,597円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "シンカは単元未満株（S株・かぶミニ等）を利用することで1株（約735円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は293,852円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-18.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "シンカは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約737円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約735円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 737.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 735.0
   }
 }

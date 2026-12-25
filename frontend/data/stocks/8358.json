@@ -3,152 +3,152 @@
     "code": "8358",
     "name": "スルガ銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2316.0,
-    "min_s_kabu_yen": 2316,
-    "unit_lot_yen": 231600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2273.0,
+    "min_s_kabu_yen": 2273,
+    "unit_lot_yen": 227300,
     "dps_yen": 78.0,
-    "dividend_yield_pct": 3.37,
-    "raw_annual_return_pct": 33.38,
+    "dividend_yield_pct": 3.43,
+    "raw_annual_return_pct": 33.21,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 14.6,
-    "annual_volatility_pct": 32.86,
+    "annual_volatility_pct": 32.87,
     "max_drawdown_pct": -31.09,
-    "monthly_var_95_pct": -10.92,
+    "monthly_var_95_pct": -10.94,
     "sharpe_ratio": 0.52,
-    "quant_score": 57.0,
+    "quant_score": 57.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 154,
-        "nisa_required_capital_yen": 356664,
+        "nisa_required_capital_yen": 350042,
         "specific_required_shares": 194,
-        "specific_required_capital_yen": 449304
+        "specific_required_capital_yen": 440962
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 770,
-        "nisa_required_capital_yen": 1783320,
+        "nisa_required_capital_yen": 1750210,
         "specific_required_shares": 966,
-        "specific_required_capital_yen": 2237256
+        "specific_required_capital_yen": 2195718
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1539,
-        "nisa_required_capital_yen": 3564324,
+        "nisa_required_capital_yen": 3498147,
         "specific_required_shares": 1931,
-        "specific_required_capital_yen": 4472196
+        "specific_required_capital_yen": 4389163
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 10690656,
+        "nisa_required_capital_yen": 10492168,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 13416588
+        "specific_required_capital_yen": 13167489
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7693,
-        "nisa_required_capital_yen": 17816988,
+        "nisa_required_capital_yen": 17486189,
         "specific_required_shares": 9654,
-        "specific_required_capital_yen": 22358664
+        "specific_required_capital_yen": 21943542
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132444,
-        "upper_90_yen": 179663,
-        "lower_10_yen": 98432
+        "median_yen": 132489,
+        "upper_90_yen": 179741,
+        "lower_10_yen": 98457
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 290961,
-        "upper_90_yen": 447432,
-        "lower_10_yen": 192499
+        "median_yen": 291156,
+        "upper_90_yen": 447802,
+        "lower_10_yen": 192599
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 480681,
-        "upper_90_yen": 819284,
-        "lower_10_yen": 289435
+        "median_yen": 481173,
+        "upper_90_yen": 820301,
+        "lower_10_yen": 289670
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 707749,
-        "upper_90_yen": 1321609,
-        "lower_10_yen": 392184
+        "median_yen": 708733,
+        "upper_90_yen": 1323821,
+        "lower_10_yen": 392620
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 979516,
-        "upper_90_yen": 1989263,
-        "lower_10_yen": 502895
+        "median_yen": 981256,
+        "upper_90_yen": 1993488,
+        "lower_10_yen": 503613
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1304781,
-        "upper_90_yen": 2866919,
-        "lower_10_yen": 623520
+        "median_yen": 1307624,
+        "upper_90_yen": 2874349,
+        "lower_10_yen": 624616
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1694075,
-        "upper_90_yen": 4011278,
-        "lower_10_yen": 756026
+        "median_yen": 1698478,
+        "upper_90_yen": 4023612,
+        "lower_10_yen": 757616
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2160002,
-        "upper_90_yen": 5493975,
-        "lower_10_yen": 902512
+        "median_yen": 2166556,
+        "upper_90_yen": 5513601,
+        "lower_10_yen": 904734
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2717649,
-        "upper_90_yen": 7405268,
-        "lower_10_yen": 1065283
+        "median_yen": 2727120,
+        "upper_90_yen": 7435499,
+        "lower_10_yen": 1068305
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3385070,
-        "upper_90_yen": 9858654,
-        "lower_10_yen": 1246919
+        "median_yen": 3398440,
+        "upper_90_yen": 9904047,
+        "lower_10_yen": 1250940
       }
     ]
   },
   "seo": {
     "seo_title": "スルガ銀行(8358)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スルガ銀行(8358)を1株(2,316円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スルガ銀行(8358)を1株(2,273円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,316円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.86%、幾何成長率は14.6%",
-      "新NISAで月1万円の配当金を得るには1,539株（約3,564,324円）が必要"
+      "最小2,273円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.87%、幾何成長率は14.6%",
+      "新NISAで月1万円の配当金を得るには1,539株（約3,498,147円）が必要"
     ],
-    "accumulation_strategy_analysis": "スルガ銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,316円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,385,070円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり78.0円（利回り3.37%）です。月次95%VaR（最大想定損失率）は-10.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スルガ銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,273円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,398,440円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり78.0円（利回り3.43%）です。月次95%VaR（最大想定損失率）は-10.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スルガ銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,316円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,273円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,539株（元本目安：約3,564,324円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,539株（元本目安：約3,498,147円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2316.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2273.0
   }
 }

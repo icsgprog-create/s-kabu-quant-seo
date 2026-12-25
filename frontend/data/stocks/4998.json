@@ -3,152 +3,152 @@
     "code": "4998",
     "name": "フマキラー",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1166.0,
-    "min_s_kabu_yen": 1166,
-    "unit_lot_yen": 116600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1168.0,
+    "min_s_kabu_yen": 1168,
+    "unit_lot_yen": 116800,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 2.06,
-    "raw_annual_return_pct": 2.54,
-    "capped_annual_return_pct": 2.54,
-    "geometric_growth_pct": 1.24,
-    "annual_volatility_pct": 16.12,
+    "dividend_yield_pct": 2.05,
+    "raw_annual_return_pct": 2.92,
+    "capped_annual_return_pct": 2.92,
+    "geometric_growth_pct": 1.62,
+    "annual_volatility_pct": 16.1,
     "max_drawdown_pct": -20.79,
     "monthly_var_95_pct": -5.56,
-    "sharpe_ratio": 0.14,
-    "quant_score": 53.9,
+    "sharpe_ratio": 0.17,
+    "quant_score": 54.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 583000,
+        "nisa_required_capital_yen": 584000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 732248
+        "specific_required_capital_yen": 733504
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 2915000,
+        "nisa_required_capital_yen": 2920000,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 3658908
+        "specific_required_capital_yen": 3665184
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 5830000,
+        "nisa_required_capital_yen": 5840000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 7316650
+        "specific_required_capital_yen": 7329200
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 17490000,
+        "nisa_required_capital_yen": 17520000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 21949950
+        "specific_required_capital_yen": 21987600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 29150000,
+        "nisa_required_capital_yen": 29200000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 36582084
+        "specific_required_capital_yen": 36644832
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122170,
-        "upper_90_yen": 141485,
-        "lower_10_yen": 105702
+        "median_yen": 122419,
+        "upper_90_yen": 141756,
+        "lower_10_yen": 105929
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248441,
-        "upper_90_yen": 304580,
-        "lower_10_yen": 203520
+        "median_yen": 249419,
+        "upper_90_yen": 305752,
+        "lower_10_yen": 204337
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 378950,
-        "upper_90_yen": 485969,
-        "lower_10_yen": 297453
+        "median_yen": 381173,
+        "upper_90_yen": 488807,
+        "lower_10_yen": 299199
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 513838,
-        "upper_90_yen": 684951,
-        "lower_10_yen": 388916
+        "median_yen": 517857,
+        "upper_90_yen": 690355,
+        "lower_10_yen": 391918
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 653254,
-        "upper_90_yen": 901489,
-        "lower_10_yen": 478694
+        "median_yen": 659657,
+        "upper_90_yen": 910491,
+        "lower_10_yen": 483275
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 797348,
-        "upper_90_yen": 1135851,
-        "lower_10_yen": 567303
+        "median_yen": 806763,
+        "upper_90_yen": 1149626,
+        "lower_10_yen": 573784
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 946279,
-        "upper_90_yen": 1388488,
-        "lower_10_yen": 655110
+        "median_yen": 959375,
+        "upper_90_yen": 1408359,
+        "lower_10_yen": 663813
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1100208,
-        "upper_90_yen": 1659979,
-        "lower_10_yen": 742395
+        "median_yen": 1117698,
+        "upper_90_yen": 1687428,
+        "lower_10_yen": 753644
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1259303,
-        "upper_90_yen": 1950997,
-        "lower_10_yen": 829378
+        "median_yen": 1281947,
+        "upper_90_yen": 1987675,
+        "lower_10_yen": 843505
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1423737,
-        "upper_90_yen": 2262301,
-        "lower_10_yen": 916243
+        "median_yen": 1452342,
+        "upper_90_yen": 2310039,
+        "lower_10_yen": 933581
       }
     ]
   },
   "seo": {
     "seo_title": "フマキラー(4998)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フマキラー(4998)を1株(1,166円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フマキラー(4998)を1株(1,168円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,166円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.12%、幾何成長率は1.24%",
-      "新NISAで月1万円の配当金を得るには5,000株（約5,830,000円）が必要"
+      "最小1,168円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.1%、幾何成長率は1.62%",
+      "新NISAで月1万円の配当金を得るには5,000株（約5,840,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "フマキラーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,166円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,423,737円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り2.06%）です。月次95%VaR（最大想定損失率）は-5.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フマキラーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,168円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,452,342円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-5.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フマキラーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,166円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,168円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約5,830,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約5,840,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1166.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1168.0
   }
 }

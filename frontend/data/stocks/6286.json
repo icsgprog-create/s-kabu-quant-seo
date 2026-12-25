@@ -3,152 +3,152 @@
     "code": "6286",
     "name": "靜甲",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1415.0,
-    "min_s_kabu_yen": 1415,
-    "unit_lot_yen": 141500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1425.0,
+    "min_s_kabu_yen": 1425,
+    "unit_lot_yen": 142500,
     "dps_yen": 28.0,
-    "dividend_yield_pct": 1.98,
-    "raw_annual_return_pct": 18.3,
-    "capped_annual_return_pct": 18.3,
-    "geometric_growth_pct": 13.01,
-    "annual_volatility_pct": 32.51,
+    "dividend_yield_pct": 1.96,
+    "raw_annual_return_pct": 18.0,
+    "capped_annual_return_pct": 18.0,
+    "geometric_growth_pct": 12.72,
+    "annual_volatility_pct": 32.5,
     "max_drawdown_pct": -36.31,
-    "monthly_var_95_pct": -8.62,
-    "sharpe_ratio": 0.43,
-    "quant_score": 44.1,
+    "monthly_var_95_pct": -8.61,
+    "sharpe_ratio": 0.42,
+    "quant_score": 43.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 429,
-        "nisa_required_capital_yen": 607035,
+        "nisa_required_capital_yen": 611325,
         "specific_required_shares": 538,
-        "specific_required_capital_yen": 761270
+        "specific_required_capital_yen": 766650
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2143,
-        "nisa_required_capital_yen": 3032345,
+        "nisa_required_capital_yen": 3053775,
         "specific_required_shares": 2690,
-        "specific_required_capital_yen": 3806350
+        "specific_required_capital_yen": 3833250
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 6064690,
+        "nisa_required_capital_yen": 6107550,
         "specific_required_shares": 5379,
-        "specific_required_capital_yen": 7611285
+        "specific_required_capital_yen": 7665075
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12858,
-        "nisa_required_capital_yen": 18194070,
+        "nisa_required_capital_yen": 18322650,
         "specific_required_shares": 16135,
-        "specific_required_capital_yen": 22831025
+        "specific_required_capital_yen": 22992375
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 21429,
-        "nisa_required_capital_yen": 30322035,
+        "nisa_required_capital_yen": 30536325,
         "specific_required_shares": 26892,
-        "specific_required_capital_yen": 38052180
+        "specific_required_capital_yen": 38321100
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130270,
-        "upper_90_yen": 176007,
-        "lower_10_yen": 97191
+        "median_yen": 130052,
+        "upper_90_yen": 175677,
+        "lower_10_yen": 97046
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 281607,
-        "upper_90_yen": 430124,
-        "lower_10_yen": 187531
+        "median_yen": 280675,
+        "upper_90_yen": 428538,
+        "lower_10_yen": 186982
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 457416,
-        "upper_90_yen": 772151,
-        "lower_10_yen": 278029
+        "median_yen": 455126,
+        "upper_90_yen": 767825,
+        "lower_10_yen": 276806
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 661655,
-        "upper_90_yen": 1220067,
-        "lower_10_yen": 371251
+        "median_yen": 657172,
+        "upper_90_yen": 1210789,
+        "lower_10_yen": 369057
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 898921,
-        "upper_90_yen": 1797303,
-        "lower_10_yen": 468854
+        "median_yen": 891180,
+        "upper_90_yen": 1779890,
+        "lower_10_yen": 465354
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1174555,
-        "upper_90_yen": 2533106,
-        "lower_10_yen": 572174
+        "median_yen": 1162204,
+        "upper_90_yen": 2503102,
+        "lower_10_yen": 566987
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1494762,
-        "upper_90_yen": 3463508,
-        "lower_10_yen": 682437
+        "median_yen": 1476100,
+        "upper_90_yen": 3414781,
+        "lower_10_yen": 675122
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1866749,
-        "upper_90_yen": 4632628,
-        "lower_10_yen": 800851
+        "median_yen": 1839651,
+        "upper_90_yen": 4556868,
+        "lower_10_yen": 790903
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2298890,
-        "upper_90_yen": 6094315,
-        "lower_10_yen": 928665
+        "median_yen": 2260710,
+        "upper_90_yen": 5980389,
+        "lower_10_yen": 915499
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2800912,
-        "upper_90_yen": 7914150,
-        "lower_10_yen": 1067205
+        "median_yen": 2748376,
+        "upper_90_yen": 7747289,
+        "lower_10_yen": 1050146
       }
     ]
   },
   "seo": {
     "seo_title": "靜甲(6286)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "靜甲(6286)を1株(1,415円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "靜甲(6286)を1株(1,425円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,415円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.51%、幾何成長率は13.01%",
-      "新NISAで月1万円の配当金を得るには4,286株（約6,064,690円）が必要"
+      "最小1,425円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.5%、幾何成長率は12.72%",
+      "新NISAで月1万円の配当金を得るには4,286株（約6,107,550円）が必要"
     ],
-    "accumulation_strategy_analysis": "靜甲は単元未満株（S株・かぶミニ等）を利用することで1株（約1,415円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,800,912円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り1.98%）です。月次95%VaR（最大想定損失率）は-8.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "靜甲は単元未満株（S株・かぶミニ等）を利用することで1株（約1,425円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,748,376円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り1.96%）です。月次95%VaR（最大想定損失率）は-8.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "靜甲は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,415円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,425円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約6,064,690円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約6,107,550円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1415.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1425.0
   }
 }

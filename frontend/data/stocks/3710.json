@@ -3,152 +3,152 @@
     "code": "3710",
     "name": "ジョルダン",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 571.0,
-    "min_s_kabu_yen": 571,
-    "unit_lot_yen": 57100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 572.0,
+    "min_s_kabu_yen": 572,
+    "unit_lot_yen": 57200,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.75,
-    "raw_annual_return_pct": -2.69,
-    "capped_annual_return_pct": -2.69,
-    "geometric_growth_pct": -3.93,
-    "annual_volatility_pct": 15.73,
+    "raw_annual_return_pct": -2.09,
+    "capped_annual_return_pct": -2.09,
+    "geometric_growth_pct": -3.32,
+    "annual_volatility_pct": 15.68,
     "max_drawdown_pct": -22.42,
     "monthly_var_95_pct": -7.43,
-    "sharpe_ratio": -0.2,
-    "quant_score": 43.3,
+    "sharpe_ratio": -0.16,
+    "quant_score": 44.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 685200,
+        "nisa_required_capital_yen": 686400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 859926
+        "specific_required_capital_yen": 861432
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3426000,
+        "nisa_required_capital_yen": 3432000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 4299630
+        "specific_required_capital_yen": 4307160
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 6852000,
+        "nisa_required_capital_yen": 6864000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 8599260
+        "specific_required_capital_yen": 8614320
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 20556000,
+        "nisa_required_capital_yen": 20592000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 25796638
+        "specific_required_capital_yen": 25841816
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 34260000,
+        "nisa_required_capital_yen": 34320000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 42994587
+        "specific_required_capital_yen": 43069884
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118595,
-        "upper_90_yen": 136761,
-        "lower_10_yen": 103036
+        "median_yen": 118981,
+        "upper_90_yen": 137155,
+        "lower_10_yen": 103410
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 234634,
-        "upper_90_yen": 285660,
-        "lower_10_yen": 193518
+        "median_yen": 236101,
+        "upper_90_yen": 287329,
+        "lower_10_yen": 194803
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 348172,
-        "upper_90_yen": 442164,
-        "lower_10_yen": 275914
+        "median_yen": 351390,
+        "upper_90_yen": 446090,
+        "lower_10_yen": 278551
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 459264,
-        "upper_90_yen": 604468,
-        "lower_10_yen": 351971
+        "median_yen": 464876,
+        "upper_90_yen": 611697,
+        "lower_10_yen": 356338
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 567962,
-        "upper_90_yen": 771470,
-        "lower_10_yen": 422733
+        "median_yen": 576588,
+        "upper_90_yen": 783100,
+        "lower_10_yen": 429158
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 674318,
-        "upper_90_yen": 942393,
-        "lower_10_yen": 488922
+        "median_yen": 686552,
+        "upper_90_yen": 959563,
+        "lower_10_yen": 497694
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 778382,
-        "upper_90_yen": 1116646,
-        "lower_10_yen": 551078
+        "median_yen": 794796,
+        "upper_90_yen": 1140525,
+        "lower_10_yen": 562450
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 880203,
-        "upper_90_yen": 1293753,
-        "lower_10_yen": 609623
+        "median_yen": 901348,
+        "upper_90_yen": 1325540,
+        "lower_10_yen": 623821
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 979831,
-        "upper_90_yen": 1473319,
-        "lower_10_yen": 664903
+        "median_yen": 1006234,
+        "upper_90_yen": 1514236,
+        "lower_10_yen": 682127
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1077311,
-        "upper_90_yen": 1655011,
-        "lower_10_yen": 717208
+        "median_yen": 1109479,
+        "upper_90_yen": 1706298,
+        "lower_10_yen": 737632
       }
     ]
   },
   "seo": {
     "seo_title": "ジョルダン(3710)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ジョルダン(3710)を1株(571円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ジョルダン(3710)を1株(572円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小571円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.73%、幾何成長率は-3.93%",
-      "新NISAで月1万円の配当金を得るには12,000株（約6,852,000円）が必要"
+      "最小572円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは15.68%、幾何成長率は-3.32%",
+      "新NISAで月1万円の配当金を得るには12,000株（約6,864,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ジョルダンは単元未満株（S株・かぶミニ等）を利用することで1株（約571円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,077,311円となっています。",
+    "accumulation_strategy_analysis": "ジョルダンは単元未満株（S株・かぶミニ等）を利用することで1株（約572円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,109,479円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.75%）です。月次95%VaR（最大想定損失率）は-7.43%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ジョルダンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約571円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約572円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,852,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,864,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 571.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 572.0
   }
 }

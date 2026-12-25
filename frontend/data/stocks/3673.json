@@ -3,152 +3,152 @@
     "code": "3673",
     "name": "ブロードリーフ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 357.0,
-    "min_s_kabu_yen": 357,
-    "unit_lot_yen": 35700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 365.0,
+    "min_s_kabu_yen": 365,
+    "unit_lot_yen": 36500,
     "dps_yen": 5.5,
-    "dividend_yield_pct": 1.54,
-    "raw_annual_return_pct": 10.27,
-    "capped_annual_return_pct": 10.27,
-    "geometric_growth_pct": 2.5,
+    "dividend_yield_pct": 1.51,
+    "raw_annual_return_pct": 11.17,
+    "capped_annual_return_pct": 11.17,
+    "geometric_growth_pct": 3.4,
     "annual_volatility_pct": 39.42,
     "max_drawdown_pct": -40.31,
-    "monthly_var_95_pct": -17.12,
-    "sharpe_ratio": 0.08,
-    "quant_score": 24.8,
+    "monthly_var_95_pct": -17.02,
+    "sharpe_ratio": 0.1,
+    "quant_score": 25.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 778974,
+        "nisa_required_capital_yen": 796430,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 977823
+        "specific_required_capital_yen": 999735
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 3894870,
+        "nisa_required_capital_yen": 3982150,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 4887687
+        "specific_required_capital_yen": 4997215
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 21819,
-        "nisa_required_capital_yen": 7789383,
+        "nisa_required_capital_yen": 7963935,
         "specific_required_shares": 27381,
-        "specific_required_capital_yen": 9775017
+        "specific_required_capital_yen": 9994065
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 65455,
-        "nisa_required_capital_yen": 23367435,
+        "nisa_required_capital_yen": 23891075,
         "specific_required_shares": 82142,
-        "specific_required_capital_yen": 29324694
+        "specific_required_capital_yen": 29981830
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 109091,
-        "nisa_required_capital_yen": 38945487,
+        "nisa_required_capital_yen": 39818215,
         "specific_required_shares": 136903,
-        "specific_required_capital_yen": 48874371
+        "specific_required_capital_yen": 49969595
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122661,
-        "upper_90_yen": 176258,
-        "lower_10_yen": 86378
+        "median_yen": 123244,
+        "upper_90_yen": 177140,
+        "lower_10_yen": 86767
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250375,
-        "upper_90_yen": 415307,
-        "lower_10_yen": 154848
+        "median_yen": 252685,
+        "upper_90_yen": 419451,
+        "lower_10_yen": 156154
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 383349,
-        "upper_90_yen": 712924,
-        "lower_10_yen": 214385
+        "median_yen": 388635,
+        "upper_90_yen": 723752,
+        "lower_10_yen": 217019
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 521801,
-        "upper_90_yen": 1071317,
-        "lower_10_yen": 267951
+        "median_yen": 531422,
+        "upper_90_yen": 1093385,
+        "lower_10_yen": 272258
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 665957,
-        "upper_90_yen": 1494544,
-        "lower_10_yen": 317109
+        "median_yen": 681388,
+        "upper_90_yen": 1533688,
+        "lower_10_yen": 323396
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 816050,
-        "upper_90_yen": 1987738,
-        "lower_10_yen": 362831
+        "median_yen": 838895,
+        "upper_90_yen": 2051256,
+        "lower_10_yen": 371375
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 972326,
-        "upper_90_yen": 2556866,
-        "lower_10_yen": 405777
+        "median_yen": 1004322,
+        "upper_90_yen": 2653720,
+        "lower_10_yen": 416835
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1135040,
-        "upper_90_yen": 3208642,
-        "lower_10_yen": 446426
+        "median_yen": 1178068,
+        "upper_90_yen": 3349692,
+        "lower_10_yen": 460240
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1304456,
-        "upper_90_yen": 3950506,
-        "lower_10_yen": 485139
+        "median_yen": 1360550,
+        "upper_90_yen": 4148770,
+        "lower_10_yen": 501939
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1480851,
-        "upper_90_yen": 4790631,
-        "lower_10_yen": 522196
+        "median_yen": 1552209,
+        "upper_90_yen": 5061583,
+        "lower_10_yen": 542202
       }
     ]
   },
   "seo": {
     "seo_title": "ブロードリーフ(3673)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ブロードリーフ(3673)を1株(357円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ブロードリーフ(3673)を1株(365円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小357円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.42%、幾何成長率は2.5%",
-      "新NISAで月1万円の配当金を得るには21,819株（約7,789,383円）が必要"
+      "最小365円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.42%、幾何成長率は3.4%",
+      "新NISAで月1万円の配当金を得るには21,819株（約7,963,935円）が必要"
     ],
-    "accumulation_strategy_analysis": "ブロードリーフは単元未満株（S株・かぶミニ等）を利用することで1株（約357円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,480,851円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.5円（利回り1.54%）です。月次95%VaR（最大想定損失率）は-17.12%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ブロードリーフは単元未満株（S株・かぶミニ等）を利用することで1株（約365円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,552,209円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.5円（利回り1.51%）です。月次95%VaR（最大想定損失率）は-17.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ブロードリーフは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約357円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約365円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、21,819株（元本目安：約7,789,383円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、21,819株（元本目安：約7,963,935円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 357.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 365.0
   }
 }

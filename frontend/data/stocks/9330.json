@@ -3,18 +3,18 @@
     "code": "9330",
     "name": "揚羽",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 876.0,
-    "min_s_kabu_yen": 876,
-    "unit_lot_yen": 87600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 875.0,
+    "min_s_kabu_yen": 875,
+    "unit_lot_yen": 87500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -22.05,
+    "raw_annual_return_pct": -22.06,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -26.45,
-    "annual_volatility_pct": 47.86,
+    "geometric_growth_pct": -26.44,
+    "annual_volatility_pct": 47.83,
     "max_drawdown_pct": -68.63,
-    "monthly_var_95_pct": -20.37,
+    "monthly_var_95_pct": -20.35,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104283,
-        "upper_90_yen": 160359,
-        "lower_10_yen": 69034
+        "median_yen": 104291,
+        "upper_90_yen": 160327,
+        "lower_10_yen": 69056
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 184329,
-        "upper_90_yen": 330705,
-        "lower_10_yen": 106842
+        "median_yen": 184354,
+        "upper_90_yen": 330630,
+        "lower_10_yen": 106890
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 245771,
-        "upper_90_yen": 493353,
-        "lower_10_yen": 130124
+        "median_yen": 245819,
+        "upper_90_yen": 493238,
+        "lower_10_yen": 130194
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 292933,
-        "upper_90_yen": 642412,
-        "lower_10_yen": 145078
+        "median_yen": 293004,
+        "upper_90_yen": 642264,
+        "lower_10_yen": 145168
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 329133,
-        "upper_90_yen": 775782,
-        "lower_10_yen": 154921
+        "median_yen": 329228,
+        "upper_90_yen": 775612,
+        "lower_10_yen": 155025
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 356920,
-        "upper_90_yen": 893193,
-        "lower_10_yen": 161506
+        "median_yen": 357037,
+        "upper_90_yen": 893010,
+        "lower_10_yen": 161621
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 378249,
-        "upper_90_yen": 995323,
-        "lower_10_yen": 165966
+        "median_yen": 378386,
+        "upper_90_yen": 995136,
+        "lower_10_yen": 166089
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 394620,
-        "upper_90_yen": 1083342,
-        "lower_10_yen": 169014
+        "median_yen": 394775,
+        "upper_90_yen": 1083157,
+        "lower_10_yen": 169144
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 407187,
-        "upper_90_yen": 1158634,
-        "lower_10_yen": 171113
+        "median_yen": 407357,
+        "upper_90_yen": 1158457,
+        "lower_10_yen": 171249
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 416833,
-        "upper_90_yen": 1222641,
-        "lower_10_yen": 172568
+        "median_yen": 417016,
+        "upper_90_yen": 1222475,
+        "lower_10_yen": 172707
       }
     ]
   },
   "seo": {
     "seo_title": "揚羽(9330)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "揚羽(9330)を1株(876円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "揚羽(9330)を1株(875円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小876円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.86%、幾何成長率は-26.45%",
+      "最小875円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは47.83%、幾何成長率は-26.44%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "揚羽は単元未満株（S株・かぶミニ等）を利用することで1株（約876円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は416,833円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-20.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "揚羽は単元未満株（S株・かぶミニ等）を利用することで1株（約875円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は417,016円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-20.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "揚羽は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約876円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約875円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 876.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 875.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4642",
     "name": "オリジナル設計",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1308.0,
-    "min_s_kabu_yen": 1308,
-    "unit_lot_yen": 130800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1325.0,
+    "min_s_kabu_yen": 1325,
+    "unit_lot_yen": 132500,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 2.68,
-    "raw_annual_return_pct": 6.67,
-    "capped_annual_return_pct": 6.67,
-    "geometric_growth_pct": 2.27,
-    "annual_volatility_pct": 29.67,
+    "dividend_yield_pct": 2.64,
+    "raw_annual_return_pct": 8.03,
+    "capped_annual_return_pct": 8.03,
+    "geometric_growth_pct": 3.66,
+    "annual_volatility_pct": 29.57,
     "max_drawdown_pct": -44.74,
-    "monthly_var_95_pct": -9.83,
-    "sharpe_ratio": 0.13,
-    "quant_score": 45.1,
+    "monthly_var_95_pct": -9.81,
+    "sharpe_ratio": 0.18,
+    "quant_score": 46.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 448644,
+        "nisa_required_capital_yen": 454475,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 563748
+        "specific_required_capital_yen": 571075
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 2243220,
+        "nisa_required_capital_yen": 2272375,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 2814816
+        "specific_required_capital_yen": 2851400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 4485132,
+        "nisa_required_capital_yen": 4543425,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 5628324
+        "specific_required_capital_yen": 5701475
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 13454088,
+        "nisa_required_capital_yen": 13628950,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 16883664
+        "specific_required_capital_yen": 17103100
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 22423044,
+        "nisa_required_capital_yen": 22714475,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 28140312
+        "specific_required_capital_yen": 28506050
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123272,
-        "upper_90_yen": 161800,
-        "lower_10_yen": 94550
+        "median_yen": 124187,
+        "upper_90_yen": 162904,
+        "lower_10_yen": 95303
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252798,
-        "upper_90_yen": 369364,
-        "lower_10_yen": 175537
+        "median_yen": 256450,
+        "upper_90_yen": 374564,
+        "lower_10_yen": 178115
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 388893,
-        "upper_90_yen": 618890,
-        "lower_10_yen": 249853
+        "median_yen": 397316,
+        "upper_90_yen": 632356,
+        "lower_10_yen": 255179
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 531892,
-        "upper_90_yen": 911416,
-        "lower_10_yen": 319817
+        "median_yen": 547343,
+        "upper_90_yen": 938573,
+        "lower_10_yen": 328745
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 682145,
-        "upper_90_yen": 1249337,
-        "lower_10_yen": 386669
+        "median_yen": 707128,
+        "upper_90_yen": 1297012,
+        "lower_10_yen": 400020
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 840019,
-        "upper_90_yen": 1635812,
-        "lower_10_yen": 451195
+        "median_yen": 877305,
+        "upper_90_yen": 1712418,
+        "lower_10_yen": 469773
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1005902,
-        "upper_90_yen": 2074570,
-        "lower_10_yen": 513940
+        "median_yen": 1058549,
+        "upper_90_yen": 2190320,
+        "lower_10_yen": 538541
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1180199,
-        "upper_90_yen": 2569840,
-        "lower_10_yen": 575304
+        "median_yen": 1251582,
+        "upper_90_yen": 2736991,
+        "lower_10_yen": 606729
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1363338,
-        "upper_90_yen": 3126325,
-        "lower_10_yen": 635595
+        "median_yen": 1457168,
+        "upper_90_yen": 3359458,
+        "lower_10_yen": 674653
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1555766,
-        "upper_90_yen": 3749205,
-        "lower_10_yen": 695061
+        "median_yen": 1676126,
+        "upper_90_yen": 4065533,
+        "lower_10_yen": 742574
       }
     ]
   },
   "seo": {
     "seo_title": "オリジナル設計(4642)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オリジナル設計(4642)を1株(1,308円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オリジナル設計(4642)を1株(1,325円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,308円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.67%、幾何成長率は2.27%",
-      "新NISAで月1万円の配当金を得るには3,429株（約4,485,132円）が必要"
+      "最小1,325円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.57%、幾何成長率は3.66%",
+      "新NISAで月1万円の配当金を得るには3,429株（約4,543,425円）が必要"
     ],
-    "accumulation_strategy_analysis": "オリジナル設計は単元未満株（S株・かぶミニ等）を利用することで1株（約1,308円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,555,766円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り2.68%）です。月次95%VaR（最大想定損失率）は-9.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オリジナル設計は単元未満株（S株・かぶミニ等）を利用することで1株（約1,325円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,676,126円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り2.64%）です。月次95%VaR（最大想定損失率）は-9.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オリジナル設計は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,308円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,325円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約4,485,132円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約4,543,425円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1308.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1325.0
   }
 }

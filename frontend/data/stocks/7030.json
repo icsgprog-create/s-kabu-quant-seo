@@ -3,152 +3,152 @@
     "code": "7030",
     "name": "スプリックス",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1360.0,
-    "min_s_kabu_yen": 1360,
-    "unit_lot_yen": 136000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1382.0,
+    "min_s_kabu_yen": 1382,
+    "unit_lot_yen": 138200,
     "dps_yen": 38.0,
-    "dividend_yield_pct": 2.79,
-    "raw_annual_return_pct": -2.13,
-    "capped_annual_return_pct": -2.13,
-    "geometric_growth_pct": -7.36,
-    "annual_volatility_pct": 32.32,
-    "max_drawdown_pct": -56.94,
-    "monthly_var_95_pct": -15.5,
-    "sharpe_ratio": -0.17,
-    "quant_score": 35.7,
+    "dividend_yield_pct": 2.75,
+    "raw_annual_return_pct": -1.11,
+    "capped_annual_return_pct": -1.11,
+    "geometric_growth_pct": -6.32,
+    "annual_volatility_pct": 32.29,
+    "max_drawdown_pct": -56.15,
+    "monthly_var_95_pct": -15.28,
+    "sharpe_ratio": -0.14,
+    "quant_score": 36.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 316,
-        "nisa_required_capital_yen": 429760,
+        "nisa_required_capital_yen": 436712,
         "specific_required_shares": 397,
-        "specific_required_capital_yen": 539920
+        "specific_required_capital_yen": 548654
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1579,
-        "nisa_required_capital_yen": 2147440,
+        "nisa_required_capital_yen": 2182178,
         "specific_required_shares": 1982,
-        "specific_required_capital_yen": 2695520
+        "specific_required_capital_yen": 2739124
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3158,
-        "nisa_required_capital_yen": 4294880,
+        "nisa_required_capital_yen": 4364356,
         "specific_required_shares": 3963,
-        "specific_required_capital_yen": 5389680
+        "specific_required_capital_yen": 5476866
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9474,
-        "nisa_required_capital_yen": 12884640,
+        "nisa_required_capital_yen": 13093068,
         "specific_required_shares": 11889,
-        "specific_required_capital_yen": 16169040
+        "specific_required_capital_yen": 16430598
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15790,
-        "nisa_required_capital_yen": 21474400,
+        "nisa_required_capital_yen": 21821780,
         "specific_required_shares": 19815,
-        "specific_required_capital_yen": 26948400
+        "specific_required_capital_yen": 27384330
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117082,
-        "upper_90_yen": 157136,
-        "lower_10_yen": 87939
+        "median_yen": 117706,
+        "upper_90_yen": 157971,
+        "lower_10_yen": 88409
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 228943,
-        "upper_90_yen": 343893,
-        "lower_10_yen": 155098
+        "median_yen": 231282,
+        "upper_90_yen": 347525,
+        "lower_10_yen": 156619
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 335817,
-        "upper_90_yen": 550567,
-        "lower_10_yen": 210442
+        "median_yen": 340872,
+        "upper_90_yen": 559346,
+        "lower_10_yen": 213398
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 437926,
-        "upper_90_yen": 773080,
-        "lower_10_yen": 257346
+        "median_yen": 446616,
+        "upper_90_yen": 789635,
+        "lower_10_yen": 262002
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 535483,
-        "upper_90_yen": 1008820,
-        "lower_10_yen": 297749
+        "median_yen": 548649,
+        "upper_90_yen": 1036012,
+        "lower_10_yen": 304290
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 628690,
-        "upper_90_yen": 1255859,
-        "lower_10_yen": 332939
+        "median_yen": 647101,
+        "upper_90_yen": 1296738,
+        "lower_10_yen": 341490
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 717741,
-        "upper_90_yen": 1512663,
-        "lower_10_yen": 363835
+        "median_yen": 742098,
+        "upper_90_yen": 1570441,
+        "lower_10_yen": 374480
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 802821,
-        "upper_90_yen": 1777956,
-        "lower_10_yen": 391134
+        "median_yen": 833761,
+        "upper_90_yen": 1855977,
+        "lower_10_yen": 403919
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 884109,
-        "upper_90_yen": 2050640,
-        "lower_10_yen": 415376
+        "median_yen": 922207,
+        "upper_90_yen": 2152364,
+        "lower_10_yen": 430324
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 961772,
-        "upper_90_yen": 2329755,
-        "lower_10_yen": 436993
+        "median_yen": 1007549,
+        "upper_90_yen": 2458735,
+        "lower_10_yen": 454106
       }
     ]
   },
   "seo": {
     "seo_title": "スプリックス(7030)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スプリックス(7030)を1株(1,360円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スプリックス(7030)を1株(1,382円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,360円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.32%、幾何成長率は-7.36%",
-      "新NISAで月1万円の配当金を得るには3,158株（約4,294,880円）が必要"
+      "最小1,382円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.29%、幾何成長率は-6.32%",
+      "新NISAで月1万円の配当金を得るには3,158株（約4,364,356円）が必要"
     ],
-    "accumulation_strategy_analysis": "スプリックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,360円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は961,772円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり38.0円（利回り2.79%）です。月次95%VaR（最大想定損失率）は-15.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スプリックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,382円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,007,549円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり38.0円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-15.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スプリックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,360円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,382円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約4,294,880円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約4,364,356円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1360.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1382.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3297",
     "name": "東武住販",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1980.0,
-    "min_s_kabu_yen": 1980,
-    "unit_lot_yen": 198000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1981.0,
+    "min_s_kabu_yen": 1981,
+    "unit_lot_yen": 198100,
     "dps_yen": 43.0,
     "dividend_yield_pct": 2.17,
-    "raw_annual_return_pct": 17.35,
-    "capped_annual_return_pct": 17.35,
-    "geometric_growth_pct": 15.31,
-    "annual_volatility_pct": 20.18,
+    "raw_annual_return_pct": 16.95,
+    "capped_annual_return_pct": 16.95,
+    "geometric_growth_pct": 14.92,
+    "annual_volatility_pct": 20.16,
     "max_drawdown_pct": -20.17,
     "monthly_var_95_pct": -8.72,
-    "sharpe_ratio": 0.82,
-    "quant_score": 67.6,
+    "sharpe_ratio": 0.8,
+    "quant_score": 67.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 554400,
+        "nisa_required_capital_yen": 554680,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 694980
+        "specific_required_capital_yen": 695331
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1396,
-        "nisa_required_capital_yen": 2764080,
+        "nisa_required_capital_yen": 2765476,
         "specific_required_shares": 1752,
-        "specific_required_capital_yen": 3468960
+        "specific_required_capital_yen": 3470712
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 5526180,
+        "nisa_required_capital_yen": 5528971,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 6935940
+        "specific_required_capital_yen": 6939443
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8373,
-        "nisa_required_capital_yen": 16578540,
+        "nisa_required_capital_yen": 16586913,
         "specific_required_shares": 10507,
-        "specific_required_capital_yen": 20803860
+        "specific_required_capital_yen": 20814367
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13954,
-        "nisa_required_capital_yen": 27628920,
+        "nisa_required_capital_yen": 27642874,
         "specific_required_shares": 17511,
-        "specific_required_capital_yen": 34671780
+        "specific_required_capital_yen": 34689291
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132089,
-        "upper_90_yen": 159129,
-        "lower_10_yen": 109980
+        "median_yen": 131800,
+        "upper_90_yen": 158744,
+        "lower_10_yen": 109765
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289416,
-        "upper_90_yen": 376146,
-        "lower_10_yen": 224140
+        "median_yen": 288168,
+        "upper_90_yen": 374364,
+        "lower_10_yen": 223267
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 476806,
-        "upper_90_yen": 659376,
-        "lower_10_yen": 348188
+        "median_yen": 473684,
+        "upper_90_yen": 654645,
+        "lower_10_yen": 346125
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 700002,
-        "upper_90_yen": 1022780,
-        "lower_10_yen": 485324
+        "median_yen": 693781,
+        "upper_90_yen": 1012831,
+        "lower_10_yen": 481422
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 965847,
-        "upper_90_yen": 1484420,
-        "lower_10_yen": 638462
+        "median_yen": 954905,
+        "upper_90_yen": 1466029,
+        "lower_10_yen": 631922
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1282488,
-        "upper_90_yen": 2066881,
-        "lower_10_yen": 810640
+        "median_yen": 1264703,
+        "upper_90_yen": 2035565,
+        "lower_10_yen": 800479
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1659634,
-        "upper_90_yen": 2798116,
-        "lower_10_yen": 1005200
+        "median_yen": 1632249,
+        "upper_90_yen": 2747733,
+        "lower_10_yen": 990207
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2108843,
-        "upper_90_yen": 3712563,
-        "lower_10_yen": 1225908
+        "median_yen": 2068308,
+        "upper_90_yen": 3634801,
+        "lower_10_yen": 1204601
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2643888,
-        "upper_90_yen": 4852545,
-        "lower_10_yen": 1477069
+        "median_yen": 2585650,
+        "upper_90_yen": 4736265,
+        "lower_10_yen": 1447628
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3281168,
-        "upper_90_yen": 6270002,
-        "lower_10_yen": 1763628
+        "median_yen": 3199426,
+        "upper_90_yen": 6100399,
+        "lower_10_yen": 1723830
       }
     ]
   },
   "seo": {
     "seo_title": "東武住販(3297)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東武住販(3297)を1株(1,980円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東武住販(3297)を1株(1,981円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,980円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.18%、幾何成長率は15.31%",
-      "新NISAで月1万円の配当金を得るには2,791株（約5,526,180円）が必要"
+      "最小1,981円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.16%、幾何成長率は14.92%",
+      "新NISAで月1万円の配当金を得るには2,791株（約5,528,971円）が必要"
     ],
-    "accumulation_strategy_analysis": "東武住販は単元未満株（S株・かぶミニ等）を利用することで1株（約1,980円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,281,168円となっています。",
+    "accumulation_strategy_analysis": "東武住販は単元未満株（S株・かぶミニ等）を利用することで1株（約1,981円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,199,426円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り2.17%）です。月次95%VaR（最大想定損失率）は-8.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東武住販は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,980円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,981円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約5,526,180円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約5,528,971円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1980.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1981.0
   }
 }

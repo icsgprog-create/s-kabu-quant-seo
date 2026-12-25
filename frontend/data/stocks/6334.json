@@ -3,152 +3,152 @@
     "code": "6334",
     "name": "明治機械",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 443.0,
-    "min_s_kabu_yen": 443,
-    "unit_lot_yen": 44300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 441.0,
+    "min_s_kabu_yen": 441,
+    "unit_lot_yen": 44100,
     "dps_yen": 6.0,
-    "dividend_yield_pct": 1.35,
-    "raw_annual_return_pct": 19.37,
-    "capped_annual_return_pct": 19.37,
-    "geometric_growth_pct": 9.08,
-    "annual_volatility_pct": 45.37,
+    "dividend_yield_pct": 1.36,
+    "raw_annual_return_pct": 19.51,
+    "capped_annual_return_pct": 19.51,
+    "geometric_growth_pct": 9.22,
+    "annual_volatility_pct": 45.36,
     "max_drawdown_pct": -56.34,
     "monthly_var_95_pct": -15.33,
     "sharpe_ratio": 0.21,
-    "quant_score": 21.0,
+    "quant_score": 21.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 886000,
+        "nisa_required_capital_yen": 882000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 1111930
+        "specific_required_capital_yen": 1106910
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 4430000,
+        "nisa_required_capital_yen": 4410000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 5559650
+        "specific_required_capital_yen": 5534550
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 8860000,
+        "nisa_required_capital_yen": 8820000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 11118857
+        "specific_required_capital_yen": 11068659
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 26580000,
+        "nisa_required_capital_yen": 26460000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 33356571
+        "specific_required_capital_yen": 33205977
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 44300000,
+        "nisa_required_capital_yen": 44100000,
         "specific_required_shares": 125495,
-        "specific_required_capital_yen": 55594285
+        "specific_required_capital_yen": 55343295
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127036,
-        "upper_90_yen": 193431,
-        "lower_10_yen": 84743
+        "median_yen": 127137,
+        "upper_90_yen": 193589,
+        "lower_10_yen": 84807
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 268048,
-        "upper_90_yen": 484002,
-        "lower_10_yen": 153490
+        "median_yen": 268462,
+        "upper_90_yen": 484802,
+        "lower_10_yen": 153708
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 424572,
-        "upper_90_yen": 880061,
-        "lower_10_yen": 215520
+        "median_yen": 425559,
+        "upper_90_yen": 882300,
+        "lower_10_yen": 215967
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 598314,
-        "upper_90_yen": 1399701,
-        "lower_10_yen": 273726
+        "median_yen": 600188,
+        "upper_90_yen": 1404568,
+        "lower_10_yen": 274473
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 791170,
-        "upper_90_yen": 2066366,
-        "lower_10_yen": 329602
+        "median_yen": 794306,
+        "upper_90_yen": 2075559,
+        "lower_10_yen": 330718
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1005241,
-        "upper_90_yen": 2908710,
-        "lower_10_yen": 384074
+        "median_yen": 1010087,
+        "upper_90_yen": 2924579,
+        "lower_10_yen": 385629
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1242861,
-        "upper_90_yen": 3961127,
-        "lower_10_yen": 437783
+        "median_yen": 1249950,
+        "upper_90_yen": 3986849,
+        "lower_10_yen": 439848
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1506621,
-        "upper_90_yen": 5264562,
-        "lower_10_yen": 491206
+        "median_yen": 1516581,
+        "upper_90_yen": 5304367,
+        "lower_10_yen": 493857
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1799397,
-        "upper_90_yen": 6867551,
-        "lower_10_yen": 544724
+        "median_yen": 1812968,
+        "upper_90_yen": 6926988,
+        "lower_10_yen": 548040
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2124381,
-        "upper_90_yen": 8827458,
-        "lower_10_yen": 598650
+        "median_yen": 2142432,
+        "upper_90_yen": 8913733,
+        "lower_10_yen": 602715
       }
     ]
   },
   "seo": {
     "seo_title": "明治機械(6334)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "明治機械(6334)を1株(443円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "明治機械(6334)を1株(441円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小443円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.37%、幾何成長率は9.08%",
-      "新NISAで月1万円の配当金を得るには20,000株（約8,860,000円）が必要"
+      "最小441円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.36%、幾何成長率は9.22%",
+      "新NISAで月1万円の配当金を得るには20,000株（約8,820,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "明治機械は単元未満株（S株・かぶミニ等）を利用することで1株（約443円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,124,381円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.35%）です。月次95%VaR（最大想定損失率）は-15.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "明治機械は単元未満株（S株・かぶミニ等）を利用することで1株（約441円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,142,432円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.36%）です。月次95%VaR（最大想定損失率）は-15.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "明治機械は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約443円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約441円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約8,860,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約8,820,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 443.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 441.0
   }
 }

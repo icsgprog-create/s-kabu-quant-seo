@@ -3,16 +3,16 @@
     "code": "7524",
     "name": "マルシェ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 142.0,
     "min_s_kabu_yen": 142,
     "unit_lot_yen": 14200,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -20.8,
+    "raw_annual_return_pct": -20.29,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -21.13,
-    "annual_volatility_pct": 35.02,
+    "annual_volatility_pct": 35.01,
     "max_drawdown_pct": -71.26,
     "monthly_var_95_pct": -14.64,
     "sharpe_ratio": -0.63,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107219,
-        "upper_90_yen": 146869,
-        "lower_10_yen": 79021
+        "median_yen": 107222,
+        "upper_90_yen": 146851,
+        "lower_10_yen": 79035
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 194013,
-        "upper_90_yen": 297758,
-        "lower_10_yen": 129084
+        "median_yen": 194024,
+        "upper_90_yen": 297713,
+        "lower_10_yen": 129116
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 264273,
-        "upper_90_yen": 441062,
-        "lower_10_yen": 163589
+        "median_yen": 264295,
+        "upper_90_yen": 440988,
+        "lower_10_yen": 163638
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 321150,
-        "upper_90_yen": 573135,
-        "lower_10_yen": 188111
+        "median_yen": 321184,
+        "upper_90_yen": 573035,
+        "lower_10_yen": 188176
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 367192,
-        "upper_90_yen": 692741,
-        "lower_10_yen": 205851
+        "median_yen": 367238,
+        "upper_90_yen": 692618,
+        "lower_10_yen": 205929
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 404463,
-        "upper_90_yen": 799777,
-        "lower_10_yen": 218840
+        "median_yen": 404522,
+        "upper_90_yen": 799633,
+        "lower_10_yen": 218928
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 434634,
-        "upper_90_yen": 894728,
-        "lower_10_yen": 228433
+        "median_yen": 434705,
+        "upper_90_yen": 894569,
+        "lower_10_yen": 228531
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 459058,
-        "upper_90_yen": 978389,
-        "lower_10_yen": 235567
+        "median_yen": 459140,
+        "upper_90_yen": 978217,
+        "lower_10_yen": 235672
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 478830,
-        "upper_90_yen": 1051700,
-        "lower_10_yen": 240902
+        "median_yen": 478922,
+        "upper_90_yen": 1051519,
+        "lower_10_yen": 241013
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 494835,
-        "upper_90_yen": 1115652,
-        "lower_10_yen": 244909
+        "median_yen": 494936,
+        "upper_90_yen": 1115463,
+        "lower_10_yen": 245026
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "マルシェ(7524)を1株(142円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小142円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.02%、幾何成長率は-21.13%",
+      "過去5年の年率ボラティリティは35.01%、幾何成長率は-21.13%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "マルシェは単元未満株（S株・かぶミニ等）を利用することで1株（約142円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は494,835円となっています。",
+    "accumulation_strategy_analysis": "マルシェは単元未満株（S株・かぶミニ等）を利用することで1株（約142円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は494,936円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-14.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 142.0
   }
 }

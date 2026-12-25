@@ -3,152 +3,153 @@
     "code": "8860",
     "name": "フジ住宅",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 663.0,
-    "min_s_kabu_yen": 663,
-    "unit_lot_yen": 66300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 662.0,
+    "min_s_kabu_yen": 662,
+    "unit_lot_yen": 66200,
     "dps_yen": 32.0,
     "dividend_yield_pct": 4.83,
-    "raw_annual_return_pct": 3.87,
-    "capped_annual_return_pct": 3.87,
-    "geometric_growth_pct": 1.81,
+    "raw_annual_return_pct": 3.75,
+    "capped_annual_return_pct": 3.75,
+    "geometric_growth_pct": 1.69,
     "annual_volatility_pct": 20.29,
     "max_drawdown_pct": -28.52,
     "monthly_var_95_pct": -7.39,
-    "sharpe_ratio": 0.28,
-    "quant_score": 75.3,
+    "sharpe_ratio": 0.27,
+    "quant_score": 75.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 375,
-        "nisa_required_capital_yen": 248625,
+        "nisa_required_capital_yen": 248250,
         "specific_required_shares": 471,
-        "specific_required_capital_yen": 312273
+        "specific_required_capital_yen": 311802
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1875,
-        "nisa_required_capital_yen": 1243125,
+        "nisa_required_capital_yen": 1241250,
         "specific_required_shares": 2354,
-        "specific_required_capital_yen": 1560702
+        "specific_required_capital_yen": 1558348
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 2486250,
+        "nisa_required_capital_yen": 2482500,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 3120741
+        "specific_required_capital_yen": 3116034
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11250,
-        "nisa_required_capital_yen": 7458750,
+        "nisa_required_capital_yen": 7447500,
         "specific_required_shares": 14119,
-        "specific_required_capital_yen": 9360897
+        "specific_required_capital_yen": 9346778
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 18750,
-        "nisa_required_capital_yen": 12431250,
+        "nisa_required_capital_yen": 12412500,
         "specific_required_shares": 23531,
-        "specific_required_capital_yen": 15601053
+        "specific_required_capital_yen": 15577522
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124415,
-        "upper_90_yen": 149790,
-        "lower_10_yen": 103663
+        "median_yen": 124339,
+        "upper_90_yen": 149694,
+        "lower_10_yen": 103602
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257367,
-        "upper_90_yen": 333347,
-        "lower_10_yen": 200050
+        "median_yen": 257060,
+        "upper_90_yen": 332929,
+        "lower_10_yen": 199824
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 399442,
-        "upper_90_yen": 548437,
-        "lower_10_yen": 293948
+        "median_yen": 398729,
+        "upper_90_yen": 547399,
+        "lower_10_yen": 293456
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 551266,
-        "upper_90_yen": 796170,
-        "lower_10_yen": 387030
+        "median_yen": 549949,
+        "upper_90_yen": 794141,
+        "lower_10_yen": 386170
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 713507,
-        "upper_90_yen": 1078639,
-        "lower_10_yen": 480246
+        "median_yen": 711364,
+        "upper_90_yen": 1075164,
+        "lower_10_yen": 478913
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 886882,
-        "upper_90_yen": 1398516,
-        "lower_10_yen": 574239
+        "median_yen": 883662,
+        "upper_90_yen": 1393044,
+        "lower_10_yen": 572326
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1072153,
-        "upper_90_yen": 1758930,
-        "lower_10_yen": 669498
+        "median_yen": 1067575,
+        "upper_90_yen": 1750807,
+        "lower_10_yen": 666889
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1270137,
-        "upper_90_yen": 2163432,
-        "lower_10_yen": 766420
+        "median_yen": 1263888,
+        "upper_90_yen": 2151882,
+        "lower_10_yen": 762996
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1481706,
-        "upper_90_yen": 2615981,
-        "lower_10_yen": 865345
+        "median_yen": 1473436,
+        "upper_90_yen": 2600092,
+        "lower_10_yen": 860980
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1707792,
-        "upper_90_yen": 3120962,
-        "lower_10_yen": 966582
+        "median_yen": 1697111,
+        "upper_90_yen": 3099671,
+        "lower_10_yen": 961141
       }
     ]
   },
   "seo": {
-    "seo_title": "フジ住宅(8860)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フジ住宅(8860)を1株(663円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8860",
+    "seo_title": "フジ住宅(8860)の配当利回り4.83%と1株積立の定量リスク評価",
+    "meta_description": "フジ住宅(8860)の配当利回り4.83%、DPS32.0円。1株662円から始められる単元未満株投資や月次VaR-7.39%など新NISA積立に向けた定量データを解説。",
     "summary_points": [
-      "最小663円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.29%、幾何成長率は1.81%",
-      "新NISAで月1万円の配当金を得るには3,750株（約2,486,250円）が必要"
+      "1株約662円と非常に少額から買付可能な高配当不動産株",
+      "配当利回り4.83%、1株あたりの年間配当は32.0円",
+      "幾何平均成長率は1.69%と横ばい傾向、インカム主体の設計"
     ],
-    "accumulation_strategy_analysis": "フジ住宅は単元未満株（S株・かぶミニ等）を利用することで1株（約663円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,707,792円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.0円（利回り4.83%）です。月次95%VaR（最大想定損失率）は-7.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フジ住宅は最低投資金額が662円と手頃で、少額からコツコツと株数を積み増す積立戦略を取りやすいのが特徴です。幾何平均成長率は1.69%と緩やかであり、月1万円を10年間積み立てた場合の中央値評価額は約169.7万円（累計元本約248.3万円・3,750株）となります。キャピタルゲインよりも配当の再投資を主眼に置いた積立に適しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.83%と高く、DPSは32.0円です。年率ボラティリティは20.29%、月次VaRは-7.39%となっています。住宅市場の金利動向や地価推移、建築コストの上昇が収益性に与えるリスクを考慮する必要があります。",
     "faqs": [
       {
-        "question": "フジ住宅は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約663円から購入可能です。"
+        "question": "フジ住宅はいくらから買付できますか？",
+        "answer": "単元未満株サービスを利用することで、1株あたり約662円から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,750株（元本目安：約2,486,250円）が必要です。"
+        "question": "配当利回りと年間配当額はどのくらいですか？",
+        "answer": "配当利回りは約4.83%、年間配当金（DPS）は1株あたり32.0円です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 663.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 662.0
   }
 }

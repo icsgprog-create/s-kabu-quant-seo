@@ -3,20 +3,20 @@
     "code": "8078",
     "name": "阪和興業",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1714.0,
     "min_s_kabu_yen": 1714,
     "unit_lot_yen": 171400,
     "dps_yen": 66.0,
     "dividend_yield_pct": 3.85,
-    "raw_annual_return_pct": 23.89,
+    "raw_annual_return_pct": 24.14,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.54,
-    "annual_volatility_pct": 29.86,
+    "annual_volatility_pct": 29.85,
     "max_drawdown_pct": -35.99,
     "monthly_var_95_pct": -10.32,
     "sharpe_ratio": 0.62,
-    "quant_score": 66.3,
+    "quant_score": 66.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133499,
-        "upper_90_yen": 176122,
-        "lower_10_yen": 101871
+        "median_yen": 133500,
+        "upper_90_yen": 176114,
+        "lower_10_yen": 101878
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 295568,
-        "upper_90_yen": 437120,
-        "lower_10_yen": 202710
+        "median_yen": 295574,
+        "upper_90_yen": 437093,
+        "lower_10_yen": 202729
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 492321,
-        "upper_90_yen": 799809,
-        "lower_10_yen": 309573
+        "median_yen": 492336,
+        "upper_90_yen": 799752,
+        "lower_10_yen": 309612
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 731181,
-        "upper_90_yen": 1291315,
-        "lower_10_yen": 425752
+        "median_yen": 731213,
+        "upper_90_yen": 1291216,
+        "lower_10_yen": 425817
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1021160,
-        "upper_90_yen": 1947641,
-        "lower_10_yen": 553957
+        "median_yen": 1021217,
+        "upper_90_yen": 1947484,
+        "lower_10_yen": 554055
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1373197,
-        "upper_90_yen": 2815310,
-        "lower_10_yen": 696866
+        "median_yen": 1373291,
+        "upper_90_yen": 2815078,
+        "lower_10_yen": 697006
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1800573,
-        "upper_90_yen": 3953923,
-        "lower_10_yen": 857355
+        "median_yen": 1800721,
+        "upper_90_yen": 3953596,
+        "lower_10_yen": 857549
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2319413,
-        "upper_90_yen": 5439525,
-        "lower_10_yen": 1038629
+        "median_yen": 2319634,
+        "upper_90_yen": 5439078,
+        "lower_10_yen": 1038890
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2949289,
-        "upper_90_yen": 7368891,
-        "lower_10_yen": 1244336
+        "median_yen": 2949613,
+        "upper_90_yen": 7368298,
+        "lower_10_yen": 1244679
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3713964,
-        "upper_90_yen": 9864975,
-        "lower_10_yen": 1478669
+        "median_yen": 3714427,
+        "upper_90_yen": 9864207,
+        "lower_10_yen": 1479114
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "阪和興業(8078)を1株(1,714円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,714円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.86%、幾何成長率は15.54%",
+      "過去5年の年率ボラティリティは29.85%、幾何成長率は15.54%",
       "新NISAで月1万円の配当金を得るには1,819株（約3,117,766円）が必要"
     ],
-    "accumulation_strategy_analysis": "阪和興業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,714円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,713,964円となっています。",
+    "accumulation_strategy_analysis": "阪和興業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,714円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,714,427円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり66.0円（利回り3.85%）です。月次95%VaR（最大想定損失率）は-10.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1714.0
   }
 }

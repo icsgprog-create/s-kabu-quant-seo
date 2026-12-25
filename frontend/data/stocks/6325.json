@@ -3,152 +3,152 @@
     "code": "6325",
     "name": "タカキタ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 414.0,
-    "min_s_kabu_yen": 414,
-    "unit_lot_yen": 41400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 416.0,
+    "min_s_kabu_yen": 416,
+    "unit_lot_yen": 41600,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 2.42,
-    "raw_annual_return_pct": -6.71,
-    "capped_annual_return_pct": -6.71,
-    "geometric_growth_pct": -9.56,
+    "dividend_yield_pct": 2.4,
+    "raw_annual_return_pct": -6.4,
+    "capped_annual_return_pct": -6.4,
+    "geometric_growth_pct": -9.25,
     "annual_volatility_pct": 23.89,
     "max_drawdown_pct": -42.48,
     "monthly_var_95_pct": -11.65,
-    "sharpe_ratio": -0.34,
-    "quant_score": 40.4,
+    "sharpe_ratio": -0.33,
+    "quant_score": 40.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 496800,
+        "nisa_required_capital_yen": 499200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 623484
+        "specific_required_capital_yen": 626496
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 2484000,
+        "nisa_required_capital_yen": 2496000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 3117420
+        "specific_required_capital_yen": 3132480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 4968000,
+        "nisa_required_capital_yen": 4992000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 6234840
+        "specific_required_capital_yen": 6264960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 14904000,
+        "nisa_required_capital_yen": 14976000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 18703692
+        "specific_required_capital_yen": 18794048
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 24840000,
+        "nisa_required_capital_yen": 24960000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 31172958
+        "specific_required_capital_yen": 31323552
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115468,
-        "upper_90_yen": 143347,
-        "lower_10_yen": 93420
+        "median_yen": 115654,
+        "upper_90_yen": 143582,
+        "lower_10_yen": 93569
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 222972,
-        "upper_90_yen": 300297,
-        "lower_10_yen": 167150
+        "median_yen": 223657,
+        "upper_90_yen": 301256,
+        "lower_10_yen": 167642
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323062,
-        "upper_90_yen": 463215,
-        "lower_10_yen": 228688
+        "median_yen": 324514,
+        "upper_90_yen": 465414,
+        "lower_10_yen": 229655
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 416248,
-        "upper_90_yen": 628910,
-        "lower_10_yen": 281125
+        "median_yen": 418697,
+        "upper_90_yen": 632873,
+        "lower_10_yen": 282656
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 503007,
-        "upper_90_yen": 795433,
-        "lower_10_yen": 326346
+        "median_yen": 506650,
+        "upper_90_yen": 801672,
+        "lower_10_yen": 328503
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 583783,
-        "upper_90_yen": 961439,
-        "lower_10_yen": 365664
+        "median_yen": 588783,
+        "upper_90_yen": 970453,
+        "lower_10_yen": 368485
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 658987,
-        "upper_90_yen": 1125946,
-        "lower_10_yen": 400053
+        "median_yen": 665482,
+        "upper_90_yen": 1138214,
+        "lower_10_yen": 403562
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 729004,
-        "upper_90_yen": 1288216,
-        "lower_10_yen": 430273
+        "median_yen": 737106,
+        "upper_90_yen": 1304190,
+        "lower_10_yen": 434478
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 794193,
-        "upper_90_yen": 1447684,
-        "lower_10_yen": 456927
+        "median_yen": 803992,
+        "upper_90_yen": 1467790,
+        "lower_10_yen": 461829
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 854885,
-        "upper_90_yen": 1603915,
-        "lower_10_yen": 480509
+        "median_yen": 866452,
+        "upper_90_yen": 1628552,
+        "lower_10_yen": 486102
       }
     ]
   },
   "seo": {
     "seo_title": "タカキタ(6325)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "タカキタ(6325)を1株(414円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "タカキタ(6325)を1株(416円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小414円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.89%、幾何成長率は-9.56%",
-      "新NISAで月1万円の配当金を得るには12,000株（約4,968,000円）が必要"
+      "最小416円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.89%、幾何成長率は-9.25%",
+      "新NISAで月1万円の配当金を得るには12,000株（約4,992,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "タカキタは単元未満株（S株・かぶミニ等）を利用することで1株（約414円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は854,885円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.42%）です。月次95%VaR（最大想定損失率）は-11.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "タカキタは単元未満株（S株・かぶミニ等）を利用することで1株（約416円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は866,452円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.4%）です。月次95%VaR（最大想定損失率）は-11.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "タカキタは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約414円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約416円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約4,968,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約4,992,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 414.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 416.0
   }
 }

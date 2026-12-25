@@ -3,20 +3,20 @@
     "code": "3135",
     "name": "マーケットエンタープライズ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1082.0,
-    "min_s_kabu_yen": 1082,
-    "unit_lot_yen": 108200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1075.0,
+    "min_s_kabu_yen": 1075,
+    "unit_lot_yen": 107500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 7.09,
-    "capped_annual_return_pct": 7.09,
-    "geometric_growth_pct": -7.14,
-    "annual_volatility_pct": 53.36,
+    "raw_annual_return_pct": 7.72,
+    "capped_annual_return_pct": 7.72,
+    "geometric_growth_pct": -6.51,
+    "annual_volatility_pct": 53.34,
     "max_drawdown_pct": -60.04,
     "monthly_var_95_pct": -21.87,
-    "sharpe_ratio": -0.15,
-    "quant_score": 1.2,
+    "sharpe_ratio": -0.14,
+    "quant_score": 1.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115470,
-        "upper_90_yen": 188275,
-        "lower_10_yen": 72383
+        "median_yen": 115865,
+        "upper_90_yen": 188923,
+        "lower_10_yen": 72628
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 222979,
-        "upper_90_yen": 439024,
-        "lower_10_yen": 118774
+        "median_yen": 224432,
+        "upper_90_yen": 442071,
+        "lower_10_yen": 119487
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323076,
-        "upper_90_yen": 736481,
-        "lower_10_yen": 152587
+        "median_yen": 326161,
+        "upper_90_yen": 744248,
+        "lower_10_yen": 153865
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 416273,
-        "upper_90_yen": 1073759,
-        "lower_10_yen": 178410
+        "median_yen": 421482,
+        "upper_90_yen": 1089030,
+        "lower_10_yen": 180291
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 503044,
-        "upper_90_yen": 1446184,
-        "lower_10_yen": 198670
+        "median_yen": 510798,
+        "upper_90_yen": 1472139,
+        "lower_10_yen": 201158
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 583833,
-        "upper_90_yen": 1850080,
-        "lower_10_yen": 214858
+        "median_yen": 594489,
+        "upper_90_yen": 1890245,
+        "lower_10_yen": 217940
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 659053,
-        "upper_90_yen": 2282332,
-        "lower_10_yen": 227967
+        "median_yen": 672909,
+        "upper_90_yen": 2340532,
+        "lower_10_yen": 231617
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 729087,
-        "upper_90_yen": 2740185,
-        "lower_10_yen": 238693
+        "median_yen": 746389,
+        "upper_90_yen": 2820506,
+        "lower_10_yen": 242880
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 794292,
-        "upper_90_yen": 3221141,
-        "lower_10_yen": 247543
+        "median_yen": 815240,
+        "upper_90_yen": 3327891,
+        "lower_10_yen": 252234
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 855002,
-        "upper_90_yen": 3722900,
-        "lower_10_yen": 254896
+        "median_yen": 879755,
+        "upper_90_yen": 3860575,
+        "lower_10_yen": 260056
       }
     ]
   },
   "seo": {
     "seo_title": "マーケットエンタープライズ(3135)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マーケットエンタープライズ(3135)を1株(1,082円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マーケットエンタープライズ(3135)を1株(1,075円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,082円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.36%、幾何成長率は-7.14%",
+      "最小1,075円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.34%、幾何成長率は-6.51%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "マーケットエンタープライズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,082円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は855,002円となっています。",
+    "accumulation_strategy_analysis": "マーケットエンタープライズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,075円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は879,755円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-21.87%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マーケットエンタープライズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,082円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,075円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1082.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1075.0
   }
 }

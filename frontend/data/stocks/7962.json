@@ -3,152 +3,152 @@
     "code": "7962",
     "name": "キングジム",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 715.0,
-    "min_s_kabu_yen": 715,
-    "unit_lot_yen": 71500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 717.0,
+    "min_s_kabu_yen": 717,
+    "unit_lot_yen": 71700,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 2.1,
-    "raw_annual_return_pct": -2.28,
-    "capped_annual_return_pct": -2.28,
-    "geometric_growth_pct": -3.04,
+    "dividend_yield_pct": 2.09,
+    "raw_annual_return_pct": -2.2,
+    "capped_annual_return_pct": -2.2,
+    "geometric_growth_pct": -2.96,
     "annual_volatility_pct": 12.31,
     "max_drawdown_pct": -19.34,
     "monthly_var_95_pct": -3.81,
-    "sharpe_ratio": -0.16,
-    "quant_score": 47.8,
+    "sharpe_ratio": -0.15,
+    "quant_score": 47.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 572000,
+        "nisa_required_capital_yen": 573600,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 717860
+        "specific_required_capital_yen": 719868
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 2860000,
+        "nisa_required_capital_yen": 2868000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 3589300
+        "specific_required_capital_yen": 3599340
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 5720000,
+        "nisa_required_capital_yen": 5736000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 7178600
+        "specific_required_capital_yen": 7198680
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 17160000,
+        "nisa_required_capital_yen": 17208000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 21535085
+        "specific_required_capital_yen": 21595323
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 28600000,
+        "nisa_required_capital_yen": 28680000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 35891570
+        "specific_required_capital_yen": 35991966
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119391,
-        "upper_90_yen": 133476,
-        "lower_10_yen": 106916
+        "median_yen": 119438,
+        "upper_90_yen": 133531,
+        "lower_10_yen": 106957
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237665,
-        "upper_90_yen": 277243,
-        "lower_10_yen": 204251
+        "median_yen": 237846,
+        "upper_90_yen": 277461,
+        "lower_10_yen": 204401
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354833,
-        "upper_90_yen": 427875,
-        "lower_10_yen": 295407
+        "median_yen": 355231,
+        "upper_90_yen": 428375,
+        "lower_10_yen": 295725
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 470904,
-        "upper_90_yen": 584049,
-        "lower_10_yen": 381686
+        "median_yen": 471603,
+        "upper_90_yen": 584957,
+        "lower_10_yen": 382226
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 585890,
-        "upper_90_yen": 744978,
-        "lower_10_yen": 463854
+        "median_yen": 586971,
+        "upper_90_yen": 746424,
+        "lower_10_yen": 464665
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 699800,
-        "upper_90_yen": 910116,
-        "lower_10_yen": 542435
+        "median_yen": 701343,
+        "upper_90_yen": 912235,
+        "lower_10_yen": 543563
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 812644,
-        "upper_90_yen": 1079054,
-        "lower_10_yen": 617816
+        "median_yen": 814727,
+        "upper_90_yen": 1081986,
+        "lower_10_yen": 619304
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 924432,
-        "upper_90_yen": 1251469,
-        "lower_10_yen": 690302
+        "median_yen": 927133,
+        "upper_90_yen": 1255357,
+        "lower_10_yen": 692188
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1035175,
-        "upper_90_yen": 1427093,
-        "lower_10_yen": 760136
+        "median_yen": 1038569,
+        "upper_90_yen": 1432085,
+        "lower_10_yen": 762458
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1144882,
-        "upper_90_yen": 1605704,
-        "lower_10_yen": 827524
+        "median_yen": 1149043,
+        "upper_90_yen": 1611949,
+        "lower_10_yen": 830316
       }
     ]
   },
   "seo": {
     "seo_title": "キングジム(7962)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "キングジム(7962)を1株(715円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "キングジム(7962)を1株(717円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小715円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは12.31%、幾何成長率は-3.04%",
-      "新NISAで月1万円の配当金を得るには8,000株（約5,720,000円）が必要"
+      "最小717円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは12.31%、幾何成長率は-2.96%",
+      "新NISAで月1万円の配当金を得るには8,000株（約5,736,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "キングジムは単元未満株（S株・かぶミニ等）を利用することで1株（約715円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,144,882円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.1%）です。月次95%VaR（最大想定損失率）は-3.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "キングジムは単元未満株（S株・かぶミニ等）を利用することで1株（約717円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,149,043円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.09%）です。月次95%VaR（最大想定損失率）は-3.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "キングジムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約715円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約717円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約5,720,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約5,736,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 715.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 717.0
   }
 }

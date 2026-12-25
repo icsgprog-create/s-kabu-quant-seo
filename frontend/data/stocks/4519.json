@@ -3,20 +3,20 @@
     "code": "4519",
     "name": "中外製薬",
     "sector": "医薬品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 7273.0,
     "min_s_kabu_yen": 7273,
     "unit_lot_yen": 727300,
     "dps_yen": 213.0,
     "dividend_yield_pct": 2.93,
-    "raw_annual_return_pct": 15.41,
-    "capped_annual_return_pct": 15.41,
-    "geometric_growth_pct": 9.33,
+    "raw_annual_return_pct": 15.53,
+    "capped_annual_return_pct": 15.53,
+    "geometric_growth_pct": 9.45,
     "annual_volatility_pct": 34.88,
     "max_drawdown_pct": -41.91,
     "monthly_var_95_pct": -12.22,
-    "sharpe_ratio": 0.32,
-    "quant_score": 46.6,
+    "sharpe_ratio": 0.33,
+    "quant_score": 46.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128319,
-        "upper_90_yen": 177136,
-        "lower_10_yen": 93816
+        "median_yen": 128403,
+        "upper_90_yen": 177255,
+        "lower_10_yen": 93875
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 273376,
-        "upper_90_yen": 429998,
-        "lower_10_yen": 177255
+        "median_yen": 273725,
+        "upper_90_yen": 430580,
+        "lower_10_yen": 177467
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 437353,
-        "upper_90_yen": 764761,
-        "lower_10_yen": 257707
+        "median_yen": 438197,
+        "upper_90_yen": 766349,
+        "lower_10_yen": 258163
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 622718,
-        "upper_90_yen": 1195115,
-        "lower_10_yen": 337642
+        "median_yen": 624340,
+        "upper_90_yen": 1198502,
+        "lower_10_yen": 338435
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 832260,
-        "upper_90_yen": 1738892,
-        "lower_10_yen": 418462
+        "median_yen": 835011,
+        "upper_90_yen": 1745195,
+        "lower_10_yen": 419692
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1069134,
-        "upper_90_yen": 2417972,
-        "lower_10_yen": 501150
+        "median_yen": 1073442,
+        "upper_90_yen": 2428719,
+        "lower_10_yen": 502925
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1336905,
-        "upper_90_yen": 3258715,
-        "lower_10_yen": 586486
+        "median_yen": 1343290,
+        "upper_90_yen": 3275960,
+        "lower_10_yen": 588926
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1639601,
-        "upper_90_yen": 4292635,
-        "lower_10_yen": 675154
+        "median_yen": 1648696,
+        "upper_90_yen": 4319097,
+        "lower_10_yen": 678391
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1981780,
-        "upper_90_yen": 5557246,
-        "lower_10_yen": 767786
+        "median_yen": 1994344,
+        "upper_90_yen": 5596483,
+        "lower_10_yen": 771965
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2368590,
-        "upper_90_yen": 7097088,
-        "lower_10_yen": 864995
+        "median_yen": 2385538,
+        "upper_90_yen": 7153714,
+        "lower_10_yen": 870280
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "中外製薬(4519)を1株(7,273円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小7,273円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.88%、幾何成長率は9.33%",
+      "過去5年の年率ボラティリティは34.88%、幾何成長率は9.45%",
       "新NISAで月1万円の配当金を得るには564株（約4,101,972円）が必要"
     ],
-    "accumulation_strategy_analysis": "中外製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約7,273円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,368,590円となっています。",
+    "accumulation_strategy_analysis": "中外製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約7,273円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,385,538円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり213.0円（利回り2.93%）です。月次95%VaR（最大想定損失率）は-12.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 7273.0
   }
 }

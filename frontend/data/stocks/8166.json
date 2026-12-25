@@ -3,19 +3,19 @@
     "code": "8166",
     "name": "タカキュー",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 64.0,
     "min_s_kabu_yen": 64,
     "unit_lot_yen": 6400,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -11.59,
-    "capped_annual_return_pct": -11.59,
-    "geometric_growth_pct": -22.42,
-    "annual_volatility_pct": 46.54,
+    "raw_annual_return_pct": -10.88,
+    "capped_annual_return_pct": -10.88,
+    "geometric_growth_pct": -21.69,
+    "annual_volatility_pct": 46.52,
     "max_drawdown_pct": -60.13,
     "monthly_var_95_pct": -13.47,
-    "sharpe_ratio": -0.5,
+    "sharpe_ratio": -0.49,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106496,
-        "upper_90_yen": 162038,
-        "lower_10_yen": 71177
+        "median_yen": 106903,
+        "upper_90_yen": 162661,
+        "lower_10_yen": 71447
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 191598,
-        "upper_90_yen": 339561,
-        "lower_10_yen": 112174
+        "median_yen": 192957,
+        "upper_90_yen": 342119,
+        "lower_10_yen": 112913
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 259606,
-        "upper_90_yen": 514945,
-        "lower_10_yen": 138621
+        "median_yen": 262229,
+        "upper_90_yen": 520684,
+        "lower_10_yen": 139864
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 313951,
-        "upper_90_yen": 681452,
-        "lower_10_yen": 156396
+        "median_yen": 317990,
+        "upper_90_yen": 691435,
+        "lower_10_yen": 158111
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 357380,
-        "upper_90_yen": 835896,
-        "lower_10_yen": 168628
+        "median_yen": 362876,
+        "upper_90_yen": 850959,
+        "lower_10_yen": 170762
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 392085,
-        "upper_90_yen": 976907,
-        "lower_10_yen": 177180
+        "median_yen": 399008,
+        "upper_90_yen": 997662,
+        "lower_10_yen": 179673
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 419818,
-        "upper_90_yen": 1104165,
-        "lower_10_yen": 183231
+        "median_yen": 428094,
+        "upper_90_yen": 1131017,
+        "lower_10_yen": 186023
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 441980,
-        "upper_90_yen": 1217980,
-        "lower_10_yen": 187551
+        "median_yen": 451506,
+        "upper_90_yen": 1251150,
+        "lower_10_yen": 190591
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 459690,
-        "upper_90_yen": 1319034,
-        "lower_10_yen": 190657
+        "median_yen": 470353,
+        "upper_90_yen": 1358589,
+        "lower_10_yen": 193900
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 473842,
-        "upper_90_yen": 1408221,
-        "lower_10_yen": 192905
+        "median_yen": 485524,
+        "upper_90_yen": 1454098,
+        "lower_10_yen": 196311
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "タカキュー(8166)を1株(64円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小64円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.54%、幾何成長率は-22.42%",
+      "過去5年の年率ボラティリティは46.52%、幾何成長率は-21.69%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "タカキューは単元未満株（S株・かぶミニ等）を利用することで1株（約64円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は473,842円となっています。",
+    "accumulation_strategy_analysis": "タカキューは単元未満株（S株・かぶミニ等）を利用することで1株（約64円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は485,524円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-13.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 64.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8917",
     "name": "ファースト住建",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1004.0,
-    "min_s_kabu_yen": 1004,
-    "unit_lot_yen": 100400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1001.0,
+    "min_s_kabu_yen": 1001,
+    "unit_lot_yen": 100100,
     "dps_yen": 43.0,
-    "dividend_yield_pct": 4.28,
-    "raw_annual_return_pct": 0.01,
-    "capped_annual_return_pct": 0.01,
-    "geometric_growth_pct": -1.73,
-    "annual_volatility_pct": 18.68,
+    "dividend_yield_pct": 4.3,
+    "raw_annual_return_pct": 0.14,
+    "capped_annual_return_pct": 0.14,
+    "geometric_growth_pct": -1.61,
+    "annual_volatility_pct": 18.67,
     "max_drawdown_pct": -25.85,
     "monthly_var_95_pct": -8.09,
-    "sharpe_ratio": 0.08,
-    "quant_score": 67.7,
+    "sharpe_ratio": 0.09,
+    "quant_score": 68.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 281120,
+        "nisa_required_capital_yen": 280280,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 352404
+        "specific_required_capital_yen": 351351
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1396,
-        "nisa_required_capital_yen": 1401584,
+        "nisa_required_capital_yen": 1397396,
         "specific_required_shares": 1752,
-        "specific_required_capital_yen": 1759008
+        "specific_required_capital_yen": 1753752
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 2802164,
+        "nisa_required_capital_yen": 2793791,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 3517012
+        "specific_required_capital_yen": 3506503
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8373,
-        "nisa_required_capital_yen": 8406492,
+        "nisa_required_capital_yen": 8381373,
         "specific_required_shares": 10507,
-        "specific_required_capital_yen": 10549028
+        "specific_required_capital_yen": 10517507
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13954,
-        "nisa_required_capital_yen": 14009816,
+        "nisa_required_capital_yen": 13967954,
         "specific_required_shares": 17511,
-        "specific_required_capital_yen": 17581044
+        "specific_required_capital_yen": 17528511
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121674,
-        "upper_90_yen": 144236,
-        "lower_10_yen": 102915
+        "median_yen": 121764,
+        "upper_90_yen": 144340,
+        "lower_10_yen": 102993
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246494,
-        "upper_90_yen": 312129,
-        "lower_10_yen": 195785
+        "median_yen": 246845,
+        "upper_90_yen": 312576,
+        "lower_10_yen": 196062
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 374542,
-        "upper_90_yen": 499624,
-        "lower_10_yen": 283275
+        "median_yen": 375335,
+        "upper_90_yen": 500705,
+        "lower_10_yen": 283860
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 505900,
-        "upper_90_yen": 705708,
-        "lower_10_yen": 367031
+        "median_yen": 507326,
+        "upper_90_yen": 707762,
+        "lower_10_yen": 368027
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 640655,
-        "upper_90_yen": 930127,
-        "lower_10_yen": 447967
+        "median_yen": 642913,
+        "upper_90_yen": 933545,
+        "lower_10_yen": 449471
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 778894,
-        "upper_90_yen": 1172976,
-        "lower_10_yen": 526675
+        "median_yen": 782194,
+        "upper_90_yen": 1178197,
+        "lower_10_yen": 528781
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 920707,
-        "upper_90_yen": 1434548,
-        "lower_10_yen": 603574
+        "median_yen": 925270,
+        "upper_90_yen": 1442066,
+        "lower_10_yen": 606375
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1066187,
-        "upper_90_yen": 1715273,
-        "lower_10_yen": 678978
+        "median_yen": 1072245,
+        "upper_90_yen": 1725637,
+        "lower_10_yen": 682564
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1215429,
-        "upper_90_yen": 2015676,
-        "lower_10_yen": 753132
+        "median_yen": 1223225,
+        "upper_90_yen": 2029496,
+        "lower_10_yen": 757592
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1368529,
-        "upper_90_yen": 2336366,
-        "lower_10_yen": 826233
+        "median_yen": 1378318,
+        "upper_90_yen": 2354310,
+        "lower_10_yen": 831656
       }
     ]
   },
   "seo": {
     "seo_title": "ファースト住建(8917)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ファースト住建(8917)を1株(1,004円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ファースト住建(8917)を1株(1,001円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,004円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.68%、幾何成長率は-1.73%",
-      "新NISAで月1万円の配当金を得るには2,791株（約2,802,164円）が必要"
+      "最小1,001円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは18.67%、幾何成長率は-1.61%",
+      "新NISAで月1万円の配当金を得るには2,791株（約2,793,791円）が必要"
     ],
-    "accumulation_strategy_analysis": "ファースト住建は単元未満株（S株・かぶミニ等）を利用することで1株（約1,004円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,368,529円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り4.28%）です。月次95%VaR（最大想定損失率）は-8.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ファースト住建は単元未満株（S株・かぶミニ等）を利用することで1株（約1,001円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,378,318円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り4.3%）です。月次95%VaR（最大想定損失率）は-8.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ファースト住建は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,004円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,001円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約2,802,164円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約2,793,791円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1004.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1001.0
   }
 }

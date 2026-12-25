@@ -3,152 +3,152 @@
     "code": "6150",
     "name": "タケダ機械",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2990.0,
-    "min_s_kabu_yen": 2990,
-    "unit_lot_yen": 299000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3000.0,
+    "min_s_kabu_yen": 3000,
+    "unit_lot_yen": 300000,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 2.68,
-    "raw_annual_return_pct": 9.4,
-    "capped_annual_return_pct": 9.4,
-    "geometric_growth_pct": 6.62,
-    "annual_volatility_pct": 23.55,
+    "dividend_yield_pct": 2.67,
+    "raw_annual_return_pct": 9.98,
+    "capped_annual_return_pct": 9.98,
+    "geometric_growth_pct": 7.21,
+    "annual_volatility_pct": 23.52,
     "max_drawdown_pct": -37.82,
     "monthly_var_95_pct": -11.07,
-    "sharpe_ratio": 0.35,
-    "quant_score": 56.7,
+    "sharpe_ratio": 0.38,
+    "quant_score": 57.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 448500,
+        "nisa_required_capital_yen": 450000,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 565110
+        "specific_required_capital_yen": 567000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 2242500,
+        "nisa_required_capital_yen": 2250000,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 2816580
+        "specific_required_capital_yen": 2826000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 4485000,
+        "nisa_required_capital_yen": 4500000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 5630170
+        "specific_required_capital_yen": 5649000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 13455000,
+        "nisa_required_capital_yen": 13500000,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 16887520
+        "specific_required_capital_yen": 16944000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 22425000,
+        "nisa_required_capital_yen": 22500000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 28144870
+        "specific_required_capital_yen": 28239000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126245,
-        "upper_90_yen": 156703,
-        "lower_10_yen": 102136
+        "median_yen": 126649,
+        "upper_90_yen": 157179,
+        "lower_10_yen": 102478
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 264793,
-        "upper_90_yen": 358203,
-        "lower_10_yen": 197518
+        "median_yen": 266450,
+        "upper_90_yen": 360420,
+        "lower_10_yen": 198760
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 416844,
-        "upper_90_yen": 604276,
-        "lower_10_yen": 291542
+        "median_yen": 420770,
+        "upper_90_yen": 610030,
+        "lower_10_yen": 294239
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 583714,
-        "upper_90_yen": 898846,
-        "lower_10_yen": 386121
+        "median_yen": 591117,
+        "upper_90_yen": 910541,
+        "lower_10_yen": 390852
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 766847,
-        "upper_90_yen": 1247376,
-        "lower_10_yen": 482387
+        "median_yen": 779154,
+        "upper_90_yen": 1268137,
+        "lower_10_yen": 489770
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 967827,
-        "upper_90_yen": 1656491,
-        "lower_10_yen": 581154
+        "median_yen": 986720,
+        "upper_90_yen": 1690304,
+        "lower_10_yen": 591859
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1188394,
-        "upper_90_yen": 2133919,
-        "lower_10_yen": 683083
+        "median_yen": 1215842,
+        "upper_90_yen": 2185796,
+        "lower_10_yen": 697838
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1430458,
-        "upper_90_yen": 2688544,
-        "lower_10_yen": 788757
+        "median_yen": 1468759,
+        "upper_90_yen": 2764718,
+        "lower_10_yen": 808359
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1696113,
-        "upper_90_yen": 3330491,
-        "lower_10_yen": 898716
+        "median_yen": 1747942,
+        "upper_90_yen": 3438647,
+        "lower_10_yen": 924039
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1987658,
-        "upper_90_yen": 4071258,
-        "lower_10_yen": 1013483
+        "median_yen": 2056119,
+        "upper_90_yen": 4220801,
+        "lower_10_yen": 1045488
       }
     ]
   },
   "seo": {
     "seo_title": "タケダ機械(6150)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "タケダ機械(6150)を1株(2,990円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "タケダ機械(6150)を1株(3,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,990円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.55%、幾何成長率は6.62%",
-      "新NISAで月1万円の配当金を得るには1,500株（約4,485,000円）が必要"
+      "最小3,000円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.52%、幾何成長率は7.21%",
+      "新NISAで月1万円の配当金を得るには1,500株（約4,500,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "タケダ機械は単元未満株（S株・かぶミニ等）を利用することで1株（約2,990円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,987,658円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り2.68%）です。月次95%VaR（最大想定損失率）は-11.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "タケダ機械は単元未満株（S株・かぶミニ等）を利用することで1株（約3,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,056,119円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り2.67%）です。月次95%VaR（最大想定損失率）は-11.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "タケダ機械は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,990円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,000円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約4,485,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約4,500,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2990.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3000.0
   }
 }

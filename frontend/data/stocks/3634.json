@@ -3,16 +3,16 @@
     "code": "3634",
     "name": "ソケッツ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 599.0,
-    "min_s_kabu_yen": 599,
-    "unit_lot_yen": 59900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 600.0,
+    "min_s_kabu_yen": 600,
+    "unit_lot_yen": 60000,
     "dps_yen": 6.0,
     "dividend_yield_pct": 1.0,
-    "raw_annual_return_pct": -4.54,
-    "capped_annual_return_pct": -4.54,
-    "geometric_growth_pct": -18.59,
-    "annual_volatility_pct": 53.02,
+    "raw_annual_return_pct": -4.27,
+    "capped_annual_return_pct": -4.27,
+    "geometric_growth_pct": -18.32,
+    "annual_volatility_pct": 53.01,
     "max_drawdown_pct": -66.52,
     "monthly_var_95_pct": -17.52,
     "sharpe_ratio": -0.35,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 1198000,
+        "nisa_required_capital_yen": 1200000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 1503490
+        "specific_required_capital_yen": 1506000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 5990000,
+        "nisa_required_capital_yen": 6000000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 7517450
+        "specific_required_capital_yen": 7530000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 11980000,
+        "nisa_required_capital_yen": 12000000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 15034301
+        "specific_required_capital_yen": 15059400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 35940000,
+        "nisa_required_capital_yen": 36000000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 45102903
+        "specific_required_capital_yen": 45178200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 100000,
-        "nisa_required_capital_yen": 59900000,
+        "nisa_required_capital_yen": 60000000,
         "specific_required_shares": 125495,
-        "specific_required_capital_yen": 75171505
+        "specific_required_capital_yen": 75297000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109233,
-        "upper_90_yen": 176774,
-        "lower_10_yen": 68981
+        "median_yen": 109389,
+        "upper_90_yen": 177041,
+        "lower_10_yen": 69072
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 200847,
-        "upper_90_yen": 388774,
-        "lower_10_yen": 108821
+        "median_yen": 201381,
+        "upper_90_yen": 389921,
+        "lower_10_yen": 109077
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 277682,
-        "upper_90_yen": 615083,
-        "lower_10_yen": 135007
+        "median_yen": 278742,
+        "upper_90_yen": 617778,
+        "lower_10_yen": 135442
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 342123,
-        "upper_90_yen": 846003,
-        "lower_10_yen": 153039
+        "median_yen": 343800,
+        "upper_90_yen": 850903,
+        "lower_10_yen": 153646
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 396170,
-        "upper_90_yen": 1075482,
-        "lower_10_yen": 165795
+        "median_yen": 398510,
+        "upper_90_yen": 1083195,
+        "lower_10_yen": 166559
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 441498,
-        "upper_90_yen": 1299473,
-        "lower_10_yen": 174983
+        "median_yen": 444520,
+        "upper_90_yen": 1310542,
+        "lower_10_yen": 175887
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 479515,
-        "upper_90_yen": 1515235,
-        "lower_10_yen": 181692
+        "median_yen": 483212,
+        "upper_90_yen": 1530128,
+        "lower_10_yen": 182714
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 511399,
-        "upper_90_yen": 1720949,
-        "lower_10_yen": 186640
+        "median_yen": 515751,
+        "upper_90_yen": 1740050,
+        "lower_10_yen": 187764
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 538141,
-        "upper_90_yen": 1915466,
-        "lower_10_yen": 190320
+        "median_yen": 543115,
+        "upper_90_yen": 1939083,
+        "lower_10_yen": 191531
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 560568,
-        "upper_90_yen": 2098142,
-        "lower_10_yen": 193076
+        "median_yen": 566126,
+        "upper_90_yen": 2126502,
+        "lower_10_yen": 194359
       }
     ]
   },
   "seo": {
     "seo_title": "ソケッツ(3634)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ソケッツ(3634)を1株(599円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ソケッツ(3634)を1株(600円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小599円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.02%、幾何成長率は-18.59%",
-      "新NISAで月1万円の配当金を得るには20,000株（約11,980,000円）が必要"
+      "最小600円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.01%、幾何成長率は-18.32%",
+      "新NISAで月1万円の配当金を得るには20,000株（約12,000,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソケッツは単元未満株（S株・かぶミニ等）を利用することで1株（約599円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は560,568円となっています。",
+    "accumulation_strategy_analysis": "ソケッツは単元未満株（S株・かぶミニ等）を利用することで1株（約600円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は566,126円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.0%）です。月次95%VaR（最大想定損失率）は-17.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ソケッツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約599円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約600円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約11,980,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、20,000株（元本目安：約12,000,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 599.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 600.0
   }
 }

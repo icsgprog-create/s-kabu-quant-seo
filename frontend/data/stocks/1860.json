@@ -3,127 +3,127 @@
     "code": "1860",
     "name": "戸田建設",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1550.5,
-    "min_s_kabu_yen": 1551,
-    "unit_lot_yen": 155050,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1572.0,
+    "min_s_kabu_yen": 1572,
+    "unit_lot_yen": 157200,
     "dps_yen": 68.0,
-    "dividend_yield_pct": 4.39,
-    "raw_annual_return_pct": 19.03,
-    "capped_annual_return_pct": 19.03,
-    "geometric_growth_pct": 15.76,
+    "dividend_yield_pct": 4.33,
+    "raw_annual_return_pct": 19.53,
+    "capped_annual_return_pct": 19.53,
+    "geometric_growth_pct": 16.26,
     "annual_volatility_pct": 25.57,
     "max_drawdown_pct": -27.66,
     "monthly_var_95_pct": -7.33,
-    "sharpe_ratio": 0.75,
+    "sharpe_ratio": 0.77,
     "quant_score": 78.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 177,
-        "nisa_required_capital_yen": 274438,
+        "nisa_required_capital_yen": 278244,
         "specific_required_shares": 222,
-        "specific_required_capital_yen": 344211
+        "specific_required_capital_yen": 348984
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 883,
-        "nisa_required_capital_yen": 1369092,
+        "nisa_required_capital_yen": 1388076,
         "specific_required_shares": 1108,
-        "specific_required_capital_yen": 1717954
+        "specific_required_capital_yen": 1741776
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 2736632,
+        "nisa_required_capital_yen": 2774580,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 3434358
+        "specific_required_capital_yen": 3481980
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5295,
-        "nisa_required_capital_yen": 8209898,
+        "nisa_required_capital_yen": 8323740,
         "specific_required_shares": 6644,
-        "specific_required_capital_yen": 10301522
+        "specific_required_capital_yen": 10444368
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8824,
-        "nisa_required_capital_yen": 13681612,
+        "nisa_required_capital_yen": 13871328,
         "specific_required_shares": 11074,
-        "specific_required_capital_yen": 17170237
+        "specific_required_capital_yen": 17408328
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134060,
-        "upper_90_yen": 169924,
-        "lower_10_yen": 106287
+        "median_yen": 134389,
+        "upper_90_yen": 170358,
+        "lower_10_yen": 106537
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 298039,
-        "upper_90_yen": 416531,
-        "lower_10_yen": 215481
+        "median_yen": 299495,
+        "upper_90_yen": 418676,
+        "lower_10_yen": 216475
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 498612,
-        "upper_90_yen": 755187,
-        "lower_10_yen": 334378
+        "median_yen": 502337,
+        "upper_90_yen": 761181,
+        "lower_10_yen": 336709
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 743949,
-        "upper_90_yen": 1210351,
-        "lower_10_yen": 466699
+        "median_yen": 751540,
+        "upper_90_yen": 1223544,
+        "lower_10_yen": 471108
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1044038,
-        "upper_90_yen": 1814421,
-        "lower_10_yen": 615849
+        "median_yen": 1057700,
+        "upper_90_yen": 1839873,
+        "lower_10_yen": 623268
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1411098,
-        "upper_90_yen": 2609256,
-        "lower_10_yen": 785428
+        "median_yen": 1433837,
+        "upper_90_yen": 2654407,
+        "lower_10_yen": 797030
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1860075,
-        "upper_90_yen": 3648491,
-        "lower_10_yen": 979464
+        "median_yen": 1895942,
+        "upper_90_yen": 3724091,
+        "lower_10_yen": 996728
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2409252,
-        "upper_90_yen": 5000601,
-        "lower_10_yen": 1202585
+        "median_yen": 2463666,
+        "upper_90_yen": 5121948,
+        "lower_10_yen": 1227371
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3080990,
-        "upper_90_yen": 6752812,
-        "lower_10_yen": 1460174
+        "median_yen": 3161149,
+        "upper_90_yen": 6941423,
+        "lower_10_yen": 1494815
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3902641,
-        "upper_90_yen": 9016058,
-        "lower_10_yen": 1758536
+        "median_yen": 4018048,
+        "upper_90_yen": 9301901,
+        "lower_10_yen": 1805958
       }
     ]
   },

@@ -3,152 +3,152 @@
     "code": "8233",
     "name": "高島屋",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1993.0,
-    "min_s_kabu_yen": 1993,
-    "unit_lot_yen": 199300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1960.0,
+    "min_s_kabu_yen": 1960,
+    "unit_lot_yen": 196000,
     "dps_yen": 39.0,
-    "dividend_yield_pct": 1.96,
-    "raw_annual_return_pct": 28.94,
+    "dividend_yield_pct": 1.99,
+    "raw_annual_return_pct": 28.26,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.4,
     "annual_volatility_pct": 30.33,
     "max_drawdown_pct": -32.99,
     "monthly_var_95_pct": -11.76,
     "sharpe_ratio": 0.54,
-    "quant_score": 48.8,
+    "quant_score": 49.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 308,
-        "nisa_required_capital_yen": 613844,
+        "nisa_required_capital_yen": 603680,
         "specific_required_shares": 387,
-        "specific_required_capital_yen": 771291
+        "specific_required_capital_yen": 758520
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1539,
-        "nisa_required_capital_yen": 3067227,
+        "nisa_required_capital_yen": 3016440,
         "specific_required_shares": 1931,
-        "specific_required_capital_yen": 3848483
+        "specific_required_capital_yen": 3784760
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3077,
-        "nisa_required_capital_yen": 6132461,
+        "nisa_required_capital_yen": 6030920,
         "specific_required_shares": 3862,
-        "specific_required_capital_yen": 7696966
+        "specific_required_capital_yen": 7569520
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 18397383,
+        "nisa_required_capital_yen": 18092760,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 23088905
+        "specific_required_capital_yen": 22706600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15385,
-        "nisa_required_capital_yen": 30662305,
+        "nisa_required_capital_yen": 30154600,
         "specific_required_shares": 19307,
-        "specific_required_capital_yen": 38478851
+        "specific_required_capital_yen": 37841720
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131995,
-        "upper_90_yen": 174823,
-        "lower_10_yen": 100351
+        "median_yen": 132018,
+        "upper_90_yen": 174859,
+        "lower_10_yen": 100367
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289010,
-        "upper_90_yen": 429517,
-        "lower_10_yen": 197348
+        "median_yen": 289112,
+        "upper_90_yen": 429691,
+        "lower_10_yen": 197408
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 475788,
-        "upper_90_yen": 777072,
-        "lower_10_yen": 297847
+        "median_yen": 476045,
+        "upper_90_yen": 777548,
+        "lower_10_yen": 297987
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 697971,
-        "upper_90_yen": 1239392,
-        "lower_10_yen": 404719
+        "median_yen": 698484,
+        "upper_90_yen": 1240424,
+        "lower_10_yen": 404976
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 962271,
-        "upper_90_yen": 1845226,
-        "lower_10_yen": 520101
+        "median_yen": 963173,
+        "upper_90_yen": 1847186,
+        "lower_10_yen": 520521
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1276670,
-        "upper_90_yen": 2631073,
-        "lower_10_yen": 645956
+        "median_yen": 1278138,
+        "upper_90_yen": 2634496,
+        "lower_10_yen": 646594
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1650666,
-        "upper_90_yen": 3642788,
-        "lower_10_yen": 784275
+        "median_yen": 1652927,
+        "upper_90_yen": 3648428,
+        "lower_10_yen": 785198
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2095555,
-        "upper_90_yen": 4937704,
-        "lower_10_yen": 937187
+        "median_yen": 2098905,
+        "upper_90_yen": 4946607,
+        "lower_10_yen": 938472
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2624776,
-        "upper_90_yen": 6587309,
-        "lower_10_yen": 1107032
+        "median_yen": 2629591,
+        "upper_90_yen": 6600910,
+        "lower_10_yen": 1108774
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3254314,
-        "upper_90_yen": 8680569,
-        "lower_10_yen": 1296425
+        "median_yen": 3261077,
+        "upper_90_yen": 8700820,
+        "lower_10_yen": 1298737
       }
     ]
   },
   "seo": {
     "seo_title": "高島屋(8233)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "高島屋(8233)を1株(1,993円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "高島屋(8233)を1株(1,960円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,993円（1株）から単元未満株で購入可能",
+      "最小1,960円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは30.33%、幾何成長率は15.4%",
-      "新NISAで月1万円の配当金を得るには3,077株（約6,132,461円）が必要"
+      "新NISAで月1万円の配当金を得るには3,077株（約6,030,920円）が必要"
     ],
-    "accumulation_strategy_analysis": "高島屋は単元未満株（S株・かぶミニ等）を利用することで1株（約1,993円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,254,314円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり39.0円（利回り1.96%）です。月次95%VaR（最大想定損失率）は-11.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "高島屋は単元未満株（S株・かぶミニ等）を利用することで1株（約1,960円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,261,077円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり39.0円（利回り1.99%）です。月次95%VaR（最大想定損失率）は-11.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "高島屋は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,993円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,960円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,077株（元本目安：約6,132,461円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,077株（元本目安：約6,030,920円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1993.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1960.0
   }
 }

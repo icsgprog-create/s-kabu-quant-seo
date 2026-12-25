@@ -3,20 +3,20 @@
     "code": "2795",
     "name": "日本プリメックス",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 998.0,
     "min_s_kabu_yen": 998,
     "unit_lot_yen": 99800,
     "dps_yen": 25.0,
     "dividend_yield_pct": 2.51,
-    "raw_annual_return_pct": 9.7,
-    "capped_annual_return_pct": 9.7,
-    "geometric_growth_pct": 7.23,
+    "raw_annual_return_pct": 9.5,
+    "capped_annual_return_pct": 9.5,
+    "geometric_growth_pct": 7.03,
     "annual_volatility_pct": 22.23,
     "max_drawdown_pct": -17.24,
     "monthly_var_95_pct": -5.06,
-    "sharpe_ratio": 0.39,
-    "quant_score": 57.6,
+    "sharpe_ratio": 0.38,
+    "quant_score": 57.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126545,
-        "upper_90_yen": 155184,
-        "lower_10_yen": 103579
+        "median_yen": 126409,
+        "upper_90_yen": 155006,
+        "lower_10_yen": 103474
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 266025,
-        "upper_90_yen": 353839,
-        "lower_10_yen": 201619
+        "median_yen": 265464,
+        "upper_90_yen": 353041,
+        "lower_10_yen": 201224
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 419761,
-        "upper_90_yen": 596038,
-        "lower_10_yen": 299268
+        "median_yen": 418433,
+        "upper_90_yen": 594007,
+        "lower_10_yen": 298395
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 589211,
-        "upper_90_yen": 885817,
-        "lower_10_yen": 398402
+        "median_yen": 586705,
+        "upper_90_yen": 881741,
+        "lower_10_yen": 396851
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 775981,
-        "upper_90_yen": 1228720,
-        "lower_10_yen": 500168
+        "median_yen": 771814,
+        "upper_90_yen": 1221552,
+        "lower_10_yen": 497724
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 981842,
-        "upper_90_yen": 1631455,
-        "lower_10_yen": 605427
+        "median_yen": 975443,
+        "upper_90_yen": 1619869,
+        "lower_10_yen": 601856
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1208744,
-        "upper_90_yen": 2101859,
-        "lower_10_yen": 714903
+        "median_yen": 1199445,
+        "upper_90_yen": 2084195,
+        "lower_10_yen": 709947
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1458838,
-        "upper_90_yen": 2648948,
-        "lower_10_yen": 829255
+        "median_yen": 1445858,
+        "upper_90_yen": 2623151,
+        "lower_10_yen": 822634
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1734495,
-        "upper_90_yen": 3283027,
-        "lower_10_yen": 949117
+        "median_yen": 1716925,
+        "upper_90_yen": 3246573,
+        "lower_10_yen": 940518
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2038328,
-        "upper_90_yen": 4015827,
-        "lower_10_yen": 1075114
+        "median_yen": 2015112,
+        "upper_90_yen": 3965637,
+        "lower_10_yen": 1064195
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "日本プリメックス(2795)を1株(998円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小998円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.23%、幾何成長率は7.23%",
+      "過去5年の年率ボラティリティは22.23%、幾何成長率は7.03%",
       "新NISAで月1万円の配当金を得るには4,800株（約4,790,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本プリメックスは単元未満株（S株・かぶミニ等）を利用することで1株（約998円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,038,328円となっています。",
+    "accumulation_strategy_analysis": "日本プリメックスは単元未満株（S株・かぶミニ等）を利用することで1株（約998円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,015,112円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り2.51%）です。月次95%VaR（最大想定損失率）は-5.06%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 998.0
   }
 }

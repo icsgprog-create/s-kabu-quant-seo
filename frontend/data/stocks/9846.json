@@ -3,152 +3,152 @@
     "code": "9846",
     "name": "天満屋ストア",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 974.0,
-    "min_s_kabu_yen": 974,
-    "unit_lot_yen": 97400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 973.0,
+    "min_s_kabu_yen": 973,
+    "unit_lot_yen": 97300,
     "dps_yen": 18.5,
     "dividend_yield_pct": 1.9,
-    "raw_annual_return_pct": 0.61,
-    "capped_annual_return_pct": 0.61,
-    "geometric_growth_pct": -0.26,
+    "raw_annual_return_pct": 0.67,
+    "capped_annual_return_pct": 0.67,
+    "geometric_growth_pct": -0.2,
     "annual_volatility_pct": 13.17,
     "max_drawdown_pct": -21.56,
     "monthly_var_95_pct": -3.19,
     "sharpe_ratio": 0.05,
-    "quant_score": 51.4,
+    "quant_score": 51.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 649,
-        "nisa_required_capital_yen": 632126,
+        "nisa_required_capital_yen": 631477,
         "specific_required_shares": 815,
-        "specific_required_capital_yen": 793810
+        "specific_required_capital_yen": 792995
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 3159656,
+        "nisa_required_capital_yen": 3156412,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 3965154
+        "specific_required_capital_yen": 3961083
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6487,
-        "nisa_required_capital_yen": 6318338,
+        "nisa_required_capital_yen": 6311851,
         "specific_required_shares": 8141,
-        "specific_required_capital_yen": 7929334
+        "specific_required_capital_yen": 7921193
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 19460,
-        "nisa_required_capital_yen": 18954040,
+        "nisa_required_capital_yen": 18934580,
         "specific_required_shares": 24421,
-        "specific_required_capital_yen": 23786054
+        "specific_required_capital_yen": 23761633
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 32433,
-        "nisa_required_capital_yen": 31589742,
+        "nisa_required_capital_yen": 31557309,
         "specific_required_shares": 40701,
-        "specific_required_capital_yen": 39642774
+        "specific_required_capital_yen": 39602073
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121073,
-        "upper_90_yen": 136454,
-        "lower_10_yen": 107568
+        "median_yen": 121114,
+        "upper_90_yen": 136499,
+        "lower_10_yen": 107604
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244149,
-        "upper_90_yen": 288129,
-        "lower_10_yen": 207476
+        "median_yen": 244307,
+        "upper_90_yen": 288317,
+        "lower_10_yen": 207610
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 369262,
-        "upper_90_yen": 451834,
-        "lower_10_yen": 303117
+        "median_yen": 369617,
+        "upper_90_yen": 452277,
+        "lower_10_yen": 303403
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 496444,
-        "upper_90_yen": 626551,
-        "lower_10_yen": 395713
+        "median_yen": 497079,
+        "upper_90_yen": 627372,
+        "lower_10_yen": 396205
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 625731,
-        "upper_90_yen": 811798,
-        "lower_10_yen": 485957
+        "median_yen": 626730,
+        "upper_90_yen": 813135,
+        "lower_10_yen": 486705
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 757158,
-        "upper_90_yen": 1007338,
-        "lower_10_yen": 574300
+        "median_yen": 758608,
+        "upper_90_yen": 1009341,
+        "lower_10_yen": 575355
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 890759,
-        "upper_90_yen": 1213067,
-        "lower_10_yen": 661069
+        "median_yen": 892751,
+        "upper_90_yen": 1215897,
+        "lower_10_yen": 662479
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1026570,
-        "upper_90_yen": 1428965,
-        "lower_10_yen": 746509
+        "median_yen": 1029198,
+        "upper_90_yen": 1432797,
+        "lower_10_yen": 748322
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1164629,
-        "upper_90_yen": 1655070,
-        "lower_10_yen": 830813
+        "median_yen": 1167988,
+        "upper_90_yen": 1660091,
+        "lower_10_yen": 833076
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1304972,
-        "upper_90_yen": 1891462,
-        "lower_10_yen": 914138
+        "median_yen": 1309163,
+        "upper_90_yen": 1897873,
+        "lower_10_yen": 916898
       }
     ]
   },
   "seo": {
     "seo_title": "天満屋ストア(9846)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "天満屋ストア(9846)を1株(974円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "天満屋ストア(9846)を1株(973円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小974円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは13.17%、幾何成長率は-0.26%",
-      "新NISAで月1万円の配当金を得るには6,487株（約6,318,338円）が必要"
+      "最小973円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは13.17%、幾何成長率は-0.2%",
+      "新NISAで月1万円の配当金を得るには6,487株（約6,311,851円）が必要"
     ],
-    "accumulation_strategy_analysis": "天満屋ストアは単元未満株（S株・かぶミニ等）を利用することで1株（約974円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,304,972円となっています。",
+    "accumulation_strategy_analysis": "天満屋ストアは単元未満株（S株・かぶミニ等）を利用することで1株（約973円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,309,163円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.5円（利回り1.9%）です。月次95%VaR（最大想定損失率）は-3.19%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "天満屋ストアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約974円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約973円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,487株（元本目安：約6,318,338円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,487株（元本目安：約6,311,851円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 974.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 973.0
   }
 }

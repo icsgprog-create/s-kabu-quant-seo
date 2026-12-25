@@ -3,152 +3,152 @@
     "code": "7214",
     "name": "ＧＭＢ",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 971.0,
-    "min_s_kabu_yen": 971,
-    "unit_lot_yen": 97100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 978.0,
+    "min_s_kabu_yen": 978,
+    "unit_lot_yen": 97800,
     "dps_yen": 40.0,
-    "dividend_yield_pct": 4.12,
-    "raw_annual_return_pct": 8.1,
-    "capped_annual_return_pct": 8.1,
-    "geometric_growth_pct": -3.77,
-    "annual_volatility_pct": 48.73,
+    "dividend_yield_pct": 4.09,
+    "raw_annual_return_pct": 8.83,
+    "capped_annual_return_pct": 8.83,
+    "geometric_growth_pct": -3.03,
+    "annual_volatility_pct": 48.71,
     "max_drawdown_pct": -75.66,
     "monthly_var_95_pct": -21.24,
-    "sharpe_ratio": -0.01,
-    "quant_score": 37.6,
+    "sharpe_ratio": 0.0,
+    "quant_score": 37.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 291300,
+        "nisa_required_capital_yen": 293400,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 366067
+        "specific_required_capital_yen": 368706
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 1456500,
+        "nisa_required_capital_yen": 1467000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 1828393
+        "specific_required_capital_yen": 1841574
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 2913000,
+        "nisa_required_capital_yen": 2934000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 3655815
+        "specific_required_capital_yen": 3682170
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 8739000,
+        "nisa_required_capital_yen": 8802000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 10967445
+        "specific_required_capital_yen": 11046510
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 14565000,
+        "nisa_required_capital_yen": 14670000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 18279075
+        "specific_required_capital_yen": 18410850
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120225,
-        "upper_90_yen": 188256,
-        "lower_10_yen": 78184
+        "median_yen": 120691,
+        "upper_90_yen": 189005,
+        "lower_10_yen": 78477
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 240866,
-        "upper_90_yen": 450036,
-        "lower_10_yen": 134078
+        "median_yen": 242666,
+        "upper_90_yen": 453646,
+        "lower_10_yen": 134996
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 361925,
-        "upper_90_yen": 777681,
-        "lower_10_yen": 178950
+        "median_yen": 365939,
+        "upper_90_yen": 787206,
+        "lower_10_yen": 180699
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 483402,
-        "upper_90_yen": 1171230,
-        "lower_10_yen": 216533
+        "median_yen": 490524,
+        "upper_90_yen": 1190694,
+        "lower_10_yen": 219256
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 605301,
-        "upper_90_yen": 1632657,
-        "lower_10_yen": 248793
+        "median_yen": 616436,
+        "upper_90_yen": 1667128,
+        "lower_10_yen": 252590
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 727621,
-        "upper_90_yen": 2164859,
-        "lower_10_yen": 276948
+        "median_yen": 743687,
+        "upper_90_yen": 2220539,
+        "lower_10_yen": 281893
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 850365,
-        "upper_90_yen": 2771307,
-        "lower_10_yen": 301821
+        "median_yen": 872292,
+        "upper_90_yen": 2855634,
+        "lower_10_yen": 307968
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 973534,
-        "upper_90_yen": 3455887,
-        "lower_10_yen": 324005
+        "median_yen": 1002267,
+        "upper_90_yen": 3577651,
+        "lower_10_yen": 331390
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1097129,
-        "upper_90_yen": 4222832,
-        "lower_10_yen": 343942
+        "median_yen": 1133624,
+        "upper_90_yen": 4392289,
+        "lower_10_yen": 352591
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1221151,
-        "upper_90_yen": 5076669,
-        "lower_10_yen": 361972
+        "median_yen": 1266380,
+        "upper_90_yen": 5305677,
+        "lower_10_yen": 371903
       }
     ]
   },
   "seo": {
     "seo_title": "ＧＭＢ(7214)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＧＭＢ(7214)を1株(971円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＧＭＢ(7214)を1株(978円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小971円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは48.73%、幾何成長率は-3.77%",
-      "新NISAで月1万円の配当金を得るには3,000株（約2,913,000円）が必要"
+      "最小978円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは48.71%、幾何成長率は-3.03%",
+      "新NISAで月1万円の配当金を得るには3,000株（約2,934,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＧＭＢは単元未満株（S株・かぶミニ等）を利用することで1株（約971円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,221,151円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り4.12%）です。月次95%VaR（最大想定損失率）は-21.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＧＭＢは単元未満株（S株・かぶミニ等）を利用することで1株（約978円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,266,380円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り4.09%）です。月次95%VaR（最大想定損失率）は-21.24%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＧＭＢは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約971円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約978円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約2,913,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約2,934,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 971.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 978.0
   }
 }

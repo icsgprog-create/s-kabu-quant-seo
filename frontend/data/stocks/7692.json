@@ -3,152 +3,152 @@
     "code": "7692",
     "name": "アースインフィニティ",
     "sector": "電気・ガス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 59.0,
-    "min_s_kabu_yen": 59,
-    "unit_lot_yen": 5900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 60.0,
+    "min_s_kabu_yen": 60,
+    "unit_lot_yen": 6000,
     "dps_yen": 2.6,
-    "dividend_yield_pct": 4.41,
-    "raw_annual_return_pct": 5.84,
-    "capped_annual_return_pct": 5.84,
-    "geometric_growth_pct": -32.02,
-    "annual_volatility_pct": 87.02,
+    "dividend_yield_pct": 4.33,
+    "raw_annual_return_pct": 6.96,
+    "capped_annual_return_pct": 6.96,
+    "geometric_growth_pct": -30.89,
+    "annual_volatility_pct": 87.01,
     "max_drawdown_pct": -92.62,
     "monthly_var_95_pct": -30.48,
-    "sharpe_ratio": -0.33,
-    "quant_score": 35.3,
+    "sharpe_ratio": -0.32,
+    "quant_score": 34.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 272344,
+        "nisa_required_capital_yen": 276960,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 341787
+        "specific_required_capital_yen": 347580
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 23077,
-        "nisa_required_capital_yen": 1361543,
+        "nisa_required_capital_yen": 1384620,
         "specific_required_shares": 28961,
-        "specific_required_capital_yen": 1708699
+        "specific_required_capital_yen": 1737660
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 46154,
-        "nisa_required_capital_yen": 2723086,
+        "nisa_required_capital_yen": 2769240,
         "specific_required_shares": 57921,
-        "specific_required_capital_yen": 3417339
+        "specific_required_capital_yen": 3475260
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 138462,
-        "nisa_required_capital_yen": 8169258,
+        "nisa_required_capital_yen": 8307720,
         "specific_required_shares": 173762,
-        "specific_required_capital_yen": 10251958
+        "specific_required_capital_yen": 10425720
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 230770,
-        "nisa_required_capital_yen": 13615430,
+        "nisa_required_capital_yen": 13846200,
         "specific_required_shares": 289602,
-        "specific_required_capital_yen": 17086518
+        "specific_required_capital_yen": 17376120
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103653,
-        "upper_90_yen": 229373,
-        "lower_10_yen": 49671
+        "median_yen": 104226,
+        "upper_90_yen": 230771,
+        "lower_10_yen": 49914
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 182293,
-        "upper_90_yen": 540929,
-        "lower_10_yen": 69861
+        "median_yen": 184143,
+        "upper_90_yen": 547437,
+        "lower_10_yen": 70429
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 241956,
-        "upper_90_yen": 891961,
-        "lower_10_yen": 80105
+        "median_yen": 245421,
+        "upper_90_yen": 907974,
+        "lower_10_yen": 80950
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 287222,
-        "upper_90_yen": 1259355,
-        "lower_10_yen": 85723
+        "median_yen": 292407,
+        "upper_90_yen": 1289300,
+        "lower_10_yen": 86782
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 321564,
-        "upper_90_yen": 1627581,
-        "lower_10_yen": 88944
+        "median_yen": 328434,
+        "upper_90_yen": 1675532,
+        "lower_10_yen": 90162
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 347618,
-        "upper_90_yen": 1985940,
-        "lower_10_yen": 90847
+        "median_yen": 356059,
+        "upper_90_yen": 2055397,
+        "lower_10_yen": 92180
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 367385,
-        "upper_90_yen": 2327215,
-        "lower_10_yen": 91997
+        "median_yen": 377240,
+        "upper_90_yen": 2420988,
+        "lower_10_yen": 93412
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 382382,
-        "upper_90_yen": 2646791,
-        "lower_10_yen": 92703
+        "median_yen": 393482,
+        "upper_90_yen": 2766967,
+        "lower_10_yen": 94177
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 393760,
-        "upper_90_yen": 2942013,
-        "lower_10_yen": 93143
+        "median_yen": 405936,
+        "upper_90_yen": 3089972,
+        "lower_10_yen": 94659
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 402393,
-        "upper_90_yen": 3211687,
-        "lower_10_yen": 93420
+        "median_yen": 415485,
+        "upper_90_yen": 3388158,
+        "lower_10_yen": 94965
       }
     ]
   },
   "seo": {
     "seo_title": "アースインフィニティ(7692)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アースインフィニティ(7692)を1株(59円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アースインフィニティ(7692)を1株(60円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小59円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは87.02%、幾何成長率は-32.02%",
-      "新NISAで月1万円の配当金を得るには46,154株（約2,723,086円）が必要"
+      "最小60円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは87.01%、幾何成長率は-30.89%",
+      "新NISAで月1万円の配当金を得るには46,154株（約2,769,240円）が必要"
     ],
-    "accumulation_strategy_analysis": "アースインフィニティは単元未満株（S株・かぶミニ等）を利用することで1株（約59円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は402,393円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.6円（利回り4.41%）です。月次95%VaR（最大想定損失率）は-30.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アースインフィニティは単元未満株（S株・かぶミニ等）を利用することで1株（約60円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は415,485円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.6円（利回り4.33%）です。月次95%VaR（最大想定損失率）は-30.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アースインフィニティは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約59円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約60円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、46,154株（元本目安：約2,723,086円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、46,154株（元本目安：約2,769,240円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 59.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 60.0
   }
 }

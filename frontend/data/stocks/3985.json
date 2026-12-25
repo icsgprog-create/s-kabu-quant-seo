@@ -3,18 +3,18 @@
     "code": "3985",
     "name": "テモナ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 174.0,
-    "min_s_kabu_yen": 174,
-    "unit_lot_yen": 17400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 173.0,
+    "min_s_kabu_yen": 173,
+    "unit_lot_yen": 17300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -20.13,
+    "raw_annual_return_pct": -19.42,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -28.45,
-    "annual_volatility_pct": 51.86,
+    "geometric_growth_pct": -28.43,
+    "annual_volatility_pct": 51.83,
     "max_drawdown_pct": -67.3,
-    "monthly_var_95_pct": -16.11,
+    "monthly_var_95_pct": -16.09,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103209,
-        "upper_90_yen": 164518,
-        "lower_10_yen": 66115
+        "median_yen": 103217,
+        "upper_90_yen": 164486,
+        "lower_10_yen": 66137
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 180865,
-        "upper_90_yen": 340515,
-        "lower_10_yen": 100588
+        "median_yen": 180892,
+        "upper_90_yen": 340441,
+        "lower_10_yen": 100635
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 239295,
-        "upper_90_yen": 508274,
-        "lower_10_yen": 121013
+        "median_yen": 239346,
+        "upper_90_yen": 508163,
+        "lower_10_yen": 121080
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 283259,
-        "upper_90_yen": 661233,
-        "lower_10_yen": 133682
+        "median_yen": 283335,
+        "upper_90_yen": 661095,
+        "lower_10_yen": 133766
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 316339,
-        "upper_90_yen": 797122,
-        "lower_10_yen": 141750
+        "median_yen": 316438,
+        "upper_90_yen": 796968,
+        "lower_10_yen": 141847
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 341228,
-        "upper_90_yen": 915739,
-        "lower_10_yen": 146982
+        "median_yen": 341349,
+        "upper_90_yen": 915580,
+        "lower_10_yen": 147088
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 359956,
-        "upper_90_yen": 1017946,
-        "lower_10_yen": 150418
+        "median_yen": 360096,
+        "upper_90_yen": 1017790,
+        "lower_10_yen": 150531
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 374047,
-        "upper_90_yen": 1105131,
-        "lower_10_yen": 152698
+        "median_yen": 374204,
+        "upper_90_yen": 1104986,
+        "lower_10_yen": 152816
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 384649,
-        "upper_90_yen": 1178903,
-        "lower_10_yen": 154223
+        "median_yen": 384821,
+        "upper_90_yen": 1178772,
+        "lower_10_yen": 154345
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 392626,
-        "upper_90_yen": 1240906,
-        "lower_10_yen": 155251
+        "median_yen": 392810,
+        "upper_90_yen": 1240794,
+        "lower_10_yen": 155375
       }
     ]
   },
   "seo": {
     "seo_title": "テモナ(3985)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テモナ(3985)を1株(174円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "テモナ(3985)を1株(173円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小174円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは51.86%、幾何成長率は-28.45%",
+      "最小173円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは51.83%、幾何成長率は-28.43%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "テモナは単元未満株（S株・かぶミニ等）を利用することで1株（約174円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は392,626円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-16.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テモナは単元未満株（S株・かぶミニ等）を利用することで1株（約173円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は392,810円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-16.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "テモナは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約174円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約173円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 174.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 173.0
   }
 }

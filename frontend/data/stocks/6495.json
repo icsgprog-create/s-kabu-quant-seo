@@ -3,152 +3,152 @@
     "code": "6495",
     "name": "宮入バルブ製作所",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 94.0,
-    "min_s_kabu_yen": 94,
-    "unit_lot_yen": 9400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 99.0,
+    "min_s_kabu_yen": 99,
+    "unit_lot_yen": 9900,
     "dps_yen": 2.0,
-    "dividend_yield_pct": 2.13,
-    "raw_annual_return_pct": -0.89,
-    "capped_annual_return_pct": -0.89,
-    "geometric_growth_pct": -9.51,
-    "annual_volatility_pct": 41.53,
+    "dividend_yield_pct": 2.02,
+    "raw_annual_return_pct": 0.93,
+    "capped_annual_return_pct": 0.93,
+    "geometric_growth_pct": -7.7,
+    "annual_volatility_pct": 41.56,
     "max_drawdown_pct": -72.33,
     "monthly_var_95_pct": -13.09,
-    "sharpe_ratio": -0.2,
-    "quant_score": 20.5,
+    "sharpe_ratio": -0.16,
+    "quant_score": 20.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 564000,
+        "nisa_required_capital_yen": 594000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 707820
+        "specific_required_capital_yen": 745470
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 2820000,
+        "nisa_required_capital_yen": 2970000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 3539006
+        "specific_required_capital_yen": 3727251
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 5640000,
+        "nisa_required_capital_yen": 5940000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 7077918
+        "specific_required_capital_yen": 7454403
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 180000,
-        "nisa_required_capital_yen": 16920000,
+        "nisa_required_capital_yen": 17820000,
         "specific_required_shares": 225890,
-        "specific_required_capital_yen": 21233660
+        "specific_required_capital_yen": 22363110
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 300000,
-        "nisa_required_capital_yen": 28200000,
+        "nisa_required_capital_yen": 29700000,
         "specific_required_shares": 376483,
-        "specific_required_capital_yen": 35389402
+        "specific_required_capital_yen": 37271817
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115320,
-        "upper_90_yen": 168401,
-        "lower_10_yen": 80024
+        "median_yen": 116377,
+        "upper_90_yen": 170083,
+        "lower_10_yen": 80693
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 222430,
-        "upper_90_yen": 375342,
-        "lower_10_yen": 135678
+        "median_yen": 226324,
+        "upper_90_yen": 382665,
+        "lower_10_yen": 137778
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 321915,
-        "upper_90_yen": 607488,
-        "lower_10_yen": 178411
+        "median_yen": 330196,
+        "upper_90_yen": 625246,
+        "lower_10_yen": 182358
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 414317,
-        "upper_90_yen": 858876,
-        "lower_10_yen": 212432
+        "median_yen": 428328,
+        "upper_90_yen": 892460,
+        "lower_10_yen": 218457
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 500140,
-        "upper_90_yen": 1125531,
-        "lower_10_yen": 240090
+        "median_yen": 521038,
+        "upper_90_yen": 1180786,
+        "lower_10_yen": 248306
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 579854,
-        "upper_90_yen": 1404439,
-        "lower_10_yen": 262896
+        "median_yen": 608625,
+        "upper_90_yen": 1487555,
+        "lower_10_yen": 273340
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 653892,
-        "upper_90_yen": 1693160,
-        "lower_10_yen": 281900
+        "median_yen": 691372,
+        "upper_90_yen": 1810587,
+        "lower_10_yen": 294555
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 722660,
-        "upper_90_yen": 1989649,
-        "lower_10_yen": 297862
+        "median_yen": 769548,
+        "upper_90_yen": 2148023,
+        "lower_10_yen": 312681
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 786531,
-        "upper_90_yen": 2292151,
-        "lower_10_yen": 311357
+        "median_yen": 843404,
+        "upper_90_yen": 2498229,
+        "lower_10_yen": 328267
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 845855,
-        "upper_90_yen": 2599137,
-        "lower_10_yen": 322828
+        "median_yen": 913178,
+        "upper_90_yen": 2859745,
+        "lower_10_yen": 341742
       }
     ]
   },
   "seo": {
     "seo_title": "宮入バルブ製作所(6495)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "宮入バルブ製作所(6495)を1株(94円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "宮入バルブ製作所(6495)を1株(99円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小94円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.53%、幾何成長率は-9.51%",
-      "新NISAで月1万円の配当金を得るには60,000株（約5,640,000円）が必要"
+      "最小99円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.56%、幾何成長率は-7.7%",
+      "新NISAで月1万円の配当金を得るには60,000株（約5,940,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "宮入バルブ製作所は単元未満株（S株・かぶミニ等）を利用することで1株（約94円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は845,855円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り2.13%）です。月次95%VaR（最大想定損失率）は-13.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "宮入バルブ製作所は単元未満株（S株・かぶミニ等）を利用することで1株（約99円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は913,178円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り2.02%）です。月次95%VaR（最大想定損失率）は-13.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "宮入バルブ製作所は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約94円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約99円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約5,640,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約5,940,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 94.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 99.0
   }
 }

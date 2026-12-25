@@ -3,7 +3,7 @@
     "code": "5533",
     "name": "エリッツホールディングス",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1950.0,
     "min_s_kabu_yen": 1950,
     "unit_lot_yen": 195000,
@@ -11,12 +11,12 @@
     "dividend_yield_pct": 3.59,
     "raw_annual_return_pct": -3.45,
     "capped_annual_return_pct": -3.45,
-    "geometric_growth_pct": -11.56,
-    "annual_volatility_pct": 40.28,
+    "geometric_growth_pct": -11.55,
+    "annual_volatility_pct": 40.26,
     "max_drawdown_pct": -65.33,
-    "monthly_var_95_pct": -14.5,
+    "monthly_var_95_pct": -14.49,
     "sharpe_ratio": -0.22,
-    "quant_score": 33.4,
+    "quant_score": 33.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114957,
-        "upper_90_yen": 165907,
-        "lower_10_yen": 80654
+        "median_yen": 114966,
+        "upper_90_yen": 165883,
+        "lower_10_yen": 80676
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 221103,
-        "upper_90_yen": 366927,
-        "lower_10_yen": 136908
+        "median_yen": 221134,
+        "upper_90_yen": 366871,
+        "lower_10_yen": 136962
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 319114,
-        "upper_90_yen": 589846,
-        "lower_10_yen": 180094
+        "median_yen": 319178,
+        "upper_90_yen": 589759,
+        "lower_10_yen": 180184
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 409612,
-        "upper_90_yen": 828725,
-        "lower_10_yen": 214433
+        "median_yen": 409719,
+        "upper_90_yen": 828616,
+        "lower_10_yen": 214558
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 493174,
-        "upper_90_yen": 1079621,
-        "lower_10_yen": 242297
+        "median_yen": 493333,
+        "upper_90_yen": 1079505,
+        "lower_10_yen": 242458
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 570331,
-        "upper_90_yen": 1339576,
-        "lower_10_yen": 265221
+        "median_yen": 570547,
+        "upper_90_yen": 1339470,
+        "lower_10_yen": 265415
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 641574,
-        "upper_90_yen": 1606227,
-        "lower_10_yen": 284271
+        "median_yen": 641854,
+        "upper_90_yen": 1606151,
+        "lower_10_yen": 284497
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 707357,
-        "upper_90_yen": 1877624,
-        "lower_10_yen": 300228
+        "median_yen": 707704,
+        "upper_90_yen": 1877600,
+        "lower_10_yen": 300483
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 768097,
-        "upper_90_yen": 2152124,
-        "lower_10_yen": 313677
+        "median_yen": 768514,
+        "upper_90_yen": 2152174,
+        "lower_10_yen": 313960
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 824182,
-        "upper_90_yen": 2428320,
-        "lower_10_yen": 325072
+        "median_yen": 824672,
+        "upper_90_yen": 2428469,
+        "lower_10_yen": 325381
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "エリッツホールディングス(5533)を1株(1,950円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,950円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.28%、幾何成長率は-11.56%",
+      "過去5年の年率ボラティリティは40.26%、幾何成長率は-11.55%",
       "新NISAで月1万円の配当金を得るには1,715株（約3,344,250円）が必要"
     ],
-    "accumulation_strategy_analysis": "エリッツホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,950円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は824,182円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り3.59%）です。月次95%VaR（最大想定損失率）は-14.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エリッツホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,950円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は824,672円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り3.59%）です。月次95%VaR（最大想定損失率）は-14.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エリッツホールディングスは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1950.0
   }
 }

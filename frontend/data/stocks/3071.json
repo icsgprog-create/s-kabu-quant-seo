@@ -3,152 +3,152 @@
     "code": "3071",
     "name": "ストリーム",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 104.0,
-    "min_s_kabu_yen": 104,
-    "unit_lot_yen": 10400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 105.0,
+    "min_s_kabu_yen": 105,
+    "unit_lot_yen": 10500,
     "dps_yen": 3.0,
-    "dividend_yield_pct": 2.88,
-    "raw_annual_return_pct": 3.6,
-    "capped_annual_return_pct": 3.6,
-    "geometric_growth_pct": 0.94,
-    "annual_volatility_pct": 23.07,
+    "dividend_yield_pct": 2.86,
+    "raw_annual_return_pct": 3.2,
+    "capped_annual_return_pct": 3.2,
+    "geometric_growth_pct": 0.54,
+    "annual_volatility_pct": 23.03,
     "max_drawdown_pct": -29.97,
     "monthly_var_95_pct": -6.7,
-    "sharpe_ratio": 0.12,
-    "quant_score": 53.1,
+    "sharpe_ratio": 0.1,
+    "quant_score": 52.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 416000,
+        "nisa_required_capital_yen": 420000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 522080
+        "specific_required_capital_yen": 527100
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 2080000,
+        "nisa_required_capital_yen": 2100000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 2610296
+        "specific_required_capital_yen": 2635395
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 4160000,
+        "nisa_required_capital_yen": 4200000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 5220592
+        "specific_required_capital_yen": 5270790
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 12480000,
+        "nisa_required_capital_yen": 12600000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 15661672
+        "specific_required_capital_yen": 15812265
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 200000,
-        "nisa_required_capital_yen": 20800000,
+        "nisa_required_capital_yen": 21000000,
         "specific_required_shares": 250989,
-        "specific_required_capital_yen": 26102856
+        "specific_required_capital_yen": 26353845
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122521,
-        "upper_90_yen": 151260,
-        "lower_10_yen": 99646
+        "median_yen": 122237,
+        "upper_90_yen": 150849,
+        "lower_10_yen": 99453
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249822,
-        "upper_90_yen": 334899,
-        "lower_10_yen": 187998
+        "median_yen": 248701,
+        "upper_90_yen": 333173,
+        "lower_10_yen": 187276
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 382090,
-        "upper_90_yen": 546782,
-        "lower_10_yen": 270625
+        "median_yen": 379540,
+        "upper_90_yen": 542612,
+        "lower_10_yen": 269071
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 519518,
-        "upper_90_yen": 786510,
-        "lower_10_yen": 349448
+        "median_yen": 514904,
+        "upper_90_yen": 778537,
+        "lower_10_yen": 346777
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 662307,
-        "upper_90_yen": 1054649,
-        "lower_10_yen": 425517
+        "median_yen": 654951,
+        "upper_90_yen": 1041270,
+        "lower_10_yen": 421457
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 810668,
-        "upper_90_yen": 1352238,
-        "lower_10_yen": 499505
+        "median_yen": 799841,
+        "upper_90_yen": 1331589,
+        "lower_10_yen": 493791
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 964816,
-        "upper_90_yen": 1680623,
-        "lower_10_yen": 571884
+        "median_yen": 949743,
+        "upper_90_yen": 1650559,
+        "lower_10_yen": 564258
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1124978,
-        "upper_90_yen": 2041379,
-        "lower_10_yen": 643007
+        "median_yen": 1104830,
+        "upper_90_yen": 1999450,
+        "lower_10_yen": 633213
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1291389,
-        "upper_90_yen": 2436276,
-        "lower_10_yen": 713148
+        "median_yen": 1265281,
+        "upper_90_yen": 2379705,
+        "lower_10_yen": 700931
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1464293,
-        "upper_90_yen": 2867262,
-        "lower_10_yen": 782527
+        "median_yen": 1431282,
+        "upper_90_yen": 2792911,
+        "lower_10_yen": 767632
       }
     ]
   },
   "seo": {
     "seo_title": "ストリーム(3071)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ストリーム(3071)を1株(104円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ストリーム(3071)を1株(105円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小104円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.07%、幾何成長率は0.94%",
-      "新NISAで月1万円の配当金を得るには40,000株（約4,160,000円）が必要"
+      "最小105円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.03%、幾何成長率は0.54%",
+      "新NISAで月1万円の配当金を得るには40,000株（約4,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ストリームは単元未満株（S株・かぶミニ等）を利用することで1株（約104円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,464,293円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り2.88%）です。月次95%VaR（最大想定損失率）は-6.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ストリームは単元未満株（S株・かぶミニ等）を利用することで1株（約105円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,431,282円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り2.86%）です。月次95%VaR（最大想定損失率）は-6.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ストリームは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約104円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約105円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約4,160,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約4,200,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 104.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 105.0
   }
 }

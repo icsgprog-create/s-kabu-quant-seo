@@ -3,19 +3,19 @@
     "code": "7585",
     "name": "かんなん丸",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 419.0,
     "min_s_kabu_yen": 419,
     "unit_lot_yen": 41900,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -2.17,
-    "capped_annual_return_pct": -2.17,
-    "geometric_growth_pct": -10.37,
-    "annual_volatility_pct": 40.48,
+    "raw_annual_return_pct": -1.61,
+    "capped_annual_return_pct": -1.61,
+    "geometric_growth_pct": -9.8,
+    "annual_volatility_pct": 40.46,
     "max_drawdown_pct": -52.6,
-    "monthly_var_95_pct": -11.58,
-    "sharpe_ratio": -0.28,
+    "monthly_var_95_pct": -11.55,
+    "sharpe_ratio": -0.27,
     "quant_score": 4.5,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113497,
-        "upper_90_yen": 163980,
-        "lower_10_yen": 79554
+        "median_yen": 113841,
+        "upper_90_yen": 164477,
+        "lower_10_yen": 79793
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 215818,
-        "upper_90_yen": 358292,
-        "lower_10_yen": 133632
+        "median_yen": 217053,
+        "upper_90_yen": 360443,
+        "lower_10_yen": 134354
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 308062,
-        "upper_90_yen": 568887,
-        "lower_10_yen": 174126
+        "median_yen": 310630,
+        "upper_90_yen": 574013,
+        "lower_10_yen": 175445
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 391222,
-        "upper_90_yen": 789397,
-        "lower_10_yen": 205537
+        "median_yen": 395470,
+        "upper_90_yen": 798890,
+        "lower_10_yen": 207504
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 466192,
-        "upper_90_yen": 1015677,
-        "lower_10_yen": 230406
+        "median_yen": 472389,
+        "upper_90_yen": 1030945,
+        "lower_10_yen": 233032
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 533779,
-        "upper_90_yen": 1244718,
-        "lower_10_yen": 250371
+        "median_yen": 542128,
+        "upper_90_yen": 1267152,
+        "lower_10_yen": 253642
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 594710,
-        "upper_90_yen": 1474229,
-        "lower_10_yen": 266561
+        "median_yen": 605355,
+        "upper_90_yen": 1505174,
+        "lower_10_yen": 270452
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 649641,
-        "upper_90_yen": 1702415,
-        "lower_10_yen": 279794
+        "median_yen": 662680,
+        "upper_90_yen": 1743154,
+        "lower_10_yen": 284270
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 699163,
-        "upper_90_yen": 1927856,
-        "lower_10_yen": 290679
+        "median_yen": 714652,
+        "upper_90_yen": 1979595,
+        "lower_10_yen": 295702
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 743807,
-        "upper_90_yen": 2149425,
-        "lower_10_yen": 299680
+        "median_yen": 761773,
+        "upper_90_yen": 2213284,
+        "lower_10_yen": 305209
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "かんなん丸(7585)を1株(419円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小419円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.48%、幾何成長率は-10.37%",
+      "過去5年の年率ボラティリティは40.46%、幾何成長率は-9.8%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "かんなん丸は単元未満株（S株・かぶミニ等）を利用することで1株（約419円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は743,807円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-11.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "かんなん丸は単元未満株（S株・かぶミニ等）を利用することで1株（約419円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は761,773円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-11.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "かんなん丸は1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 419.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3727",
     "name": "アプリックス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 130.0,
-    "min_s_kabu_yen": 130,
-    "unit_lot_yen": 13000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 161.0,
+    "min_s_kabu_yen": 161,
+    "unit_lot_yen": 16100,
     "dps_yen": 3.5,
-    "dividend_yield_pct": 2.69,
-    "raw_annual_return_pct": 0.17,
-    "capped_annual_return_pct": 0.17,
-    "geometric_growth_pct": -12.77,
-    "annual_volatility_pct": 50.86,
+    "dividend_yield_pct": 2.17,
+    "raw_annual_return_pct": 5.22,
+    "capped_annual_return_pct": 5.22,
+    "geometric_growth_pct": -8.16,
+    "annual_volatility_pct": 51.73,
     "max_drawdown_pct": -56.16,
     "monthly_var_95_pct": -15.62,
-    "sharpe_ratio": -0.22,
-    "quant_score": 21.5,
+    "sharpe_ratio": -0.14,
+    "quant_score": 19.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 445770,
+        "nisa_required_capital_yen": 552069,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 559390
+        "specific_required_capital_yen": 692783
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 2228590,
+        "nisa_required_capital_yen": 2760023,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 2796820
+        "specific_required_capital_yen": 3463754
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 34286,
-        "nisa_required_capital_yen": 4457180,
+        "nisa_required_capital_yen": 5520046,
         "specific_required_shares": 43027,
-        "specific_required_capital_yen": 5593510
+        "specific_required_capital_yen": 6927347
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 102858,
-        "nisa_required_capital_yen": 13371540,
+        "nisa_required_capital_yen": 16560138,
         "specific_required_shares": 129080,
-        "specific_required_capital_yen": 16780400
+        "specific_required_capital_yen": 20781880
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 171429,
-        "nisa_required_capital_yen": 22285770,
+        "nisa_required_capital_yen": 27600069,
         "specific_required_shares": 215133,
-        "specific_required_capital_yen": 27967290
+        "specific_required_capital_yen": 34636413
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 113674,
-        "upper_90_yen": 180853,
-        "lower_10_yen": 72886
+        "median_yen": 116189,
+        "upper_90_yen": 186659,
+        "lower_10_yen": 73824
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 216454,
-        "upper_90_yen": 411058,
-        "lower_10_yen": 119041
+        "median_yen": 225628,
+        "upper_90_yen": 435411,
+        "lower_10_yen": 122262
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 309384,
-        "upper_90_yen": 673312,
-        "lower_10_yen": 152086
+        "median_yen": 328709,
+        "upper_90_yen": 731721,
+        "lower_10_yen": 158251
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 393407,
-        "upper_90_yen": 959454,
-        "lower_10_yen": 176820
+        "median_yen": 425801,
+        "upper_90_yen": 1069561,
+        "lower_10_yen": 186226
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 469377,
-        "upper_90_yen": 1263862,
-        "lower_10_yen": 195816
+        "median_yen": 517252,
+        "upper_90_yen": 1444980,
+        "lower_10_yen": 208548
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 538066,
-        "upper_90_yen": 1582184,
-        "lower_10_yen": 210662
+        "median_yen": 603390,
+        "upper_90_yen": 1854942,
+        "lower_10_yen": 226677
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 600171,
-        "upper_90_yen": 1910869,
-        "lower_10_yen": 222413
+        "median_yen": 684524,
+        "upper_90_yen": 2296901,
+        "lower_10_yen": 241592
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 656325,
-        "upper_90_yen": 2246932,
-        "lower_10_yen": 231806
+        "median_yen": 760944,
+        "upper_90_yen": 2768618,
+        "lower_10_yen": 253987
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 707097,
-        "upper_90_yen": 2587826,
-        "lower_10_yen": 239376
+        "median_yen": 832924,
+        "upper_90_yen": 3268057,
+        "lower_10_yen": 264372
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 753003,
-        "upper_90_yen": 2931359,
-        "lower_10_yen": 245516
+        "median_yen": 900723,
+        "upper_90_yen": 3793331,
+        "lower_10_yen": 273132
       }
     ]
   },
   "seo": {
     "seo_title": "アプリックス(3727)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アプリックス(3727)を1株(130円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アプリックス(3727)を1株(161円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小130円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.86%、幾何成長率は-12.77%",
-      "新NISAで月1万円の配当金を得るには34,286株（約4,457,180円）が必要"
+      "最小161円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは51.73%、幾何成長率は-8.16%",
+      "新NISAで月1万円の配当金を得るには34,286株（約5,520,046円）が必要"
     ],
-    "accumulation_strategy_analysis": "アプリックスは単元未満株（S株・かぶミニ等）を利用することで1株（約130円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は753,003円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.5円（利回り2.69%）です。月次95%VaR（最大想定損失率）は-15.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アプリックスは単元未満株（S株・かぶミニ等）を利用することで1株（約161円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は900,723円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.5円（利回り2.17%）です。月次95%VaR（最大想定損失率）は-15.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アプリックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約130円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約161円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、34,286株（元本目安：約4,457,180円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、34,286株（元本目安：約5,520,046円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 130.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 161.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "7994",
     "name": "オカムラ",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2276.0,
-    "min_s_kabu_yen": 2276,
-    "unit_lot_yen": 227600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2294.0,
+    "min_s_kabu_yen": 2294,
+    "unit_lot_yen": 229400,
     "dps_yen": 104.5,
-    "dividend_yield_pct": 4.59,
-    "raw_annual_return_pct": 15.65,
-    "capped_annual_return_pct": 15.65,
-    "geometric_growth_pct": 12.15,
+    "dividend_yield_pct": 4.56,
+    "raw_annual_return_pct": 15.87,
+    "capped_annual_return_pct": 15.87,
+    "geometric_growth_pct": 12.37,
     "annual_volatility_pct": 26.47,
     "max_drawdown_pct": -33.87,
     "monthly_var_95_pct": -7.91,
-    "sharpe_ratio": 0.59,
-    "quant_score": 75.1,
+    "sharpe_ratio": 0.6,
+    "quant_score": 75.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 115,
-        "nisa_required_capital_yen": 261740,
+        "nisa_required_capital_yen": 263810,
         "specific_required_shares": 145,
-        "specific_required_capital_yen": 330020
+        "specific_required_capital_yen": 332630
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 575,
-        "nisa_required_capital_yen": 1308700,
+        "nisa_required_capital_yen": 1319050,
         "specific_required_shares": 721,
-        "specific_required_capital_yen": 1640996
+        "specific_required_capital_yen": 1653974
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1149,
-        "nisa_required_capital_yen": 2615124,
+        "nisa_required_capital_yen": 2635806,
         "specific_required_shares": 1442,
-        "specific_required_capital_yen": 3281992
+        "specific_required_capital_yen": 3307948
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3445,
-        "nisa_required_capital_yen": 7840820,
+        "nisa_required_capital_yen": 7902830,
         "specific_required_shares": 4324,
-        "specific_required_capital_yen": 9841424
+        "specific_required_capital_yen": 9919256
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5742,
-        "nisa_required_capital_yen": 13068792,
+        "nisa_required_capital_yen": 13172148,
         "specific_required_shares": 7206,
-        "specific_required_capital_yen": 16400856
+        "specific_required_capital_yen": 16530564
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131540,
-        "upper_90_yen": 168013,
-        "lower_10_yen": 103529
+        "median_yen": 131675,
+        "upper_90_yen": 168194,
+        "lower_10_yen": 103630
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287044,
-        "upper_90_yen": 405148,
-        "lower_10_yen": 205664
+        "median_yen": 287626,
+        "upper_90_yen": 406021,
+        "lower_10_yen": 206054
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 470881,
-        "upper_90_yen": 721184,
-        "lower_10_yen": 312700
+        "median_yen": 472331,
+        "upper_90_yen": 723565,
+        "lower_10_yen": 313591
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 688210,
-        "upper_90_yen": 1133083,
-        "lower_10_yen": 427446
+        "median_yen": 691091,
+        "upper_90_yen": 1138195,
+        "lower_10_yen": 429087
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 945134,
-        "upper_90_yen": 1662942,
-        "lower_10_yen": 552092
+        "median_yen": 950183,
+        "upper_90_yen": 1672554,
+        "lower_10_yen": 554778
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1248867,
-        "upper_90_yen": 2338502,
-        "lower_10_yen": 688709
+        "median_yen": 1257045,
+        "upper_90_yen": 2355112,
+        "lower_10_yen": 692795
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1607937,
-        "upper_90_yen": 3194196,
-        "lower_10_yen": 839439
+        "median_yen": 1620485,
+        "upper_90_yen": 3221267,
+        "lower_10_yen": 845350
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2032425,
-        "upper_90_yen": 4272540,
-        "lower_10_yen": 1006590
+        "median_yen": 2050932,
+        "upper_90_yen": 4314815,
+        "lower_10_yen": 1014838
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2534251,
-        "upper_90_yen": 5625895,
-        "lower_10_yen": 1192720
+        "median_yen": 2560742,
+        "upper_90_yen": 5689789,
+        "lower_10_yen": 1203917
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3127505,
-        "upper_90_yen": 7318619,
-        "lower_10_yen": 1400691
+        "median_yen": 3164547,
+        "upper_90_yen": 7412733,
+        "lower_10_yen": 1415573
       }
     ]
   },
   "seo": {
-    "seo_title": "オカムラ(7994)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オカムラ(7994)を1株(2,276円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7994",
+    "seo_title": "オカムラ(7994)の1株投資・配当利回り4.56%と新NISA積立シミュレーション",
+    "meta_description": "オカムラ(7994)の単元未満株(S株)投資データ解説。配当利回り4.56%、1株投資額2,294円、10年積立シミュレーションの中央値約316万円など客観的なリスク・リターン数値を掲載。",
     "summary_points": [
-      "最小2,276円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.47%、幾何成長率は12.15%",
-      "新NISAで月1万円の配当金を得るには1,149株（約2,615,124円）が必要"
+      "最低投資金額2,294円から始められる単元未満株対象銘柄",
+      "年間配当金1株あたり104.5円、配当利回り約4.56%の高配当水準",
+      "10年間の積立シミュレーションにおける資産中央値は3,164,547円"
     ],
-    "accumulation_strategy_analysis": "オカムラは単元未満株（S株・かぶミニ等）を利用することで1株（約2,276円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,127,505円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり104.5円（利回り4.59%）です。月次95%VaR（最大想定損失率）は-7.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "オカムラ(7994)は最低投資金額2,294円で1株から取引が可能です。幾何平均成長率は12.37%を示しており、長期的な資産形成において堅調な推移が観察されます。月1万円相当の積立投資を新NISA等で行った場合の試算では、累計元本約263.6万円に対し、10年後の評価額中央値は3,164,547円、保有株数は約1,149株に達する計算となります。年率ボラティリティは26.47%と標準的な変動幅を有するため、定額購入による時間分散が価格変動の平準化に寄与します。",
+    "dividend_and_risk_commentary": "年間配当金は104.5円で、配当利回りは4.56%と高水準です。一方で、年率ボラティリティ26.47%、月次VaR(95%信頼区間)は-7.91%となっており、月間で約8%弱の下落が統計的に発生し得るリスク許容度の確認が必要です。オフィス家具・店舗什器等の設備投資需要の変動が業績に影響する特性を踏まえたモニタリングが求められます。",
     "faqs": [
       {
-        "question": "オカムラは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,276円から購入可能です。"
+        "question": "オカムラの株はいくらから買えますか？",
+        "answer": "単元未満株(1株)サービスを利用する場合、2,294円前後から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,149株（元本目安：約2,615,124円）が必要です。"
+        "question": "10年間毎月積み立てた場合の想定シミュレーションは？",
+        "answer": "試算上、累計買付元本約263.6万円(約1,149株)に対して、10年後の資産評価中央値は約316.5万円となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2276.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2294.0
   }
 }

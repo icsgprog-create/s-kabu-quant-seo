@@ -3,152 +3,152 @@
     "code": "2730",
     "name": "エディオン",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2549.0,
-    "min_s_kabu_yen": 2549,
-    "unit_lot_yen": 254900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2534.0,
+    "min_s_kabu_yen": 2534,
+    "unit_lot_yen": 253400,
     "dps_yen": 55.0,
-    "dividend_yield_pct": 2.16,
-    "raw_annual_return_pct": 20.32,
+    "dividend_yield_pct": 2.17,
+    "raw_annual_return_pct": 20.45,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 18.18,
-    "annual_volatility_pct": 19.06,
+    "geometric_growth_pct": 18.19,
+    "annual_volatility_pct": 19.05,
     "max_drawdown_pct": -17.81,
     "monthly_var_95_pct": -5.64,
     "sharpe_ratio": 1.02,
-    "quant_score": 73.2,
+    "quant_score": 73.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 219,
-        "nisa_required_capital_yen": 558231,
+        "nisa_required_capital_yen": 554946,
         "specific_required_shares": 274,
-        "specific_required_capital_yen": 698426
+        "specific_required_capital_yen": 694316
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 2780959,
+        "nisa_required_capital_yen": 2764594,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 3492130
+        "specific_required_capital_yen": 3471580
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 5561918,
+        "nisa_required_capital_yen": 5529188,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 6981711
+        "specific_required_capital_yen": 6940626
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6546,
-        "nisa_required_capital_yen": 16685754,
+        "nisa_required_capital_yen": 16587564,
         "specific_required_shares": 8215,
-        "specific_required_capital_yen": 20940035
+        "specific_required_capital_yen": 20816810
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 27809590,
+        "nisa_required_capital_yen": 27645940,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 34898359
+        "specific_required_capital_yen": 34692994
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134208,
-        "upper_90_yen": 160068,
-        "lower_10_yen": 112833
+        "median_yen": 134218,
+        "upper_90_yen": 160071,
+        "lower_10_yen": 112848
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 298692,
-        "upper_90_yen": 382973,
-        "lower_10_yen": 234306
+        "median_yen": 298738,
+        "upper_90_yen": 383002,
+        "lower_10_yen": 234360
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 500282,
-        "upper_90_yen": 680784,
-        "lower_10_yen": 370829
+        "median_yen": 500401,
+        "upper_90_yen": 680880,
+        "lower_10_yen": 370951
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 747348,
-        "upper_90_yen": 1072334,
-        "lower_10_yen": 526782
+        "median_yen": 747590,
+        "upper_90_yen": 1072562,
+        "lower_10_yen": 527006
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1050150,
-        "upper_90_yen": 1582296,
-        "lower_10_yen": 706627
+        "median_yen": 1050586,
+        "upper_90_yen": 1582759,
+        "lower_10_yen": 706999
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1421262,
-        "upper_90_yen": 2242241,
-        "lower_10_yen": 915362
+        "median_yen": 1421987,
+        "upper_90_yen": 2243088,
+        "lower_10_yen": 915939
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1876092,
-        "upper_90_yen": 3092256,
-        "lower_10_yen": 1158781
+        "median_yen": 1877237,
+        "upper_90_yen": 3093701,
+        "lower_10_yen": 1159635
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2433528,
-        "upper_90_yen": 4183069,
-        "lower_10_yen": 1443693
+        "median_yen": 2435264,
+        "upper_90_yen": 4185417,
+        "lower_10_yen": 1444915
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3116715,
-        "upper_90_yen": 5578760,
-        "lower_10_yen": 1778160
+        "median_yen": 3119272,
+        "upper_90_yen": 5582440,
+        "lower_10_yen": 1779866
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3954023,
-        "upper_90_yen": 7360167,
-        "lower_10_yen": 2171767
+        "median_yen": 3957704,
+        "upper_90_yen": 7365771,
+        "lower_10_yen": 2174105
       }
     ]
   },
   "seo": {
     "seo_title": "エディオン(2730)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エディオン(2730)を1株(2,549円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エディオン(2730)を1株(2,534円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,549円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは19.06%、幾何成長率は18.18%",
-      "新NISAで月1万円の配当金を得るには2,182株（約5,561,918円）が必要"
+      "最小2,534円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは19.05%、幾何成長率は18.19%",
+      "新NISAで月1万円の配当金を得るには2,182株（約5,529,188円）が必要"
     ],
-    "accumulation_strategy_analysis": "エディオンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,549円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,954,023円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.16%）です。月次95%VaR（最大想定損失率）は-5.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エディオンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,534円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,957,704円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り2.17%）です。月次95%VaR（最大想定損失率）は-5.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エディオンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,549円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,534円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約5,561,918円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,182株（元本目安：約5,529,188円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2549.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2534.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "3996",
     "name": "サインポスト",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 214.0,
-    "min_s_kabu_yen": 214,
-    "unit_lot_yen": 21400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 213.0,
+    "min_s_kabu_yen": 213,
+    "unit_lot_yen": 21300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -33.99,
+    "raw_annual_return_pct": -33.62,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -26.63,
-    "annual_volatility_pct": 48.22,
+    "geometric_growth_pct": -26.62,
+    "annual_volatility_pct": 48.21,
     "max_drawdown_pct": -85.91,
-    "monthly_var_95_pct": -19.29,
+    "monthly_var_95_pct": -19.27,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104188,
-        "upper_90_yen": 160741,
-        "lower_10_yen": 68763
+        "median_yen": 104190,
+        "upper_90_yen": 160730,
+        "lower_10_yen": 68770
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 184020,
-        "upper_90_yen": 331614,
-        "lower_10_yen": 106256
+        "median_yen": 184028,
+        "upper_90_yen": 331589,
+        "lower_10_yen": 106272
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 245190,
-        "upper_90_yen": 494750,
-        "lower_10_yen": 129265
+        "median_yen": 245206,
+        "upper_90_yen": 494713,
+        "lower_10_yen": 129288
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 292061,
-        "upper_90_yen": 644197,
-        "lower_10_yen": 143997
+        "median_yen": 292085,
+        "upper_90_yen": 644149,
+        "lower_10_yen": 144027
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 327975,
-        "upper_90_yen": 777836,
-        "lower_10_yen": 153666
+        "median_yen": 328006,
+        "upper_90_yen": 777781,
+        "lower_10_yen": 153700
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 355493,
-        "upper_90_yen": 895400,
-        "lower_10_yen": 160116
+        "median_yen": 355532,
+        "upper_90_yen": 895340,
+        "lower_10_yen": 160154
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 376579,
-        "upper_90_yen": 997582,
-        "lower_10_yen": 164472
+        "median_yen": 376624,
+        "upper_90_yen": 997521,
+        "lower_10_yen": 164513
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 392735,
-        "upper_90_yen": 1085568,
-        "lower_10_yen": 167442
+        "median_yen": 392786,
+        "upper_90_yen": 1085508,
+        "lower_10_yen": 167485
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 405115,
-        "upper_90_yen": 1160762,
-        "lower_10_yen": 169482
+        "median_yen": 405171,
+        "upper_90_yen": 1160705,
+        "lower_10_yen": 169526
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 414600,
-        "upper_90_yen": 1224624,
-        "lower_10_yen": 170892
+        "median_yen": 414661,
+        "upper_90_yen": 1224571,
+        "lower_10_yen": 170938
       }
     ]
   },
   "seo": {
     "seo_title": "サインポスト(3996)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サインポスト(3996)を1株(214円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サインポスト(3996)を1株(213円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小214円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは48.22%、幾何成長率は-26.63%",
+      "最小213円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは48.21%、幾何成長率は-26.62%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "サインポストは単元未満株（S株・かぶミニ等）を利用することで1株（約214円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は414,600円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サインポストは単元未満株（S株・かぶミニ等）を利用することで1株（約213円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は414,661円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サインポストは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約214円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約213円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 214.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 213.0
   }
 }

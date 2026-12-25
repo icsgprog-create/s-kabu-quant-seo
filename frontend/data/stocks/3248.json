@@ -3,152 +3,153 @@
     "code": "3248",
     "name": "アールエイジ",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 809.0,
-    "min_s_kabu_yen": 809,
-    "unit_lot_yen": 80900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 808.0,
+    "min_s_kabu_yen": 808,
+    "unit_lot_yen": 80800,
     "dps_yen": 36.0,
-    "dividend_yield_pct": 4.45,
-    "raw_annual_return_pct": 9.49,
-    "capped_annual_return_pct": 9.49,
-    "geometric_growth_pct": 6.95,
-    "annual_volatility_pct": 22.56,
+    "dividend_yield_pct": 4.46,
+    "raw_annual_return_pct": 9.6,
+    "capped_annual_return_pct": 9.6,
+    "geometric_growth_pct": 7.05,
+    "annual_volatility_pct": 22.55,
     "max_drawdown_pct": -32.03,
     "monthly_var_95_pct": -8.2,
-    "sharpe_ratio": 0.46,
-    "quant_score": 74.6,
+    "sharpe_ratio": 0.47,
+    "quant_score": 74.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 334,
-        "nisa_required_capital_yen": 270206,
+        "nisa_required_capital_yen": 269872,
         "specific_required_shares": 419,
-        "specific_required_capital_yen": 338971
+        "specific_required_capital_yen": 338552
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1667,
-        "nisa_required_capital_yen": 1348603,
+        "nisa_required_capital_yen": 1346936,
         "specific_required_shares": 2092,
-        "specific_required_capital_yen": 1692428
+        "specific_required_capital_yen": 1690336
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 2697206,
+        "nisa_required_capital_yen": 2693872,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 3384856
+        "specific_required_capital_yen": 3380672
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 8090000,
+        "nisa_required_capital_yen": 8080000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 10152950
+        "specific_required_capital_yen": 10140400
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16667,
-        "nisa_required_capital_yen": 13483603,
+        "nisa_required_capital_yen": 13466936,
         "specific_required_shares": 20916,
-        "specific_required_capital_yen": 16921044
+        "specific_required_capital_yen": 16900128
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127712,
-        "upper_90_yen": 157134,
-        "lower_10_yen": 104200
+        "median_yen": 127790,
+        "upper_90_yen": 157230,
+        "lower_10_yen": 104263
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270844,
-        "upper_90_yen": 362085,
-        "lower_10_yen": 204273
+        "median_yen": 271169,
+        "upper_90_yen": 362530,
+        "lower_10_yen": 204511
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 431259,
-        "upper_90_yen": 616528,
-        "lower_10_yen": 305477
+        "median_yen": 432038,
+        "upper_90_yen": 617685,
+        "lower_10_yen": 306005
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 611044,
-        "upper_90_yen": 926440,
-        "lower_10_yen": 409824
+        "median_yen": 612532,
+        "upper_90_yen": 928808,
+        "lower_10_yen": 410767
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 812537,
-        "upper_90_yen": 1299716,
-        "lower_10_yen": 518630
+        "median_yen": 815044,
+        "upper_90_yen": 1303955,
+        "lower_10_yen": 520129
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1038359,
-        "upper_90_yen": 1745908,
-        "lower_10_yen": 632957
+        "median_yen": 1042261,
+        "upper_90_yen": 1752877,
+        "lower_10_yen": 635168
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1291448,
-        "upper_90_yen": 2276278,
-        "lower_10_yen": 753761
+        "median_yen": 1297195,
+        "upper_90_yen": 2287082,
+        "lower_10_yen": 756861
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1575096,
-        "upper_90_yen": 2903972,
-        "lower_10_yen": 881968
+        "median_yen": 1583229,
+        "upper_90_yen": 2920013,
+        "lower_10_yen": 886154
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1892994,
-        "upper_90_yen": 3644246,
-        "lower_10_yen": 1018512
+        "median_yen": 1904156,
+        "upper_90_yen": 3667288,
+        "lower_10_yen": 1024008
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2249277,
-        "upper_90_yen": 4514759,
-        "lower_10_yen": 1164357
+        "median_yen": 2264232,
+        "upper_90_yen": 4547005,
+        "lower_10_yen": 1171417
       }
     ]
   },
   "seo": {
-    "seo_title": "アールエイジ(3248)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アールエイジ(3248)を1株(809円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3248",
+    "seo_title": "アールエイジ(3248)の800円台1株投資・配当4.46%と新NISA試算",
+    "meta_description": "アールエイジ(3248)の単元未満株と長期積立データ。1株808円、配当利回り4.46%、10年積立シミュレーション中央値約226万円を客観解説。",
     "summary_points": [
-      "最小809円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.56%、幾何成長率は6.95%",
-      "新NISAで月1万円の配当金を得るには3,334株（約2,697,206円）が必要"
+      "最低投資金額808円と手軽に買える単元未満株対象",
+      "配当利回り4.46%、年間配当36.0円",
+      "10年積立で約3,334株取得、資産中央値2,264,232円"
     ],
-    "accumulation_strategy_analysis": "アールエイジは単元未満株（S株・かぶミニ等）を利用することで1株（約809円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,249,277円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り4.45%）です。月次95%VaR（最大想定損失率）は-8.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アールエイジ(3248)は1株808円という低単価で取引可能であり、ワンコイン感覚での少額積立や端数資金の活用に便利です。幾何平均成長率は7.05%、年率ボラティリティは22.55%となっています。月1万円積立を10年間続けた場合、累計元本約269.4万円に対して取得株数は約3,334株となり、評価額中央値は2,264,232円となります。不動産賃貸管理が軸のため収益基盤は比較的安定しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.46%と魅力的な水準にあります。月次VaR(95%)は-8.20%であり、不動産セクター特有の金利上昇リスクや市況変化による影響を受けやすい点があります。定期的な積立によるドルコスト平均法の活用がリスク分散に寄与します。",
     "faqs": [
       {
-        "question": "アールエイジは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約809円から購入可能です。"
+        "question": "アールエイジはいくらから投資できますか？",
+        "answer": "1株あたり808円前後から購入可能です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,334株（元本目安：約2,697,206円）が必要です。"
+        "question": "配当金と利回りの実績は？",
+        "answer": "1株あたり年間36.0円、利回りは約4.46%です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 809.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 808.0
   }
 }

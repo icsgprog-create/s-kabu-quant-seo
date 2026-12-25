@@ -3,20 +3,20 @@
     "code": "3302",
     "name": "帝国繊維",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 3035.0,
     "min_s_kabu_yen": 3035,
     "unit_lot_yen": 303500,
     "dps_yen": 55.0,
     "dividend_yield_pct": 1.81,
-    "raw_annual_return_pct": 9.71,
-    "capped_annual_return_pct": 9.71,
-    "geometric_growth_pct": 6.19,
-    "annual_volatility_pct": 26.53,
+    "raw_annual_return_pct": 9.95,
+    "capped_annual_return_pct": 9.95,
+    "geometric_growth_pct": 6.43,
+    "annual_volatility_pct": 26.52,
     "max_drawdown_pct": -39.68,
     "monthly_var_95_pct": -9.55,
-    "sharpe_ratio": 0.26,
-    "quant_score": 44.6,
+    "sharpe_ratio": 0.27,
+    "quant_score": 44.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125350,
-        "upper_90_yen": 159916,
-        "lower_10_yen": 98782
+        "median_yen": 125517,
+        "upper_90_yen": 160128,
+        "lower_10_yen": 98914
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261144,
-        "upper_90_yen": 366998,
-        "lower_10_yen": 187970
+        "median_yen": 261822,
+        "upper_90_yen": 367976,
+        "lower_10_yen": 188443
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 408254,
-        "upper_90_yen": 620032,
-        "lower_10_yen": 273578
+        "median_yen": 409843,
+        "upper_90_yen": 622553,
+        "lower_10_yen": 274590
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 567621,
-        "upper_90_yen": 922345,
-        "lower_10_yen": 357646
+        "median_yen": 570588,
+        "upper_90_yen": 927441,
+        "lower_10_yen": 359395
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 740267,
-        "upper_90_yen": 1278811,
-        "lower_10_yen": 441308
+        "median_yen": 745149,
+        "upper_90_yen": 1287810,
+        "lower_10_yen": 443997
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 927299,
-        "upper_90_yen": 1695389,
-        "lower_10_yen": 525316
+        "median_yen": 934714,
+        "upper_90_yen": 1709963,
+        "lower_10_yen": 529156
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1129915,
-        "upper_90_yen": 2179017,
-        "lower_10_yen": 610233
+        "median_yen": 1140573,
+        "upper_90_yen": 2201245,
+        "lower_10_yen": 615448
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1349413,
-        "upper_90_yen": 2737620,
-        "lower_10_yen": 696511
+        "median_yen": 1364127,
+        "upper_90_yen": 2770058,
+        "lower_10_yen": 703336
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1587201,
-        "upper_90_yen": 3380164,
-        "lower_10_yen": 784534
+        "median_yen": 1606896,
+        "upper_90_yen": 3425926,
+        "lower_10_yen": 793222
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1844803,
-        "upper_90_yen": 4116739,
-        "lower_10_yen": 874647
+        "median_yen": 1870532,
+        "upper_90_yen": 4179591,
+        "lower_10_yen": 885467
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "帝国繊維(3302)を1株(3,035円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,035円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.53%、幾何成長率は6.19%",
+      "過去5年の年率ボラティリティは26.52%、幾何成長率は6.43%",
       "新NISAで月1万円の配当金を得るには2,182株（約6,622,370円）が必要"
     ],
-    "accumulation_strategy_analysis": "帝国繊維は単元未満株（S株・かぶミニ等）を利用することで1株（約3,035円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,844,803円となっています。",
+    "accumulation_strategy_analysis": "帝国繊維は単元未満株（S株・かぶミニ等）を利用することで1株（約3,035円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,870,532円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり55.0円（利回り1.81%）です。月次95%VaR（最大想定損失率）は-9.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 3035.0
   }
 }

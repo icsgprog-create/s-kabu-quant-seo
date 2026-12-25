@@ -3,152 +3,152 @@
     "code": "7513",
     "name": "コジマ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1386.0,
-    "min_s_kabu_yen": 1386,
-    "unit_lot_yen": 138600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1382.0,
+    "min_s_kabu_yen": 1382,
+    "unit_lot_yen": 138200,
     "dps_yen": 29.0,
-    "dividend_yield_pct": 2.09,
-    "raw_annual_return_pct": 21.06,
+    "dividend_yield_pct": 2.1,
+    "raw_annual_return_pct": 21.42,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.43,
-    "annual_volatility_pct": 26.73,
+    "annual_volatility_pct": 26.71,
     "max_drawdown_pct": -21.04,
     "monthly_var_95_pct": -8.53,
     "sharpe_ratio": 0.66,
-    "quant_score": 56.4,
+    "quant_score": 56.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 414,
-        "nisa_required_capital_yen": 573804,
+        "nisa_required_capital_yen": 572148,
         "specific_required_shares": 520,
-        "specific_required_capital_yen": 720720
+        "specific_required_capital_yen": 718640
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2069,
-        "nisa_required_capital_yen": 2867634,
+        "nisa_required_capital_yen": 2859358,
         "specific_required_shares": 2597,
-        "specific_required_capital_yen": 3599442
+        "specific_required_capital_yen": 3589054
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4138,
-        "nisa_required_capital_yen": 5735268,
+        "nisa_required_capital_yen": 5718716,
         "specific_required_shares": 5193,
-        "specific_required_capital_yen": 7197498
+        "specific_required_capital_yen": 7176726
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12414,
-        "nisa_required_capital_yen": 17205804,
+        "nisa_required_capital_yen": 17156148,
         "specific_required_shares": 15579,
-        "specific_required_capital_yen": 21592494
+        "specific_required_capital_yen": 21530178
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20690,
-        "nisa_required_capital_yen": 28676340,
+        "nisa_required_capital_yen": 28593580,
         "specific_required_shares": 25965,
-        "specific_required_capital_yen": 35987490
+        "specific_required_capital_yen": 35883630
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132851,
-        "upper_90_yen": 170167,
-        "lower_10_yen": 104278
+        "median_yen": 132859,
+        "upper_90_yen": 170150,
+        "lower_10_yen": 104300
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292733,
-        "upper_90_yen": 415048,
-        "lower_10_yen": 208830
+        "median_yen": 292767,
+        "upper_90_yen": 415005,
+        "lower_10_yen": 208897
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485144,
-        "upper_90_yen": 747659,
-        "lower_10_yen": 320244
+        "median_yen": 485231,
+        "upper_90_yen": 747590,
+        "lower_10_yen": 320381
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 716704,
-        "upper_90_yen": 1189377,
-        "lower_10_yen": 441717
+        "median_yen": 716878,
+        "upper_90_yen": 1189293,
+        "lower_10_yen": 441950
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 995379,
-        "upper_90_yen": 1768294,
-        "lower_10_yen": 575935
+        "median_yen": 995688,
+        "upper_90_yen": 1768220,
+        "lower_10_yen": 576295
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1330753,
-        "upper_90_yen": 2520239,
-        "lower_10_yen": 725580
+        "median_yen": 1331260,
+        "upper_90_yen": 2520221,
+        "lower_10_yen": 726106
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1734364,
-        "upper_90_yen": 3490478,
-        "lower_10_yen": 893541
+        "median_yen": 1735152,
+        "upper_90_yen": 3490592,
+        "lower_10_yen": 894278
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2220094,
-        "upper_90_yen": 4735955,
-        "lower_10_yen": 1083035
+        "median_yen": 2221273,
+        "upper_90_yen": 4736320,
+        "lower_10_yen": 1084038
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2804654,
-        "upper_90_yen": 6328127,
-        "lower_10_yen": 1297714
+        "median_yen": 2806363,
+        "upper_90_yen": 6328920,
+        "lower_10_yen": 1299049
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3508149,
-        "upper_90_yen": 8356514,
-        "lower_10_yen": 1541766
+        "median_yen": 3510573,
+        "upper_90_yen": 8357994,
+        "lower_10_yen": 1543515
       }
     ]
   },
   "seo": {
     "seo_title": "コジマ(7513)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "コジマ(7513)を1株(1,386円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "コジマ(7513)を1株(1,382円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,386円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.73%、幾何成長率は16.43%",
-      "新NISAで月1万円の配当金を得るには4,138株（約5,735,268円）が必要"
+      "最小1,382円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.71%、幾何成長率は16.43%",
+      "新NISAで月1万円の配当金を得るには4,138株（約5,718,716円）が必要"
     ],
-    "accumulation_strategy_analysis": "コジマは単元未満株（S株・かぶミニ等）を利用することで1株（約1,386円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,508,149円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り2.09%）です。月次95%VaR（最大想定損失率）は-8.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "コジマは単元未満株（S株・かぶミニ等）を利用することで1株（約1,382円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,510,573円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り2.1%）です。月次95%VaR（最大想定損失率）は-8.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "コジマは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,386円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,382円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,138株（元本目安：約5,735,268円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,138株（元本目安：約5,718,716円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1386.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1382.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "2183",
     "name": "リニカル",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 310.0,
-    "min_s_kabu_yen": 310,
-    "unit_lot_yen": 31000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 307.0,
+    "min_s_kabu_yen": 307,
+    "unit_lot_yen": 30700,
     "dps_yen": 8.0,
-    "dividend_yield_pct": 2.58,
-    "raw_annual_return_pct": -14.05,
-    "capped_annual_return_pct": -14.05,
-    "geometric_growth_pct": -19.41,
+    "dividend_yield_pct": 2.61,
+    "raw_annual_return_pct": -14.47,
+    "capped_annual_return_pct": -14.47,
+    "geometric_growth_pct": -19.82,
     "annual_volatility_pct": 32.74,
     "max_drawdown_pct": -76.26,
     "monthly_var_95_pct": -15.47,
-    "sharpe_ratio": -0.54,
-    "quant_score": 32.9,
+    "sharpe_ratio": -0.56,
+    "quant_score": 33.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 465000,
+        "nisa_required_capital_yen": 460500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 583730
+        "specific_required_capital_yen": 578081
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 2325000,
+        "nisa_required_capital_yen": 2302500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 2918030
+        "specific_required_capital_yen": 2889791
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 4650000,
+        "nisa_required_capital_yen": 4605000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 5835750
+        "specific_required_capital_yen": 5779275
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 45000,
-        "nisa_required_capital_yen": 13950000,
+        "nisa_required_capital_yen": 13815000,
         "specific_required_shares": 56473,
-        "specific_required_capital_yen": 17506630
+        "specific_required_capital_yen": 17337211
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 75000,
-        "nisa_required_capital_yen": 23250000,
+        "nisa_required_capital_yen": 23025000,
         "specific_required_shares": 94121,
-        "specific_required_capital_yen": 29177510
+        "specific_required_capital_yen": 28895147
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109673,
-        "upper_90_yen": 147303,
-        "lower_10_yen": 82336
+        "median_yen": 109448,
+        "upper_90_yen": 146984,
+        "lower_10_yen": 82177
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 202359,
-        "upper_90_yen": 302812,
-        "lower_10_yen": 137711
+        "median_yen": 201584,
+        "upper_90_yen": 301558,
+        "lower_10_yen": 137228
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 280688,
-        "upper_90_yen": 455386,
-        "lower_10_yen": 177982
+        "median_yen": 279146,
+        "upper_90_yen": 452628,
+        "lower_10_yen": 177107
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 346884,
-        "upper_90_yen": 600943,
-        "lower_10_yen": 208118
+        "median_yen": 344439,
+        "upper_90_yen": 596188,
+        "lower_10_yen": 206834
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 402827,
-        "upper_90_yen": 737549,
-        "lower_10_yen": 231046
+        "median_yen": 399405,
+        "upper_90_yen": 730397,
+        "lower_10_yen": 229363
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 450105,
-        "upper_90_yen": 864338,
-        "lower_10_yen": 248687
+        "median_yen": 445676,
+        "upper_90_yen": 854478,
+        "lower_10_yen": 246629
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 490059,
-        "upper_90_yen": 981059,
-        "lower_10_yen": 262371
+        "median_yen": 484628,
+        "upper_90_yen": 968261,
+        "lower_10_yen": 259971
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 523825,
-        "upper_90_yen": 1087830,
-        "lower_10_yen": 273055
+        "median_yen": 517418,
+        "upper_90_yen": 1071941,
+        "lower_10_yen": 270347
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 552361,
-        "upper_90_yen": 1185003,
-        "lower_10_yen": 281438
+        "median_yen": 545022,
+        "upper_90_yen": 1165932,
+        "lower_10_yen": 278457
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 576477,
-        "upper_90_yen": 1273065,
-        "lower_10_yen": 288045
+        "median_yen": 568260,
+        "upper_90_yen": 1250781,
+        "lower_10_yen": 284824
       }
     ]
   },
   "seo": {
     "seo_title": "リニカル(2183)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "リニカル(2183)を1株(310円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "リニカル(2183)を1株(307円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小310円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.74%、幾何成長率は-19.41%",
-      "新NISAで月1万円の配当金を得るには15,000株（約4,650,000円）が必要"
+      "最小307円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.74%、幾何成長率は-19.82%",
+      "新NISAで月1万円の配当金を得るには15,000株（約4,605,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "リニカルは単元未満株（S株・かぶミニ等）を利用することで1株（約310円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は576,477円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り2.58%）です。月次95%VaR（最大想定損失率）は-15.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "リニカルは単元未満株（S株・かぶミニ等）を利用することで1株（約307円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は568,260円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り2.61%）です。月次95%VaR（最大想定損失率）は-15.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "リニカルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約310円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約307円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、15,000株（元本目安：約4,650,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、15,000株（元本目安：約4,605,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 310.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 307.0
   }
 }

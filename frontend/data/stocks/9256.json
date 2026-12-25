@@ -3,152 +3,152 @@
     "code": "9256",
     "name": "サクシード",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1007.0,
-    "min_s_kabu_yen": 1007,
-    "unit_lot_yen": 100700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1000.0,
+    "min_s_kabu_yen": 1000,
+    "unit_lot_yen": 100000,
     "dps_yen": 16.0,
-    "dividend_yield_pct": 1.59,
-    "raw_annual_return_pct": -6.11,
-    "capped_annual_return_pct": -6.11,
-    "geometric_growth_pct": -24.09,
-    "annual_volatility_pct": 59.97,
+    "dividend_yield_pct": 1.6,
+    "raw_annual_return_pct": -5.43,
+    "capped_annual_return_pct": -5.43,
+    "geometric_growth_pct": -23.39,
+    "annual_volatility_pct": 59.94,
     "max_drawdown_pct": -85.77,
-    "monthly_var_95_pct": -17.53,
-    "sharpe_ratio": -0.39,
-    "quant_score": 12.7,
+    "monthly_var_95_pct": -17.47,
+    "sharpe_ratio": -0.38,
+    "quant_score": 12.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 755250,
+        "nisa_required_capital_yen": 750000,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 948594
+        "specific_required_capital_yen": 942000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 3776250,
+        "nisa_required_capital_yen": 3750000,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 4739949
+        "specific_required_capital_yen": 4707000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 7552500,
+        "nisa_required_capital_yen": 7500000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 9478891
+        "specific_required_capital_yen": 9413000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 22500,
-        "nisa_required_capital_yen": 22657500,
+        "nisa_required_capital_yen": 22500000,
         "specific_required_shares": 28237,
-        "specific_required_capital_yen": 28434659
+        "specific_required_capital_yen": 28237000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 37500,
-        "nisa_required_capital_yen": 37762500,
+        "nisa_required_capital_yen": 37500000,
         "specific_required_shares": 47061,
-        "specific_required_capital_yen": 47390427
+        "specific_required_capital_yen": 47061000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106451,
-        "upper_90_yen": 183359,
-        "lower_10_yen": 63548
+        "median_yen": 106850,
+        "upper_90_yen": 184060,
+        "lower_10_yen": 63778
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 191451,
-        "upper_90_yen": 402748,
-        "lower_10_yen": 96747
+        "median_yen": 192780,
+        "upper_90_yen": 405793,
+        "lower_10_yen": 97349
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 259322,
-        "upper_90_yen": 632902,
-        "lower_10_yen": 116859
+        "median_yen": 261885,
+        "upper_90_yen": 640036,
+        "lower_10_yen": 117835
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 313516,
-        "upper_90_yen": 862326,
-        "lower_10_yen": 129704
+        "median_yen": 317459,
+        "upper_90_yen": 875179,
+        "lower_10_yen": 131015
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 356788,
-        "upper_90_yen": 1084280,
-        "lower_10_yen": 138164
+        "median_yen": 362153,
+        "upper_90_yen": 1104274,
+        "lower_10_yen": 139758
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 391341,
-        "upper_90_yen": 1294690,
-        "lower_10_yen": 143850
+        "median_yen": 398096,
+        "upper_90_yen": 1322991,
+        "lower_10_yen": 145677
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 418931,
-        "upper_90_yen": 1491196,
-        "lower_10_yen": 147731
+        "median_yen": 427001,
+        "upper_90_yen": 1528703,
+        "lower_10_yen": 149747
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 440961,
-        "upper_90_yen": 1672596,
-        "lower_10_yen": 150411
+        "median_yen": 450247,
+        "upper_90_yen": 1719948,
+        "lower_10_yen": 152577
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 458551,
-        "upper_90_yen": 1838491,
-        "lower_10_yen": 152279
+        "median_yen": 468942,
+        "upper_90_yen": 1896089,
+        "lower_10_yen": 154564
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 472597,
-        "upper_90_yen": 1989036,
-        "lower_10_yen": 153591
+        "median_yen": 483976,
+        "upper_90_yen": 2057067,
+        "lower_10_yen": 155970
       }
     ]
   },
   "seo": {
     "seo_title": "サクシード(9256)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サクシード(9256)を1株(1,007円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サクシード(9256)を1株(1,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,007円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは59.97%、幾何成長率は-24.09%",
-      "新NISAで月1万円の配当金を得るには7,500株（約7,552,500円）が必要"
+      "最小1,000円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは59.94%、幾何成長率は-23.39%",
+      "新NISAで月1万円の配当金を得るには7,500株（約7,500,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サクシードは単元未満株（S株・かぶミニ等）を利用することで1株（約1,007円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は472,597円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り1.59%）です。月次95%VaR（最大想定損失率）は-17.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サクシードは単元未満株（S株・かぶミニ等）を利用することで1株（約1,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は483,976円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり16.0円（利回り1.6%）です。月次95%VaR（最大想定損失率）は-17.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サクシードは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,007円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,000円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,500株（元本目安：約7,552,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,500株（元本目安：約7,500,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1007.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1000.0
   }
 }

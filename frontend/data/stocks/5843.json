@@ -3,152 +3,152 @@
     "code": "5843",
     "name": "ニッポンインシュア",
     "sector": "その他金融業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2393.0,
-    "min_s_kabu_yen": 2393,
-    "unit_lot_yen": 239300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2410.0,
+    "min_s_kabu_yen": 2410,
+    "unit_lot_yen": 241000,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 1.25,
-    "raw_annual_return_pct": 32.56,
+    "dividend_yield_pct": 1.24,
+    "raw_annual_return_pct": 32.74,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 11.5,
-    "annual_volatility_pct": 41.24,
+    "geometric_growth_pct": 11.51,
+    "annual_volatility_pct": 41.21,
     "max_drawdown_pct": -39.97,
-    "monthly_var_95_pct": -11.86,
-    "sharpe_ratio": 0.28,
+    "monthly_var_95_pct": -11.85,
+    "sharpe_ratio": 0.29,
     "quant_score": 25.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 957200,
+        "nisa_required_capital_yen": 964000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 1201286
+        "specific_required_capital_yen": 1209820
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 4786000,
+        "nisa_required_capital_yen": 4820000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 6006430
+        "specific_required_capital_yen": 6049100
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 9572000,
+        "nisa_required_capital_yen": 9640000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 12012860
+        "specific_required_capital_yen": 12098200
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 28716000,
+        "nisa_required_capital_yen": 28920000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 36038580
+        "specific_required_capital_yen": 36294600
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 47860000,
+        "nisa_required_capital_yen": 48200000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 60061907
+        "specific_required_capital_yen": 60488590
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128668,
-        "upper_90_yen": 188581,
-        "lower_10_yen": 88925
+        "median_yen": 128669,
+        "upper_90_yen": 188538,
+        "lower_10_yen": 88946
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274833,
-        "upper_90_yen": 470654,
-        "lower_10_yen": 164954
+        "median_yen": 274838,
+        "upper_90_yen": 470505,
+        "lower_10_yen": 165006
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 440877,
-        "upper_90_yen": 856841,
-        "lower_10_yen": 236509
+        "median_yen": 440887,
+        "upper_90_yen": 856508,
+        "lower_10_yen": 236600
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 629501,
-        "upper_90_yen": 1367551,
-        "lower_10_yen": 306289
+        "median_yen": 629521,
+        "upper_90_yen": 1366937,
+        "lower_10_yen": 306426
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 843777,
-        "upper_90_yen": 2029312,
-        "lower_10_yen": 375759
+        "median_yen": 843812,
+        "upper_90_yen": 2028290,
+        "lower_10_yen": 375948
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1087194,
-        "upper_90_yen": 2874999,
-        "lower_10_yen": 445896
+        "median_yen": 1087249,
+        "upper_90_yen": 2873407,
+        "lower_10_yen": 446143
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1363715,
-        "upper_90_yen": 3944741,
-        "lower_10_yen": 517438
+        "median_yen": 1363796,
+        "upper_90_yen": 3942374,
+        "lower_10_yen": 517750
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1677841,
-        "upper_90_yen": 5287191,
-        "lower_10_yen": 590998
+        "median_yen": 1677956,
+        "upper_90_yen": 5283790,
+        "lower_10_yen": 591383
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2034686,
-        "upper_90_yen": 6961114,
-        "lower_10_yen": 667121
+        "median_yen": 2034846,
+        "upper_90_yen": 6956355,
+        "lower_10_yen": 667587
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2440060,
-        "upper_90_yen": 9037309,
-        "lower_10_yen": 746318
+        "median_yen": 2440277,
+        "upper_90_yen": 9030785,
+        "lower_10_yen": 746874
       }
     ]
   },
   "seo": {
     "seo_title": "ニッポンインシュア(5843)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニッポンインシュア(5843)を1株(2,393円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ニッポンインシュア(5843)を1株(2,410円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,393円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.24%、幾何成長率は11.5%",
-      "新NISAで月1万円の配当金を得るには4,000株（約9,572,000円）が必要"
+      "最小2,410円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.21%、幾何成長率は11.51%",
+      "新NISAで月1万円の配当金を得るには4,000株（約9,640,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニッポンインシュアは単元未満株（S株・かぶミニ等）を利用することで1株（約2,393円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,440,060円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り1.25%）です。月次95%VaR（最大想定損失率）は-11.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニッポンインシュアは単元未満株（S株・かぶミニ等）を利用することで1株（約2,410円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,440,277円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り1.24%）です。月次95%VaR（最大想定損失率）は-11.85%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ニッポンインシュアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,393円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,410円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約9,572,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約9,640,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2393.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2410.0
   }
 }

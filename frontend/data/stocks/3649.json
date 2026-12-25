@@ -3,152 +3,152 @@
     "code": "3649",
     "name": "ファインデックス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 769.0,
-    "min_s_kabu_yen": 769,
-    "unit_lot_yen": 76900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 772.0,
+    "min_s_kabu_yen": 772,
+    "unit_lot_yen": 77200,
     "dps_yen": 27.0,
-    "dividend_yield_pct": 3.51,
-    "raw_annual_return_pct": -2.98,
-    "capped_annual_return_pct": -2.98,
-    "geometric_growth_pct": -9.87,
+    "dividend_yield_pct": 3.5,
+    "raw_annual_return_pct": -2.62,
+    "capped_annual_return_pct": -2.62,
+    "geometric_growth_pct": -9.5,
     "annual_volatility_pct": 37.1,
     "max_drawdown_pct": -55.08,
     "monthly_var_95_pct": -16.53,
-    "sharpe_ratio": -0.2,
-    "quant_score": 36.0,
+    "sharpe_ratio": -0.19,
+    "quant_score": 36.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 342205,
+        "nisa_required_capital_yen": 343540,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 429102
+        "specific_required_capital_yen": 430776
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 1709487,
+        "nisa_required_capital_yen": 1716156,
         "specific_required_shares": 2789,
-        "specific_required_capital_yen": 2144741
+        "specific_required_capital_yen": 2153108
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 3418205,
+        "nisa_required_capital_yen": 3431540,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 4289482
+        "specific_required_capital_yen": 4306216
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 10253846,
+        "nisa_required_capital_yen": 10293848,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 12867677
+        "specific_required_capital_yen": 12917876
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 17089487,
+        "nisa_required_capital_yen": 17156156,
         "specific_required_shares": 27888,
-        "specific_required_capital_yen": 21445872
+        "specific_required_capital_yen": 21529536
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115958,
-        "upper_90_yen": 162577,
-        "lower_10_yen": 83586
+        "median_yen": 116178,
+        "upper_90_yen": 162895,
+        "lower_10_yen": 83740
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 224774,
-        "upper_90_yen": 358546,
-        "lower_10_yen": 144196
+        "median_yen": 225588,
+        "upper_90_yen": 359928,
+        "lower_10_yen": 144682
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 326889,
-        "upper_90_yen": 576236,
-        "lower_10_yen": 192185
+        "median_yen": 328624,
+        "upper_90_yen": 579568,
+        "lower_10_yen": 193106
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 422715,
-        "upper_90_yen": 810543,
-        "lower_10_yen": 231428
+        "median_yen": 425657,
+        "upper_90_yen": 816806,
+        "lower_10_yen": 232846
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 512640,
-        "upper_90_yen": 1058119,
-        "lower_10_yen": 264124
+        "median_yen": 517036,
+        "upper_90_yen": 1068362,
+        "lower_10_yen": 266075
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 597026,
-        "upper_90_yen": 1316455,
-        "lower_10_yen": 291712
+        "median_yen": 603092,
+        "upper_90_yen": 1331777,
+        "lower_10_yen": 294213
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 676215,
-        "upper_90_yen": 1583538,
-        "lower_10_yen": 315208
+        "median_yen": 684134,
+        "upper_90_yen": 1605074,
+        "lower_10_yen": 318262
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 750527,
-        "upper_90_yen": 1857692,
-        "lower_10_yen": 335364
+        "median_yen": 760455,
+        "upper_90_yen": 1886595,
+        "lower_10_yen": 338965
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 820262,
-        "upper_90_yen": 2137481,
-        "lower_10_yen": 352754
+        "median_yen": 832329,
+        "upper_90_yen": 2174918,
+        "lower_10_yen": 356892
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 885703,
-        "upper_90_yen": 2421656,
-        "lower_10_yen": 367831
+        "median_yen": 900016,
+        "upper_90_yen": 2468796,
+        "lower_10_yen": 372490
       }
     ]
   },
   "seo": {
     "seo_title": "ファインデックス(3649)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ファインデックス(3649)を1株(769円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ファインデックス(3649)を1株(772円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小769円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.1%、幾何成長率は-9.87%",
-      "新NISAで月1万円の配当金を得るには4,445株（約3,418,205円）が必要"
+      "最小772円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.1%、幾何成長率は-9.5%",
+      "新NISAで月1万円の配当金を得るには4,445株（約3,431,540円）が必要"
     ],
-    "accumulation_strategy_analysis": "ファインデックスは単元未満株（S株・かぶミニ等）を利用することで1株（約769円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は885,703円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り3.51%）です。月次95%VaR（最大想定損失率）は-16.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ファインデックスは単元未満株（S株・かぶミニ等）を利用することで1株（約772円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は900,016円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り3.5%）です。月次95%VaR（最大想定損失率）は-16.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ファインデックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約769円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約772円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約3,418,205円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約3,431,540円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 769.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 772.0
   }
 }

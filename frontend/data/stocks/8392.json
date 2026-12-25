@@ -3,152 +3,152 @@
     "code": "8392",
     "name": "大分銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2072.0,
-    "min_s_kabu_yen": 2072,
-    "unit_lot_yen": 207200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2055.0,
+    "min_s_kabu_yen": 2055,
+    "unit_lot_yen": 205500,
     "dps_yen": 42.0,
-    "dividend_yield_pct": 2.03,
-    "raw_annual_return_pct": 39.05,
+    "dividend_yield_pct": 2.04,
+    "raw_annual_return_pct": 38.96,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 13.99,
     "annual_volatility_pct": 34.68,
     "max_drawdown_pct": -40.79,
     "monthly_var_95_pct": -10.09,
     "sharpe_ratio": 0.43,
-    "quant_score": 42.4,
+    "quant_score": 42.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 286,
-        "nisa_required_capital_yen": 592592,
+        "nisa_required_capital_yen": 587730,
         "specific_required_shares": 359,
-        "specific_required_capital_yen": 743848
+        "specific_required_capital_yen": 737745
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1429,
-        "nisa_required_capital_yen": 2960888,
+        "nisa_required_capital_yen": 2936595,
         "specific_required_shares": 1793,
-        "specific_required_capital_yen": 3715096
+        "specific_required_capital_yen": 3684615
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 5921776,
+        "nisa_required_capital_yen": 5873190,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 7430192
+        "specific_required_capital_yen": 7369230
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 17761184,
+        "nisa_required_capital_yen": 17615460,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 22288504
+        "specific_required_capital_yen": 22105635
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14286,
-        "nisa_required_capital_yen": 29600592,
+        "nisa_required_capital_yen": 29357730,
         "specific_required_shares": 17928,
-        "specific_required_capital_yen": 37146816
+        "specific_required_capital_yen": 36842040
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131012,
-        "upper_90_yen": 180700,
-        "lower_10_yen": 95853
+        "median_yen": 131024,
+        "upper_90_yen": 180720,
+        "lower_10_yen": 95860
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 284777,
-        "upper_90_yen": 448046,
-        "lower_10_yen": 184529
+        "median_yen": 284827,
+        "upper_90_yen": 448142,
+        "lower_10_yen": 184555
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 465245,
-        "upper_90_yen": 815148,
-        "lower_10_yen": 273391
+        "median_yen": 465370,
+        "upper_90_yen": 815410,
+        "lower_10_yen": 273450
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 677055,
-        "upper_90_yen": 1304737,
-        "lower_10_yen": 365132
+        "median_yen": 677301,
+        "upper_90_yen": 1305303,
+        "lower_10_yen": 365239
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 925649,
-        "upper_90_yen": 1946587,
-        "lower_10_yen": 461501
+        "median_yen": 926078,
+        "upper_90_yen": 1947658,
+        "lower_10_yen": 461674
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1217416,
-        "upper_90_yen": 2778303,
-        "lower_10_yen": 563928
+        "median_yen": 1218106,
+        "upper_90_yen": 2780167,
+        "lower_10_yen": 564187
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1559853,
-        "upper_90_yen": 3846825,
-        "lower_10_yen": 673740
+        "median_yen": 1560904,
+        "upper_90_yen": 3849887,
+        "lower_10_yen": 674107
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1961759,
-        "upper_90_yen": 5210441,
-        "lower_10_yen": 792260
+        "median_yen": 1963300,
+        "upper_90_yen": 5215255,
+        "lower_10_yen": 792764
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2433463,
-        "upper_90_yen": 6941298,
-        "lower_10_yen": 920873
+        "median_yen": 2435655,
+        "upper_90_yen": 6948624,
+        "lower_10_yen": 921546
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2987086,
-        "upper_90_yen": 9128516,
-        "lower_10_yen": 1061065
+        "median_yen": 2990131,
+        "upper_90_yen": 9139379,
+        "lower_10_yen": 1061943
       }
     ]
   },
   "seo": {
     "seo_title": "大分銀行(8392)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大分銀行(8392)を1株(2,072円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大分銀行(8392)を1株(2,055円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,072円（1株）から単元未満株で購入可能",
+      "最小2,055円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは34.68%、幾何成長率は13.99%",
-      "新NISAで月1万円の配当金を得るには2,858株（約5,921,776円）が必要"
+      "新NISAで月1万円の配当金を得るには2,858株（約5,873,190円）が必要"
     ],
-    "accumulation_strategy_analysis": "大分銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,072円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,987,086円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り2.03%）です。月次95%VaR（最大想定損失率）は-10.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大分銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,055円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,990,131円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り2.04%）です。月次95%VaR（最大想定損失率）は-10.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大分銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,072円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,055円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約5,921,776円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約5,873,190円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2072.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2055.0
   }
 }

@@ -3,19 +3,19 @@
     "code": "7898",
     "name": "ウッドワン",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 826.0,
     "min_s_kabu_yen": 826,
     "unit_lot_yen": 82600,
     "dps_yen": 24.0,
     "dividend_yield_pct": 2.91,
-    "raw_annual_return_pct": -1.22,
-    "capped_annual_return_pct": -1.22,
-    "geometric_growth_pct": -6.77,
+    "raw_annual_return_pct": -1.18,
+    "capped_annual_return_pct": -1.18,
+    "geometric_growth_pct": -6.73,
     "annual_volatility_pct": 33.32,
     "max_drawdown_pct": -52.12,
     "monthly_var_95_pct": -14.02,
-    "sharpe_ratio": -0.15,
+    "sharpe_ratio": -0.14,
     "quant_score": 36.3,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117524,
-        "upper_90_yen": 159214,
-        "lower_10_yen": 87492
+        "median_yen": 117550,
+        "upper_90_yen": 159250,
+        "lower_10_yen": 87511
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 230598,
-        "upper_90_yen": 351022,
-        "lower_10_yen": 154317
+        "median_yen": 230695,
+        "upper_90_yen": 351179,
+        "lower_10_yen": 154377
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 339390,
-        "upper_90_yen": 565741,
-        "lower_10_yen": 209522
+        "median_yen": 339599,
+        "upper_90_yen": 566121,
+        "lower_10_yen": 209639
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 444062,
-        "upper_90_yen": 799393,
-        "lower_10_yen": 256463
+        "median_yen": 444423,
+        "upper_90_yen": 800111,
+        "lower_10_yen": 256648
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 544771,
-        "upper_90_yen": 1049467,
-        "lower_10_yen": 297054
+        "median_yen": 545318,
+        "upper_90_yen": 1050648,
+        "lower_10_yen": 297314
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 641666,
-        "upper_90_yen": 1314119,
-        "lower_10_yen": 332554
+        "median_yen": 642432,
+        "upper_90_yen": 1315899,
+        "lower_10_yen": 332894
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 734892,
-        "upper_90_yen": 1591887,
-        "lower_10_yen": 363861
+        "median_yen": 735907,
+        "upper_90_yen": 1594407,
+        "lower_10_yen": 364285
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 824588,
-        "upper_90_yen": 1881548,
-        "lower_10_yen": 391650
+        "median_yen": 825879,
+        "upper_90_yen": 1884960,
+        "lower_10_yen": 392159
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 910888,
-        "upper_90_yen": 2182047,
-        "lower_10_yen": 416445
+        "median_yen": 912480,
+        "upper_90_yen": 2186507,
+        "lower_10_yen": 417041
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 993919,
-        "upper_90_yen": 2492454,
-        "lower_10_yen": 438664
+        "median_yen": 995835,
+        "upper_90_yen": 2498122,
+        "lower_10_yen": 439346
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ウッドワン(7898)を1株(826円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小826円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.32%、幾何成長率は-6.77%",
+      "過去5年の年率ボラティリティは33.32%、幾何成長率は-6.73%",
       "新NISAで月1万円の配当金を得るには5,000株（約4,130,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ウッドワンは単元未満株（S株・かぶミニ等）を利用することで1株（約826円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は993,919円となっています。",
+    "accumulation_strategy_analysis": "ウッドワンは単元未満株（S株・かぶミニ等）を利用することで1株（約826円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は995,835円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り2.91%）です。月次95%VaR（最大想定損失率）は-14.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 826.0
   }
 }

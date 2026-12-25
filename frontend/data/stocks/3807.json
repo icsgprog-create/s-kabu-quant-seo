@@ -3,13 +3,13 @@
     "code": "3807",
     "name": "フィスコ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 59.0,
     "min_s_kabu_yen": 59,
     "unit_lot_yen": 5900,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -23.45,
+    "raw_annual_return_pct": -23.24,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -33.66,
     "annual_volatility_pct": 61.09,
@@ -59,71 +59,71 @@
         "year": 1,
         "principal_yen": 120000,
         "median_yen": 100469,
-        "upper_90_yen": 173950,
-        "lower_10_yen": 59739
+        "upper_90_yen": 173949,
+        "lower_10_yen": 59740
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 172222,
-        "upper_90_yen": 361935,
-        "lower_10_yen": 87358
+        "median_yen": 172223,
+        "upper_90_yen": 361932,
+        "lower_10_yen": 87360
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 223467,
-        "upper_90_yen": 539342,
-        "lower_10_yen": 102235
+        "median_yen": 223470,
+        "upper_90_yen": 539338,
+        "lower_10_yen": 102238
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 260066,
-        "upper_90_yen": 698230,
-        "lower_10_yen": 110695
+        "median_yen": 260070,
+        "upper_90_yen": 698225,
+        "lower_10_yen": 110699
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 286205,
-        "upper_90_yen": 836242,
-        "lower_10_yen": 115660
+        "median_yen": 286209,
+        "upper_90_yen": 836238,
+        "lower_10_yen": 115663
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 304872,
-        "upper_90_yen": 953661,
-        "lower_10_yen": 118634
+        "median_yen": 304878,
+        "upper_90_yen": 953657,
+        "lower_10_yen": 118638
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 318205,
-        "upper_90_yen": 1052043,
-        "lower_10_yen": 120445
+        "median_yen": 318211,
+        "upper_90_yen": 1052040,
+        "lower_10_yen": 120449
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 327726,
-        "upper_90_yen": 1133504,
-        "lower_10_yen": 121559
+        "median_yen": 327733,
+        "upper_90_yen": 1133502,
+        "lower_10_yen": 121564
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 334527,
+        "median_yen": 334534,
         "upper_90_yen": 1200312,
-        "lower_10_yen": 122253
+        "lower_10_yen": 122257
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 339383,
-        "upper_90_yen": 1254672,
-        "lower_10_yen": 122687
+        "median_yen": 339391,
+        "upper_90_yen": 1254673,
+        "lower_10_yen": 122691
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは61.09%、幾何成長率は-33.66%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "フィスコは単元未満株（S株・かぶミニ等）を利用することで1株（約59円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は339,383円となっています。",
+    "accumulation_strategy_analysis": "フィスコは単元未満株（S株・かぶミニ等）を利用することで1株（約59円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は339,391円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 59.0
   }
 }

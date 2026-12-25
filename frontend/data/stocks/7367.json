@@ -3,152 +3,152 @@
     "code": "7367",
     "name": "セルム",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 309.0,
-    "min_s_kabu_yen": 309,
-    "unit_lot_yen": 30900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 310.0,
+    "min_s_kabu_yen": 310,
+    "unit_lot_yen": 31000,
     "dps_yen": 15.5,
-    "dividend_yield_pct": 5.02,
-    "raw_annual_return_pct": 10.65,
-    "capped_annual_return_pct": 10.65,
-    "geometric_growth_pct": 1.57,
-    "annual_volatility_pct": 42.64,
+    "dividend_yield_pct": 5.0,
+    "raw_annual_return_pct": 11.41,
+    "capped_annual_return_pct": 11.41,
+    "geometric_growth_pct": 2.33,
+    "annual_volatility_pct": 42.61,
     "max_drawdown_pct": -55.56,
     "monthly_var_95_pct": -15.65,
-    "sharpe_ratio": 0.13,
-    "quant_score": 50.6,
+    "sharpe_ratio": 0.15,
+    "quant_score": 51.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 775,
-        "nisa_required_capital_yen": 239475,
+        "nisa_required_capital_yen": 240250,
         "specific_required_shares": 972,
-        "specific_required_capital_yen": 300348
+        "specific_required_capital_yen": 301320
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 1196139,
+        "nisa_required_capital_yen": 1200010,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 1501122
+        "specific_required_capital_yen": 1505980
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7742,
-        "nisa_required_capital_yen": 2392278,
+        "nisa_required_capital_yen": 2400020,
         "specific_required_shares": 9716,
-        "specific_required_capital_yen": 3002244
+        "specific_required_capital_yen": 3011960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 23226,
-        "nisa_required_capital_yen": 7176834,
+        "nisa_required_capital_yen": 7200060,
         "specific_required_shares": 29148,
-        "specific_required_capital_yen": 9006732
+        "specific_required_capital_yen": 9035880
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 38710,
-        "nisa_required_capital_yen": 11961390,
+        "nisa_required_capital_yen": 12000100,
         "specific_required_shares": 48579,
-        "specific_required_capital_yen": 15010911
+        "specific_required_capital_yen": 15059490
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124378,
-        "upper_90_yen": 184339,
-        "lower_10_yen": 85089
+        "median_yen": 124888,
+        "upper_90_yen": 185092,
+        "lower_10_yen": 85437
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257218,
-        "upper_90_yen": 446195,
-        "lower_10_yen": 152753
+        "median_yen": 259275,
+        "upper_90_yen": 449914,
+        "lower_10_yen": 153910
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 399096,
-        "upper_90_yen": 785472,
-        "lower_10_yen": 212228
+        "median_yen": 403882,
+        "upper_90_yen": 795554,
+        "lower_10_yen": 214558
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 550626,
-        "upper_90_yen": 1209535,
-        "lower_10_yen": 266470
+        "median_yen": 559487,
+        "upper_90_yen": 1230762,
+        "lower_10_yen": 270290
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 712467,
-        "upper_90_yen": 1728502,
-        "lower_10_yen": 317008
+        "median_yen": 726926,
+        "upper_90_yen": 1767313,
+        "lower_10_yen": 322614
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 885318,
-        "upper_90_yen": 2354561,
-        "lower_10_yen": 364785
+        "median_yen": 907100,
+        "upper_90_yen": 2419386,
+        "lower_10_yen": 372453
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1069929,
-        "upper_90_yen": 3101863,
-        "lower_10_yen": 410434
+        "median_yen": 1100977,
+        "upper_90_yen": 3203522,
+        "lower_10_yen": 420434
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1267100,
-        "upper_90_yen": 3986583,
-        "lower_10_yen": 454412
+        "median_yen": 1309599,
+        "upper_90_yen": 4138751,
+        "lower_10_yen": 467009
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1477686,
-        "upper_90_yen": 5027070,
-        "lower_10_yen": 497064
+        "median_yen": 1534087,
+        "upper_90_yen": 5246823,
+        "lower_10_yen": 512522
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1702600,
-        "upper_90_yen": 6244048,
-        "lower_10_yen": 538658
+        "median_yen": 1775649,
+        "upper_90_yen": 6552497,
+        "lower_10_yen": 557242
       }
     ]
   },
   "seo": {
     "seo_title": "セルム(7367)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セルム(7367)を1株(309円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セルム(7367)を1株(310円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小309円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.64%、幾何成長率は1.57%",
-      "新NISAで月1万円の配当金を得るには7,742株（約2,392,278円）が必要"
+      "最小310円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.61%、幾何成長率は2.33%",
+      "新NISAで月1万円の配当金を得るには7,742株（約2,400,020円）が必要"
     ],
-    "accumulation_strategy_analysis": "セルムは単元未満株（S株・かぶミニ等）を利用することで1株（約309円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,702,600円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.5円（利回り5.02%）です。月次95%VaR（最大想定損失率）は-15.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セルムは単元未満株（S株・かぶミニ等）を利用することで1株（約310円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,775,649円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.5円（利回り5.0%）です。月次95%VaR（最大想定損失率）は-15.65%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セルムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約309円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約310円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,742株（元本目安：約2,392,278円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,742株（元本目安：約2,400,020円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 309.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 310.0
   }
 }

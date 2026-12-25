@@ -3,152 +3,152 @@
     "code": "7555",
     "name": "大田花き",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 712.0,
-    "min_s_kabu_yen": 712,
-    "unit_lot_yen": 71200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 705.0,
+    "min_s_kabu_yen": 705,
+    "unit_lot_yen": 70500,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 1.4,
-    "raw_annual_return_pct": 0.52,
-    "capped_annual_return_pct": 0.52,
-    "geometric_growth_pct": -0.9,
+    "dividend_yield_pct": 1.42,
+    "raw_annual_return_pct": 0.33,
+    "capped_annual_return_pct": 0.33,
+    "geometric_growth_pct": -1.1,
     "annual_volatility_pct": 16.87,
     "max_drawdown_pct": -20.99,
     "monthly_var_95_pct": -3.45,
-    "sharpe_ratio": -0.03,
-    "quant_score": 43.6,
+    "sharpe_ratio": -0.04,
+    "quant_score": 43.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 854400,
+        "nisa_required_capital_yen": 846000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1072272
+        "specific_required_capital_yen": 1061730
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 4272000,
+        "nisa_required_capital_yen": 4230000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 5361360
+        "specific_required_capital_yen": 5308650
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 8544000,
+        "nisa_required_capital_yen": 8460000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 10722720
+        "specific_required_capital_yen": 10617300
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 25632000,
+        "nisa_required_capital_yen": 25380000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 32166736
+        "specific_required_capital_yen": 31850490
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 42720000,
+        "nisa_required_capital_yen": 42300000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 53611464
+        "specific_required_capital_yen": 53084385
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120330,
-        "upper_90_yen": 140260,
-        "lower_10_yen": 103457
+        "median_yen": 120209,
+        "upper_90_yen": 140123,
+        "lower_10_yen": 103350
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 241271,
-        "upper_90_yen": 298306,
-        "lower_10_yen": 196063
+        "median_yen": 240804,
+        "upper_90_yen": 297730,
+        "lower_10_yen": 195684
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 362826,
-        "upper_90_yen": 469822,
-        "lower_10_yen": 282243
+        "median_yen": 361788,
+        "upper_90_yen": 468459,
+        "lower_10_yen": 281449
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 484998,
-        "upper_90_yen": 653301,
-        "lower_10_yen": 363615
+        "median_yen": 483160,
+        "upper_90_yen": 650760,
+        "lower_10_yen": 362279
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 607790,
-        "upper_90_yen": 847931,
-        "lower_10_yen": 441102
+        "median_yen": 604923,
+        "upper_90_yen": 843787,
+        "lower_10_yen": 439104
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 731207,
-        "upper_90_yen": 1053218,
-        "lower_10_yen": 515311
+        "median_yen": 727077,
+        "upper_90_yen": 1047009,
+        "lower_10_yen": 512542
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 855249,
-        "upper_90_yen": 1268836,
-        "lower_10_yen": 586682
+        "median_yen": 849624,
+        "upper_90_yen": 1260066,
+        "lower_10_yen": 583040
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 979922,
-        "upper_90_yen": 1494567,
-        "lower_10_yen": 655549
+        "median_yen": 972565,
+        "upper_90_yen": 1482707,
+        "lower_10_yen": 650936
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1105228,
-        "upper_90_yen": 1730267,
-        "lower_10_yen": 722173
+        "median_yen": 1095901,
+        "upper_90_yen": 1714751,
+        "lower_10_yen": 716499
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1231170,
-        "upper_90_yen": 1975839,
-        "lower_10_yen": 786769
+        "median_yen": 1219634,
+        "upper_90_yen": 1956070,
+        "lower_10_yen": 779948
       }
     ]
   },
   "seo": {
     "seo_title": "大田花き(7555)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大田花き(7555)を1株(712円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大田花き(7555)を1株(705円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小712円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.87%、幾何成長率は-0.9%",
-      "新NISAで月1万円の配当金を得るには12,000株（約8,544,000円）が必要"
+      "最小705円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.87%、幾何成長率は-1.1%",
+      "新NISAで月1万円の配当金を得るには12,000株（約8,460,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "大田花きは単元未満株（S株・かぶミニ等）を利用することで1株（約712円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,231,170円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.4%）です。月次95%VaR（最大想定損失率）は-3.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大田花きは単元未満株（S株・かぶミニ等）を利用することで1株（約705円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,219,634円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.42%）です。月次95%VaR（最大想定損失率）は-3.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大田花きは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約712円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約705円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約8,544,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約8,460,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 712.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 705.0
   }
 }

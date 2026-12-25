@@ -3,152 +3,152 @@
     "code": "8152",
     "name": "ソマール",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 6810.0,
-    "min_s_kabu_yen": 6810,
-    "unit_lot_yen": 681000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 6880.0,
+    "min_s_kabu_yen": 6880,
+    "unit_lot_yen": 688000,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 1.47,
-    "raw_annual_return_pct": 27.0,
+    "dividend_yield_pct": 1.45,
+    "raw_annual_return_pct": 27.4,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 14.04,
     "annual_volatility_pct": 34.52,
     "max_drawdown_pct": -33.98,
     "monthly_var_95_pct": -9.0,
     "sharpe_ratio": 0.42,
-    "quant_score": 37.7,
+    "quant_score": 37.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 817200,
+        "nisa_required_capital_yen": 825600,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 1028310
+        "specific_required_capital_yen": 1038880
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 4086000,
+        "nisa_required_capital_yen": 4128000,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 5127930
+        "specific_required_capital_yen": 5180640
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 8172000,
+        "nisa_required_capital_yen": 8256000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 10255860
+        "specific_required_capital_yen": 10361280
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 24516000,
+        "nisa_required_capital_yen": 24768000,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 30767580
+        "specific_required_capital_yen": 31083840
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 40860000,
+        "nisa_required_capital_yen": 41280000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 51279300
+        "specific_required_capital_yen": 51806400
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130648,
-        "upper_90_yen": 179897,
-        "lower_10_yen": 95738
+        "median_yen": 130637,
+        "upper_90_yen": 179880,
+        "lower_10_yen": 95732
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283217,
-        "upper_90_yen": 444454,
-        "lower_10_yen": 183959
+        "median_yen": 283172,
+        "upper_90_yen": 444372,
+        "lower_10_yen": 183934
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 461385,
-        "upper_90_yen": 805646,
-        "lower_10_yen": 271986
+        "median_yen": 461273,
+        "upper_90_yen": 805421,
+        "lower_10_yen": 271930
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 669448,
-        "upper_90_yen": 1284656,
-        "lower_10_yen": 362463
+        "median_yen": 669228,
+        "upper_90_yen": 1284171,
+        "lower_10_yen": 362363
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 912421,
-        "upper_90_yen": 1909171,
-        "lower_10_yen": 457078
+        "median_yen": 912040,
+        "upper_90_yen": 1908253,
+        "lower_10_yen": 456918
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1196162,
-        "upper_90_yen": 2713998,
-        "lower_10_yen": 557184
+        "median_yen": 1195551,
+        "upper_90_yen": 2712403,
+        "lower_10_yen": 556945
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1527511,
-        "upper_90_yen": 3742365,
-        "lower_10_yen": 664014
+        "median_yen": 1526583,
+        "upper_90_yen": 3739752,
+        "lower_10_yen": 663677
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1914457,
-        "upper_90_yen": 5047650,
-        "lower_10_yen": 778784
+        "median_yen": 1913103,
+        "upper_90_yen": 5043552,
+        "lower_10_yen": 778324
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2366328,
-        "upper_90_yen": 6695564,
-        "lower_10_yen": 902749
+        "median_yen": 2364409,
+        "upper_90_yen": 6689347,
+        "lower_10_yen": 902139
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2894017,
-        "upper_90_yen": 8766825,
-        "lower_10_yen": 1037244
+        "median_yen": 2891363,
+        "upper_90_yen": 8757637,
+        "lower_10_yen": 1036452
       }
     ]
   },
   "seo": {
     "seo_title": "ソマール(8152)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ソマール(8152)を1株(6,810円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ソマール(8152)を1株(6,880円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,810円（1株）から単元未満株で購入可能",
+      "最小6,880円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは34.52%、幾何成長率は14.04%",
-      "新NISAで月1万円の配当金を得るには1,200株（約8,172,000円）が必要"
+      "新NISAで月1万円の配当金を得るには1,200株（約8,256,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソマールは単元未満株（S株・かぶミニ等）を利用することで1株（約6,810円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,894,017円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り1.47%）です。月次95%VaR（最大想定損失率）は-9.0%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ソマールは単元未満株（S株・かぶミニ等）を利用することで1株（約6,880円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,891,363円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り1.45%）です。月次95%VaR（最大想定損失率）は-9.0%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ソマールは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,810円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,880円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約8,172,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約8,256,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 6810.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 6880.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "5958",
     "name": "三洋工業",
     "sector": "金属製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 4505.0,
-    "min_s_kabu_yen": 4505,
-    "unit_lot_yen": 450500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 4555.0,
+    "min_s_kabu_yen": 4555,
+    "unit_lot_yen": 455500,
     "dps_yen": 220.0,
-    "dividend_yield_pct": 4.88,
-    "raw_annual_return_pct": 23.03,
+    "dividend_yield_pct": 4.83,
+    "raw_annual_return_pct": 23.53,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 15.65,
-    "annual_volatility_pct": 29.51,
+    "annual_volatility_pct": 29.5,
     "max_drawdown_pct": -33.66,
     "monthly_var_95_pct": -8.46,
     "sharpe_ratio": 0.66,
-    "quant_score": 76.1,
+    "quant_score": 75.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 55,
-        "nisa_required_capital_yen": 247775,
+        "nisa_required_capital_yen": 250525,
         "specific_required_shares": 69,
-        "specific_required_capital_yen": 310845
+        "specific_required_capital_yen": 314295
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 273,
-        "nisa_required_capital_yen": 1229865,
+        "nisa_required_capital_yen": 1243515,
         "specific_required_shares": 343,
-        "specific_required_capital_yen": 1545215
+        "specific_required_capital_yen": 1562365
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 2459730,
+        "nisa_required_capital_yen": 2487030,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 3085925
+        "specific_required_capital_yen": 3120175
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 1637,
-        "nisa_required_capital_yen": 7374685,
+        "nisa_required_capital_yen": 7456535,
         "specific_required_shares": 2054,
-        "specific_required_capital_yen": 9253270
+        "specific_required_capital_yen": 9355970
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 12289640,
+        "nisa_required_capital_yen": 12426040,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 15420615
+        "specific_required_capital_yen": 15591765
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134349,
-        "upper_90_yen": 176704,
-        "lower_10_yen": 102816
+        "median_yen": 134310,
+        "upper_90_yen": 176643,
+        "lower_10_yen": 102792
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299316,
-        "upper_90_yen": 440914,
-        "lower_10_yen": 206018
+        "median_yen": 299142,
+        "upper_90_yen": 440617,
+        "lower_10_yen": 205917
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501878,
-        "upper_90_yen": 811664,
-        "lower_10_yen": 316818
+        "median_yen": 501433,
+        "upper_90_yen": 810837,
+        "lower_10_yen": 316580
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 750603,
-        "upper_90_yen": 1319176,
-        "lower_10_yen": 438818
+        "median_yen": 749696,
+        "upper_90_yen": 1317348,
+        "lower_10_yen": 438365
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1056013,
-        "upper_90_yen": 2003849,
-        "lower_10_yen": 575139
+        "median_yen": 1054378,
+        "upper_90_yen": 2000306,
+        "lower_10_yen": 574379
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1431024,
-        "upper_90_yen": 2918422,
-        "lower_10_yen": 728990
+        "median_yen": 1428300,
+        "upper_90_yen": 2912099,
+        "lower_10_yen": 727805
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1891499,
-        "upper_90_yen": 4131193,
-        "lower_10_yen": 903906
+        "median_yen": 1887198,
+        "upper_90_yen": 4120538,
+        "lower_10_yen": 902147
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2456915,
-        "upper_90_yen": 5730283,
-        "lower_10_yen": 1103908
+        "median_yen": 2450383,
+        "upper_90_yen": 5713067,
+        "lower_10_yen": 1101391
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3151188,
-        "upper_90_yen": 7829117,
-        "lower_10_yen": 1333645
+        "median_yen": 3141555,
+        "upper_90_yen": 7802176,
+        "lower_10_yen": 1330140
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4003683,
-        "upper_90_yen": 10573438,
-        "lower_10_yen": 1598546
+        "median_yen": 3989798,
+        "upper_90_yen": 10532327,
+        "lower_10_yen": 1593766
       }
     ]
   },
   "seo": {
-    "seo_title": "三洋工業(5958)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三洋工業(5958)を1株(4,505円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "5958",
+    "seo_title": "三洋工業(5958)の高配当4.83%と新NISA長期積立シミュレーション",
+    "meta_description": "三洋工業(5958)の1株4,555円投資データ。配当利回り4.83%、幾何平均成長率15.65%、10年シミュレーション中央値398.9万円を解説。",
     "summary_points": [
-      "最小4,505円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.51%、幾何成長率は15.65%",
-      "新NISAで月1万円の配当金を得るには546株（約2,459,730円）が必要"
+      "1株あたりの投資金額は4,555円",
+      "配当利回り4.83%、1株あたり年間配当金220.0円",
+      "幾何平均成長率15.65%、10年試算中央値398.9万円"
     ],
-    "accumulation_strategy_analysis": "三洋工業は単元未満株（S株・かぶミニ等）を利用することで1株（約4,505円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,003,683円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり220.0円（利回り4.88%）です。月次95%VaR（最大想定損失率）は-8.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三洋工業(5958)は1株4,555円から取引できます。月1万円積立のシミュレーションにおいては、元本2,487,030円で約546株を取得する形となります。幾何平均成長率は15.65%と高水準で、10年後の資産額中央値は3,989,798円に達する試算です。",
+    "dividend_and_risk_commentary": "配当利回りは4.83%、年間配当は220.0円に設定されています。年率ボラティリティは29.50%、月次VaR（95%）は-8.46%と振れ幅が大きく、高い利回りとリターンの裏にある価格変動性の高さに留意する必要があります。",
     "faqs": [
       {
-        "question": "三洋工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,505円から購入可能です。"
+        "question": "三洋工業の配当利回りは何%ですか？",
+        "answer": "配当利回りは4.83%で、1株あたりの年間配当額は220.0円です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、546株（元本目安：約2,459,730円）が必要です。"
+        "question": "株価の変動性（ボラティリティ）はどの程度ですか？",
+        "answer": "年率ボラティリティは29.50%となっており、比較的高めの変動幅を示しています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 4505.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 4555.0
   }
 }

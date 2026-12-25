@@ -3,152 +3,152 @@
     "code": "4186",
     "name": "東京応化工業",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 7400.0,
-    "min_s_kabu_yen": 7400,
-    "unit_lot_yen": 740000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 7249.0,
+    "min_s_kabu_yen": 7249,
+    "unit_lot_yen": 724900,
     "dps_yen": 77.0,
-    "dividend_yield_pct": 1.04,
-    "raw_annual_return_pct": 25.33,
+    "dividend_yield_pct": 1.06,
+    "raw_annual_return_pct": 25.21,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 10.13,
+    "geometric_growth_pct": 10.12,
     "annual_volatility_pct": 44.44,
     "max_drawdown_pct": -45.95,
     "monthly_var_95_pct": -14.41,
     "sharpe_ratio": 0.23,
-    "quant_score": 19.6,
+    "quant_score": 19.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 156,
-        "nisa_required_capital_yen": 1154400,
+        "nisa_required_capital_yen": 1130844,
         "specific_required_shares": 196,
-        "specific_required_capital_yen": 1450400
+        "specific_required_capital_yen": 1420804
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 780,
-        "nisa_required_capital_yen": 5772000,
+        "nisa_required_capital_yen": 5654220,
         "specific_required_shares": 978,
-        "specific_required_capital_yen": 7237200
+        "specific_required_capital_yen": 7089522
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1559,
-        "nisa_required_capital_yen": 11536600,
+        "nisa_required_capital_yen": 11301191,
         "specific_required_shares": 1956,
-        "specific_required_capital_yen": 14474400
+        "specific_required_capital_yen": 14179044
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4676,
-        "nisa_required_capital_yen": 34602400,
+        "nisa_required_capital_yen": 33896324,
         "specific_required_shares": 5868,
-        "specific_required_capital_yen": 43423200
+        "specific_required_capital_yen": 42537132
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7793,
-        "nisa_required_capital_yen": 57668200,
+        "nisa_required_capital_yen": 56491457,
         "specific_required_shares": 9779,
-        "specific_required_capital_yen": 72364600
+        "specific_required_capital_yen": 70887971
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127548,
-        "upper_90_yen": 192566,
-        "lower_10_yen": 85756
+        "median_yen": 127562,
+        "upper_90_yen": 192597,
+        "lower_10_yen": 85760
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270165,
-        "upper_90_yen": 482157,
-        "lower_10_yen": 156302
+        "median_yen": 270221,
+        "upper_90_yen": 482300,
+        "lower_10_yen": 156322
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 429630,
-        "upper_90_yen": 878101,
-        "lower_10_yen": 220696
+        "median_yen": 429766,
+        "upper_90_yen": 878483,
+        "lower_10_yen": 220741
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 607934,
-        "upper_90_yen": 1399605,
-        "lower_10_yen": 281775
+        "median_yen": 608193,
+        "upper_90_yen": 1400411,
+        "lower_10_yen": 281855
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 807304,
-        "upper_90_yen": 2071565,
-        "lower_10_yen": 341015
+        "median_yen": 807739,
+        "upper_90_yen": 2073060,
+        "lower_10_yen": 341139
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1030226,
-        "upper_90_yen": 2924553,
-        "lower_10_yen": 399345
+        "median_yen": 1030902,
+        "upper_90_yen": 2927100,
+        "lower_10_yen": 399523
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1279485,
-        "upper_90_yen": 3995476,
-        "lower_10_yen": 457420
+        "median_yen": 1280478,
+        "upper_90_yen": 3999568,
+        "lower_10_yen": 457662
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1558191,
-        "upper_90_yen": 5328556,
-        "lower_10_yen": 515740
+        "median_yen": 1559593,
+        "upper_90_yen": 5334844,
+        "lower_10_yen": 516058
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1869823,
-        "upper_90_yen": 6976550,
-        "lower_10_yen": 574716
+        "median_yen": 1871744,
+        "upper_90_yen": 6985894,
+        "lower_10_yen": 575120
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2218272,
-        "upper_90_yen": 9002230,
-        "lower_10_yen": 634696
+        "median_yen": 2220839,
+        "upper_90_yen": 9015746,
+        "lower_10_yen": 635200
       }
     ]
   },
   "seo": {
     "seo_title": "東京応化工業(4186)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東京応化工業(4186)を1株(7,400円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東京応化工業(4186)を1株(7,249円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小7,400円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.44%、幾何成長率は10.13%",
-      "新NISAで月1万円の配当金を得るには1,559株（約11,536,600円）が必要"
+      "最小7,249円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.44%、幾何成長率は10.12%",
+      "新NISAで月1万円の配当金を得るには1,559株（約11,301,191円）が必要"
     ],
-    "accumulation_strategy_analysis": "東京応化工業は単元未満株（S株・かぶミニ等）を利用することで1株（約7,400円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,218,272円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり77.0円（利回り1.04%）です。月次95%VaR（最大想定損失率）は-14.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東京応化工業は単元未満株（S株・かぶミニ等）を利用することで1株（約7,249円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,220,839円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり77.0円（利回り1.06%）です。月次95%VaR（最大想定損失率）は-14.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東京応化工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約7,400円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約7,249円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,559株（元本目安：約11,536,600円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,559株（元本目安：約11,301,191円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 7400.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 7249.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4912",
     "name": "ライオン",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2342.5,
-    "min_s_kabu_yen": 2343,
-    "unit_lot_yen": 234250,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2365.0,
+    "min_s_kabu_yen": 2365,
+    "unit_lot_yen": 236500,
     "dps_yen": 32.0,
-    "dividend_yield_pct": 1.37,
-    "raw_annual_return_pct": 10.11,
-    "capped_annual_return_pct": 10.11,
-    "geometric_growth_pct": 6.95,
+    "dividend_yield_pct": 1.35,
+    "raw_annual_return_pct": 10.31,
+    "capped_annual_return_pct": 10.31,
+    "geometric_growth_pct": 7.15,
     "annual_volatility_pct": 25.13,
     "max_drawdown_pct": -23.86,
     "monthly_var_95_pct": -9.63,
-    "sharpe_ratio": 0.29,
-    "quant_score": 43.1,
+    "sharpe_ratio": 0.3,
+    "quant_score": 43.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 375,
-        "nisa_required_capital_yen": 878438,
+        "nisa_required_capital_yen": 886875,
         "specific_required_shares": 471,
-        "specific_required_capital_yen": 1103318
+        "specific_required_capital_yen": 1113915
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1875,
-        "nisa_required_capital_yen": 4392188,
+        "nisa_required_capital_yen": 4434375,
         "specific_required_shares": 2354,
-        "specific_required_capital_yen": 5514245
+        "specific_required_capital_yen": 5567210
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 8784375,
+        "nisa_required_capital_yen": 8868750,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 11026148
+        "specific_required_capital_yen": 11132055
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11250,
-        "nisa_required_capital_yen": 26353125,
+        "nisa_required_capital_yen": 26606250,
         "specific_required_shares": 14119,
-        "specific_required_capital_yen": 33073758
+        "specific_required_capital_yen": 33391435
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 18750,
-        "nisa_required_capital_yen": 43921875,
+        "nisa_required_capital_yen": 44343750,
         "specific_required_shares": 23531,
-        "specific_required_capital_yen": 55121368
+        "specific_required_capital_yen": 55650815
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125565,
-        "upper_90_yen": 158132,
-        "lower_10_yen": 100185
+        "median_yen": 125697,
+        "upper_90_yen": 158309,
+        "lower_10_yen": 100283
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262019,
-        "upper_90_yen": 361632,
-        "lower_10_yen": 191811
+        "median_yen": 262555,
+        "upper_90_yen": 362427,
+        "lower_10_yen": 192174
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 410305,
-        "upper_90_yen": 609489,
-        "lower_10_yen": 280602
+        "median_yen": 411565,
+        "upper_90_yen": 611515,
+        "lower_10_yen": 281391
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 571451,
-        "upper_90_yen": 905013,
-        "lower_10_yen": 368526
+        "median_yen": 573807,
+        "upper_90_yen": 909078,
+        "lower_10_yen": 369905
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 746570,
-        "upper_90_yen": 1253005,
-        "lower_10_yen": 456693
+        "median_yen": 750456,
+        "upper_90_yen": 1260144,
+        "lower_10_yen": 458833
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 936875,
-        "upper_90_yen": 1659325,
-        "lower_10_yen": 545859
+        "median_yen": 942790,
+        "upper_90_yen": 1670840,
+        "lower_10_yen": 548940
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1143683,
-        "upper_90_yen": 2130794,
-        "lower_10_yen": 636605
+        "median_yen": 1152202,
+        "upper_90_yen": 2148303,
+        "lower_10_yen": 640817
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1368425,
-        "upper_90_yen": 2675213,
-        "lower_10_yen": 729407
+        "median_yen": 1380209,
+        "upper_90_yen": 2700701,
+        "lower_10_yen": 734956
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1612656,
-        "upper_90_yen": 3301416,
-        "lower_10_yen": 824685
+        "median_yen": 1628463,
+        "upper_90_yen": 3337303,
+        "lower_10_yen": 831791
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1878066,
-        "upper_90_yen": 4019362,
-        "lower_10_yen": 922824
+        "median_yen": 1898760,
+        "upper_90_yen": 4068571,
+        "lower_10_yen": 931723
       }
     ]
   },
   "seo": {
     "seo_title": "ライオン(4912)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ライオン(4912)を1株(2,343円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ライオン(4912)を1株(2,365円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,343円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.13%、幾何成長率は6.95%",
-      "新NISAで月1万円の配当金を得るには3,750株（約8,784,375円）が必要"
+      "最小2,365円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.13%、幾何成長率は7.15%",
+      "新NISAで月1万円の配当金を得るには3,750株（約8,868,750円）が必要"
     ],
-    "accumulation_strategy_analysis": "ライオンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,343円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,878,066円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.0円（利回り1.37%）です。月次95%VaR（最大想定損失率）は-9.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ライオンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,365円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,898,760円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.0円（利回り1.35%）です。月次95%VaR（最大想定損失率）は-9.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ライオンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,343円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,365円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,750株（元本目安：約8,784,375円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,750株（元本目安：約8,868,750円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2342.5
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2365.0
   }
 }

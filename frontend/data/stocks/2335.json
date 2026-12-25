@@ -3,152 +3,152 @@
     "code": "2335",
     "name": "キューブシステム",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1063.0,
-    "min_s_kabu_yen": 1063,
-    "unit_lot_yen": 106300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1067.0,
+    "min_s_kabu_yen": 1067,
+    "unit_lot_yen": 106700,
     "dps_yen": 48.0,
-    "dividend_yield_pct": 4.52,
-    "raw_annual_return_pct": 5.58,
-    "capped_annual_return_pct": 5.58,
-    "geometric_growth_pct": 3.29,
-    "annual_volatility_pct": 21.4,
+    "dividend_yield_pct": 4.5,
+    "raw_annual_return_pct": 4.21,
+    "capped_annual_return_pct": 4.21,
+    "geometric_growth_pct": 1.97,
+    "annual_volatility_pct": 21.16,
     "max_drawdown_pct": -24.24,
     "monthly_var_95_pct": -6.89,
-    "sharpe_ratio": 0.32,
-    "quant_score": 72.7,
+    "sharpe_ratio": 0.26,
+    "quant_score": 71.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 250,
-        "nisa_required_capital_yen": 265750,
+        "nisa_required_capital_yen": 266750,
         "specific_required_shares": 314,
-        "specific_required_capital_yen": 333782
+        "specific_required_capital_yen": 335038
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1250,
-        "nisa_required_capital_yen": 1328750,
+        "nisa_required_capital_yen": 1333750,
         "specific_required_shares": 1569,
-        "specific_required_capital_yen": 1667847
+        "specific_required_capital_yen": 1674123
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 2657500,
+        "nisa_required_capital_yen": 2667500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 3335694
+        "specific_required_capital_yen": 3348246
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 7972500,
+        "nisa_required_capital_yen": 8002500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 10006019
+        "specific_required_capital_yen": 10043671
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12500,
-        "nisa_required_capital_yen": 13287500,
+        "nisa_required_capital_yen": 13337500,
         "specific_required_shares": 15687,
-        "specific_required_capital_yen": 16675281
+        "specific_required_capital_yen": 16738029
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125213,
-        "upper_90_yen": 152328,
-        "lower_10_yen": 103284
+        "median_yen": 124300,
+        "upper_90_yen": 150845,
+        "lower_10_yen": 102776
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 260590,
-        "upper_90_yen": 342575,
-        "lower_10_yen": 199714
+        "median_yen": 256905,
+        "upper_90_yen": 336453,
+        "lower_10_yen": 197608
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 406955,
-        "upper_90_yen": 569252,
-        "lower_10_yen": 294281
+        "median_yen": 398369,
+        "upper_90_yen": 554432,
+        "lower_10_yen": 289471
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 565201,
-        "upper_90_yen": 834475,
-        "lower_10_yen": 388740
+        "median_yen": 549285,
+        "upper_90_yen": 805870,
+        "lower_10_yen": 380092
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 736291,
-        "upper_90_yen": 1141518,
-        "lower_10_yen": 484107
+        "median_yen": 710284,
+        "upper_90_yen": 1092868,
+        "lower_10_yen": 470439
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 921269,
-        "upper_90_yen": 1494419,
-        "lower_10_yen": 581093
+        "median_yen": 882040,
+        "upper_90_yen": 1418126,
+        "lower_10_yen": 561161
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1121261,
-        "upper_90_yen": 1897876,
-        "lower_10_yen": 680252
+        "median_yen": 1065272,
+        "upper_90_yen": 1784811,
+        "lower_10_yen": 652743
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1337487,
-        "upper_90_yen": 2357228,
-        "lower_10_yen": 782055
+        "median_yen": 1260745,
+        "upper_90_yen": 2196513,
+        "lower_10_yen": 745572
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1571264,
-        "upper_90_yen": 2878480,
-        "lower_10_yen": 886921
+        "median_yen": 1469279,
+        "upper_90_yen": 2657238,
+        "lower_10_yen": 839975
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1824016,
-        "upper_90_yen": 3468345,
-        "lower_10_yen": 995241
+        "median_yen": 1691746,
+        "upper_90_yen": 3171420,
+        "lower_10_yen": 936243
       }
     ]
   },
   "seo": {
     "seo_title": "キューブシステム(2335)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "キューブシステム(2335)を1株(1,063円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "キューブシステム(2335)を1株(1,067円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,063円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.4%、幾何成長率は3.29%",
-      "新NISAで月1万円の配当金を得るには2,500株（約2,657,500円）が必要"
+      "最小1,067円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.16%、幾何成長率は1.97%",
+      "新NISAで月1万円の配当金を得るには2,500株（約2,667,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "キューブシステムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,063円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,824,016円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り4.52%）です。月次95%VaR（最大想定損失率）は-6.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "キューブシステムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,067円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,691,746円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり48.0円（利回り4.5%）です。月次95%VaR（最大想定損失率）は-6.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "キューブシステムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,063円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,067円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約2,657,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,500株（元本目安：約2,667,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1063.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1067.0
   }
 }

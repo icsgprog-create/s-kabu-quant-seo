@@ -3,152 +3,152 @@
     "code": "2317",
     "name": "システナ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 475.0,
-    "min_s_kabu_yen": 475,
-    "unit_lot_yen": 47500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 482.0,
+    "min_s_kabu_yen": 482,
+    "unit_lot_yen": 48200,
     "dps_yen": 17.0,
-    "dividend_yield_pct": 3.58,
-    "raw_annual_return_pct": 4.81,
-    "capped_annual_return_pct": 4.81,
-    "geometric_growth_pct": -0.03,
+    "dividend_yield_pct": 3.53,
+    "raw_annual_return_pct": 5.43,
+    "capped_annual_return_pct": 5.43,
+    "geometric_growth_pct": 0.59,
     "annual_volatility_pct": 31.11,
     "max_drawdown_pct": -48.09,
-    "monthly_var_95_pct": -12.27,
-    "sharpe_ratio": 0.08,
+    "monthly_var_95_pct": -12.22,
+    "sharpe_ratio": 0.1,
     "quant_score": 49.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 335350,
+        "nisa_required_capital_yen": 340292,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 420850
+        "specific_required_capital_yen": 427052
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 1676750,
+        "nisa_required_capital_yen": 1701460,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 2104250
+        "specific_required_capital_yen": 2135260
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 3353025,
+        "nisa_required_capital_yen": 3402438,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 4208025
+        "specific_required_capital_yen": 4270038
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 21177,
-        "nisa_required_capital_yen": 10059075,
+        "nisa_required_capital_yen": 10207314,
         "specific_required_shares": 26576,
-        "specific_required_capital_yen": 12623600
+        "specific_required_capital_yen": 12809632
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 35295,
-        "nisa_required_capital_yen": 16765125,
+        "nisa_required_capital_yen": 17012190,
         "specific_required_shares": 44293,
-        "specific_required_capital_yen": 21039175
+        "specific_required_capital_yen": 21349226
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122337,
-        "upper_90_yen": 162686,
-        "lower_10_yen": 92677
+        "median_yen": 122716,
+        "upper_90_yen": 163210,
+        "lower_10_yen": 92953
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 249097,
-        "upper_90_yen": 370510,
-        "lower_10_yen": 170160
+        "median_yen": 250594,
+        "upper_90_yen": 372875,
+        "lower_10_yen": 171116
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 380439,
-        "upper_90_yen": 618509,
-        "lower_10_yen": 239811
+        "median_yen": 383849,
+        "upper_90_yen": 624491,
+        "lower_10_yen": 241780
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 516529,
-        "upper_90_yen": 906749,
-        "lower_10_yen": 304125
+        "median_yen": 522708,
+        "upper_90_yen": 918596,
+        "lower_10_yen": 307402
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 657540,
-        "upper_90_yen": 1236623,
-        "lower_10_yen": 364446
+        "median_yen": 667408,
+        "upper_90_yen": 1257096,
+        "lower_10_yen": 369302
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 803648,
-        "upper_90_yen": 1610203,
-        "lower_10_yen": 421623
+        "median_yen": 818192,
+        "upper_90_yen": 1642626,
+        "lower_10_yen": 428310
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 955038,
-        "upper_90_yen": 2030023,
-        "lower_10_yen": 476243
+        "median_yen": 975318,
+        "upper_90_yen": 2078339,
+        "lower_10_yen": 485001
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1111901,
-        "upper_90_yen": 2498977,
-        "lower_10_yen": 528735
+        "median_yen": 1139052,
+        "upper_90_yen": 2567818,
+        "lower_10_yen": 539795
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1274434,
-        "upper_90_yen": 3020288,
-        "lower_10_yen": 579429
+        "median_yen": 1309672,
+        "upper_90_yen": 3115040,
+        "lower_10_yen": 593014
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1442844,
-        "upper_90_yen": 3597479,
-        "lower_10_yen": 628584
+        "median_yen": 1487468,
+        "upper_90_yen": 3724371,
+        "lower_10_yen": 644910
       }
     ]
   },
   "seo": {
     "seo_title": "システナ(2317)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "システナ(2317)を1株(475円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "システナ(2317)を1株(482円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小475円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.11%、幾何成長率は-0.03%",
-      "新NISAで月1万円の配当金を得るには7,059株（約3,353,025円）が必要"
+      "最小482円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.11%、幾何成長率は0.59%",
+      "新NISAで月1万円の配当金を得るには7,059株（約3,402,438円）が必要"
     ],
-    "accumulation_strategy_analysis": "システナは単元未満株（S株・かぶミニ等）を利用することで1株（約475円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,442,844円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り3.58%）です。月次95%VaR（最大想定損失率）は-12.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "システナは単元未満株（S株・かぶミニ等）を利用することで1株（約482円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,487,468円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り3.53%）です。月次95%VaR（最大想定損失率）は-12.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "システナは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約475円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約482円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約3,353,025円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約3,402,438円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 475.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 482.0
   }
 }

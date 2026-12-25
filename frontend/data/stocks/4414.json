@@ -3,19 +3,19 @@
     "code": "4414",
     "name": "フレクト",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 902.0,
-    "min_s_kabu_yen": 902,
-    "unit_lot_yen": 90200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 904.0,
+    "min_s_kabu_yen": 904,
+    "unit_lot_yen": 90400,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -15.84,
-    "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -32.5,
-    "annual_volatility_pct": 59.15,
+    "raw_annual_return_pct": -13.61,
+    "capped_annual_return_pct": -13.61,
+    "geometric_growth_pct": -30.98,
+    "annual_volatility_pct": 58.95,
     "max_drawdown_pct": -76.61,
-    "monthly_var_95_pct": -27.36,
-    "sharpe_ratio": -0.57,
+    "monthly_var_95_pct": -27.29,
+    "sharpe_ratio": -0.54,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 101072,
-        "upper_90_yen": 171994,
-        "lower_10_yen": 61036
+        "median_yen": 101863,
+        "upper_90_yen": 173140,
+        "lower_10_yen": 61572
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 174103,
-        "upper_90_yen": 357599,
-        "lower_10_yen": 89998
+        "median_yen": 176586,
+        "upper_90_yen": 362519,
+        "lower_10_yen": 91286
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 226872,
-        "upper_90_yen": 533251,
-        "lower_10_yen": 105925
+        "median_yen": 231400,
+        "upper_90_yen": 544292,
+        "lower_10_yen": 107892
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 265000,
-        "upper_90_yen": 691269,
-        "lower_10_yen": 115156
+        "median_yen": 271609,
+        "upper_90_yen": 710177,
+        "lower_10_yen": 117671
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 292550,
-        "upper_90_yen": 829274,
-        "lower_10_yen": 120670
+        "median_yen": 301105,
+        "upper_90_yen": 857161,
+        "lower_10_yen": 123606
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 312456,
-        "upper_90_yen": 947403,
-        "lower_10_yen": 124032
+        "median_yen": 322742,
+        "upper_90_yen": 984816,
+        "lower_10_yen": 127281
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 326839,
-        "upper_90_yen": 1047034,
-        "lower_10_yen": 126112
+        "median_yen": 338614,
+        "upper_90_yen": 1094063,
+        "lower_10_yen": 129591
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 337232,
-        "upper_90_yen": 1130104,
-        "lower_10_yen": 127415
+        "median_yen": 350258,
+        "upper_90_yen": 1186492,
+        "lower_10_yen": 131060
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 344742,
-        "upper_90_yen": 1198729,
-        "lower_10_yen": 128237
+        "median_yen": 358799,
+        "upper_90_yen": 1263976,
+        "lower_10_yen": 132003
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 350168,
-        "upper_90_yen": 1254988,
-        "lower_10_yen": 128761
+        "median_yen": 365064,
+        "upper_90_yen": 1328436,
+        "lower_10_yen": 132613
       }
     ]
   },
   "seo": {
     "seo_title": "フレクト(4414)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フレクト(4414)を1株(902円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フレクト(4414)を1株(904円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小902円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは59.15%、幾何成長率は-32.5%",
+      "最小904円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは58.95%、幾何成長率は-30.98%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "フレクトは単元未満株（S株・かぶミニ等）を利用することで1株（約902円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は350,168円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-27.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フレクトは単元未満株（S株・かぶミニ等）を利用することで1株（約904円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は365,064円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-27.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フレクトは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約902円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約904円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 902.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 904.0
   }
 }

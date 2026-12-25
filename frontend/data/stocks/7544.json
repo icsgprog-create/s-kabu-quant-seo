@@ -3,152 +3,152 @@
     "code": "7544",
     "name": "スリーエフ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 542.0,
-    "min_s_kabu_yen": 542,
-    "unit_lot_yen": 54200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 540.0,
+    "min_s_kabu_yen": 540,
+    "unit_lot_yen": 54000,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 3.69,
-    "raw_annual_return_pct": 15.15,
-    "capped_annual_return_pct": 15.15,
+    "dividend_yield_pct": 3.7,
+    "raw_annual_return_pct": 15.14,
+    "capped_annual_return_pct": 15.14,
     "geometric_growth_pct": 11.82,
     "annual_volatility_pct": 25.77,
     "max_drawdown_pct": -38.28,
     "monthly_var_95_pct": -6.1,
     "sharpe_ratio": 0.56,
-    "quant_score": 67.8,
+    "quant_score": 67.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 325200,
+        "nisa_required_capital_yen": 324000,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 408126
+        "specific_required_capital_yen": 406620
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 1626000,
+        "nisa_required_capital_yen": 1620000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 2040630
+        "specific_required_capital_yen": 2033100
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3252000,
+        "nisa_required_capital_yen": 3240000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 4081260
+        "specific_required_capital_yen": 4066200
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 9756000,
+        "nisa_required_capital_yen": 9720000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 12243238
+        "specific_required_capital_yen": 12198060
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 16260000,
+        "nisa_required_capital_yen": 16200000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 20405758
+        "specific_required_capital_yen": 20330460
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130651,
-        "upper_90_yen": 165758,
-        "lower_10_yen": 103497
+        "median_yen": 130656,
+        "upper_90_yen": 165765,
+        "lower_10_yen": 103501
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283228,
-        "upper_90_yen": 395830,
-        "lower_10_yen": 204833
+        "median_yen": 283251,
+        "upper_90_yen": 395864,
+        "lower_10_yen": 204848
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 461414,
-        "upper_90_yen": 697790,
-        "lower_10_yen": 310073
+        "median_yen": 461470,
+        "upper_90_yen": 697881,
+        "lower_10_yen": 310108
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 669504,
-        "upper_90_yen": 1085576,
-        "lower_10_yen": 421807
+        "median_yen": 669615,
+        "upper_90_yen": 1085771,
+        "lower_10_yen": 421871
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 912519,
-        "upper_90_yen": 1577273,
-        "lower_10_yen": 541974
+        "median_yen": 912711,
+        "upper_90_yen": 1577634,
+        "lower_10_yen": 542077
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1196319,
-        "upper_90_yen": 2195342,
-        "lower_10_yen": 672340
+        "median_yen": 1196627,
+        "upper_90_yen": 2195957,
+        "lower_10_yen": 672496
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1527750,
-        "upper_90_yen": 2967311,
-        "lower_10_yen": 814683
+        "median_yen": 1528218,
+        "upper_90_yen": 2968302,
+        "lower_10_yen": 814907
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1914805,
-        "upper_90_yen": 3926726,
-        "lower_10_yen": 970879
+        "median_yen": 1915488,
+        "upper_90_yen": 3928254,
+        "lower_10_yen": 971190
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2366820,
-        "upper_90_yen": 5114335,
-        "lower_10_yen": 1142966
+        "median_yen": 2367789,
+        "upper_90_yen": 5116616,
+        "lower_10_yen": 1143384
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2894698,
-        "upper_90_yen": 6579545,
-        "lower_10_yen": 1333192
+        "median_yen": 2896038,
+        "upper_90_yen": 6582862,
+        "lower_10_yen": 1333743
       }
     ]
   },
   "seo": {
     "seo_title": "スリーエフ(7544)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スリーエフ(7544)を1株(542円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スリーエフ(7544)を1株(540円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小542円（1株）から単元未満株で購入可能",
+      "最小540円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは25.77%、幾何成長率は11.82%",
-      "新NISAで月1万円の配当金を得るには6,000株（約3,252,000円）が必要"
+      "新NISAで月1万円の配当金を得るには6,000株（約3,240,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "スリーエフは単元未満株（S株・かぶミニ等）を利用することで1株（約542円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,894,698円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り3.69%）です。月次95%VaR（最大想定損失率）は-6.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スリーエフは単元未満株（S株・かぶミニ等）を利用することで1株（約540円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,896,038円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り3.7%）です。月次95%VaR（最大想定損失率）は-6.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スリーエフは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約542円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約540円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約3,252,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約3,240,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 542.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 540.0
   }
 }

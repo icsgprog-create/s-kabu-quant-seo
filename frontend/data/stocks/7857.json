@@ -3,152 +3,152 @@
     "code": "7857",
     "name": "セキ",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1276.0,
-    "min_s_kabu_yen": 1276,
-    "unit_lot_yen": 127600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1270.0,
+    "min_s_kabu_yen": 1270,
+    "unit_lot_yen": 127000,
     "dps_yen": 26.0,
-    "dividend_yield_pct": 2.04,
-    "raw_annual_return_pct": -4.17,
-    "capped_annual_return_pct": -4.17,
-    "geometric_growth_pct": -5.15,
+    "dividend_yield_pct": 2.05,
+    "raw_annual_return_pct": -4.29,
+    "capped_annual_return_pct": -4.29,
+    "geometric_growth_pct": -5.27,
     "annual_volatility_pct": 13.99,
     "max_drawdown_pct": -22.58,
     "monthly_var_95_pct": -4.29,
-    "sharpe_ratio": -0.29,
-    "quant_score": 46.3,
+    "sharpe_ratio": -0.3,
+    "quant_score": 46.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 589512,
+        "nisa_required_capital_yen": 586740,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 740080
+        "specific_required_capital_yen": 736600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2308,
-        "nisa_required_capital_yen": 2945008,
+        "nisa_required_capital_yen": 2931160,
         "specific_required_shares": 2897,
-        "specific_required_capital_yen": 3696572
+        "specific_required_capital_yen": 3679190
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 5890016,
+        "nisa_required_capital_yen": 5862320,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 7391868
+        "specific_required_capital_yen": 7357110
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13847,
-        "nisa_required_capital_yen": 17668772,
+        "nisa_required_capital_yen": 17585690,
         "specific_required_shares": 17377,
-        "specific_required_capital_yen": 22173052
+        "specific_required_capital_yen": 22068790
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 23077,
-        "nisa_required_capital_yen": 29446252,
+        "nisa_required_capital_yen": 29307790,
         "specific_required_shares": 28961,
-        "specific_required_capital_yen": 36954236
+        "specific_required_capital_yen": 36780470
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117998,
-        "upper_90_yen": 133913,
-        "lower_10_yen": 104130
+        "median_yen": 117929,
+        "upper_90_yen": 133835,
+        "lower_10_yen": 104069
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 232378,
-        "upper_90_yen": 276668,
-        "lower_10_yen": 195815
+        "median_yen": 232118,
+        "upper_90_yen": 276354,
+        "lower_10_yen": 195600
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 343251,
-        "upper_90_yen": 424146,
-        "lower_10_yen": 279192
+        "median_yen": 342686,
+        "upper_90_yen": 423429,
+        "lower_10_yen": 278745
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 450726,
-        "upper_90_yen": 574693,
-        "lower_10_yen": 355931
+        "median_yen": 449749,
+        "upper_90_yen": 573403,
+        "lower_10_yen": 355188
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 554905,
-        "upper_90_yen": 727303,
-        "lower_10_yen": 427060
+        "median_yen": 553416,
+        "upper_90_yen": 725267,
+        "lower_10_yen": 425965
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 655891,
-        "upper_90_yen": 881272,
-        "lower_10_yen": 493302
+        "median_yen": 653796,
+        "upper_90_yen": 878320,
+        "lower_10_yen": 491808
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 753780,
-        "upper_90_yen": 1036073,
-        "lower_10_yen": 555209
+        "median_yen": 750993,
+        "upper_90_yen": 1032032,
+        "lower_10_yen": 553275
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 848668,
-        "upper_90_yen": 1191290,
-        "lower_10_yen": 613223
+        "median_yen": 845108,
+        "upper_90_yen": 1185990,
+        "lower_10_yen": 610812
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 940647,
-        "upper_90_yen": 1346583,
-        "lower_10_yen": 667706
+        "median_yen": 936238,
+        "upper_90_yen": 1339858,
+        "lower_10_yen": 664790
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1029807,
-        "upper_90_yen": 1501673,
-        "lower_10_yen": 718966
+        "median_yen": 1024479,
+        "upper_90_yen": 1493358,
+        "lower_10_yen": 715520
       }
     ]
   },
   "seo": {
     "seo_title": "セキ(7857)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セキ(7857)を1株(1,276円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セキ(7857)を1株(1,270円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,276円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは13.99%、幾何成長率は-5.15%",
-      "新NISAで月1万円の配当金を得るには4,616株（約5,890,016円）が必要"
+      "最小1,270円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは13.99%、幾何成長率は-5.27%",
+      "新NISAで月1万円の配当金を得るには4,616株（約5,862,320円）が必要"
     ],
-    "accumulation_strategy_analysis": "セキは単元未満株（S株・かぶミニ等）を利用することで1株（約1,276円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,029,807円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り2.04%）です。月次95%VaR（最大想定損失率）は-4.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セキは単元未満株（S株・かぶミニ等）を利用することで1株（約1,270円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,024,479円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-4.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セキは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,276円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,270円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,616株（元本目安：約5,890,016円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,616株（元本目安：約5,862,320円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1276.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1270.0
   }
 }

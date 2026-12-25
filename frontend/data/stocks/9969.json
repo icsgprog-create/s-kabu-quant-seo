@@ -3,20 +3,20 @@
     "code": "9969",
     "name": "ショクブン",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 230.0,
     "min_s_kabu_yen": 230,
     "unit_lot_yen": 23000,
     "dps_yen": 2.5,
     "dividend_yield_pct": 1.09,
-    "raw_annual_return_pct": 3.26,
-    "capped_annual_return_pct": 3.26,
-    "geometric_growth_pct": 0.92,
+    "raw_annual_return_pct": 3.45,
+    "capped_annual_return_pct": 3.45,
+    "geometric_growth_pct": 1.11,
     "annual_volatility_pct": 21.63,
     "max_drawdown_pct": -32.15,
     "monthly_var_95_pct": -7.56,
-    "sharpe_ratio": 0.05,
-    "quant_score": 38.2,
+    "sharpe_ratio": 0.06,
+    "quant_score": 38.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121313,
-        "upper_90_yen": 147757,
-        "lower_10_yen": 99958
+        "median_yen": 121439,
+        "upper_90_yen": 147910,
+        "lower_10_yen": 100062
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245083,
-        "upper_90_yen": 322247,
-        "lower_10_yen": 187844
+        "median_yen": 245575,
+        "upper_90_yen": 322907,
+        "lower_10_yen": 188212
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371361,
-        "upper_90_yen": 518668,
-        "lower_10_yen": 269078
+        "median_yen": 372469,
+        "upper_90_yen": 520271,
+        "lower_10_yen": 269849
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 500197,
-        "upper_90_yen": 735742,
-        "lower_10_yen": 345579
+        "median_yen": 502182,
+        "upper_90_yen": 738802,
+        "lower_10_yen": 346877
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 631644,
-        "upper_90_yen": 973074,
-        "lower_10_yen": 418406
+        "median_yen": 634775,
+        "upper_90_yen": 978179,
+        "lower_10_yen": 420347
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 765753,
-        "upper_90_yen": 1230663,
-        "lower_10_yen": 488247
+        "median_yen": 770314,
+        "upper_90_yen": 1238483,
+        "lower_10_yen": 490942
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 902579,
-        "upper_90_yen": 1508738,
-        "lower_10_yen": 555589
+        "median_yen": 908863,
+        "upper_90_yen": 1520023,
+        "lower_10_yen": 559141
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1042177,
-        "upper_90_yen": 1807675,
-        "lower_10_yen": 620792
+        "median_yen": 1050490,
+        "upper_90_yen": 1823261,
+        "lower_10_yen": 625301
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1184603,
-        "upper_90_yen": 2127958,
-        "lower_10_yen": 684139
+        "median_yen": 1195263,
+        "upper_90_yen": 2148771,
+        "lower_10_yen": 689702
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1329915,
-        "upper_90_yen": 2470155,
-        "lower_10_yen": 745855
+        "median_yen": 1343252,
+        "upper_90_yen": 2497215,
+        "lower_10_yen": 752565
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ショクブン(9969)を1株(230円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小230円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.63%、幾何成長率は0.92%",
+      "過去5年の年率ボラティリティは21.63%、幾何成長率は1.11%",
       "新NISAで月1万円の配当金を得るには48,000株（約11,040,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ショクブンは単元未満株（S株・かぶミニ等）を利用することで1株（約230円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,329,915円となっています。",
+    "accumulation_strategy_analysis": "ショクブンは単元未満株（S株・かぶミニ等）を利用することで1株（約230円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,343,252円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.5円（利回り1.09%）です。月次95%VaR（最大想定損失率）は-7.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 230.0
   }
 }

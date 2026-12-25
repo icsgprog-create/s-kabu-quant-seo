@@ -3,152 +3,152 @@
     "code": "4461",
     "name": "第一工業製薬",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 8900.0,
-    "min_s_kabu_yen": 8900,
-    "unit_lot_yen": 890000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 8470.0,
+    "min_s_kabu_yen": 8470,
+    "unit_lot_yen": 847000,
     "dps_yen": 165.0,
-    "dividend_yield_pct": 1.85,
-    "raw_annual_return_pct": 24.03,
+    "dividend_yield_pct": 1.95,
+    "raw_annual_return_pct": 23.2,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 6.31,
-    "annual_volatility_pct": 52.33,
+    "geometric_growth_pct": 6.29,
+    "annual_volatility_pct": 52.37,
     "max_drawdown_pct": -56.43,
     "monthly_var_95_pct": -22.13,
     "sharpe_ratio": 0.14,
-    "quant_score": 23.3,
+    "quant_score": 24.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 73,
-        "nisa_required_capital_yen": 649700,
+        "nisa_required_capital_yen": 618310,
         "specific_required_shares": 92,
-        "specific_required_capital_yen": 818800
+        "specific_required_capital_yen": 779240
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 364,
-        "nisa_required_capital_yen": 3239600,
+        "nisa_required_capital_yen": 3083080,
         "specific_required_shares": 457,
-        "specific_required_capital_yen": 4067300
+        "specific_required_capital_yen": 3870790
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 728,
-        "nisa_required_capital_yen": 6479200,
+        "nisa_required_capital_yen": 6166160,
         "specific_required_shares": 913,
-        "specific_required_capital_yen": 8125700
+        "specific_required_capital_yen": 7733110
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2182,
-        "nisa_required_capital_yen": 19419800,
+        "nisa_required_capital_yen": 18481540,
         "specific_required_shares": 2739,
-        "specific_required_capital_yen": 24377100
+        "specific_required_capital_yen": 23199330
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3637,
-        "nisa_required_capital_yen": 32369300,
+        "nisa_required_capital_yen": 30805390,
         "specific_required_shares": 4564,
-        "specific_required_capital_yen": 40619600
+        "specific_required_capital_yen": 38657080
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125460,
-        "upper_90_yen": 203842,
-        "lower_10_yen": 78839
+        "median_yen": 125508,
+        "upper_90_yen": 204017,
+        "lower_10_yen": 78834
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261593,
-        "upper_90_yen": 517230,
-        "lower_10_yen": 138337
+        "median_yen": 261787,
+        "upper_90_yen": 517984,
+        "lower_10_yen": 138351
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 409305,
-        "upper_90_yen": 948134,
-        "lower_10_yen": 189159
+        "median_yen": 409760,
+        "upper_90_yen": 950074,
+        "lower_10_yen": 189213
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 569583,
-        "upper_90_yen": 1515141,
-        "lower_10_yen": 234585
+        "median_yen": 570433,
+        "upper_90_yen": 1519135,
+        "lower_10_yen": 234698
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 743494,
-        "upper_90_yen": 2242199,
-        "lower_10_yen": 276269
+        "median_yen": 744894,
+        "upper_90_yen": 2249441,
+        "lower_10_yen": 276460
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 932200,
-        "upper_90_yen": 3158236,
-        "lower_10_yen": 315208
+        "median_yen": 934326,
+        "upper_90_yen": 3170332,
+        "lower_10_yen": 315493
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1136957,
-        "upper_90_yen": 4297496,
-        "lower_10_yen": 352062
+        "median_yen": 1140016,
+        "upper_90_yen": 4316564,
+        "lower_10_yen": 352457
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1359132,
-        "upper_90_yen": 5700162,
-        "lower_10_yen": 387296
+        "median_yen": 1363356,
+        "upper_90_yen": 5728955,
+        "lower_10_yen": 387817
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1600207,
-        "upper_90_yen": 7413157,
-        "lower_10_yen": 421260
+        "median_yen": 1605864,
+        "upper_90_yen": 7455205,
+        "lower_10_yen": 421922
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1861788,
-        "upper_90_yen": 9491093,
-        "lower_10_yen": 454222
+        "median_yen": 1869182,
+        "upper_90_yen": 9550883,
+        "lower_10_yen": 455040
       }
     ]
   },
   "seo": {
     "seo_title": "第一工業製薬(4461)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "第一工業製薬(4461)を1株(8,900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "第一工業製薬(4461)を1株(8,470円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小8,900円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.33%、幾何成長率は6.31%",
-      "新NISAで月1万円の配当金を得るには728株（約6,479,200円）が必要"
+      "最小8,470円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.37%、幾何成長率は6.29%",
+      "新NISAで月1万円の配当金を得るには728株（約6,166,160円）が必要"
     ],
-    "accumulation_strategy_analysis": "第一工業製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約8,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,861,788円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり165.0円（利回り1.85%）です。月次95%VaR（最大想定損失率）は-22.13%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "第一工業製薬は単元未満株（S株・かぶミニ等）を利用することで1株（約8,470円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,869,182円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり165.0円（利回り1.95%）です。月次95%VaR（最大想定損失率）は-22.13%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "第一工業製薬は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約8,900円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約8,470円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、728株（元本目安：約6,479,200円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、728株（元本目安：約6,166,160円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 8900.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 8470.0
   }
 }

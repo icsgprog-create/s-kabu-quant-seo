@@ -3,152 +3,152 @@
     "code": "5952",
     "name": "アマテイ",
     "sector": "金属製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 158.0,
-    "min_s_kabu_yen": 158,
-    "unit_lot_yen": 15800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 159.0,
+    "min_s_kabu_yen": 159,
+    "unit_lot_yen": 15900,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 3.16,
-    "raw_annual_return_pct": 4.19,
-    "capped_annual_return_pct": 4.19,
-    "geometric_growth_pct": -3.29,
-    "annual_volatility_pct": 38.69,
+    "dividend_yield_pct": 3.14,
+    "raw_annual_return_pct": 4.75,
+    "capped_annual_return_pct": 4.75,
+    "geometric_growth_pct": -2.72,
+    "annual_volatility_pct": 38.68,
     "max_drawdown_pct": -39.38,
     "monthly_var_95_pct": -11.78,
-    "sharpe_ratio": -0.03,
-    "quant_score": 35.9,
+    "sharpe_ratio": -0.01,
+    "quant_score": 36.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 379200,
+        "nisa_required_capital_yen": 381600,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 475896
+        "specific_required_capital_yen": 478908
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 1896000,
+        "nisa_required_capital_yen": 1908000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 2379480
+        "specific_required_capital_yen": 2394540
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 3792000,
+        "nisa_required_capital_yen": 3816000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 4758802
+        "specific_required_capital_yen": 4788921
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 11376000,
+        "nisa_required_capital_yen": 11448000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 14276248
+        "specific_required_capital_yen": 14366604
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 18960000,
+        "nisa_required_capital_yen": 19080000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 23793694
+        "specific_required_capital_yen": 23944287
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119918,
-        "upper_90_yen": 170930,
-        "lower_10_yen": 85098
+        "median_yen": 120274,
+        "upper_90_yen": 171447,
+        "lower_10_yen": 85344
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 239685,
-        "upper_90_yen": 392350,
-        "lower_10_yen": 150099
+        "median_yen": 241054,
+        "upper_90_yen": 394719,
+        "lower_10_yen": 150900
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 359302,
-        "upper_90_yen": 655948,
-        "lower_10_yen": 204488
+        "median_yen": 362342,
+        "upper_90_yen": 661958,
+        "lower_10_yen": 206059
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 478768,
-        "upper_90_yen": 959638,
-        "lower_10_yen": 251551
+        "median_yen": 484142,
+        "upper_90_yen": 971513,
+        "lower_10_yen": 254052
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 598083,
-        "upper_90_yen": 1302859,
-        "lower_10_yen": 293076
+        "median_yen": 606454,
+        "upper_90_yen": 1323265,
+        "lower_10_yen": 296631
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 717248,
-        "upper_90_yen": 1685728,
-        "lower_10_yen": 330200
+        "median_yen": 729282,
+        "upper_90_yen": 1717783,
+        "lower_10_yen": 334907
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 836264,
-        "upper_90_yen": 2108735,
-        "lower_10_yen": 363711
+        "median_yen": 852627,
+        "upper_90_yen": 2156034,
+        "lower_10_yen": 369649
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 955129,
-        "upper_90_yen": 2572610,
-        "lower_10_yen": 394190
+        "median_yen": 976491,
+        "upper_90_yen": 2639243,
+        "lower_10_yen": 401421
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1073845,
-        "upper_90_yen": 3078247,
-        "lower_10_yen": 422080
+        "median_yen": 1100877,
+        "upper_90_yen": 3168823,
+        "lower_10_yen": 430654
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1192411,
-        "upper_90_yen": 3626661,
-        "lower_10_yen": 447727
+        "median_yen": 1225787,
+        "upper_90_yen": 3746338,
+        "lower_10_yen": 457685
       }
     ]
   },
   "seo": {
     "seo_title": "アマテイ(5952)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アマテイ(5952)を1株(158円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アマテイ(5952)を1株(159円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小158円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.69%、幾何成長率は-3.29%",
-      "新NISAで月1万円の配当金を得るには24,000株（約3,792,000円）が必要"
+      "最小159円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは38.68%、幾何成長率は-2.72%",
+      "新NISAで月1万円の配当金を得るには24,000株（約3,816,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アマテイは単元未満株（S株・かぶミニ等）を利用することで1株（約158円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,192,411円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り3.16%）です。月次95%VaR（最大想定損失率）は-11.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アマテイは単元未満株（S株・かぶミニ等）を利用することで1株（約159円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,225,787円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り3.14%）です。月次95%VaR（最大想定損失率）は-11.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アマテイは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約158円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約159円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約3,792,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約3,816,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 158.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 159.0
   }
 }

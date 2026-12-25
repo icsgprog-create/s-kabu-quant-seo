@@ -3,152 +3,152 @@
     "code": "9692",
     "name": "シーイーシー",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2238.0,
-    "min_s_kabu_yen": 2238,
-    "unit_lot_yen": 223800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2263.0,
+    "min_s_kabu_yen": 2263,
+    "unit_lot_yen": 226300,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 3.57,
-    "raw_annual_return_pct": 18.6,
-    "capped_annual_return_pct": 18.6,
-    "geometric_growth_pct": 13.31,
+    "dividend_yield_pct": 3.54,
+    "raw_annual_return_pct": 19.09,
+    "capped_annual_return_pct": 19.09,
+    "geometric_growth_pct": 13.81,
     "annual_volatility_pct": 32.51,
     "max_drawdown_pct": -28.04,
     "monthly_var_95_pct": -12.96,
-    "sharpe_ratio": 0.49,
+    "sharpe_ratio": 0.5,
     "quant_score": 58.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 335700,
+        "nisa_required_capital_yen": 339450,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 422982
+        "specific_required_capital_yen": 427707
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 1678500,
+        "nisa_required_capital_yen": 1697250,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 2108196
+        "specific_required_capital_yen": 2131746
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 3357000,
+        "nisa_required_capital_yen": 3394500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 4214154
+        "specific_required_capital_yen": 4261229
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 10071000,
+        "nisa_required_capital_yen": 10183500,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 12640224
+        "specific_required_capital_yen": 12781424
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 16785000,
+        "nisa_required_capital_yen": 16972500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 21066294
+        "specific_required_capital_yen": 21301619
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131650,
-        "upper_90_yen": 177952,
-        "lower_10_yen": 98174
+        "median_yen": 131984,
+        "upper_90_yen": 178419,
+        "lower_10_yen": 98414
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 287519,
-        "upper_90_yen": 439743,
-        "lower_10_yen": 191197
+        "median_yen": 288962,
+        "upper_90_yen": 442077,
+        "lower_10_yen": 192097
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 472063,
-        "upper_90_yen": 798826,
-        "lower_10_yen": 286174
+        "median_yen": 475669,
+        "upper_90_yen": 805365,
+        "lower_10_yen": 288189
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 690557,
-        "upper_90_yen": 1278072,
-        "lower_10_yen": 385889
+        "median_yen": 697735,
+        "upper_90_yen": 1292429,
+        "lower_10_yen": 389538
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 949247,
-        "upper_90_yen": 1907500,
-        "lower_10_yen": 492293
+        "median_yen": 961855,
+        "upper_90_yen": 1935040,
+        "lower_10_yen": 498180
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1255528,
-        "upper_90_yen": 2725192,
-        "lower_10_yen": 607090
+        "median_yen": 1275994,
+        "upper_90_yen": 2773662,
+        "lower_10_yen": 615929
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1618156,
-        "upper_90_yen": 3778935,
-        "lower_10_yen": 731951
+        "median_yen": 1649625,
+        "upper_90_yen": 3859305,
+        "lower_10_yen": 744587
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2047495,
-        "upper_90_yen": 5128397,
-        "lower_10_yen": 868613
+        "median_yen": 2094013,
+        "upper_90_yen": 5255960,
+        "lower_10_yen": 886050
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2555819,
-        "upper_90_yen": 6847865,
-        "lower_10_yen": 1018951
+        "median_yen": 2622559,
+        "upper_90_yen": 7043677,
+        "lower_10_yen": 1042382
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3157659,
-        "upper_90_yen": 9029643,
-        "lower_10_yen": 1185030
+        "median_yen": 3251201,
+        "upper_90_yen": 9322404,
+        "lower_10_yen": 1215873
       }
     ]
   },
   "seo": {
     "seo_title": "シーイーシー(9692)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "シーイーシー(9692)を1株(2,238円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "シーイーシー(9692)を1株(2,263円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,238円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.51%、幾何成長率は13.31%",
-      "新NISAで月1万円の配当金を得るには1,500株（約3,357,000円）が必要"
+      "最小2,263円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは32.51%、幾何成長率は13.81%",
+      "新NISAで月1万円の配当金を得るには1,500株（約3,394,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "シーイーシーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,238円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,157,659円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り3.57%）です。月次95%VaR（最大想定損失率）は-12.96%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "シーイーシーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,263円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,251,201円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り3.54%）です。月次95%VaR（最大想定損失率）は-12.96%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "シーイーシーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,238円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,263円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約3,357,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約3,394,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2238.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2263.0
   }
 }

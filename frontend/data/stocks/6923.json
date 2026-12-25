@@ -3,152 +3,152 @@
     "code": "6923",
     "name": "スタンレー電気",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3271.0,
-    "min_s_kabu_yen": 3271,
-    "unit_lot_yen": 327100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3246.0,
+    "min_s_kabu_yen": 3246,
+    "unit_lot_yen": 324600,
     "dps_yen": 110.0,
-    "dividend_yield_pct": 3.36,
-    "raw_annual_return_pct": 5.07,
-    "capped_annual_return_pct": 5.07,
-    "geometric_growth_pct": 1.2,
+    "dividend_yield_pct": 3.39,
+    "raw_annual_return_pct": 5.0,
+    "capped_annual_return_pct": 5.0,
+    "geometric_growth_pct": 1.13,
     "annual_volatility_pct": 27.8,
     "max_drawdown_pct": -33.04,
     "monthly_var_95_pct": -10.42,
     "sharpe_ratio": 0.13,
-    "quant_score": 52.3,
+    "quant_score": 52.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 110,
-        "nisa_required_capital_yen": 359810,
+        "nisa_required_capital_yen": 357060,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 448127
+        "specific_required_capital_yen": 444702
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 1785966,
+        "nisa_required_capital_yen": 1772316,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 2240635
+        "specific_required_capital_yen": 2223510
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 3568661,
+        "nisa_required_capital_yen": 3541386,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 4481270
+        "specific_required_capital_yen": 4447020
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3273,
-        "nisa_required_capital_yen": 10705983,
+        "nisa_required_capital_yen": 10624158,
         "specific_required_shares": 4108,
-        "specific_required_capital_yen": 13437268
+        "specific_required_capital_yen": 13334568
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 17843305,
+        "nisa_required_capital_yen": 17706930,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 22393266
+        "specific_required_capital_yen": 22222116
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123016,
-        "upper_90_yen": 158678,
-        "lower_10_yen": 95932
+        "median_yen": 122986,
+        "upper_90_yen": 158640,
+        "lower_10_yen": 95908
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251780,
-        "upper_90_yen": 358965,
-        "lower_10_yen": 178858
+        "median_yen": 251661,
+        "upper_90_yen": 358791,
+        "lower_10_yen": 178775
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386561,
-        "upper_90_yen": 596808,
-        "lower_10_yen": 255315
+        "median_yen": 386288,
+        "upper_90_yen": 596369,
+        "lower_10_yen": 255143
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 527641,
-        "upper_90_yen": 872672,
-        "lower_10_yen": 327518
+        "median_yen": 527142,
+        "upper_90_yen": 871804,
+        "lower_10_yen": 327228
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 675312,
-        "upper_90_yen": 1188247,
-        "lower_10_yen": 396660
+        "median_yen": 674512,
+        "upper_90_yen": 1186747,
+        "lower_10_yen": 396226
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 829883,
-        "upper_90_yen": 1545879,
-        "lower_10_yen": 463498
+        "median_yen": 828699,
+        "upper_90_yen": 1543505,
+        "lower_10_yen": 462896
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 991678,
-        "upper_90_yen": 1948383,
-        "lower_10_yen": 528561
+        "median_yen": 990019,
+        "upper_90_yen": 1944846,
+        "lower_10_yen": 527764
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1161032,
-        "upper_90_yen": 2398963,
-        "lower_10_yen": 592237
+        "median_yen": 1158800,
+        "upper_90_yen": 2393925,
+        "lower_10_yen": 591221
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1338300,
-        "upper_90_yen": 2901185,
-        "lower_10_yen": 654826
+        "median_yen": 1335389,
+        "upper_90_yen": 2894250,
+        "lower_10_yen": 653566
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1523852,
-        "upper_90_yen": 3458964,
-        "lower_10_yen": 716568
+        "median_yen": 1520146,
+        "upper_90_yen": 3449675,
+        "lower_10_yen": 715041
       }
     ]
   },
   "seo": {
     "seo_title": "スタンレー電気(6923)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スタンレー電気(6923)を1株(3,271円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スタンレー電気(6923)を1株(3,246円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,271円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.8%、幾何成長率は1.2%",
-      "新NISAで月1万円の配当金を得るには1,091株（約3,568,661円）が必要"
+      "最小3,246円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.8%、幾何成長率は1.13%",
+      "新NISAで月1万円の配当金を得るには1,091株（約3,541,386円）が必要"
     ],
-    "accumulation_strategy_analysis": "スタンレー電気は単元未満株（S株・かぶミニ等）を利用することで1株（約3,271円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,523,852円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.36%）です。月次95%VaR（最大想定損失率）は-10.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スタンレー電気は単元未満株（S株・かぶミニ等）を利用することで1株（約3,246円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,520,146円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.39%）です。月次95%VaR（最大想定損失率）は-10.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スタンレー電気は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,271円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,246円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約3,568,661円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約3,541,386円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3271.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3246.0
   }
 }

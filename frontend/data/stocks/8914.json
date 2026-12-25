@@ -3,152 +3,152 @@
     "code": "8914",
     "name": "エリアリンク",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 825.0,
-    "min_s_kabu_yen": 825,
-    "unit_lot_yen": 82500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 819.0,
+    "min_s_kabu_yen": 819,
+    "unit_lot_yen": 81900,
     "dps_yen": 26.5,
-    "dividend_yield_pct": 3.21,
-    "raw_annual_return_pct": 18.44,
-    "capped_annual_return_pct": 18.44,
-    "geometric_growth_pct": 12.99,
-    "annual_volatility_pct": 33.03,
+    "dividend_yield_pct": 3.24,
+    "raw_annual_return_pct": 18.89,
+    "capped_annual_return_pct": 18.89,
+    "geometric_growth_pct": 13.44,
+    "annual_volatility_pct": 33.01,
     "max_drawdown_pct": -42.64,
     "monthly_var_95_pct": -12.11,
-    "sharpe_ratio": 0.46,
-    "quant_score": 54.2,
+    "sharpe_ratio": 0.48,
+    "quant_score": 54.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 453,
-        "nisa_required_capital_yen": 373725,
+        "nisa_required_capital_yen": 371007,
         "specific_required_shares": 569,
-        "specific_required_capital_yen": 469425
+        "specific_required_capital_yen": 466011
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2265,
-        "nisa_required_capital_yen": 1868625,
+        "nisa_required_capital_yen": 1855035,
         "specific_required_shares": 2842,
-        "specific_required_capital_yen": 2344650
+        "specific_required_capital_yen": 2327598
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4529,
-        "nisa_required_capital_yen": 3736425,
+        "nisa_required_capital_yen": 3709251,
         "specific_required_shares": 5683,
-        "specific_required_capital_yen": 4688475
+        "specific_required_capital_yen": 4654377
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13585,
-        "nisa_required_capital_yen": 11207625,
+        "nisa_required_capital_yen": 11126115,
         "specific_required_shares": 17049,
-        "specific_required_capital_yen": 14065425
+        "specific_required_capital_yen": 13963131
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22642,
-        "nisa_required_capital_yen": 18679650,
+        "nisa_required_capital_yen": 18543798,
         "specific_required_shares": 28414,
-        "specific_required_capital_yen": 23441550
+        "specific_required_capital_yen": 23271066
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131148,
-        "upper_90_yen": 178117,
-        "lower_10_yen": 97363
+        "median_yen": 131497,
+        "upper_90_yen": 178569,
+        "lower_10_yen": 97632
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285360,
-        "upper_90_yen": 439276,
-        "lower_10_yen": 188646
+        "median_yen": 286862,
+        "upper_90_yen": 441589,
+        "lower_10_yen": 189629
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 466693,
-        "upper_90_yen": 795889,
-        "lower_10_yen": 280986
+        "median_yen": 470426,
+        "upper_90_yen": 802417,
+        "lower_10_yen": 283150
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 679914,
-        "upper_90_yen": 1269495,
-        "lower_10_yen": 377080
+        "median_yen": 687308,
+        "upper_90_yen": 1283873,
+        "lower_10_yen": 380951
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 930633,
-        "upper_90_yen": 1888294,
-        "lower_10_yen": 478747
+        "median_yen": 943554,
+        "upper_90_yen": 1915890,
+        "lower_10_yen": 484929
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1225444,
-        "upper_90_yen": 2687870,
-        "lower_10_yen": 587519
+        "median_yen": 1246311,
+        "upper_90_yen": 2736401,
+        "lower_10_yen": 596716
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1572101,
-        "upper_90_yen": 3712613,
-        "lower_10_yen": 704855
+        "median_yen": 1604019,
+        "upper_90_yen": 3792946,
+        "lower_10_yen": 717892
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1979722,
-        "upper_90_yen": 5017602,
-        "lower_10_yen": 832240
+        "median_yen": 2026653,
+        "upper_90_yen": 5144803,
+        "lower_10_yen": 850085
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2459027,
-        "upper_90_yen": 6670974,
-        "lower_10_yen": 971249
+        "median_yen": 2525996,
+        "upper_90_yen": 6865670,
+        "lower_10_yen": 995042
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3022624,
-        "upper_90_yen": 8756850,
-        "lower_10_yen": 1123590
+        "median_yen": 3115973,
+        "upper_90_yen": 9046991,
+        "lower_10_yen": 1154674
       }
     ]
   },
   "seo": {
     "seo_title": "エリアリンク(8914)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エリアリンク(8914)を1株(825円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エリアリンク(8914)を1株(819円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小825円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.03%、幾何成長率は12.99%",
-      "新NISAで月1万円の配当金を得るには4,529株（約3,736,425円）が必要"
+      "最小819円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.01%、幾何成長率は13.44%",
+      "新NISAで月1万円の配当金を得るには4,529株（約3,709,251円）が必要"
     ],
-    "accumulation_strategy_analysis": "エリアリンクは単元未満株（S株・かぶミニ等）を利用することで1株（約825円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,022,624円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.5円（利回り3.21%）です。月次95%VaR（最大想定損失率）は-12.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エリアリンクは単元未満株（S株・かぶミニ等）を利用することで1株（約819円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,115,973円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.5円（利回り3.24%）です。月次95%VaR（最大想定損失率）は-12.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エリアリンクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約825円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約819円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,529株（元本目安：約3,736,425円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,529株（元本目安：約3,709,251円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 825.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 819.0
   }
 }

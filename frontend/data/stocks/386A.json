@@ -3,18 +3,18 @@
     "code": "386A",
     "name": "みのや",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1111.0,
     "min_s_kabu_yen": 1111,
     "unit_lot_yen": 111100,
     "dps_yen": 24.66,
     "dividend_yield_pct": 2.22,
-    "raw_annual_return_pct": -56.43,
+    "raw_annual_return_pct": -56.27,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -18.51,
-    "annual_volatility_pct": 26.5,
+    "geometric_growth_pct": -18.5,
+    "annual_volatility_pct": 26.46,
     "max_drawdown_pct": -55.58,
-    "monthly_var_95_pct": -14.31,
+    "monthly_var_95_pct": -14.3,
     "sharpe_ratio": -0.65,
     "quant_score": 36.3,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109985,
-        "upper_90_yen": 139570,
-        "lower_10_yen": 87144
+        "median_yen": 109991,
+        "upper_90_yen": 139530,
+        "lower_10_yen": 87177
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 203437,
-        "upper_90_yen": 281611,
-        "lower_10_yen": 148724
+        "median_yen": 203457,
+        "upper_90_yen": 281509,
+        "lower_10_yen": 148802
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 282840,
-        "upper_90_yen": 417801,
-        "lower_10_yen": 195062
+        "median_yen": 282879,
+        "upper_90_yen": 417629,
+        "lower_10_yen": 195187
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 350306,
-        "upper_90_yen": 545447,
-        "lower_10_yen": 230745
+        "median_yen": 350369,
+        "upper_90_yen": 545205,
+        "lower_10_yen": 230914
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 407630,
-        "upper_90_yen": 663508,
-        "lower_10_yen": 258593
+        "median_yen": 407719,
+        "upper_90_yen": 663199,
+        "lower_10_yen": 258803
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 456336,
-        "upper_90_yen": 771727,
-        "lower_10_yen": 280524
+        "median_yen": 456452,
+        "upper_90_yen": 771355,
+        "lower_10_yen": 280771
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 497720,
-        "upper_90_yen": 870269,
-        "lower_10_yen": 297910
+        "median_yen": 497863,
+        "upper_90_yen": 869840,
+        "lower_10_yen": 298190
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 532883,
-        "upper_90_yen": 959540,
-        "lower_10_yen": 311765
+        "median_yen": 533052,
+        "upper_90_yen": 959060,
+        "lower_10_yen": 312073
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 562760,
-        "upper_90_yen": 1040078,
-        "lower_10_yen": 322852
+        "median_yen": 562954,
+        "upper_90_yen": 1039553,
+        "lower_10_yen": 323184
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 588146,
-        "upper_90_yen": 1112489,
-        "lower_10_yen": 331753
+        "median_yen": 588364,
+        "upper_90_yen": 1111926,
+        "lower_10_yen": 332108
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "みのや(386A)を1株(1,111円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,111円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.5%、幾何成長率は-18.51%",
+      "過去5年の年率ボラティリティは26.46%、幾何成長率は-18.5%",
       "新NISAで月1万円の配当金を得るには4,867株（約5,407,237円）が必要"
     ],
-    "accumulation_strategy_analysis": "みのやは単元未満株（S株・かぶミニ等）を利用することで1株（約1,111円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は588,146円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.66円（利回り2.22%）です。月次95%VaR（最大想定損失率）は-14.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "みのやは単元未満株（S株・かぶミニ等）を利用することで1株（約1,111円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は588,364円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.66円（利回り2.22%）です。月次95%VaR（最大想定損失率）は-14.3%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "みのやは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1111.0
   }
 }

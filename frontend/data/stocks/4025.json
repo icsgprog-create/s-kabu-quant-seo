@@ -3,152 +3,152 @@
     "code": "4025",
     "name": "多木化学",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 6040.0,
-    "min_s_kabu_yen": 6040,
-    "unit_lot_yen": 604000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 6080.0,
+    "min_s_kabu_yen": 6080,
+    "unit_lot_yen": 608000,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 1.24,
-    "raw_annual_return_pct": 2.61,
-    "capped_annual_return_pct": 2.61,
-    "geometric_growth_pct": -3.61,
-    "annual_volatility_pct": 35.28,
+    "dividend_yield_pct": 1.23,
+    "raw_annual_return_pct": 2.96,
+    "capped_annual_return_pct": 2.96,
+    "geometric_growth_pct": -3.26,
+    "annual_volatility_pct": 35.27,
     "max_drawdown_pct": -50.8,
     "monthly_var_95_pct": -12.01,
-    "sharpe_ratio": -0.1,
-    "quant_score": 22.3,
+    "sharpe_ratio": -0.09,
+    "quant_score": 22.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 966400,
+        "nisa_required_capital_yen": 972800,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 1214040
+        "specific_required_capital_yen": 1222080
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 4832000,
+        "nisa_required_capital_yen": 4864000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 6064160
+        "specific_required_capital_yen": 6104320
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 9664000,
+        "nisa_required_capital_yen": 9728000,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 12128320
+        "specific_required_capital_yen": 12208640
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 28992000,
+        "nisa_required_capital_yen": 29184000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 36384960
+        "specific_required_capital_yen": 36625920
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 48320000,
+        "nisa_required_capital_yen": 48640000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 60641600
+        "specific_required_capital_yen": 61043200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118474,
-        "upper_90_yen": 163503,
-        "lower_10_yen": 86668
+        "median_yen": 118690,
+        "upper_90_yen": 163814,
+        "lower_10_yen": 86820
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 234175,
-        "upper_90_yen": 366031,
-        "lower_10_yen": 152951
+        "median_yen": 234997,
+        "upper_90_yen": 367404,
+        "lower_10_yen": 153448
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 347170,
-        "upper_90_yen": 598202,
-        "lower_10_yen": 208037
+        "median_yen": 348967,
+        "upper_90_yen": 601578,
+        "lower_10_yen": 209009
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 457521,
-        "upper_90_yen": 856500,
-        "lower_10_yen": 255238
+        "median_yen": 460647,
+        "upper_90_yen": 862984,
+        "lower_10_yen": 256780
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 565290,
-        "upper_90_yen": 1138866,
-        "lower_10_yen": 296408
+        "median_yen": 570085,
+        "upper_90_yen": 1149714,
+        "lower_10_yen": 298588
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 670538,
-        "upper_90_yen": 1443889,
-        "lower_10_yen": 332751
+        "median_yen": 677324,
+        "upper_90_yen": 1460497,
+        "lower_10_yen": 335621
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 773323,
-        "upper_90_yen": 1770506,
-        "lower_10_yen": 365118
+        "median_yen": 782409,
+        "upper_90_yen": 1794408,
+        "lower_10_yen": 368714
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 873704,
-        "upper_90_yen": 2117869,
-        "lower_10_yen": 394142
+        "median_yen": 885384,
+        "upper_90_yen": 2150730,
+        "lower_10_yen": 398489
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 971735,
-        "upper_90_yen": 2485273,
-        "lower_10_yen": 420312
+        "median_yen": 986290,
+        "upper_90_yen": 2528885,
+        "lower_10_yen": 425428
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1067473,
-        "upper_90_yen": 2872109,
-        "lower_10_yen": 444017
+        "median_yen": 1085169,
+        "upper_90_yen": 2928387,
+        "lower_10_yen": 449912
       }
     ]
   },
   "seo": {
     "seo_title": "多木化学(4025)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "多木化学(4025)を1株(6,040円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "多木化学(4025)を1株(6,080円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,040円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.28%、幾何成長率は-3.61%",
-      "新NISAで月1万円の配当金を得るには1,600株（約9,664,000円）が必要"
+      "最小6,080円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.27%、幾何成長率は-3.26%",
+      "新NISAで月1万円の配当金を得るには1,600株（約9,728,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "多木化学は単元未満株（S株・かぶミニ等）を利用することで1株（約6,040円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,067,473円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.24%）です。月次95%VaR（最大想定損失率）は-12.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "多木化学は単元未満株（S株・かぶミニ等）を利用することで1株（約6,080円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,085,169円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.23%）です。月次95%VaR（最大想定損失率）は-12.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "多木化学は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,040円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,080円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約9,664,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約9,728,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 6040.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 6080.0
   }
 }

@@ -3,20 +3,20 @@
     "code": "6087",
     "name": "アビスト",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 3360.0,
     "min_s_kabu_yen": 3360,
     "unit_lot_yen": 336000,
     "dps_yen": 102.0,
     "dividend_yield_pct": 3.04,
-    "raw_annual_return_pct": 6.65,
-    "capped_annual_return_pct": 6.65,
-    "geometric_growth_pct": 5.74,
+    "raw_annual_return_pct": 6.5,
+    "capped_annual_return_pct": 6.5,
+    "geometric_growth_pct": 5.6,
     "annual_volatility_pct": 13.43,
     "max_drawdown_pct": -16.61,
     "monthly_var_95_pct": -5.93,
-    "sharpe_ratio": 0.58,
-    "quant_score": 73.8,
+    "sharpe_ratio": 0.57,
+    "quant_score": 73.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125885,
-        "upper_90_yen": 142318,
-        "lower_10_yen": 111501
+        "median_yen": 125787,
+        "upper_90_yen": 142201,
+        "lower_10_yen": 111420
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263320,
-        "upper_90_yen": 312454,
-        "lower_10_yen": 222567
+        "median_yen": 262922,
+        "upper_90_yen": 311954,
+        "lower_10_yen": 222249
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 413368,
-        "upper_90_yen": 509886,
-        "lower_10_yen": 336630
+        "median_yen": 412429,
+        "upper_90_yen": 508659,
+        "lower_10_yen": 335910
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 577184,
-        "upper_90_yen": 736392,
-        "lower_10_yen": 455127
+        "median_yen": 575424,
+        "upper_90_yen": 734010,
+        "lower_10_yen": 453824
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 756032,
-        "upper_90_yen": 994524,
-        "lower_10_yen": 579059
+        "median_yen": 753124,
+        "upper_90_yen": 990460,
+        "lower_10_yen": 576973
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 951291,
-        "upper_90_yen": 1287369,
-        "lower_10_yen": 709266
+        "median_yen": 946855,
+        "upper_90_yen": 1280982,
+        "lower_10_yen": 706175
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1164468,
-        "upper_90_yen": 1618488,
-        "lower_10_yen": 846524
+        "median_yen": 1158065,
+        "upper_90_yen": 1609007,
+        "lower_10_yen": 842182
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1397206,
-        "upper_90_yen": 1991911,
-        "lower_10_yen": 991591
+        "median_yen": 1388329,
+        "upper_90_yen": 1978415,
+        "lower_10_yen": 985725
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1651301,
-        "upper_90_yen": 2412166,
-        "lower_10_yen": 1145233
+        "median_yen": 1639368,
+        "upper_90_yen": 2393559,
+        "lower_10_yen": 1137539
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1928712,
-        "upper_90_yen": 2884306,
-        "lower_10_yen": 1308239
+        "median_yen": 1913054,
+        "upper_90_yen": 2859295,
+        "lower_10_yen": 1298379
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "アビスト(6087)を1株(3,360円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,360円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは13.43%、幾何成長率は5.74%",
+      "過去5年の年率ボラティリティは13.43%、幾何成長率は5.6%",
       "新NISAで月1万円の配当金を得るには1,177株（約3,954,720円）が必要"
     ],
-    "accumulation_strategy_analysis": "アビストは単元未満株（S株・かぶミニ等）を利用することで1株（約3,360円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,928,712円となっています。",
+    "accumulation_strategy_analysis": "アビストは単元未満株（S株・かぶミニ等）を利用することで1株（約3,360円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,913,054円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり102.0円（利回り3.04%）です。月次95%VaR（最大想定損失率）は-5.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 3360.0
   }
 }

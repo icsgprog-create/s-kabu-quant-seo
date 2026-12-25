@@ -3,152 +3,152 @@
     "code": "141A",
     "name": "トライアルホールディングス",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3740.0,
-    "min_s_kabu_yen": 3740,
-    "unit_lot_yen": 374000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3660.0,
+    "min_s_kabu_yen": 3660,
+    "unit_lot_yen": 366000,
     "dps_yen": 17.0,
-    "dividend_yield_pct": 0.45,
-    "raw_annual_return_pct": 19.98,
-    "capped_annual_return_pct": 19.98,
-    "geometric_growth_pct": 4.22,
-    "annual_volatility_pct": 56.14,
+    "dividend_yield_pct": 0.46,
+    "raw_annual_return_pct": 19.17,
+    "capped_annual_return_pct": 19.17,
+    "geometric_growth_pct": 3.42,
+    "annual_volatility_pct": 56.12,
     "max_drawdown_pct": -49.41,
-    "monthly_var_95_pct": -24.59,
-    "sharpe_ratio": 0.07,
-    "quant_score": 10.3,
+    "monthly_var_95_pct": -24.58,
+    "sharpe_ratio": 0.05,
+    "quant_score": 10.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 706,
-        "nisa_required_capital_yen": 2640440,
+        "nisa_required_capital_yen": 2583960,
         "specific_required_shares": 886,
-        "specific_required_capital_yen": 3313640
+        "specific_required_capital_yen": 3242760
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 13202200,
+        "nisa_required_capital_yen": 12919800,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 16568200
+        "specific_required_capital_yen": 16213800
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 7059,
-        "nisa_required_capital_yen": 26400660,
+        "nisa_required_capital_yen": 25835940,
         "specific_required_shares": 8859,
-        "specific_required_capital_yen": 33132660
+        "specific_required_capital_yen": 32423940
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 21177,
-        "nisa_required_capital_yen": 79201980,
+        "nisa_required_capital_yen": 77507820,
         "specific_required_shares": 26576,
-        "specific_required_capital_yen": 99394240
+        "specific_required_capital_yen": 97268160
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 35295,
-        "nisa_required_capital_yen": 132003300,
+        "nisa_required_capital_yen": 129179700,
         "specific_required_shares": 44293,
-        "specific_required_capital_yen": 165655820
+        "specific_required_capital_yen": 162112380
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123088,
-        "upper_90_yen": 207050,
-        "lower_10_yen": 74951
+        "median_yen": 122559,
+        "upper_90_yen": 206040,
+        "lower_10_yen": 74671
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252067,
-        "upper_90_yen": 522408,
-        "lower_10_yen": 128076
+        "median_yen": 249973,
+        "upper_90_yen": 517386,
+        "lower_10_yen": 127182
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 387218,
-        "upper_90_yen": 948491,
-        "lower_10_yen": 171127
+        "median_yen": 382433,
+        "upper_90_yen": 934706,
+        "lower_10_yen": 169404
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 528837,
-        "upper_90_yen": 1497634,
-        "lower_10_yen": 207760
+        "median_yen": 520139,
+        "upper_90_yen": 1468284,
+        "lower_10_yen": 205051
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 677233,
-        "upper_90_yen": 2186005,
-        "lower_10_yen": 239826
+        "median_yen": 663299,
+        "upper_90_yen": 2131835,
+        "lower_10_yen": 236011
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 832730,
-        "upper_90_yen": 3032766,
-        "lower_10_yen": 268436
+        "median_yen": 812130,
+        "upper_90_yen": 2941589,
+        "lower_10_yen": 263419
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 995669,
-        "upper_90_yen": 4059957,
-        "lower_10_yen": 294325
+        "median_yen": 966855,
+        "upper_90_yen": 3916101,
+        "lower_10_yen": 288025
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1166405,
-        "upper_90_yen": 5292615,
-        "lower_10_yen": 318007
+        "median_yen": 1127709,
+        "upper_90_yen": 5076274,
+        "lower_10_yen": 310358
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1345312,
-        "upper_90_yen": 6758988,
-        "lower_10_yen": 339862
+        "median_yen": 1294933,
+        "upper_90_yen": 6445482,
+        "lower_10_yen": 330808
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1532780,
-        "upper_90_yen": 8490820,
-        "lower_10_yen": 360178
+        "median_yen": 1468781,
+        "upper_90_yen": 8049752,
+        "lower_10_yen": 349668
       }
     ]
   },
   "seo": {
     "seo_title": "トライアルホールディングス(141A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トライアルホールディングス(141A)を1株(3,740円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トライアルホールディングス(141A)を1株(3,660円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,740円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは56.14%、幾何成長率は4.22%",
-      "新NISAで月1万円の配当金を得るには7,059株（約26,400,660円）が必要"
+      "最小3,660円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは56.12%、幾何成長率は3.42%",
+      "新NISAで月1万円の配当金を得るには7,059株（約25,835,940円）が必要"
     ],
-    "accumulation_strategy_analysis": "トライアルホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約3,740円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,532,780円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り0.45%）です。月次95%VaR（最大想定損失率）は-24.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トライアルホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約3,660円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,468,781円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り0.46%）です。月次95%VaR（最大想定損失率）は-24.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トライアルホールディングスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,740円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,660円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約26,400,660円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、7,059株（元本目安：約25,835,940円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3740.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3660.0
   }
 }

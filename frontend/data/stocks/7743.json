@@ -3,20 +3,20 @@
     "code": "7743",
     "name": "シード",
     "sector": "精密機器",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 787.0,
     "min_s_kabu_yen": 787,
     "unit_lot_yen": 78700,
     "dps_yen": 15.0,
     "dividend_yield_pct": 1.91,
-    "raw_annual_return_pct": 9.49,
-    "capped_annual_return_pct": 9.49,
-    "geometric_growth_pct": 4.68,
+    "raw_annual_return_pct": 9.87,
+    "capped_annual_return_pct": 9.87,
+    "geometric_growth_pct": 5.06,
     "annual_volatility_pct": 31.02,
     "max_drawdown_pct": -49.85,
     "monthly_var_95_pct": -11.09,
-    "sharpe_ratio": 0.18,
-    "quant_score": 38.7,
+    "sharpe_ratio": 0.19,
+    "quant_score": 39.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124382,
-        "upper_90_yen": 165382,
-        "lower_10_yen": 94233
+        "median_yen": 124637,
+        "upper_90_yen": 165739,
+        "lower_10_yen": 94416
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257233,
-        "upper_90_yen": 382958,
-        "lower_10_yen": 175527
+        "median_yen": 258260,
+        "upper_90_yen": 384594,
+        "lower_10_yen": 176176
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 399132,
-        "upper_90_yen": 650461,
-        "lower_10_yen": 250895
+        "median_yen": 401518,
+        "upper_90_yen": 654679,
+        "lower_10_yen": 252261
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 550693,
-        "upper_90_yen": 970830,
-        "lower_10_yen": 322662
+        "median_yen": 555105,
+        "upper_90_yen": 979353,
+        "lower_10_yen": 324983
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 712574,
-        "upper_90_yen": 1348653,
-        "lower_10_yen": 392072
+        "median_yen": 719766,
+        "upper_90_yen": 1363689,
+        "lower_10_yen": 395579
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 885480,
-        "upper_90_yen": 1789599,
-        "lower_10_yen": 459912
+        "median_yen": 896299,
+        "upper_90_yen": 1813921,
+        "lower_10_yen": 464838
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1070159,
-        "upper_90_yen": 2300267,
-        "lower_10_yen": 526734
+        "median_yen": 1085561,
+        "upper_90_yen": 2337297,
+        "lower_10_yen": 533313
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1267415,
-        "upper_90_yen": 2888148,
-        "lower_10_yen": 592949
+        "median_yen": 1288469,
+        "upper_90_yen": 2942070,
+        "lower_10_yen": 601420
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1478103,
-        "upper_90_yen": 3561662,
-        "lower_10_yen": 658881
+        "median_yen": 1506007,
+        "upper_90_yen": 3637536,
+        "lower_10_yen": 669491
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1703138,
-        "upper_90_yen": 4330203,
-        "lower_10_yen": 724796
+        "median_yen": 1739230,
+        "upper_90_yen": 4434104,
+        "lower_10_yen": 737798
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "シード(7743)を1株(787円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小787円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.02%、幾何成長率は4.68%",
+      "過去5年の年率ボラティリティは31.02%、幾何成長率は5.06%",
       "新NISAで月1万円の配当金を得るには8,000株（約6,296,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "シードは単元未満株（S株・かぶミニ等）を利用することで1株（約787円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,703,138円となっています。",
+    "accumulation_strategy_analysis": "シードは単元未満株（S株・かぶミニ等）を利用することで1株（約787円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,739,230円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り1.91%）です。月次95%VaR（最大想定損失率）は-11.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 787.0
   }
 }

@@ -3,152 +3,153 @@
     "code": "3173",
     "name": "Ｃｏｍｉｎｉｘ",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1531.0,
-    "min_s_kabu_yen": 1531,
-    "unit_lot_yen": 153100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1508.0,
+    "min_s_kabu_yen": 1508,
+    "unit_lot_yen": 150800,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 3.27,
-    "raw_annual_return_pct": 19.03,
-    "capped_annual_return_pct": 19.03,
-    "geometric_growth_pct": 16.52,
-    "annual_volatility_pct": 22.41,
+    "dividend_yield_pct": 3.32,
+    "raw_annual_return_pct": 18.64,
+    "capped_annual_return_pct": 18.64,
+    "geometric_growth_pct": 16.13,
+    "annual_volatility_pct": 22.42,
     "max_drawdown_pct": -16.47,
     "monthly_var_95_pct": -6.32,
-    "sharpe_ratio": 0.84,
+    "sharpe_ratio": 0.82,
     "quant_score": 74.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 367440,
+        "nisa_required_capital_yen": 361920,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 462362
+        "specific_required_capital_yen": 455416
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1837200,
+        "nisa_required_capital_yen": 1809600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 2305686
+        "specific_required_capital_yen": 2271048
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 3674400,
+        "nisa_required_capital_yen": 3619200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 4611372
+        "specific_required_capital_yen": 4542096
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 11023200,
+        "nisa_required_capital_yen": 10857600,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 13834116
+        "specific_required_capital_yen": 13626288
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 18372000,
+        "nisa_required_capital_yen": 18096000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 23056860
+        "specific_required_capital_yen": 22710480
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133791,
-        "upper_90_yen": 164632,
-        "lower_10_yen": 109138
+        "median_yen": 133538,
+        "upper_90_yen": 164328,
+        "lower_10_yen": 108928
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 296851,
-        "upper_90_yen": 397770,
-        "lower_10_yen": 223313
+        "median_yen": 295738,
+        "upper_90_yen": 396270,
+        "lower_10_yen": 222484
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 495584,
-        "upper_90_yen": 712260,
-        "lower_10_yen": 348981
+        "median_yen": 492754,
+        "upper_90_yen": 708103,
+        "lower_10_yen": 347043
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 737795,
-        "upper_90_yen": 1128552,
-        "lower_10_yen": 489974
+        "median_yen": 732058,
+        "upper_90_yen": 1119499,
+        "lower_10_yen": 486310
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1032994,
-        "upper_90_yen": 1673529,
-        "lower_10_yen": 649935
+        "median_yen": 1022728,
+        "upper_90_yen": 1656263,
+        "lower_10_yen": 643773
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1392774,
-        "upper_90_yen": 2381617,
-        "lower_10_yen": 832797
+        "median_yen": 1375787,
+        "upper_90_yen": 2351338,
+        "lower_10_yen": 823163
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1831265,
-        "upper_90_yen": 3296536,
-        "lower_10_yen": 1043005
+        "median_yen": 1804628,
+        "upper_90_yen": 3246429,
+        "lower_10_yen": 1028676
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2365684,
-        "upper_90_yen": 4473610,
-        "lower_10_yen": 1285699
+        "median_yen": 2325518,
+        "upper_90_yen": 4394124,
+        "lower_10_yen": 1265139
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3017020,
-        "upper_90_yen": 5982693,
-        "lower_10_yen": 1566878
+        "median_yen": 2958213,
+        "upper_90_yen": 5860595,
+        "lower_10_yen": 1538164
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3810849,
-        "upper_90_yen": 7911861,
-        "lower_10_yen": 1893588
+        "median_yen": 3726712,
+        "upper_90_yen": 7728984,
+        "lower_10_yen": 1854316
       }
     ]
   },
   "seo": {
-    "seo_title": "Ｃｏｍｉｎｉｘ(3173)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "Ｃｏｍｉｎｉｘ(3173)を1株(1,531円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "3173",
+    "seo_title": "Ｃｏｍｉｎｉｘ(3173)の成長率16.13%・新NISA積立と配当指標",
+    "meta_description": "Ｃｏｍｉｎｉｘ(3173)の単元未満株(S株)投資データ。幾何平均成長率16.13%、配当利回り3.32%、10年積立中央値約373万円のシミュレーションを解説。",
     "summary_points": [
-      "最小1,531円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.41%、幾何成長率は16.52%",
-      "新NISAで月1万円の配当金を得るには2,400株（約3,674,400円）が必要"
+      "幾何平均成長率16.13%と高い長期成長実績",
+      "1株1,508円から取引可能で少額積立に適応",
+      "10年積立シミュレーション資産中央値は3,726,712円"
     ],
-    "accumulation_strategy_analysis": "Ｃｏｍｉｎｉｘは単元未満株（S株・かぶミニ等）を利用することで1株（約1,531円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,810,849円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.27%）です。月次95%VaR（最大想定損失率）は-6.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "Ｃｏｍｉｎｉｘ(3173)は最低投資額1,508円から1株投資が可能です。幾何平均成長率が16.13%と対象銘柄中最上位の成長性を示しています。月1万円を10年積み立てた場合、投資元本約361.9万円に対し約2,400株を取得、資産評価額の中央値は3,726,712円に達します。切削工具や耐摩工具の商社機能を生かした収益拡大が成長指標に表れています。",
+    "dividend_and_risk_commentary": "年間配当金は50.0円、配当利回りは3.32%です。年率ボラティリティは22.42%、月次VaR(95%)は-6.32%と、高い成長率に対して価格変動リスクは中程度に抑えられています。製造業全般の設備稼働率に業績が左右される点に留意が必要です。",
     "faqs": [
       {
-        "question": "Ｃｏｍｉｎｉｘは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,531円から購入可能です。"
+        "question": "Ｃｏｍｉｎｉｘの成長率とボラティリティは？",
+        "answer": "幾何平均成長率は16.13%、年率ボラティリティは22.42%となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約3,674,400円）が必要です。"
+        "question": "少額から積み立てる場合の単元未満株価格は？",
+        "answer": "1株あたり1,508円前後で購入できます。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1531.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1508.0
   }
 }

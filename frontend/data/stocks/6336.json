@@ -3,152 +3,152 @@
     "code": "6336",
     "name": "石井表記",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1210.0,
-    "min_s_kabu_yen": 1210,
-    "unit_lot_yen": 121000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1194.0,
+    "min_s_kabu_yen": 1194,
+    "unit_lot_yen": 119400,
     "dps_yen": 28.0,
-    "dividend_yield_pct": 2.31,
-    "raw_annual_return_pct": 9.04,
-    "capped_annual_return_pct": 9.04,
-    "geometric_growth_pct": -0.21,
+    "dividend_yield_pct": 2.35,
+    "raw_annual_return_pct": 8.43,
+    "capped_annual_return_pct": 8.43,
+    "geometric_growth_pct": -0.82,
     "annual_volatility_pct": 43.01,
     "max_drawdown_pct": -51.87,
     "monthly_var_95_pct": -17.25,
-    "sharpe_ratio": 0.03,
+    "sharpe_ratio": 0.01,
     "quant_score": 26.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 429,
-        "nisa_required_capital_yen": 519090,
+        "nisa_required_capital_yen": 512226,
         "specific_required_shares": 538,
-        "specific_required_capital_yen": 650980
+        "specific_required_capital_yen": 642372
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2143,
-        "nisa_required_capital_yen": 2593030,
+        "nisa_required_capital_yen": 2558742,
         "specific_required_shares": 2690,
-        "specific_required_capital_yen": 3254900
+        "specific_required_capital_yen": 3211860
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 5186060,
+        "nisa_required_capital_yen": 5117484,
         "specific_required_shares": 5379,
-        "specific_required_capital_yen": 6508590
+        "specific_required_capital_yen": 6422526
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12858,
-        "nisa_required_capital_yen": 15558180,
+        "nisa_required_capital_yen": 15352452,
         "specific_required_shares": 16135,
-        "specific_required_capital_yen": 19523350
+        "specific_required_capital_yen": 19265190
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 21429,
-        "nisa_required_capital_yen": 25929090,
+        "nisa_required_capital_yen": 25586226,
         "specific_required_shares": 26892,
-        "specific_required_capital_yen": 32539320
+        "specific_required_capital_yen": 32109048
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121376,
-        "upper_90_yen": 180260,
-        "lower_10_yen": 82890
+        "median_yen": 120996,
+        "upper_90_yen": 179657,
+        "lower_10_yen": 82648
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245331,
-        "upper_90_yen": 425872,
-        "lower_10_yen": 145707
+        "median_yen": 243851,
+        "upper_90_yen": 423056,
+        "lower_10_yen": 144916
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371919,
-        "upper_90_yen": 730733,
-        "lower_10_yen": 198401
+        "median_yen": 368593,
+        "upper_90_yen": 723434,
+        "lower_10_yen": 196849
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 501196,
-        "upper_90_yen": 1095626,
-        "lower_10_yen": 244284
+        "median_yen": 495252,
+        "upper_90_yen": 1080894,
+        "lower_10_yen": 241808
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 633219,
-        "upper_90_yen": 1523157,
-        "lower_10_yen": 285109
+        "median_yen": 623856,
+        "upper_90_yen": 1497303,
+        "lower_10_yen": 281581
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 768047,
-        "upper_90_yen": 2016868,
-        "lower_10_yen": 321971
+        "median_yen": 754436,
+        "upper_90_yen": 1975402,
+        "lower_10_yen": 317286
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 905739,
-        "upper_90_yen": 2580944,
-        "lower_10_yen": 355614
+        "median_yen": 887022,
+        "upper_90_yen": 2518495,
+        "lower_10_yen": 349686
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1046355,
-        "upper_90_yen": 3220086,
-        "lower_10_yen": 386577
+        "median_yen": 1021645,
+        "upper_90_yen": 3130317,
+        "lower_10_yen": 379332
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1189959,
-        "upper_90_yen": 3939454,
-        "lower_10_yen": 415265
+        "median_yen": 1158336,
+        "upper_90_yen": 3814968,
+        "lower_10_yen": 406642
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1336614,
-        "upper_90_yen": 4744640,
-        "lower_10_yen": 441994
+        "median_yen": 1297126,
+        "upper_90_yen": 4576883,
+        "lower_10_yen": 431941
       }
     ]
   },
   "seo": {
     "seo_title": "石井表記(6336)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "石井表記(6336)を1株(1,210円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "石井表記(6336)を1株(1,194円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,210円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは43.01%、幾何成長率は-0.21%",
-      "新NISAで月1万円の配当金を得るには4,286株（約5,186,060円）が必要"
+      "最小1,194円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは43.01%、幾何成長率は-0.82%",
+      "新NISAで月1万円の配当金を得るには4,286株（約5,117,484円）が必要"
     ],
-    "accumulation_strategy_analysis": "石井表記は単元未満株（S株・かぶミニ等）を利用することで1株（約1,210円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,336,614円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り2.31%）です。月次95%VaR（最大想定損失率）は-17.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "石井表記は単元未満株（S株・かぶミニ等）を利用することで1株（約1,194円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,297,126円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り2.35%）です。月次95%VaR（最大想定損失率）は-17.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "石井表記は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,210円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,194円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約5,186,060円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,286株（元本目安：約5,117,484円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1210.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1194.0
   }
 }

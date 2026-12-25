@@ -3,152 +3,152 @@
     "code": "7599",
     "name": "ＩＤＯＭ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 931.0,
-    "min_s_kabu_yen": 931,
-    "unit_lot_yen": 93100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 930.0,
+    "min_s_kabu_yen": 930,
+    "unit_lot_yen": 93000,
     "dps_yen": 35.71,
     "dividend_yield_pct": 3.84,
-    "raw_annual_return_pct": 9.3,
-    "capped_annual_return_pct": 9.3,
-    "geometric_growth_pct": 0.75,
+    "raw_annual_return_pct": 9.34,
+    "capped_annual_return_pct": 9.34,
+    "geometric_growth_pct": 0.79,
     "annual_volatility_pct": 41.36,
     "max_drawdown_pct": -41.86,
     "monthly_var_95_pct": -17.09,
     "sharpe_ratio": 0.09,
-    "quant_score": 41.5,
+    "quant_score": 41.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 337,
-        "nisa_required_capital_yen": 313747,
+        "nisa_required_capital_yen": 313410,
         "specific_required_shares": 422,
-        "specific_required_capital_yen": 392882
+        "specific_required_capital_yen": 392460
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1681,
-        "nisa_required_capital_yen": 1565011,
+        "nisa_required_capital_yen": 1563330,
         "specific_required_shares": 2109,
-        "specific_required_capital_yen": 1963479
+        "specific_required_capital_yen": 1961370
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3361,
-        "nisa_required_capital_yen": 3129091,
+        "nisa_required_capital_yen": 3125730,
         "specific_required_shares": 4218,
-        "specific_required_capital_yen": 3926958
+        "specific_required_capital_yen": 3922740
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10082,
-        "nisa_required_capital_yen": 9386342,
+        "nisa_required_capital_yen": 9376260,
         "specific_required_shares": 12652,
-        "specific_required_capital_yen": 11779012
+        "specific_required_capital_yen": 11766360
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16803,
-        "nisa_required_capital_yen": 15643593,
+        "nisa_required_capital_yen": 15626790,
         "specific_required_shares": 21086,
-        "specific_required_capital_yen": 19631066
+        "specific_required_capital_yen": 19609980
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123028,
-        "upper_90_yen": 180051,
-        "lower_10_yen": 85166
+        "median_yen": 123055,
+        "upper_90_yen": 180093,
+        "lower_10_yen": 85184
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251827,
-        "upper_90_yen": 428727,
-        "lower_10_yen": 152133
+        "median_yen": 251935,
+        "upper_90_yen": 428926,
+        "lower_10_yen": 152192
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386668,
-        "upper_90_yen": 742763,
-        "lower_10_yen": 210165
+        "median_yen": 386915,
+        "upper_90_yen": 743286,
+        "lower_10_yen": 210284
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 527835,
-        "upper_90_yen": 1125725,
-        "lower_10_yen": 262287
+        "median_yen": 528285,
+        "upper_90_yen": 1126798,
+        "lower_10_yen": 262481
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 675625,
-        "upper_90_yen": 1583266,
-        "lower_10_yen": 310085
+        "median_yen": 676347,
+        "upper_90_yen": 1585181,
+        "lower_10_yen": 310368
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 830347,
-        "upper_90_yen": 2122348,
-        "lower_10_yen": 354539
+        "median_yen": 831417,
+        "upper_90_yen": 2125474,
+        "lower_10_yen": 354921
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 992327,
-        "upper_90_yen": 2751014,
-        "lower_10_yen": 396311
+        "median_yen": 993827,
+        "upper_90_yen": 2755807,
+        "lower_10_yen": 396805
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1161906,
-        "upper_90_yen": 3478323,
-        "lower_10_yen": 435881
+        "median_yen": 1163925,
+        "upper_90_yen": 3485339,
+        "lower_10_yen": 436496
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1339440,
-        "upper_90_yen": 4314358,
-        "lower_10_yen": 473606
+        "median_yen": 1342075,
+        "upper_90_yen": 4324269,
+        "lower_10_yen": 474352
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1525303,
-        "upper_90_yen": 5270265,
-        "lower_10_yen": 509767
+        "median_yen": 1528658,
+        "upper_90_yen": 5283873,
+        "lower_10_yen": 510653
       }
     ]
   },
   "seo": {
     "seo_title": "ＩＤＯＭ(7599)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＩＤＯＭ(7599)を1株(931円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＩＤＯＭ(7599)を1株(930円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小931円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.36%、幾何成長率は0.75%",
-      "新NISAで月1万円の配当金を得るには3,361株（約3,129,091円）が必要"
+      "最小930円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.36%、幾何成長率は0.79%",
+      "新NISAで月1万円の配当金を得るには3,361株（約3,125,730円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＩＤＯＭは単元未満株（S株・かぶミニ等）を利用することで1株（約931円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,525,303円となっています。",
+    "accumulation_strategy_analysis": "ＩＤＯＭは単元未満株（S株・かぶミニ等）を利用することで1株（約930円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,528,658円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.71円（利回り3.84%）です。月次95%VaR（最大想定損失率）は-17.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＩＤＯＭは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約931円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約930円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,361株（元本目安：約3,129,091円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,361株（元本目安：約3,125,730円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 931.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 930.0
   }
 }

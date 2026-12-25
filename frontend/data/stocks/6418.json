@@ -3,152 +3,152 @@
     "code": "6418",
     "name": "日本金銭機械",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1663.0,
-    "min_s_kabu_yen": 1663,
-    "unit_lot_yen": 166300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1625.0,
+    "min_s_kabu_yen": 1625,
+    "unit_lot_yen": 162500,
     "dps_yen": 43.0,
-    "dividend_yield_pct": 2.59,
-    "raw_annual_return_pct": 20.98,
+    "dividend_yield_pct": 2.65,
+    "raw_annual_return_pct": 20.78,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 13.73,
-    "annual_volatility_pct": 35.42,
+    "geometric_growth_pct": 13.72,
+    "annual_volatility_pct": 35.43,
     "max_drawdown_pct": -51.22,
     "monthly_var_95_pct": -13.31,
     "sharpe_ratio": 0.43,
-    "quant_score": 46.1,
+    "quant_score": 46.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 465640,
+        "nisa_required_capital_yen": 455000,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 583713
+        "specific_required_capital_yen": 570375
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1396,
-        "nisa_required_capital_yen": 2321548,
+        "nisa_required_capital_yen": 2268500,
         "specific_required_shares": 1752,
-        "specific_required_capital_yen": 2913576
+        "specific_required_capital_yen": 2847000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 4641433,
+        "nisa_required_capital_yen": 4535375,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 5825489
+        "specific_required_capital_yen": 5692375
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8373,
-        "nisa_required_capital_yen": 13924299,
+        "nisa_required_capital_yen": 13606125,
         "specific_required_shares": 10507,
-        "specific_required_capital_yen": 17473141
+        "specific_required_capital_yen": 17073875
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13954,
-        "nisa_required_capital_yen": 23205502,
+        "nisa_required_capital_yen": 22675250,
         "specific_required_shares": 17511,
-        "specific_required_capital_yen": 29120793
+        "specific_required_capital_yen": 28455375
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131231,
-        "upper_90_yen": 182273,
-        "lower_10_yen": 95381
+        "median_yen": 131273,
+        "upper_90_yen": 182351,
+        "lower_10_yen": 95400
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 285717,
-        "upper_90_yen": 454063,
-        "lower_10_yen": 183436
+        "median_yen": 285895,
+        "upper_90_yen": 454430,
+        "lower_10_yen": 183518
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 467578,
-        "upper_90_yen": 829632,
-        "lower_10_yen": 271647
+        "median_yen": 468019,
+        "upper_90_yen": 830627,
+        "lower_10_yen": 271837
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 681665,
-        "upper_90_yen": 1333380,
-        "lower_10_yen": 362741
+        "median_yen": 682539,
+        "upper_90_yen": 1335523,
+        "lower_10_yen": 363092
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 933689,
-        "upper_90_yen": 1997334,
-        "lower_10_yen": 458494
+        "median_yen": 935215,
+        "upper_90_yen": 2001391,
+        "lower_10_yen": 459064
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1230372,
-        "upper_90_yen": 2862096,
-        "lower_10_yen": 560359
+        "median_yen": 1232835,
+        "upper_90_yen": 2869163,
+        "lower_10_yen": 561217
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1579628,
-        "upper_90_yen": 3978557,
-        "lower_10_yen": 669686
+        "median_yen": 1583392,
+        "upper_90_yen": 3990176,
+        "lower_10_yen": 670913
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1990773,
-        "upper_90_yen": 5410179,
-        "lower_10_yen": 787828
+        "median_yen": 1996303,
+        "upper_90_yen": 5428486,
+        "lower_10_yen": 789519
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2474774,
-        "upper_90_yen": 7235860,
-        "lower_10_yen": 916204
+        "median_yen": 2482659,
+        "upper_90_yen": 7263781,
+        "lower_10_yen": 918469
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3044542,
-        "upper_90_yen": 9553480,
-        "lower_10_yen": 1056339
+        "median_yen": 3055524,
+        "upper_90_yen": 9594981,
+        "lower_10_yen": 1059306
       }
     ]
   },
   "seo": {
     "seo_title": "日本金銭機械(6418)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本金銭機械(6418)を1株(1,663円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本金銭機械(6418)を1株(1,625円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,663円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.42%、幾何成長率は13.73%",
-      "新NISAで月1万円の配当金を得るには2,791株（約4,641,433円）が必要"
+      "最小1,625円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.43%、幾何成長率は13.72%",
+      "新NISAで月1万円の配当金を得るには2,791株（約4,535,375円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本金銭機械は単元未満株（S株・かぶミニ等）を利用することで1株（約1,663円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,044,542円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り2.59%）です。月次95%VaR（最大想定損失率）は-13.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本金銭機械は単元未満株（S株・かぶミニ等）を利用することで1株（約1,625円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,055,524円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り2.65%）です。月次95%VaR（最大想定損失率）は-13.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本金銭機械は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,663円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,625円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約4,641,433円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約4,535,375円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1663.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1625.0
   }
 }

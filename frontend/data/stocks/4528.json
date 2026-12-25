@@ -3,152 +3,152 @@
     "code": "4528",
     "name": "小野薬品工業",
     "sector": "医薬品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2378.5,
-    "min_s_kabu_yen": 2379,
-    "unit_lot_yen": 237850,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2402.0,
+    "min_s_kabu_yen": 2402,
+    "unit_lot_yen": 240200,
     "dps_yen": 80.0,
-    "dividend_yield_pct": 3.36,
-    "raw_annual_return_pct": -0.09,
-    "capped_annual_return_pct": -0.09,
-    "geometric_growth_pct": -3.14,
-    "annual_volatility_pct": 24.69,
+    "dividend_yield_pct": 3.33,
+    "raw_annual_return_pct": 0.14,
+    "capped_annual_return_pct": 0.14,
+    "geometric_growth_pct": -2.91,
+    "annual_volatility_pct": 24.7,
     "max_drawdown_pct": -58.53,
-    "monthly_var_95_pct": -11.07,
-    "sharpe_ratio": -0.03,
+    "monthly_var_95_pct": -11.15,
+    "sharpe_ratio": -0.02,
     "quant_score": 51.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 356775,
+        "nisa_required_capital_yen": 360300,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 449536
+        "specific_required_capital_yen": 453978
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 1783875,
+        "nisa_required_capital_yen": 1801500,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 2240547
+        "specific_required_capital_yen": 2262684
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 3567750,
+        "nisa_required_capital_yen": 3603000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 4478716
+        "specific_required_capital_yen": 4522966
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 10703250,
+        "nisa_required_capital_yen": 10809000,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 13433768
+        "specific_required_capital_yen": 13566496
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 17838750,
+        "nisa_required_capital_yen": 18015000,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 22388820
+        "specific_required_capital_yen": 22610026
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120144,
-        "upper_90_yen": 150462,
-        "lower_10_yen": 96384
+        "median_yen": 120277,
+        "upper_90_yen": 150639,
+        "lower_10_yen": 96483
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 240556,
-        "upper_90_yen": 328643,
-        "lower_10_yen": 177867
+        "median_yen": 241066,
+        "upper_90_yen": 329393,
+        "lower_10_yen": 178215
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 361235,
-        "upper_90_yen": 528432,
-        "lower_10_yen": 250821
+        "median_yen": 362369,
+        "upper_90_yen": 530234,
+        "lower_10_yen": 251540
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 482183,
-        "upper_90_yen": 747794,
-        "lower_10_yen": 317546
+        "median_yen": 484189,
+        "upper_90_yen": 751201,
+        "lower_10_yen": 318739
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 603399,
-        "upper_90_yen": 985702,
-        "lower_10_yen": 379336
+        "median_yen": 606528,
+        "upper_90_yen": 991340,
+        "lower_10_yen": 381093
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 724885,
-        "upper_90_yen": 1241581,
-        "lower_10_yen": 437036
+        "median_yen": 729388,
+        "upper_90_yen": 1250145,
+        "lower_10_yen": 439439
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 846641,
-        "upper_90_yen": 1515102,
-        "lower_10_yen": 491252
+        "median_yen": 852771,
+        "upper_90_yen": 1527359,
+        "lower_10_yen": 494372
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 968668,
-        "upper_90_yen": 1806090,
-        "lower_10_yen": 542438
+        "median_yen": 976679,
+        "upper_90_yen": 1822877,
+        "lower_10_yen": 546340
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1090966,
-        "upper_90_yen": 2114471,
-        "lower_10_yen": 590951
+        "median_yen": 1101116,
+        "upper_90_yen": 2136698,
+        "lower_10_yen": 595694
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1213535,
-        "upper_90_yen": 2440245,
-        "lower_10_yen": 637077
+        "median_yen": 1226082,
+        "upper_90_yen": 2468894,
+        "lower_10_yen": 642714
       }
     ]
   },
   "seo": {
     "seo_title": "小野薬品工業(4528)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "小野薬品工業(4528)を1株(2,379円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "小野薬品工業(4528)を1株(2,402円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,379円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.69%、幾何成長率は-3.14%",
-      "新NISAで月1万円の配当金を得るには1,500株（約3,567,750円）が必要"
+      "最小2,402円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.7%、幾何成長率は-2.91%",
+      "新NISAで月1万円の配当金を得るには1,500株（約3,603,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "小野薬品工業は単元未満株（S株・かぶミニ等）を利用することで1株（約2,379円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,213,535円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り3.36%）です。月次95%VaR（最大想定損失率）は-11.07%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "小野薬品工業は単元未満株（S株・かぶミニ等）を利用することで1株（約2,402円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,226,082円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り3.33%）です。月次95%VaR（最大想定損失率）は-11.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "小野薬品工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,379円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,402円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約3,567,750円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約3,603,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2378.5
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2402.0
   }
 }

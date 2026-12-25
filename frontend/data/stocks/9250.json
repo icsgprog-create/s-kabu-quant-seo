@@ -3,18 +3,18 @@
     "code": "9250",
     "name": "ＧＲＣＳ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1016.0,
-    "min_s_kabu_yen": 1016,
-    "unit_lot_yen": 101600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1034.0,
+    "min_s_kabu_yen": 1034,
+    "unit_lot_yen": 103400,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -35.53,
+    "raw_annual_return_pct": -33.93,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -37.26,
-    "annual_volatility_pct": 66.72,
+    "geometric_growth_pct": -37.23,
+    "annual_volatility_pct": 66.67,
     "max_drawdown_pct": -87.57,
-    "monthly_var_95_pct": -33.06,
+    "monthly_var_95_pct": -32.39,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 98633,
-        "upper_90_yen": 179552,
-        "lower_10_yen": 56095
+        "median_yen": 98650,
+        "upper_90_yen": 179503,
+        "lower_10_yen": 56127
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 166585,
-        "upper_90_yen": 373988,
-        "lower_10_yen": 80082
+        "median_yen": 166637,
+        "upper_90_yen": 373884,
+        "lower_10_yen": 80145
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 213401,
-        "upper_90_yen": 555615,
-        "lower_10_yen": 92221
+        "median_yen": 213492,
+        "upper_90_yen": 555479,
+        "lower_10_yen": 92307
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 245654,
-        "upper_90_yen": 715848,
-        "lower_10_yen": 98741
+        "median_yen": 245783,
+        "upper_90_yen": 715708,
+        "lower_10_yen": 98842
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 267874,
-        "upper_90_yen": 852560,
-        "lower_10_yen": 102365
+        "median_yen": 268037,
+        "upper_90_yen": 852440,
+        "lower_10_yen": 102476
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 283183,
-        "upper_90_yen": 966588,
-        "lower_10_yen": 104426
+        "median_yen": 283374,
+        "upper_90_yen": 966508,
+        "lower_10_yen": 104544
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 293730,
-        "upper_90_yen": 1060123,
-        "lower_10_yen": 105618
+        "median_yen": 293944,
+        "upper_90_yen": 1060093,
+        "lower_10_yen": 105740
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 300996,
-        "upper_90_yen": 1135859,
-        "lower_10_yen": 106316
+        "median_yen": 301229,
+        "upper_90_yen": 1135886,
+        "lower_10_yen": 106442
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 306002,
-        "upper_90_yen": 1196546,
-        "lower_10_yen": 106730
+        "median_yen": 306249,
+        "upper_90_yen": 1196633,
+        "lower_10_yen": 106858
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 309451,
-        "upper_90_yen": 1244757,
-        "lower_10_yen": 106977
+        "median_yen": 309709,
+        "upper_90_yen": 1244903,
+        "lower_10_yen": 107106
       }
     ]
   },
   "seo": {
     "seo_title": "ＧＲＣＳ(9250)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＧＲＣＳ(9250)を1株(1,016円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＧＲＣＳ(9250)を1株(1,034円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,016円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは66.72%、幾何成長率は-37.26%",
+      "最小1,034円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは66.67%、幾何成長率は-37.23%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＧＲＣＳは単元未満株（S株・かぶミニ等）を利用することで1株（約1,016円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は309,451円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-33.06%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＧＲＣＳは単元未満株（S株・かぶミニ等）を利用することで1株（約1,034円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は309,709円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-32.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＧＲＣＳは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,016円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,034円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1016.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1034.0
   }
 }

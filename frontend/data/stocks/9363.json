@@ -3,152 +3,152 @@
     "code": "9363",
     "name": "大運",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 501.0,
-    "min_s_kabu_yen": 501,
-    "unit_lot_yen": 50100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 500.0,
+    "min_s_kabu_yen": 500,
+    "unit_lot_yen": 50000,
     "dps_yen": 15.0,
-    "dividend_yield_pct": 2.99,
-    "raw_annual_return_pct": 5.24,
-    "capped_annual_return_pct": 5.24,
-    "geometric_growth_pct": -3.22,
-    "annual_volatility_pct": 41.13,
+    "dividend_yield_pct": 3.0,
+    "raw_annual_return_pct": 5.7,
+    "capped_annual_return_pct": 5.7,
+    "geometric_growth_pct": -2.75,
+    "annual_volatility_pct": 41.11,
     "max_drawdown_pct": -49.77,
     "monthly_var_95_pct": -12.34,
-    "sharpe_ratio": -0.03,
-    "quant_score": 32.1,
+    "sharpe_ratio": -0.02,
+    "quant_score": 32.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 400800,
+        "nisa_required_capital_yen": 400000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 503004
+        "specific_required_capital_yen": 502000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 2004000,
+        "nisa_required_capital_yen": 2000000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 2515020
+        "specific_required_capital_yen": 2510000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 4008000,
+        "nisa_required_capital_yen": 4000000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 5030040
+        "specific_required_capital_yen": 5020000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 12024000,
+        "nisa_required_capital_yen": 12000000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 15089619
+        "specific_required_capital_yen": 15059500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 20040000,
+        "nisa_required_capital_yen": 20000000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 25149198
+        "specific_required_capital_yen": 25099000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119854,
-        "upper_90_yen": 174767,
-        "lower_10_yen": 83265
+        "median_yen": 120164,
+        "upper_90_yen": 175219,
+        "lower_10_yen": 83479
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 239440,
-        "upper_90_yen": 404624,
-        "lower_10_yen": 145718
+        "median_yen": 240630,
+        "upper_90_yen": 406732,
+        "lower_10_yen": 146401
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 358758,
-        "upper_90_yen": 681035,
-        "lower_10_yen": 197341
+        "median_yen": 361401,
+        "upper_90_yen": 686436,
+        "lower_10_yen": 198666
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 477808,
-        "upper_90_yen": 1002052,
-        "lower_10_yen": 241563
+        "median_yen": 482475,
+        "upper_90_yen": 1012807,
+        "lower_10_yen": 243654
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 596592,
-        "upper_90_yen": 1367337,
-        "lower_10_yen": 280238
+        "median_yen": 603855,
+        "upper_90_yen": 1385936,
+        "lower_10_yen": 283189
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 715110,
-        "upper_90_yen": 1777269,
-        "lower_10_yen": 314539
+        "median_yen": 725541,
+        "upper_90_yen": 1806648,
+        "lower_10_yen": 318422
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 833362,
-        "upper_90_yen": 2232624,
-        "lower_10_yen": 345275
+        "median_yen": 847533,
+        "upper_90_yen": 2276186,
+        "lower_10_yen": 350145
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 951349,
-        "upper_90_yen": 2734435,
-        "lower_10_yen": 373038
+        "median_yen": 969833,
+        "upper_90_yen": 2796075,
+        "lower_10_yen": 378937
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1069071,
-        "upper_90_yen": 3283910,
-        "lower_10_yen": 398276
+        "median_yen": 1092442,
+        "upper_90_yen": 3368042,
+        "lower_10_yen": 405238
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1186530,
-        "upper_90_yen": 3882396,
-        "lower_10_yen": 421343
+        "median_yen": 1215359,
+        "upper_90_yen": 3993975,
+        "lower_10_yen": 429390
       }
     ]
   },
   "seo": {
     "seo_title": "大運(9363)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大運(9363)を1株(501円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大運(9363)を1株(500円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小501円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.13%、幾何成長率は-3.22%",
-      "新NISAで月1万円の配当金を得るには8,000株（約4,008,000円）が必要"
+      "最小500円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.11%、幾何成長率は-2.75%",
+      "新NISAで月1万円の配当金を得るには8,000株（約4,000,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "大運は単元未満株（S株・かぶミニ等）を利用することで1株（約501円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,186,530円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り2.99%）です。月次95%VaR（最大想定損失率）は-12.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大運は単元未満株（S株・かぶミニ等）を利用することで1株（約500円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,215,359円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり15.0円（利回り3.0%）です。月次95%VaR（最大想定損失率）は-12.34%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大運は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約501円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約500円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約4,008,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、8,000株（元本目安：約4,000,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 501.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 500.0
   }
 }

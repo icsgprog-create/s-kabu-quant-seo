@@ -3,152 +3,152 @@
     "code": "6395",
     "name": "タダノ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1399.0,
-    "min_s_kabu_yen": 1399,
-    "unit_lot_yen": 139900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1393.0,
+    "min_s_kabu_yen": 1393,
+    "unit_lot_yen": 139300,
     "dps_yen": 43.0,
-    "dividend_yield_pct": 3.07,
-    "raw_annual_return_pct": 7.64,
-    "capped_annual_return_pct": 7.64,
-    "geometric_growth_pct": 1.69,
+    "dividend_yield_pct": 3.09,
+    "raw_annual_return_pct": 7.63,
+    "capped_annual_return_pct": 7.63,
+    "geometric_growth_pct": 1.68,
     "annual_volatility_pct": 34.5,
     "max_drawdown_pct": -36.91,
     "monthly_var_95_pct": -14.22,
     "sharpe_ratio": 0.11,
-    "quant_score": 42.8,
+    "quant_score": 42.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 391720,
+        "nisa_required_capital_yen": 390040,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 491049
+        "specific_required_capital_yen": 488943
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1396,
-        "nisa_required_capital_yen": 1953004,
+        "nisa_required_capital_yen": 1944628,
         "specific_required_shares": 1752,
-        "specific_required_capital_yen": 2451048
+        "specific_required_capital_yen": 2440536
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 3904609,
+        "nisa_required_capital_yen": 3887863,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 4900697
+        "specific_required_capital_yen": 4879679
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8373,
-        "nisa_required_capital_yen": 11713827,
+        "nisa_required_capital_yen": 11663589,
         "specific_required_shares": 10507,
-        "specific_required_capital_yen": 14699293
+        "specific_required_capital_yen": 14636251
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13954,
-        "nisa_required_capital_yen": 19521646,
+        "nisa_required_capital_yen": 19437922,
         "specific_required_shares": 17511,
-        "specific_required_capital_yen": 24497889
+        "specific_required_capital_yen": 24392823
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123147,
-        "upper_90_yen": 169057,
-        "lower_10_yen": 90521
+        "median_yen": 123148,
+        "upper_90_yen": 169060,
+        "lower_10_yen": 90522
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252299,
-        "upper_90_yen": 392593,
-        "lower_10_yen": 165340
+        "median_yen": 252306,
+        "upper_90_yen": 392605,
+        "lower_10_yen": 165344
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 387749,
-        "upper_90_yen": 666750,
-        "lower_10_yen": 232368
+        "median_yen": 387765,
+        "upper_90_yen": 666782,
+        "lower_10_yen": 232376
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 529805,
-        "upper_90_yen": 993321,
-        "lower_10_yen": 294232
+        "median_yen": 529834,
+        "upper_90_yen": 993383,
+        "lower_10_yen": 294246
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 678788,
-        "upper_90_yen": 1375722,
-        "lower_10_yen": 352328
+        "median_yen": 678835,
+        "upper_90_yen": 1375831,
+        "lower_10_yen": 352348
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 835037,
-        "upper_90_yen": 1818322,
-        "lower_10_yen": 407528
+        "median_yen": 835106,
+        "upper_90_yen": 1818496,
+        "lower_10_yen": 407556
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 998905,
-        "upper_90_yen": 2326224,
-        "lower_10_yen": 460431
+        "median_yen": 999002,
+        "upper_90_yen": 2326487,
+        "lower_10_yen": 460467
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1170765,
-        "upper_90_yen": 2905196,
-        "lower_10_yen": 511472
+        "median_yen": 1170895,
+        "upper_90_yen": 2905575,
+        "lower_10_yen": 511518
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1351005,
-        "upper_90_yen": 3561648,
-        "lower_10_yen": 560984
+        "median_yen": 1351176,
+        "upper_90_yen": 3562176,
+        "lower_10_yen": 561041
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1540035,
-        "upper_90_yen": 4302648,
-        "lower_10_yen": 609226
+        "median_yen": 1540252,
+        "upper_90_yen": 4303363,
+        "lower_10_yen": 609295
       }
     ]
   },
   "seo": {
     "seo_title": "タダノ(6395)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "タダノ(6395)を1株(1,399円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "タダノ(6395)を1株(1,393円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,399円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.5%、幾何成長率は1.69%",
-      "新NISAで月1万円の配当金を得るには2,791株（約3,904,609円）が必要"
+      "最小1,393円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.5%、幾何成長率は1.68%",
+      "新NISAで月1万円の配当金を得るには2,791株（約3,887,863円）が必要"
     ],
-    "accumulation_strategy_analysis": "タダノは単元未満株（S株・かぶミニ等）を利用することで1株（約1,399円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,540,035円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り3.07%）です。月次95%VaR（最大想定損失率）は-14.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "タダノは単元未満株（S株・かぶミニ等）を利用することで1株（約1,393円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,540,252円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り3.09%）です。月次95%VaR（最大想定損失率）は-14.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "タダノは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,399円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,393円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約3,904,609円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約3,887,863円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1399.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1393.0
   }
 }

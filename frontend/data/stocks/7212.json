@@ -3,152 +3,152 @@
     "code": "7212",
     "name": "エフテック",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 677.0,
-    "min_s_kabu_yen": 677,
-    "unit_lot_yen": 67700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 675.0,
+    "min_s_kabu_yen": 675,
+    "unit_lot_yen": 67500,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 3.55,
-    "raw_annual_return_pct": 5.16,
-    "capped_annual_return_pct": 5.16,
-    "geometric_growth_pct": -1.55,
-    "annual_volatility_pct": 36.63,
+    "dividend_yield_pct": 3.56,
+    "raw_annual_return_pct": 6.77,
+    "capped_annual_return_pct": 6.77,
+    "geometric_growth_pct": 0.13,
+    "annual_volatility_pct": 36.44,
     "max_drawdown_pct": -56.36,
     "monthly_var_95_pct": -17.28,
-    "sharpe_ratio": 0.03,
-    "quant_score": 42.4,
+    "sharpe_ratio": 0.07,
+    "quant_score": 43.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 338500,
+        "nisa_required_capital_yen": 337500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 425156
+        "specific_required_capital_yen": 423900
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 1692500,
+        "nisa_required_capital_yen": 1687500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 2124426
+        "specific_required_capital_yen": 2118150
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 3385000,
+        "nisa_required_capital_yen": 3375000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 4248175
+        "specific_required_capital_yen": 4235625
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 10155000,
+        "nisa_required_capital_yen": 10125000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 12744525
+        "specific_required_capital_yen": 12706875
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 16925000,
+        "nisa_required_capital_yen": 16875000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 21240198
+        "specific_required_capital_yen": 21177450
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121308,
-        "upper_90_yen": 169734,
-        "lower_10_yen": 87590
+        "median_yen": 122427,
+        "upper_90_yen": 171078,
+        "lower_10_yen": 88502
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245064,
-        "upper_90_yen": 391221,
-        "lower_10_yen": 156947
+        "median_yen": 249451,
+        "upper_90_yen": 397785,
+        "lower_10_yen": 159886
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 371317,
-        "upper_90_yen": 658041,
-        "lower_10_yen": 216795
+        "median_yen": 381244,
+        "upper_90_yen": 675287,
+        "lower_10_yen": 222590
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 500118,
-        "upper_90_yen": 969657,
-        "lower_10_yen": 270102
+        "median_yen": 517986,
+        "upper_90_yen": 1004653,
+        "lower_10_yen": 279433
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 631519,
-        "upper_90_yen": 1327030,
-        "lower_10_yen": 318464
+        "median_yen": 659862,
+        "upper_90_yen": 1388572,
+        "lower_10_yen": 331915
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 765571,
-        "upper_90_yen": 1731848,
-        "lower_10_yen": 362892
+        "median_yen": 807066,
+        "upper_90_yen": 1830618,
+        "lower_10_yen": 380975
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 902329,
-        "upper_90_yen": 2186254,
-        "lower_10_yen": 404079
+        "median_yen": 959797,
+        "upper_90_yen": 2335002,
+        "lower_10_yen": 427255
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1041847,
-        "upper_90_yen": 2692727,
-        "lower_10_yen": 442535
+        "median_yen": 1118262,
+        "upper_90_yen": 2906482,
+        "lower_10_yen": 471222
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1184180,
-        "upper_90_yen": 3254025,
-        "lower_10_yen": 478647
+        "median_yen": 1282678,
+        "upper_90_yen": 3550324,
+        "lower_10_yen": 513230
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1329386,
-        "upper_90_yen": 3873151,
-        "lower_10_yen": 512719
+        "median_yen": 1453267,
+        "upper_90_yen": 4272291,
+        "lower_10_yen": 553557
       }
     ]
   },
   "seo": {
     "seo_title": "エフテック(7212)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エフテック(7212)を1株(677円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エフテック(7212)を1株(675円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小677円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.63%、幾何成長率は-1.55%",
-      "新NISAで月1万円の配当金を得るには5,000株（約3,385,000円）が必要"
+      "最小675円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.44%、幾何成長率は0.13%",
+      "新NISAで月1万円の配当金を得るには5,000株（約3,375,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "エフテックは単元未満株（S株・かぶミニ等）を利用することで1株（約677円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,329,386円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り3.55%）です。月次95%VaR（最大想定損失率）は-17.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エフテックは単元未満株（S株・かぶミニ等）を利用することで1株（約675円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,453,267円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り3.56%）です。月次95%VaR（最大想定損失率）は-17.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エフテックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約677円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約675円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約3,385,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約3,375,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 677.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 675.0
   }
 }

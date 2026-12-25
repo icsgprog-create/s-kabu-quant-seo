@@ -3,152 +3,152 @@
     "code": "9068",
     "name": "丸全昭和運輸",
     "sector": "陸運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3720.0,
-    "min_s_kabu_yen": 3720,
-    "unit_lot_yen": 372000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3670.0,
+    "min_s_kabu_yen": 3670,
+    "unit_lot_yen": 367000,
     "dps_yen": 110.0,
-    "dividend_yield_pct": 2.96,
-    "raw_annual_return_pct": 19.23,
-    "capped_annual_return_pct": 19.23,
-    "geometric_growth_pct": 15.69,
+    "dividend_yield_pct": 3.0,
+    "raw_annual_return_pct": 19.08,
+    "capped_annual_return_pct": 19.08,
+    "geometric_growth_pct": 15.54,
     "annual_volatility_pct": 26.62,
     "max_drawdown_pct": -25.72,
     "monthly_var_95_pct": -7.4,
     "sharpe_ratio": 0.66,
-    "quant_score": 63.6,
+    "quant_score": 63.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 110,
-        "nisa_required_capital_yen": 409200,
+        "nisa_required_capital_yen": 403700,
         "specific_required_shares": 137,
-        "specific_required_capital_yen": 509640
+        "specific_required_capital_yen": 502790
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 546,
-        "nisa_required_capital_yen": 2031120,
+        "nisa_required_capital_yen": 2003820,
         "specific_required_shares": 685,
-        "specific_required_capital_yen": 2548200
+        "specific_required_capital_yen": 2513950
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 4058520,
+        "nisa_required_capital_yen": 4003970,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 5096400
+        "specific_required_capital_yen": 5027900
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3273,
-        "nisa_required_capital_yen": 12175560,
+        "nisa_required_capital_yen": 12011910,
         "specific_required_shares": 4108,
-        "specific_required_capital_yen": 15281760
+        "specific_required_capital_yen": 15076360
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 20292600,
+        "nisa_required_capital_yen": 20019850,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 25467120
+        "specific_required_capital_yen": 25124820
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132944,
-        "upper_90_yen": 170113,
-        "lower_10_yen": 104452
+        "median_yen": 132862,
+        "upper_90_yen": 170014,
+        "lower_10_yen": 104385
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 293140,
-        "upper_90_yen": 415043,
-        "lower_10_yen": 209393
+        "median_yen": 292781,
+        "upper_90_yen": 414541,
+        "lower_10_yen": 209136
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 486173,
-        "upper_90_yen": 747972,
-        "lower_10_yen": 321421
+        "median_yen": 485267,
+        "upper_90_yen": 746564,
+        "lower_10_yen": 320833
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 718774,
-        "upper_90_yen": 1190488,
-        "lower_10_yen": 443767
+        "median_yen": 716952,
+        "upper_90_yen": 1187396,
+        "lower_10_yen": 442681
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 999054,
-        "upper_90_yen": 1770976,
-        "lower_10_yen": 579167
+        "median_yen": 995818,
+        "upper_90_yen": 1765046,
+        "lower_10_yen": 577378
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1336787,
-        "upper_90_yen": 2525672,
-        "lower_10_yen": 730371
+        "median_yen": 1331474,
+        "upper_90_yen": 2515232,
+        "lower_10_yen": 727626
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1743748,
-        "upper_90_yen": 3500405,
-        "lower_10_yen": 900344
+        "median_yen": 1735485,
+        "upper_90_yen": 3483082,
+        "lower_10_yen": 896334
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2234129,
-        "upper_90_yen": 4752894,
-        "lower_10_yen": 1092402
+        "median_yen": 2221771,
+        "upper_90_yen": 4725365,
+        "lower_10_yen": 1086749
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2825029,
-        "upper_90_yen": 6355647,
-        "lower_10_yen": 1310315
+        "median_yen": 2807087,
+        "upper_90_yen": 6313316,
+        "lower_10_yen": 1302556
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3537053,
-        "upper_90_yen": 8399603,
-        "lower_10_yen": 1558415
+        "median_yen": 3511600,
+        "upper_90_yen": 8336177,
+        "lower_10_yen": 1547983
       }
     ]
   },
   "seo": {
     "seo_title": "丸全昭和運輸(9068)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "丸全昭和運輸(9068)を1株(3,720円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "丸全昭和運輸(9068)を1株(3,670円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,720円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.62%、幾何成長率は15.69%",
-      "新NISAで月1万円の配当金を得るには1,091株（約4,058,520円）が必要"
+      "最小3,670円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.62%、幾何成長率は15.54%",
+      "新NISAで月1万円の配当金を得るには1,091株（約4,003,970円）が必要"
     ],
-    "accumulation_strategy_analysis": "丸全昭和運輸は単元未満株（S株・かぶミニ等）を利用することで1株（約3,720円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,537,053円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り2.96%）です。月次95%VaR（最大想定損失率）は-7.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "丸全昭和運輸は単元未満株（S株・かぶミニ等）を利用することで1株（約3,670円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,511,600円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり110.0円（利回り3.0%）です。月次95%VaR（最大想定損失率）は-7.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "丸全昭和運輸は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,720円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,670円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約4,058,520円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,091株（元本目安：約4,003,970円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3720.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3670.0
   }
 }

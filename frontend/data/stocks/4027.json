@@ -3,19 +3,19 @@
     "code": "4027",
     "name": "テイカ",
     "sector": "化学",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 2373.0,
     "min_s_kabu_yen": 2373,
     "unit_lot_yen": 237300,
     "dps_yen": 80.0,
     "dividend_yield_pct": 3.37,
-    "raw_annual_return_pct": 16.03,
-    "capped_annual_return_pct": 16.03,
-    "geometric_growth_pct": 9.81,
+    "raw_annual_return_pct": 15.93,
+    "capped_annual_return_pct": 15.93,
+    "geometric_growth_pct": 9.71,
     "annual_volatility_pct": 35.28,
     "max_drawdown_pct": -40.68,
     "monthly_var_95_pct": -10.14,
-    "sharpe_ratio": 0.35,
+    "sharpe_ratio": 0.34,
     "quant_score": 50.3,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128970,
-        "upper_90_yen": 178748,
-        "lower_10_yen": 93935
+        "median_yen": 128901,
+        "upper_90_yen": 178647,
+        "lower_10_yen": 93888
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 276104,
-        "upper_90_yen": 436911,
-        "lower_10_yen": 178024
+        "median_yen": 275815,
+        "upper_90_yen": 436418,
+        "lower_10_yen": 177853
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 443961,
-        "upper_90_yen": 782451,
-        "lower_10_yen": 259701
+        "median_yen": 443258,
+        "upper_90_yen": 781099,
+        "lower_10_yen": 259331
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 635458,
-        "upper_90_yen": 1231401,
-        "lower_10_yen": 341481
+        "median_yen": 634099,
+        "upper_90_yen": 1228502,
+        "lower_10_yen": 340832
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 853925,
-        "upper_90_yen": 1804621,
-        "lower_10_yen": 424821
+        "median_yen": 851607,
+        "upper_90_yen": 1799193,
+        "lower_10_yen": 423808
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1103161,
-        "upper_90_yen": 2527878,
-        "lower_10_yen": 510774
+        "median_yen": 1099510,
+        "upper_90_yen": 2518565,
+        "lower_10_yen": 509303
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1387498,
-        "upper_90_yen": 3432495,
-        "lower_10_yen": 600204
+        "median_yen": 1382053,
+        "upper_90_yen": 3417453,
+        "lower_10_yen": 598171
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1711881,
-        "upper_90_yen": 4556283,
-        "lower_10_yen": 693890
+        "median_yen": 1704078,
+        "upper_90_yen": 4533045,
+        "lower_10_yen": 691178
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2081950,
-        "upper_90_yen": 5944713,
-        "lower_10_yen": 792576
+        "median_yen": 2071102,
+        "upper_90_yen": 5910017,
+        "lower_10_yen": 789055
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2504139,
-        "upper_90_yen": 7652334,
-        "lower_10_yen": 897004
+        "median_yen": 2489412,
+        "upper_90_yen": 7601908,
+        "lower_10_yen": 892525
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "テイカ(4027)を1株(2,373円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小2,373円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.28%、幾何成長率は9.81%",
+      "過去5年の年率ボラティリティは35.28%、幾何成長率は9.71%",
       "新NISAで月1万円の配当金を得るには1,500株（約3,559,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "テイカは単元未満株（S株・かぶミニ等）を利用することで1株（約2,373円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,504,139円となっています。",
+    "accumulation_strategy_analysis": "テイカは単元未満株（S株・かぶミニ等）を利用することで1株（約2,373円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,489,412円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り3.37%）です。月次95%VaR（最大想定損失率）は-10.14%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 2373.0
   }
 }

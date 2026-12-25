@@ -3,18 +3,18 @@
     "code": "7049",
     "name": "識学",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 691.0,
-    "min_s_kabu_yen": 691,
-    "unit_lot_yen": 69100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 690.0,
+    "min_s_kabu_yen": 690,
+    "unit_lot_yen": 69000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -22.89,
+    "raw_annual_return_pct": -21.87,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -24.0,
-    "annual_volatility_pct": 42.44,
-    "max_drawdown_pct": -79.12,
-    "monthly_var_95_pct": -17.35,
+    "geometric_growth_pct": -23.98,
+    "annual_volatility_pct": 42.37,
+    "max_drawdown_pct": -78.99,
+    "monthly_var_95_pct": -17.04,
     "sharpe_ratio": -0.59,
     "quant_score": 2.6,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 105621,
-        "upper_90_yen": 154680,
-        "lower_10_yen": 73136
+        "median_yen": 105635,
+        "upper_90_yen": 154615,
+        "lower_10_yen": 73185
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 188702,
-        "upper_90_yen": 317020,
-        "lower_10_yen": 115828
+        "median_yen": 188750,
+        "upper_90_yen": 316860,
+        "lower_10_yen": 115935
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 254054,
-        "upper_90_yen": 471985,
-        "lower_10_yen": 143454
+        "median_yen": 254145,
+        "upper_90_yen": 471732,
+        "lower_10_yen": 143615
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 305459,
-        "upper_90_yen": 614627,
-        "lower_10_yen": 162012
+        "median_yen": 305599,
+        "upper_90_yen": 614292,
+        "lower_10_yen": 162218
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 345895,
-        "upper_90_yen": 743164,
-        "lower_10_yen": 174750
+        "median_yen": 346083,
+        "upper_90_yen": 742766,
+        "lower_10_yen": 174992
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 377701,
-        "upper_90_yen": 857336,
-        "lower_10_yen": 183620
+        "median_yen": 377936,
+        "upper_90_yen": 856890,
+        "lower_10_yen": 183892
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 402720,
-        "upper_90_yen": 957678,
-        "lower_10_yen": 189864
+        "median_yen": 402998,
+        "upper_90_yen": 957200,
+        "lower_10_yen": 190160
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 422400,
-        "upper_90_yen": 1045142,
-        "lower_10_yen": 194296
+        "median_yen": 422717,
+        "upper_90_yen": 1044646,
+        "lower_10_yen": 194610
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 437880,
-        "upper_90_yen": 1120877,
-        "lower_10_yen": 197462
+        "median_yen": 438233,
+        "upper_90_yen": 1120375,
+        "lower_10_yen": 197791
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 450057,
-        "upper_90_yen": 1186097,
-        "lower_10_yen": 199737
+        "median_yen": 450440,
+        "upper_90_yen": 1185599,
+        "lower_10_yen": 200078
       }
     ]
   },
   "seo": {
     "seo_title": "識学(7049)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "識学(7049)を1株(691円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "識学(7049)を1株(690円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小691円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.44%、幾何成長率は-24.0%",
+      "最小690円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.37%、幾何成長率は-23.98%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "識学は単元未満株（S株・かぶミニ等）を利用することで1株（約691円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は450,057円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-17.35%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "識学は単元未満株（S株・かぶミニ等）を利用することで1株（約690円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は450,440円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-17.04%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "識学は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約691円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約690円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 691.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 690.0
   }
 }

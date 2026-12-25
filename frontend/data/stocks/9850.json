@@ -3,152 +3,152 @@
     "code": "9850",
     "name": "グルメ杵屋",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 908.0,
-    "min_s_kabu_yen": 908,
-    "unit_lot_yen": 90800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 906.0,
+    "min_s_kabu_yen": 906,
+    "unit_lot_yen": 90600,
     "dps_yen": 7.0,
     "dividend_yield_pct": 0.77,
-    "raw_annual_return_pct": -1.01,
-    "capped_annual_return_pct": -1.01,
-    "geometric_growth_pct": -2.14,
+    "raw_annual_return_pct": -1.15,
+    "capped_annual_return_pct": -1.15,
+    "geometric_growth_pct": -2.29,
     "annual_volatility_pct": 15.09,
     "max_drawdown_pct": -21.75,
     "monthly_var_95_pct": -6.11,
-    "sharpe_ratio": -0.16,
-    "quant_score": 37.1,
+    "sharpe_ratio": -0.17,
+    "quant_score": 36.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1557220,
+        "nisa_required_capital_yen": 1553790,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 1954016
+        "specific_required_capital_yen": 1949712
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 7783376,
+        "nisa_required_capital_yen": 7766232,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 9767356
+        "specific_required_capital_yen": 9745842
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 15565844,
+        "nisa_required_capital_yen": 15531558,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 19534712
+        "specific_required_capital_yen": 19491684
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 46697532,
+        "nisa_required_capital_yen": 46594674,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 58602320
+        "specific_required_capital_yen": 58473240
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 77829220,
+        "nisa_required_capital_yen": 77657790,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 97670836
+        "specific_required_capital_yen": 97455702
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119111,
-        "upper_90_yen": 136576,
-        "lower_10_yen": 104062
+        "median_yen": 119018,
+        "upper_90_yen": 136464,
+        "lower_10_yen": 103983
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 236598,
-        "upper_90_yen": 285825,
-        "lower_10_yen": 196593
+        "median_yen": 236242,
+        "upper_90_yen": 285375,
+        "lower_10_yen": 196311
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 352482,
-        "upper_90_yen": 443507,
-        "lower_10_yen": 281785
+        "median_yen": 351699,
+        "upper_90_yen": 442470,
+        "lower_10_yen": 281192
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 466785,
-        "upper_90_yen": 607965,
-        "lower_10_yen": 361246
+        "median_yen": 465416,
+        "upper_90_yen": 606078,
+        "lower_10_yen": 360248
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 579529,
-        "upper_90_yen": 778205,
-        "lower_10_yen": 435925
+        "median_yen": 577418,
+        "upper_90_yen": 775190,
+        "lower_10_yen": 434440
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 690735,
-        "upper_90_yen": 953530,
-        "lower_10_yen": 506471
+        "median_yen": 687733,
+        "upper_90_yen": 949101,
+        "lower_10_yen": 504424
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 800424,
-        "upper_90_yen": 1133415,
-        "lower_10_yen": 573364
+        "median_yen": 796384,
+        "upper_90_yen": 1127276,
+        "lower_10_yen": 570688
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 908617,
-        "upper_90_yen": 1317441,
-        "lower_10_yen": 636980
+        "median_yen": 903398,
+        "upper_90_yen": 1309287,
+        "lower_10_yen": 633614
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1015334,
-        "upper_90_yen": 1505260,
-        "lower_10_yen": 697621
+        "median_yen": 1008799,
+        "upper_90_yen": 1494778,
+        "lower_10_yen": 693510
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1120595,
-        "upper_90_yen": 1696577,
-        "lower_10_yen": 755539
+        "median_yen": 1112611,
+        "upper_90_yen": 1683450,
+        "lower_10_yen": 750635
       }
     ]
   },
   "seo": {
     "seo_title": "グルメ杵屋(9850)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "グルメ杵屋(9850)を1株(908円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "グルメ杵屋(9850)を1株(906円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小908円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.09%、幾何成長率は-2.14%",
-      "新NISAで月1万円の配当金を得るには17,143株（約15,565,844円）が必要"
+      "最小906円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは15.09%、幾何成長率は-2.29%",
+      "新NISAで月1万円の配当金を得るには17,143株（約15,531,558円）が必要"
     ],
-    "accumulation_strategy_analysis": "グルメ杵屋は単元未満株（S株・かぶミニ等）を利用することで1株（約908円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,120,595円となっています。",
+    "accumulation_strategy_analysis": "グルメ杵屋は単元未満株（S株・かぶミニ等）を利用することで1株（約906円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,112,611円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り0.77%）です。月次95%VaR（最大想定損失率）は-6.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "グルメ杵屋は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約908円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約906円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約15,565,844円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約15,531,558円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 908.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 906.0
   }
 }

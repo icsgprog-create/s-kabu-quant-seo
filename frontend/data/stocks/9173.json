@@ -3,152 +3,152 @@
     "code": "9173",
     "name": "東海汽船",
     "sector": "海運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2832.0,
-    "min_s_kabu_yen": 2832,
-    "unit_lot_yen": 283200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2850.0,
+    "min_s_kabu_yen": 2850,
+    "unit_lot_yen": 285000,
     "dps_yen": 10.0,
     "dividend_yield_pct": 0.35,
-    "raw_annual_return_pct": 3.37,
-    "capped_annual_return_pct": 3.37,
-    "geometric_growth_pct": 2.91,
+    "raw_annual_return_pct": 3.58,
+    "capped_annual_return_pct": 3.58,
+    "geometric_growth_pct": 3.12,
     "annual_volatility_pct": 9.62,
     "max_drawdown_pct": -17.24,
-    "monthly_var_95_pct": -3.28,
-    "sharpe_ratio": 0.23,
-    "quant_score": 43.7,
+    "monthly_var_95_pct": -3.27,
+    "sharpe_ratio": 0.26,
+    "quant_score": 44.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 3398400,
+        "nisa_required_capital_yen": 3420000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 4264992
+        "specific_required_capital_yen": 4292100
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 16992000,
+        "nisa_required_capital_yen": 17100000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 21324960
+        "specific_required_capital_yen": 21460500
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 33984000,
+        "nisa_required_capital_yen": 34200000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 42649920
+        "specific_required_capital_yen": 42921000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 101952000,
+        "nisa_required_capital_yen": 102600000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 127944096
+        "specific_required_capital_yen": 128757300
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 169920000,
+        "nisa_required_capital_yen": 171000000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 213241104
+        "specific_required_capital_yen": 214596450
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122143,
-        "upper_90_yen": 133294,
-        "lower_10_yen": 112004
+        "median_yen": 122282,
+        "upper_90_yen": 133450,
+        "lower_10_yen": 112128
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248335,
-        "upper_90_yen": 280299,
-        "lower_10_yen": 220351
+        "median_yen": 248880,
+        "upper_90_yen": 280935,
+        "lower_10_yen": 220819
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 378708,
-        "upper_90_yen": 438971,
-        "lower_10_yen": 327486
+        "median_yen": 379946,
+        "upper_90_yen": 440458,
+        "lower_10_yen": 328518
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 513401,
-        "upper_90_yen": 608837,
-        "lower_10_yen": 434300
+        "median_yen": 515638,
+        "upper_90_yen": 611592,
+        "lower_10_yen": 436117
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 652559,
-        "upper_90_yen": 789815,
-        "lower_10_yen": 541307
+        "median_yen": 656119,
+        "upper_90_yen": 794303,
+        "lower_10_yen": 544136
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 796328,
-        "upper_90_yen": 982007,
-        "lower_10_yen": 648860
+        "median_yen": 801558,
+        "upper_90_yen": 988741,
+        "lower_10_yen": 652931
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 944861,
-        "upper_90_yen": 1185619,
-        "lower_10_yen": 757220
+        "median_yen": 952130,
+        "upper_90_yen": 1195162,
+        "lower_10_yen": 762770
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1098317,
-        "upper_90_yen": 1400927,
-        "lower_10_yen": 866596
+        "median_yen": 1108016,
+        "upper_90_yen": 1413898,
+        "lower_10_yen": 873870
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1256858,
-        "upper_90_yen": 1628264,
-        "lower_10_yen": 977165
+        "median_yen": 1269405,
+        "upper_90_yen": 1645336,
+        "lower_10_yen": 986415
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1420654,
-        "upper_90_yen": 1868003,
-        "lower_10_yen": 1089077
+        "median_yen": 1436489,
+        "upper_90_yen": 1889909,
+        "lower_10_yen": 1100565
       }
     ]
   },
   "seo": {
     "seo_title": "東海汽船(9173)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東海汽船(9173)を1株(2,832円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東海汽船(9173)を1株(2,850円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,832円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは9.62%、幾何成長率は2.91%",
-      "新NISAで月1万円の配当金を得るには12,000株（約33,984,000円）が必要"
+      "最小2,850円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは9.62%、幾何成長率は3.12%",
+      "新NISAで月1万円の配当金を得るには12,000株（約34,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "東海汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約2,832円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,420,654円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.35%）です。月次95%VaR（最大想定損失率）は-3.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東海汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約2,850円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,436,489円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.35%）です。月次95%VaR（最大想定損失率）は-3.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東海汽船は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,832円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,850円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約33,984,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約34,200,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2832.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2850.0
   }
 }

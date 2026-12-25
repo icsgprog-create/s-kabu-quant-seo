@@ -3,152 +3,152 @@
     "code": "3687",
     "name": "フィックスターズ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1709.0,
-    "min_s_kabu_yen": 1709,
-    "unit_lot_yen": 170900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1727.0,
+    "min_s_kabu_yen": 1727,
+    "unit_lot_yen": 172700,
     "dps_yen": 19.0,
-    "dividend_yield_pct": 1.11,
-    "raw_annual_return_pct": 14.91,
-    "capped_annual_return_pct": 14.91,
-    "geometric_growth_pct": -0.0,
+    "dividend_yield_pct": 1.1,
+    "raw_annual_return_pct": 15.2,
+    "capped_annual_return_pct": 15.2,
+    "geometric_growth_pct": 0.28,
     "annual_volatility_pct": 54.62,
     "max_drawdown_pct": -61.04,
     "monthly_var_95_pct": -19.27,
-    "sharpe_ratio": 0.0,
-    "quant_score": 13.9,
+    "sharpe_ratio": 0.01,
+    "quant_score": 14.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 632,
-        "nisa_required_capital_yen": 1080088,
+        "nisa_required_capital_yen": 1091464,
         "specific_required_shares": 793,
-        "specific_required_capital_yen": 1355237
+        "specific_required_capital_yen": 1369511
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3158,
-        "nisa_required_capital_yen": 5397022,
+        "nisa_required_capital_yen": 5453866,
         "specific_required_shares": 3963,
-        "specific_required_capital_yen": 6772767
+        "specific_required_capital_yen": 6844101
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6316,
-        "nisa_required_capital_yen": 10794044,
+        "nisa_required_capital_yen": 10907732,
         "specific_required_shares": 7926,
-        "specific_required_capital_yen": 13545534
+        "specific_required_capital_yen": 13688202
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18948,
-        "nisa_required_capital_yen": 32382132,
+        "nisa_required_capital_yen": 32723196,
         "specific_required_shares": 23778,
-        "specific_required_capital_yen": 40636602
+        "specific_required_capital_yen": 41064606
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 31579,
-        "nisa_required_capital_yen": 53968511,
+        "nisa_required_capital_yen": 54536933,
         "specific_required_shares": 39630,
-        "specific_required_capital_yen": 67727670
+        "specific_required_capital_yen": 68441010
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120725,
-        "upper_90_yen": 199864,
-        "lower_10_yen": 74601
+        "median_yen": 120901,
+        "upper_90_yen": 200181,
+        "lower_10_yen": 74700
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 242799,
-        "upper_90_yen": 490900,
-        "lower_10_yen": 126148
+        "median_yen": 243482,
+        "upper_90_yen": 492451,
+        "lower_10_yen": 126456
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 366236,
-        "upper_90_yen": 867826,
-        "lower_10_yen": 166734
+        "median_yen": 367765,
+        "upper_90_yen": 871990,
+        "lower_10_yen": 167318
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 491052,
-        "upper_90_yen": 1334031,
-        "lower_10_yen": 200247
+        "median_yen": 493775,
+        "upper_90_yen": 1342688,
+        "lower_10_yen": 201148
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 617263,
-        "upper_90_yen": 1895275,
-        "lower_10_yen": 228692
+        "median_yen": 621535,
+        "upper_90_yen": 1910866,
+        "lower_10_yen": 229941
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 744884,
-        "upper_90_yen": 2558625,
-        "lower_10_yen": 253290
+        "median_yen": 751070,
+        "upper_90_yen": 2584218,
+        "lower_10_yen": 254906
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 873930,
-        "upper_90_yen": 3332098,
-        "lower_10_yen": 274854
+        "median_yen": 882404,
+        "upper_90_yen": 3371466,
+        "lower_10_yen": 276850
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1004418,
-        "upper_90_yen": 4224523,
-        "lower_10_yen": 293959
+        "median_yen": 1015563,
+        "upper_90_yen": 4282228,
+        "lower_10_yen": 296344
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1136364,
-        "upper_90_yen": 5245484,
-        "lower_10_yen": 311032
+        "median_yen": 1150571,
+        "upper_90_yen": 5326973,
+        "lower_10_yen": 313812
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1269784,
-        "upper_90_yen": 6405305,
-        "lower_10_yen": 326396
+        "median_yen": 1287455,
+        "upper_90_yen": 6517005,
+        "lower_10_yen": 329574
       }
     ]
   },
   "seo": {
     "seo_title": "フィックスターズ(3687)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フィックスターズ(3687)を1株(1,709円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フィックスターズ(3687)を1株(1,727円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,709円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.62%、幾何成長率は-0.0%",
-      "新NISAで月1万円の配当金を得るには6,316株（約10,794,044円）が必要"
+      "最小1,727円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.62%、幾何成長率は0.28%",
+      "新NISAで月1万円の配当金を得るには6,316株（約10,907,732円）が必要"
     ],
-    "accumulation_strategy_analysis": "フィックスターズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,709円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,269,784円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり19.0円（利回り1.11%）です。月次95%VaR（最大想定損失率）は-19.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フィックスターズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,727円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,287,455円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり19.0円（利回り1.1%）です。月次95%VaR（最大想定損失率）は-19.27%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フィックスターズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,709円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,727円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,316株（元本目安：約10,794,044円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,316株（元本目安：約10,907,732円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1709.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1727.0
   }
 }

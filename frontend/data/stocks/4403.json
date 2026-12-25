@@ -3,12 +3,12 @@
     "code": "4403",
     "name": "日油",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2686.0,
-    "min_s_kabu_yen": 2686,
-    "unit_lot_yen": 268600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2671.5,
+    "min_s_kabu_yen": 2672,
+    "unit_lot_yen": 267150,
     "dps_yen": 72.0,
-    "dividend_yield_pct": 2.68,
+    "dividend_yield_pct": 2.7,
     "raw_annual_return_pct": 9.02,
     "capped_annual_return_pct": 9.02,
     "geometric_growth_pct": 5.3,
@@ -16,139 +16,139 @@
     "max_drawdown_pct": -33.34,
     "monthly_var_95_pct": -10.54,
     "sharpe_ratio": 0.26,
-    "quant_score": 50.6,
+    "quant_score": 50.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 167,
-        "nisa_required_capital_yen": 448562,
+        "nisa_required_capital_yen": 446140,
         "specific_required_shares": 210,
-        "specific_required_capital_yen": 564060
+        "specific_required_capital_yen": 561015
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 834,
-        "nisa_required_capital_yen": 2240124,
+        "nisa_required_capital_yen": 2228031,
         "specific_required_shares": 1046,
-        "specific_required_capital_yen": 2809556
+        "specific_required_capital_yen": 2794389
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1667,
-        "nisa_required_capital_yen": 4477562,
+        "nisa_required_capital_yen": 4453390,
         "specific_required_shares": 2092,
-        "specific_required_capital_yen": 5619112
+        "specific_required_capital_yen": 5588778
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 13430000,
+        "nisa_required_capital_yen": 13357500,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 16854650
+        "specific_required_capital_yen": 16763662
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8334,
-        "nisa_required_capital_yen": 22385124,
+        "nisa_required_capital_yen": 22264281,
         "specific_required_shares": 10458,
-        "specific_required_capital_yen": 28090188
+        "specific_required_capital_yen": 27938547
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125338,
-        "upper_90_yen": 161001,
-        "lower_10_yen": 98127
+        "median_yen": 125346,
+        "upper_90_yen": 161012,
+        "lower_10_yen": 98133
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 261094,
-        "upper_90_yen": 370481,
-        "lower_10_yen": 186253
+        "median_yen": 261128,
+        "upper_90_yen": 370531,
+        "lower_10_yen": 186275
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 408137,
-        "upper_90_yen": 627256,
-        "lower_10_yen": 270541
+        "median_yen": 408215,
+        "upper_90_yen": 627386,
+        "lower_10_yen": 270589
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 567403,
-        "upper_90_yen": 934822,
-        "lower_10_yen": 353072
+        "median_yen": 567549,
+        "upper_90_yen": 935083,
+        "lower_10_yen": 353155
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 739909,
-        "upper_90_yen": 1298275,
-        "lower_10_yen": 434994
+        "median_yen": 740149,
+        "upper_90_yen": 1298735,
+        "lower_10_yen": 435121
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 926755,
-        "upper_90_yen": 1723839,
-        "lower_10_yen": 517067
+        "median_yen": 927119,
+        "upper_90_yen": 1724584,
+        "lower_10_yen": 517249
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1129134,
-        "upper_90_yen": 2218766,
-        "lower_10_yen": 599853
+        "median_yen": 1129657,
+        "upper_90_yen": 2219900,
+        "lower_10_yen": 600100
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1348336,
-        "upper_90_yen": 2791339,
-        "lower_10_yen": 683800
+        "median_yen": 1349058,
+        "upper_90_yen": 2792993,
+        "lower_10_yen": 684123
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1585761,
-        "upper_90_yen": 3450935,
-        "lower_10_yen": 769288
+        "median_yen": 1586727,
+        "upper_90_yen": 3453268,
+        "lower_10_yen": 769698
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1842923,
-        "upper_90_yen": 4208117,
-        "lower_10_yen": 856651
+        "median_yen": 1844183,
+        "upper_90_yen": 4211318,
+        "lower_10_yen": 857161
       }
     ]
   },
   "seo": {
     "seo_title": "日油(4403)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日油(4403)を1株(2,686円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日油(4403)を1株(2,672円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,686円（1株）から単元未満株で購入可能",
+      "最小2,672円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは27.27%、幾何成長率は5.3%",
-      "新NISAで月1万円の配当金を得るには1,667株（約4,477,562円）が必要"
+      "新NISAで月1万円の配当金を得るには1,667株（約4,453,390円）が必要"
     ],
-    "accumulation_strategy_analysis": "日油は単元未満株（S株・かぶミニ等）を利用することで1株（約2,686円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,842,923円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり72.0円（利回り2.68%）です。月次95%VaR（最大想定損失率）は-10.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日油は単元未満株（S株・かぶミニ等）を利用することで1株（約2,672円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,844,183円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり72.0円（利回り2.7%）です。月次95%VaR（最大想定損失率）は-10.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日油は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,686円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,672円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,667株（元本目安：約4,477,562円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,667株（元本目安：約4,453,390円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2686.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2671.5
   }
 }

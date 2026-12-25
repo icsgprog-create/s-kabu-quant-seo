@@ -3,152 +3,152 @@
     "code": "4218",
     "name": "ニチバン",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2006.0,
-    "min_s_kabu_yen": 2006,
-    "unit_lot_yen": 200600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1998.0,
+    "min_s_kabu_yen": 1998,
+    "unit_lot_yen": 199800,
     "dps_yen": 40.0,
-    "dividend_yield_pct": 1.99,
-    "raw_annual_return_pct": 4.0,
-    "capped_annual_return_pct": 4.0,
-    "geometric_growth_pct": 2.49,
+    "dividend_yield_pct": 2.0,
+    "raw_annual_return_pct": 3.87,
+    "capped_annual_return_pct": 3.87,
+    "geometric_growth_pct": 2.36,
     "annual_volatility_pct": 17.38,
     "max_drawdown_pct": -18.41,
     "monthly_var_95_pct": -5.81,
-    "sharpe_ratio": 0.2,
-    "quant_score": 53.6,
+    "sharpe_ratio": 0.19,
+    "quant_score": 53.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 601800,
+        "nisa_required_capital_yen": 599400,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 756262
+        "specific_required_capital_yen": 753246
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 3009000,
+        "nisa_required_capital_yen": 2997000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 3777298
+        "specific_required_capital_yen": 3762234
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 6018000,
+        "nisa_required_capital_yen": 5994000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 7552590
+        "specific_required_capital_yen": 7522470
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 18054000,
+        "nisa_required_capital_yen": 17982000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 22657770
+        "specific_required_capital_yen": 22567410
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 30090000,
+        "nisa_required_capital_yen": 29970000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 37762950
+        "specific_required_capital_yen": 37612350
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122958,
-        "upper_90_yen": 144072,
-        "lower_10_yen": 105181
+        "median_yen": 122880,
+        "upper_90_yen": 143979,
+        "lower_10_yen": 105115
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251552,
-        "upper_90_yen": 313535,
-        "lower_10_yen": 202827
+        "median_yen": 251241,
+        "upper_90_yen": 313137,
+        "lower_10_yen": 202584
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386038,
-        "upper_90_yen": 505330,
-        "lower_10_yen": 297167
+        "median_yen": 385327,
+        "upper_90_yen": 504363,
+        "lower_10_yen": 296643
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 526687,
-        "upper_90_yen": 719214,
-        "lower_10_yen": 389684
+        "median_yen": 525395,
+        "upper_90_yen": 717364,
+        "lower_10_yen": 388776
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 673782,
-        "upper_90_yen": 955677,
-        "lower_10_yen": 481207
+        "median_yen": 671710,
+        "upper_90_yen": 952577,
+        "lower_10_yen": 479813
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 827618,
-        "upper_90_yen": 1215572,
-        "lower_10_yen": 572282
+        "median_yen": 824551,
+        "upper_90_yen": 1210797,
+        "lower_10_yen": 570297
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 988504,
-        "upper_90_yen": 1499989,
-        "lower_10_yen": 663304
+        "median_yen": 984210,
+        "upper_90_yen": 1493050,
+        "lower_10_yen": 660623
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1156763,
-        "upper_90_yen": 1810199,
-        "lower_10_yen": 754581
+        "median_yen": 1150990,
+        "upper_90_yen": 1800541,
+        "lower_10_yen": 751096
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1332732,
-        "upper_90_yen": 2147625,
-        "lower_10_yen": 846361
+        "median_yen": 1325209,
+        "upper_90_yen": 2134619,
+        "lower_10_yen": 841961
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1516766,
-        "upper_90_yen": 2513833,
-        "lower_10_yen": 938855
+        "median_yen": 1507200,
+        "upper_90_yen": 2496771,
+        "lower_10_yen": 933425
       }
     ]
   },
   "seo": {
     "seo_title": "ニチバン(4218)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニチバン(4218)を1株(2,006円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ニチバン(4218)を1株(1,998円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,006円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.38%、幾何成長率は2.49%",
-      "新NISAで月1万円の配当金を得るには3,000株（約6,018,000円）が必要"
+      "最小1,998円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは17.38%、幾何成長率は2.36%",
+      "新NISAで月1万円の配当金を得るには3,000株（約5,994,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニチバンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,006円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,516,766円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り1.99%）です。月次95%VaR（最大想定損失率）は-5.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニチバンは単元未満株（S株・かぶミニ等）を利用することで1株（約1,998円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,507,200円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り2.0%）です。月次95%VaR（最大想定損失率）は-5.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ニチバンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,006円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,998円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約6,018,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約5,994,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2006.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1998.0
   }
 }

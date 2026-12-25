@@ -3,152 +3,152 @@
     "code": "7636",
     "name": "ハンズマン",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 762.0,
-    "min_s_kabu_yen": 762,
-    "unit_lot_yen": 76200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 763.0,
+    "min_s_kabu_yen": 763,
+    "unit_lot_yen": 76300,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 3.94,
-    "raw_annual_return_pct": -9.28,
-    "capped_annual_return_pct": -9.28,
-    "geometric_growth_pct": -11.02,
-    "annual_volatility_pct": 18.68,
+    "dividend_yield_pct": 3.93,
+    "raw_annual_return_pct": -8.59,
+    "capped_annual_return_pct": -8.59,
+    "geometric_growth_pct": -10.33,
+    "annual_volatility_pct": 18.62,
     "max_drawdown_pct": -44.7,
-    "monthly_var_95_pct": -9.98,
-    "sharpe_ratio": -0.43,
+    "monthly_var_95_pct": -9.95,
+    "sharpe_ratio": -0.4,
     "quant_score": 57.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 304800,
+        "nisa_required_capital_yen": 305200,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 382524
+        "specific_required_capital_yen": 383026
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 1524000,
+        "nisa_required_capital_yen": 1526000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 1912620
+        "specific_required_capital_yen": 1915130
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 3048000,
+        "nisa_required_capital_yen": 3052000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 3825240
+        "specific_required_capital_yen": 3830260
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 9144000,
+        "nisa_required_capital_yen": 9156000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 11475720
+        "specific_required_capital_yen": 11490780
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 15240000,
+        "nisa_required_capital_yen": 15260000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 19125438
+        "specific_required_capital_yen": 19150537
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115507,
-        "upper_90_yen": 136736,
-        "lower_10_yen": 97836
+        "median_yen": 115935,
+        "upper_90_yen": 137186,
+        "lower_10_yen": 98237
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 223116,
-        "upper_90_yen": 281372,
-        "lower_10_yen": 177959
+        "median_yen": 224688,
+        "upper_90_yen": 283238,
+        "lower_10_yen": 179281
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323366,
-        "upper_90_yen": 428084,
-        "lower_10_yen": 246494
+        "median_yen": 326706,
+        "upper_90_yen": 432372,
+        "lower_10_yen": 249100
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 416760,
-        "upper_90_yen": 574542,
-        "lower_10_yen": 306070
+        "median_yen": 422405,
+        "upper_90_yen": 582246,
+        "lower_10_yen": 310227
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 503768,
-        "upper_90_yen": 719390,
-        "lower_10_yen": 358348
+        "median_yen": 512176,
+        "upper_90_yen": 731469,
+        "lower_10_yen": 364247
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 584827,
-        "upper_90_yen": 861741,
-        "lower_10_yen": 404515
+        "median_yen": 596388,
+        "upper_90_yen": 879109,
+        "lower_10_yen": 412289
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 660342,
-        "upper_90_yen": 1000988,
-        "lower_10_yen": 445476
+        "median_yen": 675383,
+        "upper_90_yen": 1024508,
+        "lower_10_yen": 455215
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 730694,
-        "upper_90_yen": 1136706,
-        "lower_10_yen": 481949
+        "median_yen": 749485,
+        "upper_90_yen": 1167182,
+        "lower_10_yen": 493709
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 796235,
-        "upper_90_yen": 1268601,
-        "lower_10_yen": 514522
+        "median_yen": 818997,
+        "upper_90_yen": 1306778,
+        "lower_10_yen": 528328
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 857294,
-        "upper_90_yen": 1396470,
-        "lower_10_yen": 543682
+        "median_yen": 884204,
+        "upper_90_yen": 1443033,
+        "lower_10_yen": 559537
       }
     ]
   },
   "seo": {
     "seo_title": "ハンズマン(7636)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ハンズマン(7636)を1株(762円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ハンズマン(7636)を1株(763円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小762円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.68%、幾何成長率は-11.02%",
-      "新NISAで月1万円の配当金を得るには4,000株（約3,048,000円）が必要"
+      "最小763円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは18.62%、幾何成長率は-10.33%",
+      "新NISAで月1万円の配当金を得るには4,000株（約3,052,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ハンズマンは単元未満株（S株・かぶミニ等）を利用することで1株（約762円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は857,294円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り3.94%）です。月次95%VaR（最大想定損失率）は-9.98%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ハンズマンは単元未満株（S株・かぶミニ等）を利用することで1株（約763円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は884,204円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り3.93%）です。月次95%VaR（最大想定損失率）は-9.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ハンズマンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約762円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約763円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約3,048,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約3,052,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 762.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 763.0
   }
 }

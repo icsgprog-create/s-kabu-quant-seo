@@ -3,20 +3,20 @@
     "code": "286A",
     "name": "ユカリア",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 792.0,
-    "min_s_kabu_yen": 792,
-    "unit_lot_yen": 79200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 786.0,
+    "min_s_kabu_yen": 786,
+    "unit_lot_yen": 78600,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -10.64,
-    "capped_annual_return_pct": -10.64,
-    "geometric_growth_pct": -20.57,
-    "annual_volatility_pct": 44.58,
+    "raw_annual_return_pct": -10.99,
+    "capped_annual_return_pct": -10.99,
+    "geometric_growth_pct": -20.91,
+    "annual_volatility_pct": 44.54,
     "max_drawdown_pct": -48.8,
-    "monthly_var_95_pct": -25.31,
-    "sharpe_ratio": -0.48,
-    "quant_score": 0.4,
+    "monthly_var_95_pct": -25.28,
+    "sharpe_ratio": -0.49,
+    "quant_score": 0.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107534,
-        "upper_90_yen": 160799,
-        "lower_10_yen": 73029
+        "median_yen": 107344,
+        "upper_90_yen": 160434,
+        "lower_10_yen": 72935
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 195073,
-        "upper_90_yen": 337877,
-        "lower_10_yen": 116498
+        "median_yen": 194435,
+        "upper_90_yen": 336475,
+        "lower_10_yen": 116213
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 266335,
-        "upper_90_yen": 514497,
-        "lower_10_yen": 145327
+        "median_yen": 265093,
+        "upper_90_yen": 511440,
+        "lower_10_yen": 144824
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 324346,
-        "upper_90_yen": 684072,
-        "lower_10_yen": 165210
+        "median_yen": 322420,
+        "upper_90_yen": 678837,
+        "lower_10_yen": 164494
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 371570,
-        "upper_90_yen": 843295,
-        "lower_10_yen": 179238
+        "median_yen": 368930,
+        "upper_90_yen": 835466,
+        "lower_10_yen": 178325
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 410013,
-        "upper_90_yen": 990556,
-        "lower_10_yen": 189286
+        "median_yen": 406665,
+        "upper_90_yen": 979823,
+        "lower_10_yen": 188201
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 441308,
-        "upper_90_yen": 1125245,
-        "lower_10_yen": 196565
+        "median_yen": 437280,
+        "upper_90_yen": 1111398,
+        "lower_10_yen": 195332
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 466784,
-        "upper_90_yen": 1247375,
-        "lower_10_yen": 201883
+        "median_yen": 462118,
+        "upper_90_yen": 1230292,
+        "lower_10_yen": 200525
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 487523,
-        "upper_90_yen": 1357350,
-        "lower_10_yen": 205797
+        "median_yen": 482270,
+        "upper_90_yen": 1336982,
+        "lower_10_yen": 204335
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 504405,
-        "upper_90_yen": 1455809,
-        "lower_10_yen": 208694
+        "median_yen": 498620,
+        "upper_90_yen": 1432172,
+        "lower_10_yen": 207145
       }
     ]
   },
   "seo": {
     "seo_title": "ユカリア(286A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ユカリア(286A)を1株(792円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ユカリア(286A)を1株(786円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小792円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.58%、幾何成長率は-20.57%",
+      "最小786円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.54%、幾何成長率は-20.91%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユカリアは単元未満株（S株・かぶミニ等）を利用することで1株（約792円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は504,405円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ユカリアは単元未満株（S株・かぶミニ等）を利用することで1株（約786円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は498,620円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ユカリアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約792円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約786円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 792.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 786.0
   }
 }

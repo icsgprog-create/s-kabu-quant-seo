@@ -3,152 +3,152 @@
     "code": "1921",
     "name": "巴コーポレーション",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2036.0,
-    "min_s_kabu_yen": 2036,
-    "unit_lot_yen": 203600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2018.0,
+    "min_s_kabu_yen": 2018,
+    "unit_lot_yen": 201800,
     "dps_yen": 36.0,
-    "dividend_yield_pct": 1.77,
-    "raw_annual_return_pct": 32.16,
+    "dividend_yield_pct": 1.78,
+    "raw_annual_return_pct": 31.94,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 14.69,
     "annual_volatility_pct": 32.58,
     "max_drawdown_pct": -32.59,
     "monthly_var_95_pct": -10.64,
-    "sharpe_ratio": 0.47,
-    "quant_score": 43.4,
+    "sharpe_ratio": 0.48,
+    "quant_score": 43.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 334,
-        "nisa_required_capital_yen": 680024,
+        "nisa_required_capital_yen": 674012,
         "specific_required_shares": 419,
-        "specific_required_capital_yen": 853084
+        "specific_required_capital_yen": 845542
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1667,
-        "nisa_required_capital_yen": 3394012,
+        "nisa_required_capital_yen": 3364006,
         "specific_required_shares": 2092,
-        "specific_required_capital_yen": 4259312
+        "specific_required_capital_yen": 4221656
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3334,
-        "nisa_required_capital_yen": 6788024,
+        "nisa_required_capital_yen": 6728012,
         "specific_required_shares": 4184,
-        "specific_required_capital_yen": 8518624
+        "specific_required_capital_yen": 8443312
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 20360000,
+        "nisa_required_capital_yen": 20180000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 25551800
+        "specific_required_capital_yen": 25325900
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16667,
-        "nisa_required_capital_yen": 33934012,
+        "nisa_required_capital_yen": 33634006,
         "specific_required_shares": 20916,
-        "specific_required_capital_yen": 42584976
+        "specific_required_capital_yen": 42208488
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131339,
-        "upper_90_yen": 177628,
-        "lower_10_yen": 97893
+        "median_yen": 131349,
+        "upper_90_yen": 177648,
+        "lower_10_yen": 97897
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286179,
-        "upper_90_yen": 437963,
-        "lower_10_yen": 190206
+        "median_yen": 286225,
+        "upper_90_yen": 438057,
+        "lower_10_yen": 190227
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 468726,
-        "upper_90_yen": 793647,
-        "lower_10_yen": 284028
+        "median_yen": 468841,
+        "upper_90_yen": 793899,
+        "lower_10_yen": 284078
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 683939,
-        "upper_90_yen": 1266465,
-        "lower_10_yen": 382086
+        "median_yen": 684167,
+        "upper_90_yen": 1267001,
+        "lower_10_yen": 382180
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 937661,
-        "upper_90_yen": 1884951,
-        "lower_10_yen": 486253
+        "median_yen": 938059,
+        "upper_90_yen": 1885957,
+        "lower_10_yen": 486408
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1236784,
-        "upper_90_yen": 2685175,
-        "lower_10_yen": 598138
+        "median_yen": 1237427,
+        "upper_90_yen": 2686915,
+        "lower_10_yen": 598374
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1589432,
-        "upper_90_yen": 3712215,
-        "lower_10_yen": 719291
+        "median_yen": 1590416,
+        "upper_90_yen": 3715056,
+        "lower_10_yen": 719631
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2005183,
-        "upper_90_yen": 5022113,
-        "lower_10_yen": 851310
+        "median_yen": 2006630,
+        "upper_90_yen": 5026561,
+        "lower_10_yen": 851782
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2495328,
-        "upper_90_yen": 6684342,
-        "lower_10_yen": 995901
+        "median_yen": 2497394,
+        "upper_90_yen": 6691086,
+        "lower_10_yen": 996538
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3073180,
-        "upper_90_yen": 8784844,
-        "lower_10_yen": 1154929
+        "median_yen": 3076059,
+        "upper_90_yen": 8794815,
+        "lower_10_yen": 1155770
       }
     ]
   },
   "seo": {
     "seo_title": "巴コーポレーション(1921)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "巴コーポレーション(1921)を1株(2,036円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "巴コーポレーション(1921)を1株(2,018円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,036円（1株）から単元未満株で購入可能",
+      "最小2,018円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは32.58%、幾何成長率は14.69%",
-      "新NISAで月1万円の配当金を得るには3,334株（約6,788,024円）が必要"
+      "新NISAで月1万円の配当金を得るには3,334株（約6,728,012円）が必要"
     ],
-    "accumulation_strategy_analysis": "巴コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約2,036円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,073,180円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り1.77%）です。月次95%VaR（最大想定損失率）は-10.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "巴コーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約2,018円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,076,059円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り1.78%）です。月次95%VaR（最大想定損失率）は-10.64%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "巴コーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,036円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,018円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,334株（元本目安：約6,788,024円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,334株（元本目安：約6,728,012円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2036.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2018.0
   }
 }

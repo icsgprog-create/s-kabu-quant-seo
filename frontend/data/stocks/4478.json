@@ -3,19 +3,19 @@
     "code": "4478",
     "name": "フリー",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2884.0,
-    "min_s_kabu_yen": 2884,
-    "unit_lot_yen": 288400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2981.0,
+    "min_s_kabu_yen": 2981,
+    "unit_lot_yen": 298100,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -15.31,
-    "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -33.54,
-    "annual_volatility_pct": 60.89,
+    "raw_annual_return_pct": -14.58,
+    "capped_annual_return_pct": -14.58,
+    "geometric_growth_pct": -33.12,
+    "annual_volatility_pct": 60.9,
     "max_drawdown_pct": -71.62,
-    "monthly_var_95_pct": -27.62,
-    "sharpe_ratio": -0.57,
+    "monthly_var_95_pct": -27.52,
+    "sharpe_ratio": -0.56,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100533,
-        "upper_90_yen": 173743,
-        "lower_10_yen": 59876
+        "median_yen": 100747,
+        "upper_90_yen": 174176,
+        "lower_10_yen": 59982
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 172423,
-        "upper_90_yen": 361480,
-        "lower_10_yen": 87634
+        "median_yen": 173087,
+        "upper_90_yen": 363166,
+        "lower_10_yen": 87903
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 223830,
-        "upper_90_yen": 538708,
-        "lower_10_yen": 102620
+        "median_yen": 225031,
+        "upper_90_yen": 542326,
+        "lower_10_yen": 103038
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 260590,
-        "upper_90_yen": 697513,
-        "lower_10_yen": 111160
+        "median_yen": 262328,
+        "upper_90_yen": 703535,
+        "lower_10_yen": 111698
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 286877,
-        "upper_90_yen": 835536,
-        "lower_10_yen": 116180
+        "median_yen": 289109,
+        "upper_90_yen": 844235,
+        "lower_10_yen": 116810
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 305674,
-        "upper_90_yen": 953041,
-        "lower_10_yen": 119194
+        "median_yen": 308339,
+        "upper_90_yen": 964519,
+        "lower_10_yen": 119891
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 319116,
-        "upper_90_yen": 1051566,
-        "lower_10_yen": 121031
+        "median_yen": 322147,
+        "upper_90_yen": 1065797,
+        "lower_10_yen": 121777
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 328727,
-        "upper_90_yen": 1133207,
-        "lower_10_yen": 122165
+        "median_yen": 332062,
+        "upper_90_yen": 1150069,
+        "lower_10_yen": 122946
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 335601,
-        "upper_90_yen": 1200216,
-        "lower_10_yen": 122871
+        "median_yen": 339181,
+        "upper_90_yen": 1219527,
+        "lower_10_yen": 123677
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 340516,
-        "upper_90_yen": 1254784,
-        "lower_10_yen": 123314
+        "median_yen": 344293,
+        "upper_90_yen": 1276324,
+        "lower_10_yen": 124137
       }
     ]
   },
   "seo": {
     "seo_title": "フリー(4478)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "フリー(4478)を1株(2,884円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "フリー(4478)を1株(2,981円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,884円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.89%、幾何成長率は-33.54%",
+      "最小2,981円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.9%、幾何成長率は-33.12%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "フリーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,884円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は340,516円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-27.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "フリーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,981円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は344,293円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-27.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "フリーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,884円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,981円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2884.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2981.0
   }
 }

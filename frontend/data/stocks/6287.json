@@ -3,152 +3,152 @@
     "code": "6287",
     "name": "サトー",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2630.0,
-    "min_s_kabu_yen": 2630,
-    "unit_lot_yen": 263000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2623.0,
+    "min_s_kabu_yen": 2623,
+    "unit_lot_yen": 262300,
     "dps_yen": 78.0,
     "dividend_yield_pct": 2.97,
-    "raw_annual_return_pct": 7.34,
-    "capped_annual_return_pct": 7.34,
-    "geometric_growth_pct": 4.03,
+    "raw_annual_return_pct": 7.44,
+    "capped_annual_return_pct": 7.44,
+    "geometric_growth_pct": 4.12,
     "annual_volatility_pct": 25.74,
     "max_drawdown_pct": -28.62,
     "monthly_var_95_pct": -9.4,
-    "sharpe_ratio": 0.23,
-    "quant_score": 53.8,
+    "sharpe_ratio": 0.24,
+    "quant_score": 54.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 154,
-        "nisa_required_capital_yen": 405020,
+        "nisa_required_capital_yen": 403942,
         "specific_required_shares": 194,
-        "specific_required_capital_yen": 510220
+        "specific_required_capital_yen": 508862
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 770,
-        "nisa_required_capital_yen": 2025100,
+        "nisa_required_capital_yen": 2019710,
         "specific_required_shares": 966,
-        "specific_required_capital_yen": 2540580
+        "specific_required_capital_yen": 2533818
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1539,
-        "nisa_required_capital_yen": 4047570,
+        "nisa_required_capital_yen": 4036797,
         "specific_required_shares": 1931,
-        "specific_required_capital_yen": 5078530
+        "specific_required_capital_yen": 5065013
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 12140080,
+        "nisa_required_capital_yen": 12107768,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 15235590
+        "specific_required_capital_yen": 15195039
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7693,
-        "nisa_required_capital_yen": 20232590,
+        "nisa_required_capital_yen": 20178739,
         "specific_required_shares": 9654,
-        "specific_required_capital_yen": 25390020
+        "specific_required_capital_yen": 25322442
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124657,
-        "upper_90_yen": 157843,
-        "lower_10_yen": 98946
+        "median_yen": 124728,
+        "upper_90_yen": 157934,
+        "lower_10_yen": 99002
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 258343,
-        "upper_90_yen": 359146,
-        "lower_10_yen": 187859
+        "median_yen": 258629,
+        "upper_90_yen": 359556,
+        "lower_10_yen": 188060
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 401712,
-        "upper_90_yen": 601783,
-        "lower_10_yen": 272648
+        "median_yen": 402377,
+        "upper_90_yen": 602828,
+        "lower_10_yen": 273076
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 555464,
-        "upper_90_yen": 887931,
-        "lower_10_yen": 355314
+        "median_yen": 556697,
+        "upper_90_yen": 890020,
+        "lower_10_yen": 356050
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 720352,
-        "upper_90_yen": 1221108,
-        "lower_10_yen": 436957
+        "median_yen": 722365,
+        "upper_90_yen": 1224757,
+        "lower_10_yen": 438083
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 897182,
-        "upper_90_yen": 1605688,
-        "lower_10_yen": 518297
+        "median_yen": 900216,
+        "upper_90_yen": 1611537,
+        "lower_10_yen": 519897
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1086820,
-        "upper_90_yen": 2046774,
-        "lower_10_yen": 599856
+        "median_yen": 1091147,
+        "upper_90_yen": 2055604,
+        "lower_10_yen": 602018
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1290192,
-        "upper_90_yen": 2550158,
-        "lower_10_yen": 682046
+        "median_yen": 1296119,
+        "upper_90_yen": 2562915,
+        "lower_10_yen": 684859
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1508294,
-        "upper_90_yen": 3122344,
-        "lower_10_yen": 765202
+        "median_yen": 1516164,
+        "upper_90_yen": 3140159,
+        "lower_10_yen": 768762
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1742192,
-        "upper_90_yen": 3770580,
-        "lower_10_yen": 849618
+        "median_yen": 1752392,
+        "upper_90_yen": 3794803,
+        "lower_10_yen": 854025
       }
     ]
   },
   "seo": {
     "seo_title": "サトー(6287)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サトー(6287)を1株(2,630円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サトー(6287)を1株(2,623円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,630円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.74%、幾何成長率は4.03%",
-      "新NISAで月1万円の配当金を得るには1,539株（約4,047,570円）が必要"
+      "最小2,623円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.74%、幾何成長率は4.12%",
+      "新NISAで月1万円の配当金を得るには1,539株（約4,036,797円）が必要"
     ],
-    "accumulation_strategy_analysis": "サトーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,630円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,742,192円となっています。",
+    "accumulation_strategy_analysis": "サトーは単元未満株（S株・かぶミニ等）を利用することで1株（約2,623円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,752,392円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり78.0円（利回り2.97%）です。月次95%VaR（最大想定損失率）は-9.4%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サトーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,630円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,623円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,539株（元本目安：約4,047,570円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,539株（元本目安：約4,036,797円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2630.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2623.0
   }
 }

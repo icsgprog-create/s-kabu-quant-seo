@@ -3,152 +3,152 @@
     "code": "2676",
     "name": "高千穂交易",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2016.0,
-    "min_s_kabu_yen": 2016,
-    "unit_lot_yen": 201600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2010.0,
+    "min_s_kabu_yen": 2010,
+    "unit_lot_yen": 201000,
     "dps_yen": 75.5,
-    "dividend_yield_pct": 3.75,
-    "raw_annual_return_pct": 23.64,
+    "dividend_yield_pct": 3.76,
+    "raw_annual_return_pct": 23.63,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 17.07,
     "annual_volatility_pct": 24.2,
     "max_drawdown_pct": -24.23,
     "monthly_var_95_pct": -7.16,
     "sharpe_ratio": 0.82,
-    "quant_score": 76.2,
+    "quant_score": 76.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 159,
-        "nisa_required_capital_yen": 320544,
+        "nisa_required_capital_yen": 319590,
         "specific_required_shares": 200,
-        "specific_required_capital_yen": 403200
+        "specific_required_capital_yen": 402000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 795,
-        "nisa_required_capital_yen": 1602720,
+        "nisa_required_capital_yen": 1597950,
         "specific_required_shares": 998,
-        "specific_required_capital_yen": 2011968
+        "specific_required_capital_yen": 2005980
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1590,
-        "nisa_required_capital_yen": 3205440,
+        "nisa_required_capital_yen": 3195900,
         "specific_required_shares": 1995,
-        "specific_required_capital_yen": 4021920
+        "specific_required_capital_yen": 4009950
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4769,
-        "nisa_required_capital_yen": 9614304,
+        "nisa_required_capital_yen": 9585690,
         "specific_required_shares": 5984,
-        "specific_required_capital_yen": 12063744
+        "specific_required_capital_yen": 12027840
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7948,
-        "nisa_required_capital_yen": 16023168,
+        "nisa_required_capital_yen": 15975480,
         "specific_required_shares": 9974,
-        "specific_required_capital_yen": 20107584
+        "specific_required_capital_yen": 20047740
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134565,
-        "upper_90_yen": 168403,
-        "lower_10_yen": 108000
+        "median_yen": 134573,
+        "upper_90_yen": 168414,
+        "lower_10_yen": 108006
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 300271,
-        "upper_90_yen": 412207,
-        "lower_10_yen": 220773
+        "median_yen": 300308,
+        "upper_90_yen": 412261,
+        "lower_10_yen": 220798
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 504327,
-        "upper_90_yen": 747182,
-        "lower_10_yen": 345174
+        "median_yen": 504422,
+        "upper_90_yen": 747333,
+        "lower_10_yen": 345235
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 755606,
-        "upper_90_yen": 1198144,
-        "lower_10_yen": 485268
+        "median_yen": 755802,
+        "upper_90_yen": 1198476,
+        "lower_10_yen": 485383
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1065039,
-        "upper_90_yen": 1798039,
-        "lower_10_yen": 644946
+        "median_yen": 1065391,
+        "upper_90_yen": 1798678,
+        "lower_10_yen": 645142
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1446083,
-        "upper_90_yen": 2589590,
-        "lower_10_yen": 828442
+        "median_yen": 1446671,
+        "upper_90_yen": 2590724,
+        "lower_10_yen": 828751
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1915310,
-        "upper_90_yen": 3627788,
-        "lower_10_yen": 1040580
+        "median_yen": 1916242,
+        "upper_90_yen": 3629685,
+        "lower_10_yen": 1041043
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2493129,
-        "upper_90_yen": 4983155,
-        "lower_10_yen": 1286980
+        "median_yen": 2494548,
+        "upper_90_yen": 4986202,
+        "lower_10_yen": 1287650
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3204672,
-        "upper_90_yen": 6745954,
-        "lower_10_yen": 1574257
+        "median_yen": 3206770,
+        "upper_90_yen": 6750693,
+        "lower_10_yen": 1575199
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4080884,
-        "upper_90_yen": 9031534,
-        "lower_10_yen": 1910236
+        "median_yen": 4083917,
+        "upper_90_yen": 9038722,
+        "lower_10_yen": 1911535
       }
     ]
   },
   "seo": {
     "seo_title": "高千穂交易(2676)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "高千穂交易(2676)を1株(2,016円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "高千穂交易(2676)を1株(2,010円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,016円（1株）から単元未満株で購入可能",
+      "最小2,010円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは24.2%、幾何成長率は17.07%",
-      "新NISAで月1万円の配当金を得るには1,590株（約3,205,440円）が必要"
+      "新NISAで月1万円の配当金を得るには1,590株（約3,195,900円）が必要"
     ],
-    "accumulation_strategy_analysis": "高千穂交易は単元未満株（S株・かぶミニ等）を利用することで1株（約2,016円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,080,884円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.5円（利回り3.75%）です。月次95%VaR（最大想定損失率）は-7.16%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "高千穂交易は単元未満株（S株・かぶミニ等）を利用することで1株（約2,010円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,083,917円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.5円（利回り3.76%）です。月次95%VaR（最大想定損失率）は-7.16%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "高千穂交易は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,016円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,010円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,590株（元本目安：約3,205,440円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,590株（元本目安：約3,195,900円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2016.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2010.0
   }
 }

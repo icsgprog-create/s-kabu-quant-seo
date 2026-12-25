@@ -3,152 +3,152 @@
     "code": "4395",
     "name": "アクリート",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 962.0,
-    "min_s_kabu_yen": 962,
-    "unit_lot_yen": 96200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1112.0,
+    "min_s_kabu_yen": 1112,
+    "unit_lot_yen": 111200,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 1.04,
-    "raw_annual_return_pct": -7.92,
-    "capped_annual_return_pct": -7.92,
-    "geometric_growth_pct": -37.53,
-    "annual_volatility_pct": 76.95,
+    "dividend_yield_pct": 0.9,
+    "raw_annual_return_pct": -4.07,
+    "capped_annual_return_pct": -4.07,
+    "geometric_growth_pct": -33.87,
+    "annual_volatility_pct": 77.2,
     "max_drawdown_pct": -88.74,
-    "monthly_var_95_pct": -31.63,
-    "sharpe_ratio": -0.49,
-    "quant_score": 8.3,
+    "monthly_var_95_pct": -31.59,
+    "sharpe_ratio": -0.44,
+    "quant_score": 7.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1154400,
+        "nisa_required_capital_yen": 1334400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1448772
+        "specific_required_capital_yen": 1674672
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 5772000,
+        "nisa_required_capital_yen": 6672000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 7243860
+        "specific_required_capital_yen": 8373360
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 11544000,
+        "nisa_required_capital_yen": 13344000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 14487720
+        "specific_required_capital_yen": 16746720
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 34632000,
+        "nisa_required_capital_yen": 40032000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 43461236
+        "specific_required_capital_yen": 50237936
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 57720000,
+        "nisa_required_capital_yen": 66720000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 72435714
+        "specific_required_capital_yen": 83730264
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 99023,
-        "upper_90_yen": 198266,
-        "lower_10_yen": 51790
+        "median_yen": 100827,
+        "upper_90_yen": 202766,
+        "lower_10_yen": 52514
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 167772,
-        "upper_90_yen": 429636,
-        "lower_10_yen": 72491
+        "median_yen": 173335,
+        "upper_90_yen": 448031,
+        "lower_10_yen": 74239
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 215503,
-        "upper_90_yen": 657746,
-        "lower_10_yen": 82558
+        "median_yen": 225480,
+        "upper_90_yen": 698715,
+        "lower_10_yen": 85173
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 248641,
-        "upper_90_yen": 868342,
-        "lower_10_yen": 87803
+        "median_yen": 262979,
+        "upper_90_yen": 938625,
+        "lower_10_yen": 91068
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 271649,
-        "upper_90_yen": 1055428,
-        "lower_10_yen": 90644
+        "median_yen": 289947,
+        "upper_90_yen": 1159541,
+        "lower_10_yen": 94374
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 287622,
-        "upper_90_yen": 1217345,
-        "lower_10_yen": 92226
+        "median_yen": 309340,
+        "upper_90_yen": 1357712,
+        "lower_10_yen": 96279
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 298712,
-        "upper_90_yen": 1354810,
-        "lower_10_yen": 93123
+        "median_yen": 323287,
+        "upper_90_yen": 1532086,
+        "lower_10_yen": 97398
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 306412,
-        "upper_90_yen": 1469787,
-        "lower_10_yen": 93640
+        "median_yen": 333317,
+        "upper_90_yen": 1683241,
+        "lower_10_yen": 98065
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 311757,
-        "upper_90_yen": 1564804,
-        "lower_10_yen": 93942
+        "median_yen": 340530,
+        "upper_90_yen": 1812700,
+        "lower_10_yen": 98468
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 315469,
-        "upper_90_yen": 1642549,
-        "lower_10_yen": 94119
+        "median_yen": 345717,
+        "upper_90_yen": 1922473,
+        "lower_10_yen": 98714
       }
     ]
   },
   "seo": {
     "seo_title": "アクリート(4395)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アクリート(4395)を1株(962円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アクリート(4395)を1株(1,112円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小962円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは76.95%、幾何成長率は-37.53%",
-      "新NISAで月1万円の配当金を得るには12,000株（約11,544,000円）が必要"
+      "最小1,112円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは77.2%、幾何成長率は-33.87%",
+      "新NISAで月1万円の配当金を得るには12,000株（約13,344,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アクリートは単元未満株（S株・かぶミニ等）を利用することで1株（約962円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は315,469円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.04%）です。月次95%VaR（最大想定損失率）は-31.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アクリートは単元未満株（S株・かぶミニ等）を利用することで1株（約1,112円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は345,717円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.9%）です。月次95%VaR（最大想定損失率）は-31.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アクリートは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約962円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,112円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約11,544,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約13,344,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 962.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1112.0
   }
 }

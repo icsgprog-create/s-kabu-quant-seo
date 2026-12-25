@@ -3,152 +3,152 @@
     "code": "6104",
     "name": "芝浦機械",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 4095.0,
-    "min_s_kabu_yen": 4095,
-    "unit_lot_yen": 409500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3965.0,
+    "min_s_kabu_yen": 3965,
+    "unit_lot_yen": 396500,
     "dps_yen": 140.0,
-    "dividend_yield_pct": 3.42,
-    "raw_annual_return_pct": 5.44,
-    "capped_annual_return_pct": 5.44,
-    "geometric_growth_pct": -1.14,
-    "annual_volatility_pct": 36.27,
+    "dividend_yield_pct": 3.53,
+    "raw_annual_return_pct": 4.98,
+    "capped_annual_return_pct": 4.98,
+    "geometric_growth_pct": -1.6,
+    "annual_volatility_pct": 36.29,
     "max_drawdown_pct": -35.77,
     "monthly_var_95_pct": -14.87,
-    "sharpe_ratio": 0.04,
-    "quant_score": 42.0,
+    "sharpe_ratio": 0.03,
+    "quant_score": 42.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 86,
-        "nisa_required_capital_yen": 352170,
+        "nisa_required_capital_yen": 340990,
         "specific_required_shares": 108,
-        "specific_required_capital_yen": 442260
+        "specific_required_capital_yen": 428220
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 429,
-        "nisa_required_capital_yen": 1756755,
+        "nisa_required_capital_yen": 1700985,
         "specific_required_shares": 538,
-        "specific_required_capital_yen": 2203110
+        "specific_required_capital_yen": 2133170
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 3513510,
+        "nisa_required_capital_yen": 3401970,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 4406220
+        "specific_required_capital_yen": 4266340
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2572,
-        "nisa_required_capital_yen": 10532340,
+        "nisa_required_capital_yen": 10197980,
         "specific_required_shares": 3227,
-        "specific_required_capital_yen": 13214565
+        "specific_required_capital_yen": 12795055
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4286,
-        "nisa_required_capital_yen": 17551170,
+        "nisa_required_capital_yen": 16993990,
         "specific_required_shares": 5379,
-        "specific_required_capital_yen": 22027005
+        "specific_required_capital_yen": 21327735
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121495,
-        "upper_90_yen": 169437,
-        "lower_10_yen": 87997
+        "median_yen": 121261,
+        "upper_90_yen": 169136,
+        "lower_10_yen": 87816
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245794,
-        "upper_90_yen": 390626,
-        "lower_10_yen": 158054
+        "median_yen": 244883,
+        "upper_90_yen": 389200,
+        "lower_10_yen": 157466
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 372963,
-        "upper_90_yen": 657404,
-        "lower_10_yen": 218780
+        "median_yen": 370910,
+        "upper_90_yen": 653717,
+        "lower_10_yen": 217618
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 503066,
-        "upper_90_yen": 969437,
-        "lower_10_yen": 273096
+        "median_yen": 499391,
+        "upper_90_yen": 962044,
+        "lower_10_yen": 271223
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 636172,
-        "upper_90_yen": 1327890,
-        "lower_10_yen": 322572
+        "median_yen": 630371,
+        "upper_90_yen": 1315019,
+        "lower_10_yen": 319875
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 772351,
-        "upper_90_yen": 1734663,
-        "lower_10_yen": 368198
+        "median_yen": 763902,
+        "upper_90_yen": 1714190,
+        "lower_10_yen": 364580
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 911672,
-        "upper_90_yen": 2192129,
-        "lower_10_yen": 410658
+        "median_yen": 900030,
+        "upper_90_yen": 2161551,
+        "lower_10_yen": 406031
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1054210,
-        "upper_90_yen": 2703013,
-        "lower_10_yen": 450450
+        "median_yen": 1038809,
+        "upper_90_yen": 2659416,
+        "lower_10_yen": 444738
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1200037,
-        "upper_90_yen": 3270344,
-        "lower_10_yen": 487953
+        "median_yen": 1180288,
+        "upper_90_yen": 3210368,
+        "lower_10_yen": 481088
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1349230,
-        "upper_90_yen": 3897418,
-        "lower_10_yen": 523465
+        "median_yen": 1324521,
+        "upper_90_yen": 3817220,
+        "lower_10_yen": 515385
       }
     ]
   },
   "seo": {
     "seo_title": "芝浦機械(6104)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "芝浦機械(6104)を1株(4,095円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "芝浦機械(6104)を1株(3,965円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,095円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.27%、幾何成長率は-1.14%",
-      "新NISAで月1万円の配当金を得るには858株（約3,513,510円）が必要"
+      "最小3,965円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは36.29%、幾何成長率は-1.6%",
+      "新NISAで月1万円の配当金を得るには858株（約3,401,970円）が必要"
     ],
-    "accumulation_strategy_analysis": "芝浦機械は単元未満株（S株・かぶミニ等）を利用することで1株（約4,095円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,349,230円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり140.0円（利回り3.42%）です。月次95%VaR（最大想定損失率）は-14.87%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "芝浦機械は単元未満株（S株・かぶミニ等）を利用することで1株（約3,965円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,324,521円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり140.0円（利回り3.53%）です。月次95%VaR（最大想定損失率）は-14.87%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "芝浦機械は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,095円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,965円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、858株（元本目安：約3,513,510円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、858株（元本目安：約3,401,970円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 4095.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3965.0
   }
 }

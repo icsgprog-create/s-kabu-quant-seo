@@ -3,152 +3,152 @@
     "code": "3758",
     "name": "アエリア",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 239.0,
-    "min_s_kabu_yen": 239,
-    "unit_lot_yen": 23900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 236.0,
+    "min_s_kabu_yen": 236,
+    "unit_lot_yen": 23600,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 2.09,
-    "raw_annual_return_pct": -9.13,
-    "capped_annual_return_pct": -9.13,
-    "geometric_growth_pct": -15.0,
-    "annual_volatility_pct": 34.28,
+    "dividend_yield_pct": 2.12,
+    "raw_annual_return_pct": -8.94,
+    "capped_annual_return_pct": -8.94,
+    "geometric_growth_pct": -14.81,
+    "annual_volatility_pct": 34.27,
     "max_drawdown_pct": -58.71,
     "monthly_var_95_pct": -12.68,
-    "sharpe_ratio": -0.41,
-    "quant_score": 27.5,
+    "sharpe_ratio": -0.4,
+    "quant_score": 27.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 573600,
+        "nisa_required_capital_yen": 566400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 719868
+        "specific_required_capital_yen": 710832
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 2868000,
+        "nisa_required_capital_yen": 2832000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 3599340
+        "specific_required_capital_yen": 3554160
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 5736000,
+        "nisa_required_capital_yen": 5664000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 7198441
+        "specific_required_capital_yen": 7108084
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 17208000,
+        "nisa_required_capital_yen": 16992000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 21595084
+        "specific_required_capital_yen": 21324016
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 28680000,
+        "nisa_required_capital_yen": 28320000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 35991727
+        "specific_required_capital_yen": 35539948
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111971,
-        "upper_90_yen": 152675,
-        "lower_10_yen": 82867
+        "median_yen": 112105,
+        "upper_90_yen": 152852,
+        "lower_10_yen": 82968
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 210380,
-        "upper_90_yen": 321950,
-        "lower_10_yen": 140228
+        "median_yen": 210851,
+        "upper_90_yen": 322689,
+        "lower_10_yen": 140533
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 296868,
-        "upper_90_yen": 495852,
-        "lower_10_yen": 183310
+        "median_yen": 297832,
+        "upper_90_yen": 497550,
+        "lower_10_yen": 183868
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 372880,
-        "upper_90_yen": 669354,
-        "lower_10_yen": 216649
+        "median_yen": 374448,
+        "upper_90_yen": 672394,
+        "lower_10_yen": 217479
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 439685,
-        "upper_90_yen": 839518,
-        "lower_10_yen": 242899
+        "median_yen": 441935,
+        "upper_90_yen": 844254,
+        "lower_10_yen": 244003
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 498397,
-        "upper_90_yen": 1004483,
-        "lower_10_yen": 263811
+        "median_yen": 501380,
+        "upper_90_yen": 1011231,
+        "lower_10_yen": 265181
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 549998,
-        "upper_90_yen": 1163045,
-        "lower_10_yen": 280614
+        "median_yen": 553742,
+        "upper_90_yen": 1172083,
+        "lower_10_yen": 282237
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 595349,
-        "upper_90_yen": 1314445,
-        "lower_10_yen": 294205
+        "median_yen": 599865,
+        "upper_90_yen": 1326011,
+        "lower_10_yen": 296065
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 635206,
-        "upper_90_yen": 1458235,
-        "lower_10_yen": 305258
+        "median_yen": 640492,
+        "upper_90_yen": 1472526,
+        "lower_10_yen": 307335
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 670236,
-        "upper_90_yen": 1594194,
-        "lower_10_yen": 314287
+        "median_yen": 676278,
+        "upper_90_yen": 1611370,
+        "lower_10_yen": 316563
       }
     ]
   },
   "seo": {
     "seo_title": "アエリア(3758)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アエリア(3758)を1株(239円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アエリア(3758)を1株(236円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小239円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.28%、幾何成長率は-15.0%",
-      "新NISAで月1万円の配当金を得るには24,000株（約5,736,000円）が必要"
+      "最小236円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.27%、幾何成長率は-14.81%",
+      "新NISAで月1万円の配当金を得るには24,000株（約5,664,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アエリアは単元未満株（S株・かぶミニ等）を利用することで1株（約239円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は670,236円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.09%）です。月次95%VaR（最大想定損失率）は-12.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アエリアは単元未満株（S株・かぶミニ等）を利用することで1株（約236円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は676,278円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.12%）です。月次95%VaR（最大想定損失率）は-12.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アエリアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約239円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約236円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約5,736,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約5,664,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 239.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 236.0
   }
 }

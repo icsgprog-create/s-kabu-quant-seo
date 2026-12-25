@@ -3,152 +3,152 @@
     "code": "9204",
     "name": "スカイマーク",
     "sector": "空運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 512.0,
-    "min_s_kabu_yen": 512,
-    "unit_lot_yen": 51200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 551.0,
+    "min_s_kabu_yen": 551,
+    "unit_lot_yen": 55100,
     "dps_yen": 7.0,
-    "dividend_yield_pct": 1.37,
-    "raw_annual_return_pct": 60.99,
+    "dividend_yield_pct": 1.27,
+    "raw_annual_return_pct": 62.47,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": -136.59,
-    "annual_volatility_pct": 176.97,
+    "geometric_growth_pct": -136.64,
+    "annual_volatility_pct": 177.0,
     "max_drawdown_pct": -77.34,
     "monthly_var_95_pct": -15.6,
     "sharpe_ratio": -0.77,
-    "quant_score": 10.9,
+    "quant_score": 10.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 878080,
+        "nisa_required_capital_yen": 944965,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 1101824
+        "specific_required_capital_yen": 1185752
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 4388864,
+        "nisa_required_capital_yen": 4723172,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 5507584
+        "specific_required_capital_yen": 5927107
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 8777216,
+        "nisa_required_capital_yen": 9445793,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 11015168
+        "specific_required_capital_yen": 11854214
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 26331648,
+        "nisa_required_capital_yen": 28337379,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 33044480
+        "specific_required_capital_yen": 35561540
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 43886080,
+        "nisa_required_capital_yen": 47228965,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 55074304
+        "specific_required_capital_yen": 59269417
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 62151,
-        "upper_90_yen": 286472,
-        "lower_10_yen": 17116
+        "median_yen": 62112,
+        "upper_90_yen": 286309,
+        "lower_10_yen": 17105
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 78228,
-        "upper_90_yen": 534605,
-        "lower_10_yen": 18228
+        "median_yen": 78154,
+        "upper_90_yen": 534003,
+        "lower_10_yen": 18215
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 82386,
-        "upper_90_yen": 679677,
-        "lower_10_yen": 18352
+        "median_yen": 82298,
+        "upper_90_yen": 678628,
+        "lower_10_yen": 18338
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 83462,
-        "upper_90_yen": 752352,
-        "lower_10_yen": 18369
+        "median_yen": 83368,
+        "upper_90_yen": 750980,
+        "lower_10_yen": 18354
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 83740,
-        "upper_90_yen": 785620,
-        "lower_10_yen": 18371
+        "median_yen": 83645,
+        "upper_90_yen": 784055,
+        "lower_10_yen": 18357
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 83812,
-        "upper_90_yen": 799947,
-        "lower_10_yen": 18371
+        "median_yen": 83716,
+        "upper_90_yen": 798280,
+        "lower_10_yen": 18357
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 83831,
-        "upper_90_yen": 805847,
-        "lower_10_yen": 18371
+        "median_yen": 83734,
+        "upper_90_yen": 804129,
+        "lower_10_yen": 18357
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 83836,
-        "upper_90_yen": 808193,
-        "lower_10_yen": 18371
+        "median_yen": 83739,
+        "upper_90_yen": 806452,
+        "lower_10_yen": 18357
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 83837,
-        "upper_90_yen": 809100,
-        "lower_10_yen": 18371
+        "median_yen": 83740,
+        "upper_90_yen": 807349,
+        "lower_10_yen": 18357
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 83837,
-        "upper_90_yen": 809443,
-        "lower_10_yen": 18371
+        "median_yen": 83741,
+        "upper_90_yen": 807687,
+        "lower_10_yen": 18357
       }
     ]
   },
   "seo": {
     "seo_title": "スカイマーク(9204)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スカイマーク(9204)を1株(512円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "スカイマーク(9204)を1株(551円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小512円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは176.97%、幾何成長率は-136.59%",
-      "新NISAで月1万円の配当金を得るには17,143株（約8,777,216円）が必要"
+      "最小551円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは177.0%、幾何成長率は-136.64%",
+      "新NISAで月1万円の配当金を得るには17,143株（約9,445,793円）が必要"
     ],
-    "accumulation_strategy_analysis": "スカイマークは単元未満株（S株・かぶミニ等）を利用することで1株（約512円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は83,837円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り1.37%）です。月次95%VaR（最大想定損失率）は-15.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スカイマークは単元未満株（S株・かぶミニ等）を利用することで1株（約551円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は83,741円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り1.27%）です。月次95%VaR（最大想定損失率）は-15.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スカイマークは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約512円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約551円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約8,777,216円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約9,445,793円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 512.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 551.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "7500",
     "name": "西川計測",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 10590.0,
-    "min_s_kabu_yen": 10590,
-    "unit_lot_yen": 1059000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 11000.0,
+    "min_s_kabu_yen": 11000,
+    "unit_lot_yen": 1100000,
     "dps_yen": 390.0,
-    "dividend_yield_pct": 3.68,
-    "raw_annual_return_pct": 19.57,
-    "capped_annual_return_pct": 19.57,
-    "geometric_growth_pct": 14.47,
-    "annual_volatility_pct": 31.92,
+    "dividend_yield_pct": 3.55,
+    "raw_annual_return_pct": 20.33,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 14.89,
+    "annual_volatility_pct": 31.97,
     "max_drawdown_pct": -34.06,
     "monthly_var_95_pct": -10.82,
-    "sharpe_ratio": 0.54,
-    "quant_score": 61.0,
+    "sharpe_ratio": 0.55,
+    "quant_score": 60.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 31,
-        "nisa_required_capital_yen": 328290,
+        "nisa_required_capital_yen": 341000,
         "specific_required_shares": 39,
-        "specific_required_capital_yen": 413010
+        "specific_required_capital_yen": 429000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 154,
-        "nisa_required_capital_yen": 1630860,
+        "nisa_required_capital_yen": 1694000,
         "specific_required_shares": 194,
-        "specific_required_capital_yen": 2054460
+        "specific_required_capital_yen": 2134000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 308,
-        "nisa_required_capital_yen": 3261720,
+        "nisa_required_capital_yen": 3388000,
         "specific_required_shares": 387,
-        "specific_required_capital_yen": 4098330
+        "specific_required_capital_yen": 4257000
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 9785160,
+        "nisa_required_capital_yen": 10164000,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 12273810
+        "specific_required_capital_yen": 12749000
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 1539,
-        "nisa_required_capital_yen": 16298010,
+        "nisa_required_capital_yen": 16929000,
         "specific_required_shares": 1931,
-        "specific_required_capital_yen": 20449290
+        "specific_required_capital_yen": 21241000
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132579,
-        "upper_90_yen": 178283,
-        "lower_10_yen": 99351
+        "median_yen": 132789,
+        "upper_90_yen": 178650,
+        "lower_10_yen": 99463
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 291549,
-        "upper_90_yen": 442842,
-        "lower_10_yen": 195091
+        "median_yen": 292460,
+        "upper_90_yen": 444572,
+        "lower_10_yen": 195555
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 482160,
-        "upper_90_yen": 809361,
-        "lower_10_yen": 294355
+        "median_yen": 484455,
+        "upper_90_yen": 814093,
+        "lower_10_yen": 295449
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 710712,
-        "upper_90_yen": 1303687,
-        "lower_10_yen": 400130
+        "median_yen": 715320,
+        "upper_90_yen": 1313958,
+        "lower_10_yen": 402179
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 984757,
-        "upper_90_yen": 1959957,
-        "lower_10_yen": 514653
+        "median_yen": 992922,
+        "upper_90_yen": 1979552,
+        "lower_10_yen": 518048
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1313350,
-        "upper_90_yen": 2821929,
-        "lower_10_yen": 639994
+        "median_yen": 1326724,
+        "upper_90_yen": 2856357,
+        "lower_10_yen": 645207
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1707348,
-        "upper_90_yen": 3945162,
-        "lower_10_yen": 778271
+        "median_yen": 1728103,
+        "upper_90_yen": 4002284,
+        "lower_10_yen": 785870
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2179771,
-        "upper_90_yen": 5399872,
-        "lower_10_yen": 931762
+        "median_yen": 2210739,
+        "upper_90_yen": 5490745,
+        "lower_10_yen": 942438
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2746228,
-        "upper_90_yen": 7274566,
-        "lower_10_yen": 1102992
+        "median_yen": 2791082,
+        "upper_90_yen": 7414559,
+        "lower_10_yen": 1117577
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3425438,
-        "upper_90_yen": 9680595,
-        "lower_10_yen": 1294799
+        "median_yen": 3488914,
+        "upper_90_yen": 9890855,
+        "lower_10_yen": 1314301
       }
     ]
   },
   "seo": {
     "seo_title": "西川計測(7500)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "西川計測(7500)を1株(10,590円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "西川計測(7500)を1株(11,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小10,590円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.92%、幾何成長率は14.47%",
-      "新NISAで月1万円の配当金を得るには308株（約3,261,720円）が必要"
+      "最小11,000円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.97%、幾何成長率は14.89%",
+      "新NISAで月1万円の配当金を得るには308株（約3,388,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "西川計測は単元未満株（S株・かぶミニ等）を利用することで1株（約10,590円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,425,438円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり390.0円（利回り3.68%）です。月次95%VaR（最大想定損失率）は-10.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "西川計測は単元未満株（S株・かぶミニ等）を利用することで1株（約11,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,488,914円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり390.0円（利回り3.55%）です。月次95%VaR（最大想定損失率）は-10.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "西川計測は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約10,590円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約11,000円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、308株（元本目安：約3,261,720円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、308株（元本目安：約3,388,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 10590.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 11000.0
   }
 }

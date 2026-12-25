@@ -3,152 +3,152 @@
     "code": "2999",
     "name": "ホームポジション",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 506.0,
-    "min_s_kabu_yen": 506,
-    "unit_lot_yen": 50600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 502.0,
+    "min_s_kabu_yen": 502,
+    "unit_lot_yen": 50200,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 1.98,
-    "raw_annual_return_pct": 4.77,
-    "capped_annual_return_pct": 4.77,
-    "geometric_growth_pct": -3.7,
-    "annual_volatility_pct": 41.14,
+    "dividend_yield_pct": 1.99,
+    "raw_annual_return_pct": 4.59,
+    "capped_annual_return_pct": 4.59,
+    "geometric_growth_pct": -3.87,
+    "annual_volatility_pct": 41.12,
     "max_drawdown_pct": -54.07,
     "monthly_var_95_pct": -21.38,
     "sharpe_ratio": -0.07,
-    "quant_score": 23.0,
+    "quant_score": 23.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 607200,
+        "nisa_required_capital_yen": 602400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 762036
+        "specific_required_capital_yen": 756012
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3036000,
+        "nisa_required_capital_yen": 3012000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 3810180
+        "specific_required_capital_yen": 3780060
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 6072000,
+        "nisa_required_capital_yen": 6024000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 7620360
+        "specific_required_capital_yen": 7560120
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 18216000,
+        "nisa_required_capital_yen": 18072000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 22860068
+        "specific_required_capital_yen": 22679356
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 30360000,
+        "nisa_required_capital_yen": 30120000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 38100282
+        "specific_required_capital_yen": 37799094
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118889,
-        "upper_90_yen": 173290,
-        "lower_10_yen": 82630
+        "median_yen": 118788,
+        "upper_90_yen": 173106,
+        "lower_10_yen": 82576
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 235753,
-        "upper_90_yen": 397883,
-        "lower_10_yen": 143669
+        "median_yen": 235367,
+        "upper_90_yen": 397087,
+        "lower_10_yen": 143485
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 350625,
-        "upper_90_yen": 663983,
-        "lower_10_yen": 193371
+        "median_yen": 349779,
+        "upper_90_yen": 662022,
+        "lower_10_yen": 193005
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 463539,
-        "upper_90_yen": 968458,
-        "lower_10_yen": 235314
+        "median_yen": 462063,
+        "upper_90_yen": 964670,
+        "lower_10_yen": 234732
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 574530,
-        "upper_90_yen": 1309798,
-        "lower_10_yen": 271449
+        "median_yen": 572260,
+        "upper_90_yen": 1303407,
+        "lower_10_yen": 270626
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 683629,
-        "upper_90_yen": 1687189,
-        "lower_10_yen": 303021
+        "median_yen": 680407,
+        "upper_90_yen": 1677311,
+        "lower_10_yen": 301939
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 790868,
-        "upper_90_yen": 2100192,
-        "lower_10_yen": 330891
+        "median_yen": 786544,
+        "upper_90_yen": 2085834,
+        "lower_10_yen": 329538
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 896281,
-        "upper_90_yen": 2548590,
-        "lower_10_yen": 355691
+        "median_yen": 890708,
+        "upper_90_yen": 2528651,
+        "lower_10_yen": 354059
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 999897,
-        "upper_90_yen": 3032310,
-        "lower_10_yen": 377901
+        "median_yen": 992934,
+        "upper_90_yen": 3005576,
+        "lower_10_yen": 375986
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1101747,
-        "upper_90_yen": 3551370,
-        "lower_10_yen": 397899
+        "median_yen": 1093260,
+        "upper_90_yen": 3516520,
+        "lower_10_yen": 395697
       }
     ]
   },
   "seo": {
     "seo_title": "ホームポジション(2999)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ホームポジション(2999)を1株(506円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ホームポジション(2999)を1株(502円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小506円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは41.14%、幾何成長率は-3.7%",
-      "新NISAで月1万円の配当金を得るには12,000株（約6,072,000円）が必要"
+      "最小502円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは41.12%、幾何成長率は-3.87%",
+      "新NISAで月1万円の配当金を得るには12,000株（約6,024,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ホームポジションは単元未満株（S株・かぶミニ等）を利用することで1株（約506円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,101,747円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.98%）です。月次95%VaR（最大想定損失率）は-21.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ホームポジションは単元未満株（S株・かぶミニ等）を利用することで1株（約502円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,093,260円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.99%）です。月次95%VaR（最大想定損失率）は-21.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ホームポジションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約506円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約502円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,072,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,024,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 506.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 502.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8368",
     "name": "百五銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1685.0,
-    "min_s_kabu_yen": 1685,
-    "unit_lot_yen": 168500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1639.0,
+    "min_s_kabu_yen": 1639,
+    "unit_lot_yen": 163900,
     "dps_yen": 44.0,
-    "dividend_yield_pct": 2.61,
-    "raw_annual_return_pct": 35.38,
+    "dividend_yield_pct": 2.68,
+    "raw_annual_return_pct": 34.71,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 14.02,
-    "annual_volatility_pct": 34.58,
-    "max_drawdown_pct": -39.22,
+    "geometric_growth_pct": 14.01,
+    "annual_volatility_pct": 34.6,
+    "max_drawdown_pct": -40.01,
     "monthly_var_95_pct": -12.78,
     "sharpe_ratio": 0.45,
-    "quant_score": 47.6,
+    "quant_score": 48.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 273,
-        "nisa_required_capital_yen": 460005,
+        "nisa_required_capital_yen": 447447,
         "specific_required_shares": 343,
-        "specific_required_capital_yen": 577955
+        "specific_required_capital_yen": 562177
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1364,
-        "nisa_required_capital_yen": 2298340,
+        "nisa_required_capital_yen": 2235596,
         "specific_required_shares": 1712,
-        "specific_required_capital_yen": 2884720
+        "specific_required_capital_yen": 2805968
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2728,
-        "nisa_required_capital_yen": 4596680,
+        "nisa_required_capital_yen": 4471192,
         "specific_required_shares": 3423,
-        "specific_required_capital_yen": 5767755
+        "specific_required_capital_yen": 5610297
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8182,
-        "nisa_required_capital_yen": 13786670,
+        "nisa_required_capital_yen": 13410298,
         "specific_required_shares": 10268,
-        "specific_required_capital_yen": 17301580
+        "specific_required_capital_yen": 16829252
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13637,
-        "nisa_required_capital_yen": 22978345,
+        "nisa_required_capital_yen": 22351043,
         "specific_required_shares": 17113,
-        "specific_required_capital_yen": 28835405
+        "specific_required_capital_yen": 28048207
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131463,
-        "upper_90_yen": 181180,
-        "lower_10_yen": 96253
+        "median_yen": 131511,
+        "upper_90_yen": 181290,
+        "lower_10_yen": 96265
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286716,
-        "upper_90_yen": 450704,
-        "lower_10_yen": 185921
+        "median_yen": 286920,
+        "upper_90_yen": 451193,
+        "lower_10_yen": 185989
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 470062,
-        "upper_90_yen": 822918,
-        "lower_10_yen": 276379
+        "median_yen": 470571,
+        "upper_90_yen": 824211,
+        "lower_10_yen": 276552
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 686585,
-        "upper_90_yen": 1322215,
-        "lower_10_yen": 370383
+        "median_yen": 687595,
+        "upper_90_yen": 1324958,
+        "lower_10_yen": 370719
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 942289,
-        "upper_90_yen": 1980643,
-        "lower_10_yen": 469776
+        "median_yen": 944057,
+        "upper_90_yen": 1985775,
+        "lower_10_yen": 470341
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1244265,
-        "upper_90_yen": 2838889,
-        "lower_10_yen": 576105
+        "median_yen": 1247125,
+        "upper_90_yen": 2847755,
+        "lower_10_yen": 576976
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1600884,
-        "upper_90_yen": 3948048,
-        "lower_10_yen": 690837
+        "median_yen": 1605266,
+        "upper_90_yen": 3962532,
+        "lower_10_yen": 692107
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2022036,
-        "upper_90_yen": 5371962,
-        "lower_10_yen": 815468
+        "median_yen": 2028491,
+        "upper_90_yen": 5394671,
+        "lower_10_yen": 817245
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2519397,
-        "upper_90_yen": 7190163,
-        "lower_10_yen": 951584
+        "median_yen": 2528624,
+        "upper_90_yen": 7224663,
+        "lower_10_yen": 953995
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3106758,
-        "upper_90_yen": 9501522,
-        "lower_10_yen": 1100907
+        "median_yen": 3119643,
+        "upper_90_yen": 9552642,
+        "lower_10_yen": 1104105
       }
     ]
   },
   "seo": {
     "seo_title": "百五銀行(8368)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "百五銀行(8368)を1株(1,685円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "百五銀行(8368)を1株(1,639円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,685円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.58%、幾何成長率は14.02%",
-      "新NISAで月1万円の配当金を得るには2,728株（約4,596,680円）が必要"
+      "最小1,639円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.6%、幾何成長率は14.01%",
+      "新NISAで月1万円の配当金を得るには2,728株（約4,471,192円）が必要"
     ],
-    "accumulation_strategy_analysis": "百五銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,685円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,106,758円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり44.0円（利回り2.61%）です。月次95%VaR（最大想定損失率）は-12.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "百五銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,639円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,119,643円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり44.0円（利回り2.68%）です。月次95%VaR（最大想定損失率）は-12.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "百五銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,685円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,639円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,728株（元本目安：約4,596,680円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,728株（元本目安：約4,471,192円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1685.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1639.0
   }
 }

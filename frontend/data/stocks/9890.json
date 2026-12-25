@@ -3,152 +3,152 @@
     "code": "9890",
     "name": "マキヤ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1461.0,
-    "min_s_kabu_yen": 1461,
-    "unit_lot_yen": 146100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1455.0,
+    "min_s_kabu_yen": 1455,
+    "unit_lot_yen": 145500,
     "dps_yen": 34.0,
-    "dividend_yield_pct": 2.33,
-    "raw_annual_return_pct": 16.96,
-    "capped_annual_return_pct": 16.96,
-    "geometric_growth_pct": 14.08,
+    "dividend_yield_pct": 2.34,
+    "raw_annual_return_pct": 16.93,
+    "capped_annual_return_pct": 16.93,
+    "geometric_growth_pct": 14.06,
     "annual_volatility_pct": 23.99,
     "max_drawdown_pct": -28.11,
     "monthly_var_95_pct": -5.77,
     "sharpe_ratio": 0.64,
-    "quant_score": 60.7,
+    "quant_score": 60.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 353,
-        "nisa_required_capital_yen": 515733,
+        "nisa_required_capital_yen": 513615,
         "specific_required_shares": 443,
-        "specific_required_capital_yen": 647223
+        "specific_required_capital_yen": 644565
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 2578665,
+        "nisa_required_capital_yen": 2568075,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 3236115
+        "specific_required_capital_yen": 3222825
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 5157330,
+        "nisa_required_capital_yen": 5136150,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 6472230
+        "specific_required_capital_yen": 6445650
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10589,
-        "nisa_required_capital_yen": 15470529,
+        "nisa_required_capital_yen": 15406995,
         "specific_required_shares": 13288,
-        "specific_required_capital_yen": 19413768
+        "specific_required_capital_yen": 19334040
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17648,
-        "nisa_required_capital_yen": 25783728,
+        "nisa_required_capital_yen": 25677840,
         "specific_required_shares": 22147,
-        "specific_required_capital_yen": 32356767
+        "specific_required_capital_yen": 32223885
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131300,
-        "upper_90_yen": 163857,
-        "lower_10_yen": 105669
+        "median_yen": 131288,
+        "upper_90_yen": 163843,
+        "lower_10_yen": 105659
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286011,
-        "upper_90_yen": 390609,
-        "lower_10_yen": 211363
+        "median_yen": 285961,
+        "upper_90_yen": 390540,
+        "lower_10_yen": 211327
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 468309,
-        "upper_90_yen": 688460,
-        "lower_10_yen": 323023
+        "median_yen": 468185,
+        "upper_90_yen": 688273,
+        "lower_10_yen": 322941
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 683111,
-        "upper_90_yen": 1071868,
-        "lower_10_yen": 443431
+        "median_yen": 682866,
+        "upper_90_yen": 1071469,
+        "lower_10_yen": 443280
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 936215,
-        "upper_90_yen": 1559584,
-        "lower_10_yen": 574838
+        "median_yen": 935787,
+        "upper_90_yen": 1558838,
+        "lower_10_yen": 574590
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1234449,
-        "upper_90_yen": 2175000,
-        "lower_10_yen": 719415
+        "median_yen": 1233759,
+        "upper_90_yen": 2173719,
+        "lower_10_yen": 719038
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1585860,
-        "upper_90_yen": 2946946,
-        "lower_10_yen": 879435
+        "median_yen": 1584805,
+        "upper_90_yen": 2944874,
+        "lower_10_yen": 878889
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1999931,
-        "upper_90_yen": 3910770,
-        "lower_10_yen": 1057371
+        "median_yen": 1998380,
+        "upper_90_yen": 3907559,
+        "lower_10_yen": 1056610
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2487834,
-        "upper_90_yen": 5109691,
-        "lower_10_yen": 1255969
+        "median_yen": 2485621,
+        "upper_90_yen": 5104873,
+        "lower_10_yen": 1254935
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3062733,
-        "upper_90_yen": 6596455,
-        "lower_10_yen": 1478316
+        "median_yen": 3059650,
+        "upper_90_yen": 6589411,
+        "lower_10_yen": 1476942
       }
     ]
   },
   "seo": {
     "seo_title": "マキヤ(9890)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マキヤ(9890)を1株(1,461円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マキヤ(9890)を1株(1,455円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,461円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.99%、幾何成長率は14.08%",
-      "新NISAで月1万円の配当金を得るには3,530株（約5,157,330円）が必要"
+      "最小1,455円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは23.99%、幾何成長率は14.06%",
+      "新NISAで月1万円の配当金を得るには3,530株（約5,136,150円）が必要"
     ],
-    "accumulation_strategy_analysis": "マキヤは単元未満株（S株・かぶミニ等）を利用することで1株（約1,461円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,062,733円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.33%）です。月次95%VaR（最大想定損失率）は-5.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "マキヤは単元未満株（S株・かぶミニ等）を利用することで1株（約1,455円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,059,650円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.34%）です。月次95%VaR（最大想定損失率）は-5.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マキヤは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,461円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,455円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約5,157,330円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約5,136,150円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1461.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1455.0
   }
 }

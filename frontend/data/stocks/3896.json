@@ -3,152 +3,152 @@
     "code": "3896",
     "name": "阿波製紙",
     "sector": "パルプ・紙",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 445.0,
-    "min_s_kabu_yen": 445,
-    "unit_lot_yen": 44500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 439.0,
+    "min_s_kabu_yen": 439,
+    "unit_lot_yen": 43900,
     "dps_yen": 2.0,
-    "dividend_yield_pct": 0.45,
-    "raw_annual_return_pct": 6.16,
-    "capped_annual_return_pct": 6.16,
-    "geometric_growth_pct": -7.57,
+    "dividend_yield_pct": 0.46,
+    "raw_annual_return_pct": 6.25,
+    "capped_annual_return_pct": 6.25,
+    "geometric_growth_pct": -7.48,
     "annual_volatility_pct": 52.41,
     "max_drawdown_pct": -60.64,
     "monthly_var_95_pct": -14.88,
-    "sharpe_ratio": -0.16,
-    "quant_score": 4.7,
+    "sharpe_ratio": -0.15,
+    "quant_score": 4.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 2670000,
+        "nisa_required_capital_yen": 2634000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 3350850
+        "specific_required_capital_yen": 3305670
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 13350000,
+        "nisa_required_capital_yen": 13170000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 16753805
+        "specific_required_capital_yen": 16527911
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 26700000,
+        "nisa_required_capital_yen": 26340000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 33507165
+        "specific_required_capital_yen": 33055383
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 180000,
-        "nisa_required_capital_yen": 80100000,
+        "nisa_required_capital_yen": 79020000,
         "specific_required_shares": 225890,
-        "specific_required_capital_yen": 100521050
+        "specific_required_capital_yen": 99165710
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 300000,
-        "nisa_required_capital_yen": 133500000,
+        "nisa_required_capital_yen": 131700000,
         "specific_required_shares": 376483,
-        "specific_required_capital_yen": 167534935
+        "specific_required_capital_yen": 165276037
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115481,
-        "upper_90_yen": 186629,
-        "lower_10_yen": 72980
+        "median_yen": 115544,
+        "upper_90_yen": 186733,
+        "lower_10_yen": 73018
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 223020,
-        "upper_90_yen": 433682,
-        "lower_10_yen": 120079
+        "median_yen": 223250,
+        "upper_90_yen": 434165,
+        "lower_10_yen": 120192
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323163,
-        "upper_90_yen": 725553,
-        "lower_10_yen": 154566
+        "median_yen": 323650,
+        "upper_90_yen": 726774,
+        "lower_10_yen": 154769
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 416418,
-        "upper_90_yen": 1055399,
-        "lower_10_yen": 181002
+        "median_yen": 417240,
+        "upper_90_yen": 1057786,
+        "lower_10_yen": 181301
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 503260,
-        "upper_90_yen": 1418582,
-        "lower_10_yen": 201810
+        "median_yen": 504482,
+        "upper_90_yen": 1422617,
+        "lower_10_yen": 202206
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 584129,
-        "upper_90_yen": 1811458,
-        "lower_10_yen": 218484
+        "median_yen": 585806,
+        "upper_90_yen": 1817673,
+        "lower_10_yen": 218975
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 659437,
-        "upper_90_yen": 2230952,
-        "lower_10_yen": 232022
+        "median_yen": 661614,
+        "upper_90_yen": 2239918,
+        "lower_10_yen": 232605
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 729565,
-        "upper_90_yen": 2674352,
-        "lower_10_yen": 243128
+        "median_yen": 732280,
+        "upper_90_yen": 2686674,
+        "lower_10_yen": 243796
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 794871,
-        "upper_90_yen": 3139210,
-        "lower_10_yen": 252312
+        "median_yen": 798152,
+        "upper_90_yen": 3155523,
+        "lower_10_yen": 253061
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 855685,
-        "upper_90_yen": 3623282,
-        "lower_10_yen": 259960
+        "median_yen": 859556,
+        "upper_90_yen": 3644242,
+        "lower_10_yen": 260784
       }
     ]
   },
   "seo": {
     "seo_title": "阿波製紙(3896)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "阿波製紙(3896)を1株(445円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "阿波製紙(3896)を1株(439円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小445円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.41%、幾何成長率は-7.57%",
-      "新NISAで月1万円の配当金を得るには60,000株（約26,700,000円）が必要"
+      "最小439円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.41%、幾何成長率は-7.48%",
+      "新NISAで月1万円の配当金を得るには60,000株（約26,340,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "阿波製紙は単元未満株（S株・かぶミニ等）を利用することで1株（約445円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は855,685円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り0.45%）です。月次95%VaR（最大想定損失率）は-14.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "阿波製紙は単元未満株（S株・かぶミニ等）を利用することで1株（約439円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は859,556円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり2.0円（利回り0.46%）です。月次95%VaR（最大想定損失率）は-14.88%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "阿波製紙は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約445円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約439円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約26,700,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、60,000株（元本目安：約26,340,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 445.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 439.0
   }
 }

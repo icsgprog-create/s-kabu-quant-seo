@@ -3,20 +3,20 @@
     "code": "4766",
     "name": "ピーエイ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 216.0,
     "min_s_kabu_yen": 216,
     "unit_lot_yen": 21600,
     "dps_yen": 8.2,
     "dividend_yield_pct": 3.8,
-    "raw_annual_return_pct": 5.43,
-    "capped_annual_return_pct": 5.43,
-    "geometric_growth_pct": -0.67,
-    "annual_volatility_pct": 34.92,
+    "raw_annual_return_pct": 6.14,
+    "capped_annual_return_pct": 6.14,
+    "geometric_growth_pct": 0.06,
+    "annual_volatility_pct": 34.88,
     "max_drawdown_pct": -54.78,
     "monthly_var_95_pct": -15.72,
-    "sharpe_ratio": 0.06,
-    "quant_score": 47.0,
+    "sharpe_ratio": 0.08,
+    "quant_score": 47.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122054,
-        "upper_90_yen": 168135,
-        "lower_10_yen": 89430
+        "median_yen": 122537,
+        "upper_90_yen": 168776,
+        "lower_10_yen": 89796
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247983,
-        "upper_90_yen": 387491,
-        "lower_10_yen": 161922
+        "median_yen": 249887,
+        "upper_90_yen": 390500,
+        "lower_10_yen": 163139
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 377911,
-        "upper_90_yen": 652672,
-        "lower_10_yen": 225686
+        "median_yen": 382237,
+        "upper_90_yen": 660444,
+        "lower_10_yen": 228135
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 511964,
-        "upper_90_yen": 963912,
-        "lower_10_yen": 283492
+        "median_yen": 519784,
+        "upper_90_yen": 979535,
+        "lower_10_yen": 287495
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 650274,
-        "upper_90_yen": 1322933,
-        "lower_10_yen": 336823
+        "median_yen": 662732,
+        "upper_90_yen": 1350248,
+        "lower_10_yen": 342667
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 792975,
-        "upper_90_yen": 1732223,
-        "lower_10_yen": 386614
+        "median_yen": 811293,
+        "upper_90_yen": 1775897,
+        "lower_10_yen": 394557
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 940207,
-        "upper_90_yen": 2194788,
-        "lower_10_yen": 433507
+        "median_yen": 965689,
+        "upper_90_yen": 2260407,
+        "lower_10_yen": 443788
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1092114,
-        "upper_90_yen": 2714050,
-        "lower_10_yen": 477970
+        "median_yen": 1126147,
+        "upper_90_yen": 2808217,
+        "lower_10_yen": 490814
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1248844,
-        "upper_90_yen": 3293800,
-        "lower_10_yen": 520362
+        "median_yen": 1292906,
+        "upper_90_yen": 3424242,
+        "lower_10_yen": 535977
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1410551,
-        "upper_90_yen": 3938177,
-        "lower_10_yen": 560960
+        "median_yen": 1466213,
+        "upper_90_yen": 4113871,
+        "lower_10_yen": 579549
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ピーエイ(4766)を1株(216円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小216円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.92%、幾何成長率は-0.67%",
+      "過去5年の年率ボラティリティは34.88%、幾何成長率は0.06%",
       "新NISAで月1万円の配当金を得るには14,635株（約3,161,160円）が必要"
     ],
-    "accumulation_strategy_analysis": "ピーエイは単元未満株（S株・かぶミニ等）を利用することで1株（約216円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,410,551円となっています。",
+    "accumulation_strategy_analysis": "ピーエイは単元未満株（S株・かぶミニ等）を利用することで1株（約216円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,466,213円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.2円（利回り3.8%）です。月次95%VaR（最大想定損失率）は-15.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 216.0
   }
 }

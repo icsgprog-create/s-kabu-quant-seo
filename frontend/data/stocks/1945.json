@@ -3,152 +3,152 @@
     "code": "1945",
     "name": "東京エネシス",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2071.0,
-    "min_s_kabu_yen": 2071,
-    "unit_lot_yen": 207100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2058.0,
+    "min_s_kabu_yen": 2058,
+    "unit_lot_yen": 205800,
     "dps_yen": 73.0,
-    "dividend_yield_pct": 3.52,
-    "raw_annual_return_pct": 17.46,
-    "capped_annual_return_pct": 17.46,
-    "geometric_growth_pct": 11.66,
+    "dividend_yield_pct": 3.55,
+    "raw_annual_return_pct": 17.14,
+    "capped_annual_return_pct": 17.14,
+    "geometric_growth_pct": 11.34,
     "annual_volatility_pct": 34.06,
     "max_drawdown_pct": -34.48,
     "monthly_var_95_pct": -10.86,
-    "sharpe_ratio": 0.42,
+    "sharpe_ratio": 0.41,
     "quant_score": 54.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 165,
-        "nisa_required_capital_yen": 341715,
+        "nisa_required_capital_yen": 339570,
         "specific_required_shares": 207,
-        "specific_required_capital_yen": 428697
+        "specific_required_capital_yen": 426006
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 822,
-        "nisa_required_capital_yen": 1702362,
+        "nisa_required_capital_yen": 1691676,
         "specific_required_shares": 1032,
-        "specific_required_capital_yen": 2137272
+        "specific_required_capital_yen": 2123856
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 3404724,
+        "nisa_required_capital_yen": 3383352,
         "specific_required_shares": 2063,
-        "specific_required_capital_yen": 4272473
+        "specific_required_capital_yen": 4245654
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4932,
-        "nisa_required_capital_yen": 10214172,
+        "nisa_required_capital_yen": 10150056,
         "specific_required_shares": 6189,
-        "specific_required_capital_yen": 12817419
+        "specific_required_capital_yen": 12736962
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8220,
-        "nisa_required_capital_yen": 17023620,
+        "nisa_required_capital_yen": 16916760,
         "specific_required_shares": 10315,
-        "specific_required_capital_yen": 21362365
+        "specific_required_capital_yen": 21228270
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130411,
-        "upper_90_yen": 178790,
-        "lower_10_yen": 95960
+        "median_yen": 130199,
+        "upper_90_yen": 178485,
+        "lower_10_yen": 95813
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282206,
-        "upper_90_yen": 440084,
-        "lower_10_yen": 184372
+        "median_yen": 281305,
+        "upper_90_yen": 438578,
+        "lower_10_yen": 183827
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 458891,
-        "upper_90_yen": 794931,
-        "lower_10_yen": 272483
+        "median_yen": 456672,
+        "upper_90_yen": 790761,
+        "lower_10_yen": 271287
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 664548,
-        "upper_90_yen": 1263207,
-        "lower_10_yen": 362904
+        "median_yen": 660198,
+        "upper_90_yen": 1254163,
+        "lower_10_yen": 360775
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 903926,
-        "upper_90_yen": 1870852,
-        "lower_10_yen": 457288
+        "median_yen": 896404,
+        "upper_90_yen": 1853726,
+        "lower_10_yen": 453912
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1182556,
-        "upper_90_yen": 2650371,
-        "lower_10_yen": 556952
+        "median_yen": 1170536,
+        "upper_90_yen": 2620626,
+        "lower_10_yen": 551971
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1506874,
-        "upper_90_yen": 3641970,
-        "lower_10_yen": 663089
+        "median_yen": 1488685,
+        "upper_90_yen": 3593318,
+        "lower_10_yen": 656094
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1884371,
-        "upper_90_yen": 4895100,
-        "lower_10_yen": 776867
+        "median_yen": 1857918,
+        "upper_90_yen": 4818957,
+        "lower_10_yen": 767387
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2323767,
-        "upper_90_yen": 6470382,
-        "lower_10_yen": 899485
+        "median_yen": 2286438,
+        "upper_90_yen": 6355172,
+        "lower_10_yen": 886975
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2835212,
-        "upper_90_yen": 8441972,
-        "lower_10_yen": 1032212
+        "median_yen": 2783763,
+        "upper_90_yen": 8272240,
+        "lower_10_yen": 1016045
       }
     ]
   },
   "seo": {
     "seo_title": "東京エネシス(1945)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東京エネシス(1945)を1株(2,071円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東京エネシス(1945)を1株(2,058円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,071円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.06%、幾何成長率は11.66%",
-      "新NISAで月1万円の配当金を得るには1,644株（約3,404,724円）が必要"
+      "最小2,058円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.06%、幾何成長率は11.34%",
+      "新NISAで月1万円の配当金を得るには1,644株（約3,383,352円）が必要"
     ],
-    "accumulation_strategy_analysis": "東京エネシスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,071円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,835,212円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.52%）です。月次95%VaR（最大想定損失率）は-10.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東京エネシスは単元未満株（S株・かぶミニ等）を利用することで1株（約2,058円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,783,763円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.55%）です。月次95%VaR（最大想定損失率）は-10.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東京エネシスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,071円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,058円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,404,724円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,383,352円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2071.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2058.0
   }
 }

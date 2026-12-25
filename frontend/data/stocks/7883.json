@@ -3,152 +3,152 @@
     "code": "7883",
     "name": "サンメッセ",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 397.0,
-    "min_s_kabu_yen": 397,
-    "unit_lot_yen": 39700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 399.0,
+    "min_s_kabu_yen": 399,
+    "unit_lot_yen": 39900,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 2.52,
-    "raw_annual_return_pct": 3.87,
-    "capped_annual_return_pct": 3.87,
-    "geometric_growth_pct": 2.65,
+    "dividend_yield_pct": 2.51,
+    "raw_annual_return_pct": 4.03,
+    "capped_annual_return_pct": 4.03,
+    "geometric_growth_pct": 2.81,
     "annual_volatility_pct": 15.62,
     "max_drawdown_pct": -27.25,
     "monthly_var_95_pct": -4.2,
-    "sharpe_ratio": 0.27,
-    "quant_score": 61.2,
+    "sharpe_ratio": 0.28,
+    "quant_score": 61.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 476400,
+        "nisa_required_capital_yen": 478800,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 597882
+        "specific_required_capital_yen": 600894
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 2382000,
+        "nisa_required_capital_yen": 2394000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 2989410
+        "specific_required_capital_yen": 3004470
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 4764000,
+        "nisa_required_capital_yen": 4788000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 5978820
+        "specific_required_capital_yen": 6008940
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 14292000,
+        "nisa_required_capital_yen": 14364000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 17935666
+        "specific_required_capital_yen": 18026022
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 23820000,
+        "nisa_required_capital_yen": 23940000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 29892909
+        "specific_required_capital_yen": 30043503
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123423,
-        "upper_90_yen": 142311,
-        "lower_10_yen": 107241
+        "median_yen": 123519,
+        "upper_90_yen": 142426,
+        "lower_10_yen": 107322
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 253397,
-        "upper_90_yen": 308876,
-        "lower_10_yen": 208718
+        "median_yen": 253782,
+        "upper_90_yen": 309364,
+        "lower_10_yen": 209022
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 390270,
-        "upper_90_yen": 497185,
-        "lower_10_yen": 308237
+        "median_yen": 391155,
+        "upper_90_yen": 498367,
+        "lower_10_yen": 308902
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 534409,
-        "upper_90_yen": 707268,
-        "lower_10_yen": 407154
+        "median_yen": 536027,
+        "upper_90_yen": 709526,
+        "lower_10_yen": 408319
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 686198,
-        "upper_90_yen": 939827,
-        "lower_10_yen": 506244
+        "median_yen": 688808,
+        "upper_90_yen": 943612,
+        "lower_10_yen": 508053
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 846044,
-        "upper_90_yen": 1195913,
-        "lower_10_yen": 606034
+        "median_yen": 849929,
+        "upper_90_yen": 1201749,
+        "lower_10_yen": 608635
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1014375,
-        "upper_90_yen": 1476811,
-        "lower_10_yen": 706920
+        "median_yen": 1019846,
+        "upper_90_yen": 1485303,
+        "lower_10_yen": 710468
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1191641,
-        "upper_90_yen": 1783997,
-        "lower_10_yen": 809225
+        "median_yen": 1199038,
+        "upper_90_yen": 1795840,
+        "lower_10_yen": 813881
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1378316,
-        "upper_90_yen": 2119115,
-        "lower_10_yen": 913221
+        "median_yen": 1388012,
+        "upper_90_yen": 2135099,
+        "lower_10_yen": 919153
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1574900,
-        "upper_90_yen": 2483969,
-        "lower_10_yen": 1019150
+        "median_yen": 1587302,
+        "upper_90_yen": 2504992,
+        "lower_10_yen": 1026536
       }
     ]
   },
   "seo": {
     "seo_title": "サンメッセ(7883)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "サンメッセ(7883)を1株(397円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "サンメッセ(7883)を1株(399円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小397円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.62%、幾何成長率は2.65%",
-      "新NISAで月1万円の配当金を得るには12,000株（約4,764,000円）が必要"
+      "最小399円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは15.62%、幾何成長率は2.81%",
+      "新NISAで月1万円の配当金を得るには12,000株（約4,788,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サンメッセは単元未満株（S株・かぶミニ等）を利用することで1株（約397円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,574,900円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.52%）です。月次95%VaR（最大想定損失率）は-4.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "サンメッセは単元未満株（S株・かぶミニ等）を利用することで1株（約399円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,587,302円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り2.51%）です。月次95%VaR（最大想定損失率）は-4.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "サンメッセは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約397円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約399円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約4,764,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約4,788,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 397.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 399.0
   }
 }

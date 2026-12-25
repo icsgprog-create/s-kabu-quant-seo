@@ -3,152 +3,153 @@
     "code": "7480",
     "name": "スズデン",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3805.0,
-    "min_s_kabu_yen": 3805,
-    "unit_lot_yen": 380500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3765.0,
+    "min_s_kabu_yen": 3765,
+    "unit_lot_yen": 376500,
     "dps_yen": 174.5,
-    "dividend_yield_pct": 4.59,
-    "raw_annual_return_pct": 21.81,
+    "dividend_yield_pct": 4.63,
+    "raw_annual_return_pct": 21.48,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 15.92,
+    "geometric_growth_pct": 15.91,
     "annual_volatility_pct": 28.58,
     "max_drawdown_pct": -33.39,
     "monthly_var_95_pct": -9.74,
     "sharpe_ratio": 0.68,
-    "quant_score": 75.2,
+    "quant_score": 75.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 69,
-        "nisa_required_capital_yen": 262545,
+        "nisa_required_capital_yen": 259785,
         "specific_required_shares": 87,
-        "specific_required_capital_yen": 331035
+        "specific_required_capital_yen": 327555
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 344,
-        "nisa_required_capital_yen": 1308920,
+        "nisa_required_capital_yen": 1295160,
         "specific_required_shares": 432,
-        "specific_required_capital_yen": 1643760
+        "specific_required_capital_yen": 1626480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 688,
-        "nisa_required_capital_yen": 2617840,
+        "nisa_required_capital_yen": 2590320,
         "specific_required_shares": 863,
-        "specific_required_capital_yen": 3283715
+        "specific_required_capital_yen": 3249195
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2064,
-        "nisa_required_capital_yen": 7853520,
+        "nisa_required_capital_yen": 7770960,
         "specific_required_shares": 2589,
-        "specific_required_capital_yen": 9851145
+        "specific_required_capital_yen": 9747585
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3439,
-        "nisa_required_capital_yen": 13085395,
+        "nisa_required_capital_yen": 12947835,
         "specific_required_shares": 4315,
-        "specific_required_capital_yen": 16418575
+        "specific_required_capital_yen": 16245975
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134328,
-        "upper_90_yen": 175146,
-        "lower_10_yen": 103656
+        "median_yen": 134363,
+        "upper_90_yen": 175201,
+        "lower_10_yen": 103679
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299221,
-        "upper_90_yen": 435358,
-        "lower_10_yen": 208337
+        "median_yen": 299379,
+        "upper_90_yen": 435622,
+        "lower_10_yen": 208432
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 501634,
-        "upper_90_yen": 798872,
-        "lower_10_yen": 321169
+        "median_yen": 502040,
+        "upper_90_yen": 799609,
+        "lower_10_yen": 321393
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 750106,
-        "upper_90_yen": 1294647,
-        "lower_10_yen": 445796
+        "median_yen": 750934,
+        "upper_90_yen": 1296271,
+        "lower_10_yen": 446220
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1055117,
-        "upper_90_yen": 1961325,
-        "lower_10_yen": 585426
+        "median_yen": 1056608,
+        "upper_90_yen": 1964469,
+        "lower_10_yen": 586139
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1429531,
-        "upper_90_yen": 2849259,
-        "lower_10_yen": 743384
+        "median_yen": 1432016,
+        "upper_90_yen": 2854861,
+        "lower_10_yen": 744498
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1889142,
-        "upper_90_yen": 4023536,
-        "lower_10_yen": 923351
+        "median_yen": 1893067,
+        "upper_90_yen": 4032959,
+        "lower_10_yen": 925007
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2453334,
-        "upper_90_yen": 5567974,
-        "lower_10_yen": 1129530
+        "median_yen": 2459297,
+        "upper_90_yen": 5583176,
+        "lower_10_yen": 1131903
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3145906,
-        "upper_90_yen": 7590267,
-        "lower_10_yen": 1366791
+        "median_yen": 3154701,
+        "upper_90_yen": 7614020,
+        "lower_10_yen": 1370102
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3996070,
-        "upper_90_yen": 10228545,
-        "lower_10_yen": 1640829
+        "median_yen": 4008749,
+        "upper_90_yen": 10264739,
+        "lower_10_yen": 1645352
       }
     ]
   },
   "seo": {
-    "seo_title": "スズデン(7480)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "スズデン(7480)を1株(3,805円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "7480",
+    "seo_title": "スズデン(7480)の配当利回り4.63%・新NISA長期積立データ分析",
+    "meta_description": "スズデン(7480)の1株3,765円投資データ。配当利回り4.63%、幾何平均成長率15.91%、10年シミュレーション中央値400.8万円の数値を解説。",
     "summary_points": [
-      "最小3,805円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.58%、幾何成長率は15.92%",
-      "新NISAで月1万円の配当金を得るには688株（約2,617,840円）が必要"
+      "1株3,765円から積立を始められる銘柄",
+      "配当利回り4.63%、年間配当金174.5円",
+      "10年シミュレーション中央値は400.8万円（幾何平均成長率15.91%）"
     ],
-    "accumulation_strategy_analysis": "スズデンは単元未満株（S株・かぶミニ等）を利用することで1株（約3,805円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,996,070円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり174.5円（利回り4.59%）です。月次95%VaR（最大想定損失率）は-9.74%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スズデン(7480)は1株3,765円から取引が可能です。月1万円の積立シミュレーションでは元本2,590,320円に対し約688株を取得する試算となります。幾何平均成長率15.91%を前提とした10年後の資産額中央値は4,008,749円となっています。",
+    "dividend_and_risk_commentary": "配当利回りは4.63%、年間配当は174.5円です。年率ボラティリティは28.58%、月次VaR（95%）は-9.74%となっており、卸売業としての業績連動性と株価変動リスクを踏まえた積立戦略が前提となります。",
     "faqs": [
       {
-        "question": "スズデンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,805円から購入可能です。"
+        "question": "スズデンの年間配当額と利回りはいくらですか？",
+        "answer": "年間配当金は1株あたり174.5円、配当利回りは4.63%です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、688株（元本目安：約2,617,840円）が必要です。"
+        "question": "10年積立シミュレーションの中央値結果は？",
+        "answer": "幾何平均成長率15.91%をもとにした10年後の中央値は4,008,749円となります。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3805.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3765.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "4960",
     "name": "ケミプロ化成",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 436.0,
-    "min_s_kabu_yen": 436,
-    "unit_lot_yen": 43600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 425.0,
+    "min_s_kabu_yen": 425,
+    "unit_lot_yen": 42500,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 1.15,
-    "raw_annual_return_pct": 8.6,
-    "capped_annual_return_pct": 8.6,
-    "geometric_growth_pct": -5.36,
-    "annual_volatility_pct": 52.83,
+    "dividend_yield_pct": 1.18,
+    "raw_annual_return_pct": 8.42,
+    "capped_annual_return_pct": 8.42,
+    "geometric_growth_pct": -5.54,
+    "annual_volatility_pct": 52.84,
     "max_drawdown_pct": -69.32,
     "monthly_var_95_pct": -19.17,
     "sharpe_ratio": -0.1,
-    "quant_score": 11.7,
+    "quant_score": 11.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 1046400,
+        "nisa_required_capital_yen": 1020000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 1313232
+        "specific_required_capital_yen": 1280100
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 5232000,
+        "nisa_required_capital_yen": 5100000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 6566160
+        "specific_required_capital_yen": 6400500
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 10464000,
+        "nisa_required_capital_yen": 10200000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 13131884
+        "specific_required_capital_yen": 12800575
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 31392000,
+        "nisa_required_capital_yen": 30600000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 39395216
+        "specific_required_capital_yen": 38401300
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 52320000,
+        "nisa_required_capital_yen": 51000000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 65658548
+        "specific_required_capital_yen": 64002025
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117301,
-        "upper_90_yen": 190540,
-        "lower_10_yen": 73774
+        "median_yen": 117209,
+        "upper_90_yen": 190391,
+        "lower_10_yen": 73716
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 229763,
-        "upper_90_yen": 450803,
-        "lower_10_yen": 122675
+        "median_yen": 229418,
+        "upper_90_yen": 450090,
+        "lower_10_yen": 122504
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 337584,
-        "upper_90_yen": 767918,
-        "lower_10_yen": 159473
+        "median_yen": 336840,
+        "upper_90_yen": 766068,
+        "lower_10_yen": 159161
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 440958,
-        "upper_90_yen": 1137424,
-        "lower_10_yen": 188471
+        "median_yen": 439680,
+        "upper_90_yen": 1133721,
+        "lower_10_yen": 188005
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 540066,
-        "upper_90_yen": 1556835,
-        "lower_10_yen": 211940
+        "median_yen": 538133,
+        "upper_90_yen": 1550431,
+        "lower_10_yen": 211314
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 635086,
-        "upper_90_yen": 2024487,
-        "lower_10_yen": 231280
+        "median_yen": 632386,
+        "upper_90_yen": 2014401,
+        "lower_10_yen": 230494
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 726185,
-        "upper_90_yen": 2539124,
-        "lower_10_yen": 247429
+        "median_yen": 722619,
+        "upper_90_yen": 2524250,
+        "lower_10_yen": 246487
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 813526,
-        "upper_90_yen": 3099718,
-        "lower_10_yen": 261054
+        "median_yen": 809002,
+        "upper_90_yen": 3078828,
+        "lower_10_yen": 259959
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 897264,
-        "upper_90_yen": 3705372,
-        "lower_10_yen": 272644
+        "median_yen": 891701,
+        "upper_90_yen": 3677117,
+        "lower_10_yen": 271403
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 977547,
-        "upper_90_yen": 4355265,
-        "lower_10_yen": 282572
+        "median_yen": 970872,
+        "upper_90_yen": 4318178,
+        "lower_10_yen": 281190
       }
     ]
   },
   "seo": {
     "seo_title": "ケミプロ化成(4960)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ケミプロ化成(4960)を1株(436円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ケミプロ化成(4960)を1株(425円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小436円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.83%、幾何成長率は-5.36%",
-      "新NISAで月1万円の配当金を得るには24,000株（約10,464,000円）が必要"
+      "最小425円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.84%、幾何成長率は-5.54%",
+      "新NISAで月1万円の配当金を得るには24,000株（約10,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ケミプロ化成は単元未満株（S株・かぶミニ等）を利用することで1株（約436円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は977,547円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.15%）です。月次95%VaR（最大想定損失率）は-19.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ケミプロ化成は単元未満株（S株・かぶミニ等）を利用することで1株（約425円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は970,872円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.18%）です。月次95%VaR（最大想定損失率）は-19.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ケミプロ化成は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約436円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約425円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約10,464,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約10,200,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 436.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 425.0
   }
 }

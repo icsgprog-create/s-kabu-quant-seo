@@ -3,152 +3,152 @@
     "code": "6518",
     "name": "三相電機",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1838.0,
-    "min_s_kabu_yen": 1838,
-    "unit_lot_yen": 183800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1790.0,
+    "min_s_kabu_yen": 1790,
+    "unit_lot_yen": 179000,
     "dps_yen": 25.0,
-    "dividend_yield_pct": 1.36,
-    "raw_annual_return_pct": 13.86,
-    "capped_annual_return_pct": 13.86,
-    "geometric_growth_pct": 7.99,
-    "annual_volatility_pct": 34.27,
+    "dividend_yield_pct": 1.4,
+    "raw_annual_return_pct": 12.46,
+    "capped_annual_return_pct": 12.46,
+    "geometric_growth_pct": 6.6,
+    "annual_volatility_pct": 34.24,
     "max_drawdown_pct": -41.83,
     "monthly_var_95_pct": -8.61,
-    "sharpe_ratio": 0.24,
-    "quant_score": 32.7,
+    "sharpe_ratio": 0.2,
+    "quant_score": 32.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 882240,
+        "nisa_required_capital_yen": 859200,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 1108314
+        "specific_required_capital_yen": 1079370
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 4411200,
+        "nisa_required_capital_yen": 4296000,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 5536056
+        "specific_required_capital_yen": 5391480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 8822400,
+        "nisa_required_capital_yen": 8592000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 11072112
+        "specific_required_capital_yen": 10782960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 26467200,
+        "nisa_required_capital_yen": 25776000,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 33216336
+        "specific_required_capital_yen": 32348880
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 44112000,
+        "nisa_required_capital_yen": 42960000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 55358722
+        "specific_required_capital_yen": 53913010
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126279,
-        "upper_90_yen": 173196,
-        "lower_10_yen": 92896
+        "median_yen": 125347,
+        "upper_90_yen": 171805,
+        "lower_10_yen": 92269
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 264933,
-        "upper_90_yen": 412458,
-        "lower_10_yen": 173458
+        "median_yen": 261132,
+        "upper_90_yen": 405951,
+        "lower_10_yen": 171220
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 417175,
-        "upper_90_yen": 719313,
-        "lower_10_yen": 249110
+        "median_yen": 408224,
+        "upper_90_yen": 702189,
+        "lower_10_yen": 244372
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 584336,
-        "upper_90_yen": 1101635,
-        "lower_10_yen": 322279
+        "median_yen": 567566,
+        "upper_90_yen": 1066299,
+        "lower_10_yen": 314182
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 767878,
-        "upper_90_yen": 1569965,
-        "lower_10_yen": 394275
+        "median_yen": 740177,
+        "upper_90_yen": 1506302,
+        "lower_10_yen": 381955
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 969408,
-        "upper_90_yen": 2137072,
-        "lower_10_yen": 465942
+        "median_yen": 927162,
+        "upper_90_yen": 2031921,
+        "lower_10_yen": 448522
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1190686,
-        "upper_90_yen": 2817972,
-        "lower_10_yen": 537897
+        "median_yen": 1129718,
+        "upper_90_yen": 2654501,
+        "lower_10_yen": 514464
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1433650,
-        "upper_90_yen": 3630115,
-        "lower_10_yen": 610622
+        "median_yen": 1349142,
+        "upper_90_yen": 3387072,
+        "lower_10_yen": 580221
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1700424,
-        "upper_90_yen": 4593649,
-        "lower_10_yen": 684518
+        "median_yen": 1586839,
+        "upper_90_yen": 4244491,
+        "lower_10_yen": 646147
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1993341,
-        "upper_90_yen": 5731760,
-        "lower_10_yen": 759938
+        "median_yen": 1844330,
+        "upper_90_yen": 5243618,
+        "lower_10_yen": 712535
       }
     ]
   },
   "seo": {
     "seo_title": "三相電機(6518)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三相電機(6518)を1株(1,838円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三相電機(6518)を1株(1,790円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,838円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.27%、幾何成長率は7.99%",
-      "新NISAで月1万円の配当金を得るには4,800株（約8,822,400円）が必要"
+      "最小1,790円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.24%、幾何成長率は6.6%",
+      "新NISAで月1万円の配当金を得るには4,800株（約8,592,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "三相電機は単元未満株（S株・かぶミニ等）を利用することで1株（約1,838円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,993,341円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り1.36%）です。月次95%VaR（最大想定損失率）は-8.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三相電機は単元未満株（S株・かぶミニ等）を利用することで1株（約1,790円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,844,330円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り1.4%）です。月次95%VaR（最大想定損失率）は-8.61%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三相電機は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,838円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,790円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約8,822,400円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約8,592,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1838.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1790.0
   }
 }

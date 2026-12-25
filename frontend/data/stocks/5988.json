@@ -3,152 +3,152 @@
     "code": "5988",
     "name": "パイオラックス",
     "sector": "金属製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1515.0,
-    "min_s_kabu_yen": 1515,
-    "unit_lot_yen": 151500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1530.0,
+    "min_s_kabu_yen": 1530,
+    "unit_lot_yen": 153000,
     "dps_yen": 92.0,
-    "dividend_yield_pct": 6.07,
-    "raw_annual_return_pct": 2.11,
-    "capped_annual_return_pct": 2.11,
-    "geometric_growth_pct": -1.91,
+    "dividend_yield_pct": 6.01,
+    "raw_annual_return_pct": 2.29,
+    "capped_annual_return_pct": 2.29,
+    "geometric_growth_pct": -1.73,
     "annual_volatility_pct": 28.37,
     "max_drawdown_pct": -39.77,
     "monthly_var_95_pct": -11.57,
-    "sharpe_ratio": 0.11,
-    "quant_score": 64.4,
+    "sharpe_ratio": 0.12,
+    "quant_score": 64.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 131,
-        "nisa_required_capital_yen": 198465,
+        "nisa_required_capital_yen": 200430,
         "specific_required_shares": 164,
-        "specific_required_capital_yen": 248460
+        "specific_required_capital_yen": 250920
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 653,
-        "nisa_required_capital_yen": 989295,
+        "nisa_required_capital_yen": 999090,
         "specific_required_shares": 819,
-        "specific_required_capital_yen": 1240785
+        "specific_required_capital_yen": 1253070
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1305,
-        "nisa_required_capital_yen": 1977075,
+        "nisa_required_capital_yen": 1996650,
         "specific_required_shares": 1637,
-        "specific_required_capital_yen": 2480055
+        "specific_required_capital_yen": 2504610
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3914,
-        "nisa_required_capital_yen": 5929710,
+        "nisa_required_capital_yen": 5988420,
         "specific_required_shares": 4911,
-        "specific_required_capital_yen": 7440165
+        "specific_required_capital_yen": 7513830
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6522,
-        "nisa_required_capital_yen": 9880830,
+        "nisa_required_capital_yen": 9978660,
         "specific_required_shares": 8185,
-        "specific_required_capital_yen": 12400275
+        "specific_required_capital_yen": 12523050
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122742,
-        "upper_90_yen": 159146,
-        "lower_10_yen": 95248
+        "median_yen": 122826,
+        "upper_90_yen": 159265,
+        "lower_10_yen": 95308
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250696,
-        "upper_90_yen": 359971,
-        "lower_10_yen": 176920
+        "median_yen": 251029,
+        "upper_90_yen": 360493,
+        "lower_10_yen": 177133
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 384083,
-        "upper_90_yen": 598095,
-        "lower_10_yen": 251718
+        "median_yen": 384843,
+        "upper_90_yen": 599400,
+        "lower_10_yen": 252164
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 523133,
-        "upper_90_yen": 873737,
-        "lower_10_yen": 321917
+        "median_yen": 524514,
+        "upper_90_yen": 876298,
+        "lower_10_yen": 322671
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 668087,
-        "upper_90_yen": 1188343,
-        "lower_10_yen": 388745
+        "median_yen": 670298,
+        "upper_90_yen": 1192739,
+        "lower_10_yen": 389874
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 819195,
-        "upper_90_yen": 1544001,
-        "lower_10_yen": 452978
+        "median_yen": 822464,
+        "upper_90_yen": 1550924,
+        "lower_10_yen": 454550
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 976720,
-        "upper_90_yen": 1943243,
-        "lower_10_yen": 515157
+        "median_yen": 981290,
+        "upper_90_yen": 1953511,
+        "lower_10_yen": 517235
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1140932,
-        "upper_90_yen": 2388960,
-        "lower_10_yen": 575678
+        "median_yen": 1147067,
+        "upper_90_yen": 2403533,
+        "lower_10_yen": 578326
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1312117,
-        "upper_90_yen": 2884372,
-        "lower_10_yen": 634849
+        "median_yen": 1320101,
+        "upper_90_yen": 2904361,
+        "lower_10_yen": 638127
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1490571,
-        "upper_90_yen": 3433009,
-        "lower_10_yen": 692910
+        "median_yen": 1500708,
+        "upper_90_yen": 3459698,
+        "lower_10_yen": 696881
       }
     ]
   },
   "seo": {
     "seo_title": "パイオラックス(5988)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "パイオラックス(5988)を1株(1,515円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "パイオラックス(5988)を1株(1,530円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,515円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.37%、幾何成長率は-1.91%",
-      "新NISAで月1万円の配当金を得るには1,305株（約1,977,075円）が必要"
+      "最小1,530円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは28.37%、幾何成長率は-1.73%",
+      "新NISAで月1万円の配当金を得るには1,305株（約1,996,650円）が必要"
     ],
-    "accumulation_strategy_analysis": "パイオラックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,515円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,490,571円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり92.0円（利回り6.07%）です。月次95%VaR（最大想定損失率）は-11.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "パイオラックスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,530円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,500,708円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり92.0円（利回り6.01%）です。月次95%VaR（最大想定損失率）は-11.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "パイオラックスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,515円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,530円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,305株（元本目安：約1,977,075円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,305株（元本目安：約1,996,650円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1515.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1530.0
   }
 }

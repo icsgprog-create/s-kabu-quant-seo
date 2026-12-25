@@ -3,18 +3,18 @@
     "code": "5535",
     "name": "ミガロホールディングス",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 227.0,
     "min_s_kabu_yen": 227,
     "unit_lot_yen": 22700,
     "dps_yen": 8.5,
     "dividend_yield_pct": 3.74,
-    "raw_annual_return_pct": 10.22,
-    "capped_annual_return_pct": 10.22,
-    "geometric_growth_pct": -18.89,
-    "annual_volatility_pct": 76.29,
+    "raw_annual_return_pct": 10.2,
+    "capped_annual_return_pct": 10.2,
+    "geometric_growth_pct": -18.86,
+    "annual_volatility_pct": 76.24,
     "max_drawdown_pct": -89.59,
-    "monthly_var_95_pct": -38.11,
+    "monthly_var_95_pct": -38.08,
     "sharpe_ratio": -0.21,
     "quant_score": 30.0,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110656,
-        "upper_90_yen": 222984,
-        "lower_10_yen": 57432
+        "median_yen": 110670,
+        "upper_90_yen": 222913,
+        "lower_10_yen": 57461
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 205765,
-        "upper_90_yen": 541964,
-        "lower_10_yen": 86163
+        "median_yen": 205814,
+        "upper_90_yen": 541766,
+        "lower_10_yen": 86224
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 287511,
-        "upper_90_yen": 929524,
-        "lower_10_yen": 103540
+        "median_yen": 287609,
+        "upper_90_yen": 929180,
+        "lower_10_yen": 103629
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 357771,
-        "upper_90_yen": 1371031,
-        "lower_10_yen": 114784
+        "median_yen": 357929,
+        "upper_90_yen": 1370547,
+        "lower_10_yen": 114896
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 418159,
-        "upper_90_yen": 1855308,
-        "lower_10_yen": 122347
+        "median_yen": 418383,
+        "upper_90_yen": 1854711,
+        "lower_10_yen": 122477
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 470063,
-        "upper_90_yen": 2373001,
-        "lower_10_yen": 127570
+        "median_yen": 470356,
+        "upper_90_yen": 2372337,
+        "lower_10_yen": 127714
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 514674,
-        "upper_90_yen": 2916015,
-        "lower_10_yen": 131246
+        "median_yen": 515037,
+        "upper_90_yen": 2915342,
+        "lower_10_yen": 131402
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 553018,
-        "upper_90_yen": 3477254,
-        "lower_10_yen": 133872
+        "median_yen": 553450,
+        "upper_90_yen": 3476639,
+        "lower_10_yen": 134038
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 585973,
-        "upper_90_yen": 4050476,
-        "lower_10_yen": 135772
+        "median_yen": 586473,
+        "upper_90_yen": 4049996,
+        "lower_10_yen": 135944
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 614299,
-        "upper_90_yen": 4630202,
-        "lower_10_yen": 137158
+        "median_yen": 614864,
+        "upper_90_yen": 4629938,
+        "lower_10_yen": 137337
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ミガロホールディングス(5535)を1株(227円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小227円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは76.29%、幾何成長率は-18.89%",
+      "過去5年の年率ボラティリティは76.24%、幾何成長率は-18.86%",
       "新NISAで月1万円の配当金を得るには14,118株（約3,204,786円）が必要"
     ],
-    "accumulation_strategy_analysis": "ミガロホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約227円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は614,299円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.5円（利回り3.74%）です。月次95%VaR（最大想定損失率）は-38.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ミガロホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約227円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は614,864円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.5円（利回り3.74%）です。月次95%VaR（最大想定損失率）は-38.08%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ミガロホールディングスは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 227.0
   }
 }

@@ -3,16 +3,16 @@
     "code": "3900",
     "name": "クラウドワークス",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 305.0,
     "min_s_kabu_yen": 305,
     "unit_lot_yen": 30500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -27.02,
+    "raw_annual_return_pct": -26.54,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -27.23,
-    "annual_volatility_pct": 49.46,
+    "annual_volatility_pct": 49.45,
     "max_drawdown_pct": -86.69,
     "monthly_var_95_pct": -24.47,
     "sharpe_ratio": -0.57,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103862,
-        "upper_90_yen": 162028,
-        "lower_10_yen": 67854
+        "median_yen": 103864,
+        "upper_90_yen": 162017,
+        "lower_10_yen": 67862
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 182965,
-        "upper_90_yen": 334666,
-        "lower_10_yen": 104299
+        "median_yen": 182974,
+        "upper_90_yen": 334641,
+        "lower_10_yen": 104315
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 243211,
-        "upper_90_yen": 499423,
-        "lower_10_yen": 126402
+        "median_yen": 243228,
+        "upper_90_yen": 499383,
+        "lower_10_yen": 126426
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 289096,
-        "upper_90_yen": 650133,
-        "lower_10_yen": 140405
+        "median_yen": 289122,
+        "upper_90_yen": 650083,
+        "lower_10_yen": 140435
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 324043,
-        "upper_90_yen": 784624,
-        "lower_10_yen": 149502
+        "median_yen": 324077,
+        "upper_90_yen": 784567,
+        "lower_10_yen": 149537
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 350660,
-        "upper_90_yen": 902641,
-        "lower_10_yen": 155514
+        "median_yen": 350701,
+        "upper_90_yen": 902581,
+        "lower_10_yen": 155553
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 370931,
-        "upper_90_yen": 1004931,
-        "lower_10_yen": 159537
+        "median_yen": 370979,
+        "upper_90_yen": 1004870,
+        "lower_10_yen": 159578
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 386370,
-        "upper_90_yen": 1092742,
-        "lower_10_yen": 162254
+        "median_yen": 386425,
+        "upper_90_yen": 1092683,
+        "lower_10_yen": 162298
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 398129,
-        "upper_90_yen": 1167543,
-        "lower_10_yen": 164105
+        "median_yen": 398189,
+        "upper_90_yen": 1167488,
+        "lower_10_yen": 164149
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 407085,
-        "upper_90_yen": 1230856,
-        "lower_10_yen": 165372
+        "median_yen": 407149,
+        "upper_90_yen": 1230806,
+        "lower_10_yen": 165419
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "クラウドワークス(3900)を1株(305円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小305円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは49.46%、幾何成長率は-27.23%",
+      "過去5年の年率ボラティリティは49.45%、幾何成長率は-27.23%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "クラウドワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約305円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は407,085円となっています。",
+    "accumulation_strategy_analysis": "クラウドワークスは単元未満株（S株・かぶミニ等）を利用することで1株（約305円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は407,149円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-24.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 305.0
   }
 }

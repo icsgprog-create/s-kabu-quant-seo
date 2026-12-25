@@ -3,16 +3,16 @@
     "code": "4344",
     "name": "ソースネクスト",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 83.0,
     "min_s_kabu_yen": 83,
     "unit_lot_yen": 8300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -16.1,
+    "raw_annual_return_pct": -15.09,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -28.73,
-    "annual_volatility_pct": 52.41,
+    "geometric_growth_pct": -28.71,
+    "annual_volatility_pct": 52.37,
     "max_drawdown_pct": -76.58,
     "monthly_var_95_pct": -21.22,
     "sharpe_ratio": -0.57,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 103055,
-        "upper_90_yen": 165090,
-        "lower_10_yen": 65719
+        "median_yen": 103068,
+        "upper_90_yen": 165042,
+        "lower_10_yen": 65752
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 180371,
-        "upper_90_yen": 341850,
-        "lower_10_yen": 99747
+        "median_yen": 180413,
+        "upper_90_yen": 341738,
+        "lower_10_yen": 99818
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 238378,
-        "upper_90_yen": 510276,
-        "lower_10_yen": 119799
+        "median_yen": 238455,
+        "upper_90_yen": 510109,
+        "lower_10_yen": 119901
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 281898,
-        "upper_90_yen": 663714,
-        "lower_10_yen": 132175
+        "median_yen": 282012,
+        "upper_90_yen": 663507,
+        "lower_10_yen": 132301
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 314548,
-        "upper_90_yen": 799878,
-        "lower_10_yen": 140021
+        "median_yen": 314699,
+        "upper_90_yen": 799648,
+        "lower_10_yen": 140165
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 339044,
-        "upper_90_yen": 918580,
-        "lower_10_yen": 145084
+        "median_yen": 339228,
+        "upper_90_yen": 918344,
+        "lower_10_yen": 145243
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 357423,
-        "upper_90_yen": 1020713,
-        "lower_10_yen": 148396
+        "median_yen": 357635,
+        "upper_90_yen": 1020484,
+        "lower_10_yen": 148565
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 371211,
-        "upper_90_yen": 1107701,
-        "lower_10_yen": 150584
+        "median_yen": 371449,
+        "upper_90_yen": 1107490,
+        "lower_10_yen": 150760
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 381555,
-        "upper_90_yen": 1181185,
-        "lower_10_yen": 152042
+        "median_yen": 381815,
+        "upper_90_yen": 1180998,
+        "lower_10_yen": 152224
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 389317,
-        "upper_90_yen": 1242842,
-        "lower_10_yen": 153020
+        "median_yen": 389594,
+        "upper_90_yen": 1242685,
+        "lower_10_yen": 153206
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ソースネクスト(4344)を1株(83円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小83円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.41%、幾何成長率は-28.73%",
+      "過去5年の年率ボラティリティは52.37%、幾何成長率は-28.71%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソースネクストは単元未満株（S株・かぶミニ等）を利用することで1株（約83円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は389,317円となっています。",
+    "accumulation_strategy_analysis": "ソースネクストは単元未満株（S株・かぶミニ等）を利用することで1株（約83円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は389,594円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-21.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 83.0
   }
 }

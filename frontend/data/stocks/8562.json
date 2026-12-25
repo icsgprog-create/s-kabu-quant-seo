@@ -3,152 +3,152 @@
     "code": "8562",
     "name": "福島銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 298.0,
-    "min_s_kabu_yen": 298,
-    "unit_lot_yen": 29800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 293.0,
+    "min_s_kabu_yen": 293,
+    "unit_lot_yen": 29300,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 1.68,
-    "raw_annual_return_pct": 6.84,
-    "capped_annual_return_pct": 6.84,
-    "geometric_growth_pct": 1.79,
-    "annual_volatility_pct": 31.77,
+    "dividend_yield_pct": 1.71,
+    "raw_annual_return_pct": 7.11,
+    "capped_annual_return_pct": 7.11,
+    "geometric_growth_pct": 2.07,
+    "annual_volatility_pct": 31.75,
     "max_drawdown_pct": -42.99,
     "monthly_var_95_pct": -11.32,
-    "sharpe_ratio": 0.08,
-    "quant_score": 33.6,
+    "sharpe_ratio": 0.09,
+    "quant_score": 34.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 715200,
+        "nisa_required_capital_yen": 703200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 897576
+        "specific_required_capital_yen": 882516
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3576000,
+        "nisa_required_capital_yen": 3516000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 4487880
+        "specific_required_capital_yen": 4412580
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 7152000,
+        "nisa_required_capital_yen": 7032000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 8975462
+        "specific_required_capital_yen": 8824867
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 21456000,
+        "nisa_required_capital_yen": 21096000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 26926088
+        "specific_required_capital_yen": 26474308
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 35760000,
+        "nisa_required_capital_yen": 35160000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 44876714
+        "specific_required_capital_yen": 44123749
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122282,
-        "upper_90_yen": 163615,
-        "lower_10_yen": 92097
+        "median_yen": 122487,
+        "upper_90_yen": 163871,
+        "lower_10_yen": 92261
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248880,
-        "upper_90_yen": 373379,
-        "lower_10_yen": 168676
+        "median_yen": 249689,
+        "upper_90_yen": 374574,
+        "lower_10_yen": 169227
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 379947,
-        "upper_90_yen": 624240,
-        "lower_10_yen": 237247
+        "median_yen": 381787,
+        "upper_90_yen": 627311,
+        "lower_10_yen": 238364
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 515640,
-        "upper_90_yen": 916280,
-        "lower_10_yen": 300356
+        "median_yen": 518970,
+        "upper_90_yen": 922418,
+        "lower_10_yen": 302196
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 656123,
-        "upper_90_yen": 1250937,
-        "lower_10_yen": 359373
+        "median_yen": 661432,
+        "upper_90_yen": 1261608,
+        "lower_10_yen": 362077
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 801564,
-        "upper_90_yen": 1630341,
-        "lower_10_yen": 415161
+        "median_yen": 809378,
+        "upper_90_yen": 1647314,
+        "lower_10_yen": 418860
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 952139,
-        "upper_90_yen": 2057091,
-        "lower_10_yen": 468318
+        "median_yen": 963018,
+        "upper_90_yen": 2082466,
+        "lower_10_yen": 473134
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1108028,
-        "upper_90_yen": 2534159,
-        "lower_10_yen": 519281
+        "median_yen": 1122572,
+        "upper_90_yen": 2570403,
+        "lower_10_yen": 525332
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1269420,
-        "upper_90_yen": 3064848,
-        "lower_10_yen": 568382
+        "median_yen": 1288267,
+        "upper_90_yen": 3114830,
+        "lower_10_yen": 575781
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1436509,
-        "upper_90_yen": 3652770,
-        "lower_10_yen": 615886
+        "median_yen": 1460340,
+        "upper_90_yen": 3719805,
+        "lower_10_yen": 624741
       }
     ]
   },
   "seo": {
     "seo_title": "福島銀行(8562)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "福島銀行(8562)を1株(298円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "福島銀行(8562)を1株(293円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小298円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.77%、幾何成長率は1.79%",
-      "新NISAで月1万円の配当金を得るには24,000株（約7,152,000円）が必要"
+      "最小293円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.75%、幾何成長率は2.07%",
+      "新NISAで月1万円の配当金を得るには24,000株（約7,032,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "福島銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約298円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,436,509円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.68%）です。月次95%VaR（最大想定損失率）は-11.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "福島銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約293円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,460,340円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.71%）です。月次95%VaR（最大想定損失率）は-11.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "福島銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約298円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約293円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約7,152,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約7,032,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 298.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 293.0
   }
 }

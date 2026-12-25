@@ -3,20 +3,20 @@
     "code": "5713",
     "name": "住友金属鉱山",
     "sector": "非鉄金属",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 6149.0,
     "min_s_kabu_yen": 6149,
     "unit_lot_yen": 614900,
     "dps_yen": 266.0,
     "dividend_yield_pct": 4.33,
-    "raw_annual_return_pct": 10.33,
-    "capped_annual_return_pct": 10.33,
-    "geometric_growth_pct": 0.04,
+    "raw_annual_return_pct": 10.53,
+    "capped_annual_return_pct": 10.53,
+    "geometric_growth_pct": 0.23,
     "annual_volatility_pct": 45.38,
     "max_drawdown_pct": -60.09,
     "monthly_var_95_pct": -20.8,
-    "sharpe_ratio": 0.07,
-    "quant_score": 41.5,
+    "sharpe_ratio": 0.08,
+    "quant_score": 41.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122878,
-        "upper_90_yen": 186732,
-        "lower_10_yen": 82138
+        "median_yen": 123010,
+        "upper_90_yen": 186941,
+        "lower_10_yen": 82222
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251235,
-        "upper_90_yen": 450980,
-        "lower_10_yen": 144775
+        "median_yen": 251756,
+        "upper_90_yen": 451992,
+        "lower_10_yen": 145048
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 385314,
-        "upper_90_yen": 790043,
-        "lower_10_yen": 197941
+        "median_yen": 386506,
+        "upper_90_yen": 792747,
+        "lower_10_yen": 198482
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 525370,
-        "upper_90_yen": 1208765,
-        "lower_10_yen": 244881
+        "median_yen": 527540,
+        "upper_90_yen": 1214380,
+        "lower_10_yen": 245751
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 671670,
-        "upper_90_yen": 1714366,
-        "lower_10_yen": 287280
+        "median_yen": 675151,
+        "upper_90_yen": 1724490,
+        "lower_10_yen": 288531
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 824492,
-        "upper_90_yen": 2315614,
-        "lower_10_yen": 326172
+        "median_yen": 829645,
+        "upper_90_yen": 2332287,
+        "lower_10_yen": 327851
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 984127,
-        "upper_90_yen": 3022595,
-        "lower_10_yen": 362256
+        "median_yen": 991344,
+        "upper_90_yen": 3048366,
+        "lower_10_yen": 364404
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1150879,
-        "upper_90_yen": 3846654,
-        "lower_10_yen": 396031
+        "median_yen": 1160583,
+        "upper_90_yen": 3884665,
+        "lower_10_yen": 398684
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1325065,
-        "upper_90_yen": 4800428,
-        "lower_10_yen": 427868
+        "median_yen": 1337715,
+        "upper_90_yen": 4854501,
+        "lower_10_yen": 431062
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1507016,
-        "upper_90_yen": 5897898,
-        "lower_10_yen": 458056
+        "median_yen": 1523106,
+        "upper_90_yen": 5972637,
+        "lower_10_yen": 461823
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "住友金属鉱山(5713)を1株(6,149円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小6,149円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.38%、幾何成長率は0.04%",
+      "過去5年の年率ボラティリティは45.38%、幾何成長率は0.23%",
       "新NISAで月1万円の配当金を得るには452株（約2,779,348円）が必要"
     ],
-    "accumulation_strategy_analysis": "住友金属鉱山は単元未満株（S株・かぶミニ等）を利用することで1株（約6,149円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,507,016円となっています。",
+    "accumulation_strategy_analysis": "住友金属鉱山は単元未満株（S株・かぶミニ等）を利用することで1株（約6,149円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,523,106円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり266.0円（利回り4.33%）です。月次95%VaR（最大想定損失率）は-20.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 6149.0
   }
 }

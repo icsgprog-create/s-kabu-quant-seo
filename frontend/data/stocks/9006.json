@@ -3,152 +3,152 @@
     "code": "9006",
     "name": "京浜急行電鉄",
     "sector": "陸運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1557.0,
-    "min_s_kabu_yen": 1557,
-    "unit_lot_yen": 155700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1562.5,
+    "min_s_kabu_yen": 1563,
+    "unit_lot_yen": 156250,
     "dps_yen": 46.0,
-    "dividend_yield_pct": 2.95,
-    "raw_annual_return_pct": 8.09,
-    "capped_annual_return_pct": 8.09,
-    "geometric_growth_pct": 5.9,
+    "dividend_yield_pct": 2.94,
+    "raw_annual_return_pct": 8.39,
+    "capped_annual_return_pct": 8.39,
+    "geometric_growth_pct": 6.2,
     "annual_volatility_pct": 20.92,
     "max_drawdown_pct": -31.05,
     "monthly_var_95_pct": -7.67,
-    "sharpe_ratio": 0.38,
-    "quant_score": 62.1,
+    "sharpe_ratio": 0.39,
+    "quant_score": 62.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 261,
-        "nisa_required_capital_yen": 406377,
+        "nisa_required_capital_yen": 407812,
         "specific_required_shares": 328,
-        "specific_required_capital_yen": 510696
+        "specific_required_capital_yen": 512500
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1305,
-        "nisa_required_capital_yen": 2031885,
+        "nisa_required_capital_yen": 2039062,
         "specific_required_shares": 1637,
-        "specific_required_capital_yen": 2548809
+        "specific_required_capital_yen": 2557812
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2609,
-        "nisa_required_capital_yen": 4062213,
+        "nisa_required_capital_yen": 4076562,
         "specific_required_shares": 3274,
-        "specific_required_capital_yen": 5097618
+        "specific_required_capital_yen": 5115625
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7827,
-        "nisa_required_capital_yen": 12186639,
+        "nisa_required_capital_yen": 12229688,
         "specific_required_shares": 9822,
-        "specific_required_capital_yen": 15292854
+        "specific_required_capital_yen": 15346875
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13044,
-        "nisa_required_capital_yen": 20309508,
+        "nisa_required_capital_yen": 20381250,
         "specific_required_shares": 16369,
-        "specific_required_capital_yen": 25486533
+        "specific_required_capital_yen": 25576562
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125934,
-        "upper_90_yen": 152554,
-        "lower_10_yen": 104306
+        "median_yen": 126137,
+        "upper_90_yen": 152799,
+        "lower_10_yen": 104474
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263524,
-        "upper_90_yen": 344459,
-        "lower_10_yen": 203050
+        "median_yen": 264353,
+        "upper_90_yen": 345562,
+        "lower_10_yen": 203675
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 413848,
-        "upper_90_yen": 575011,
-        "lower_10_yen": 301121
+        "median_yen": 415804,
+        "upper_90_yen": 577818,
+        "lower_10_yen": 302492
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 578083,
-        "upper_90_yen": 847123,
-        "lower_10_yen": 400289
+        "median_yen": 581757,
+        "upper_90_yen": 852738,
+        "lower_10_yen": 402710
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 757519,
-        "upper_90_yen": 1164968,
-        "lower_10_yen": 501621
+        "median_yen": 763601,
+        "upper_90_yen": 1174799,
+        "lower_10_yen": 505418
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 953562,
-        "upper_90_yen": 1533622,
-        "lower_10_yen": 605900
+        "median_yen": 962858,
+        "upper_90_yen": 1549431,
+        "lower_10_yen": 611426
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1167749,
-        "upper_90_yen": 1958990,
-        "lower_10_yen": 713774
+        "median_yen": 1181195,
+        "upper_90_yen": 1982959,
+        "lower_10_yen": 721412
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1401758,
-        "upper_90_yen": 2447820,
-        "lower_10_yen": 825820
+        "median_yen": 1420439,
+        "upper_90_yen": 2482620,
+        "lower_10_yen": 835988
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1657425,
-        "upper_90_yen": 3007752,
-        "lower_10_yen": 942579
+        "median_yen": 1682593,
+        "upper_90_yen": 3056630,
+        "lower_10_yen": 955735
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1936754,
-        "upper_90_yen": 3647402,
-        "lower_10_yen": 1064578
+        "median_yen": 1969849,
+        "upper_90_yen": 3714277,
+        "lower_10_yen": 1081227
       }
     ]
   },
   "seo": {
     "seo_title": "京浜急行電鉄(9006)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "京浜急行電鉄(9006)を1株(1,557円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "京浜急行電鉄(9006)を1株(1,563円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,557円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.92%、幾何成長率は5.9%",
-      "新NISAで月1万円の配当金を得るには2,609株（約4,062,213円）が必要"
+      "最小1,563円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.92%、幾何成長率は6.2%",
+      "新NISAで月1万円の配当金を得るには2,609株（約4,076,562円）が必要"
     ],
-    "accumulation_strategy_analysis": "京浜急行電鉄は単元未満株（S株・かぶミニ等）を利用することで1株（約1,557円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,936,754円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり46.0円（利回り2.95%）です。月次95%VaR（最大想定損失率）は-7.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "京浜急行電鉄は単元未満株（S株・かぶミニ等）を利用することで1株（約1,563円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,969,849円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり46.0円（利回り2.94%）です。月次95%VaR（最大想定損失率）は-7.67%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "京浜急行電鉄は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,557円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,563円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,609株（元本目安：約4,062,213円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,609株（元本目安：約4,076,562円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1557.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1562.5
   }
 }

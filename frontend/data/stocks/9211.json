@@ -3,18 +3,18 @@
     "code": "9211",
     "name": "エフ・コード",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1176.0,
-    "min_s_kabu_yen": 1176,
-    "unit_lot_yen": 117600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1164.0,
+    "min_s_kabu_yen": 1164,
+    "unit_lot_yen": 116400,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -1.23,
-    "capped_annual_return_pct": -1.23,
-    "geometric_growth_pct": -26.93,
-    "annual_volatility_pct": 71.7,
+    "raw_annual_return_pct": -1.43,
+    "capped_annual_return_pct": -1.43,
+    "geometric_growth_pct": -27.12,
+    "annual_volatility_pct": 71.68,
     "max_drawdown_pct": -78.78,
-    "monthly_var_95_pct": -35.01,
+    "monthly_var_95_pct": -35.0,
     "sharpe_ratio": -0.39,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104022,
-        "upper_90_yen": 199426,
-        "lower_10_yen": 56466
+        "median_yen": 103922,
+        "upper_90_yen": 199162,
+        "lower_10_yen": 56431
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 183482,
-        "upper_90_yen": 446237,
-        "lower_10_yen": 82345
+        "median_yen": 183159,
+        "upper_90_yen": 445157,
+        "lower_10_yen": 82250
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 244180,
-        "upper_90_yen": 707514,
-        "lower_10_yen": 96544
+        "median_yen": 243575,
+        "upper_90_yen": 705060,
+        "lower_10_yen": 96391
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 290546,
-        "upper_90_yen": 967734,
-        "lower_10_yen": 104846
+        "median_yen": 289641,
+        "upper_90_yen": 963409,
+        "lower_10_yen": 104646
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 325965,
-        "upper_90_yen": 1217797,
-        "lower_10_yen": 109882
+        "median_yen": 324764,
+        "upper_90_yen": 1211193,
+        "lower_10_yen": 109644
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 353020,
-        "upper_90_yen": 1452335,
-        "lower_10_yen": 113013
+        "median_yen": 351545,
+        "upper_90_yen": 1443147,
+        "lower_10_yen": 112746
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 373688,
-        "upper_90_yen": 1668410,
-        "lower_10_yen": 114995
+        "median_yen": 371965,
+        "upper_90_yen": 1656432,
+        "lower_10_yen": 114706
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 389475,
-        "upper_90_yen": 1864731,
-        "lower_10_yen": 116268
+        "median_yen": 387534,
+        "upper_90_yen": 1849846,
+        "lower_10_yen": 115962
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 401535,
-        "upper_90_yen": 2041117,
-        "lower_10_yen": 117094
+        "median_yen": 399405,
+        "upper_90_yen": 2023290,
+        "lower_10_yen": 116776
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 410747,
-        "upper_90_yen": 2198131,
-        "lower_10_yen": 117636
+        "median_yen": 408457,
+        "upper_90_yen": 2177390,
+        "lower_10_yen": 117309
       }
     ]
   },
   "seo": {
     "seo_title": "エフ・コード(9211)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エフ・コード(9211)を1株(1,176円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エフ・コード(9211)を1株(1,164円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,176円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは71.7%、幾何成長率は-26.93%",
+      "最小1,164円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは71.68%、幾何成長率は-27.12%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "エフ・コードは単元未満株（S株・かぶミニ等）を利用することで1株（約1,176円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は410,747円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-35.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エフ・コードは単元未満株（S株・かぶミニ等）を利用することで1株（約1,164円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は408,457円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-35.0%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エフ・コードは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,176円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,164円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1176.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1164.0
   }
 }

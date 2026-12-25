@@ -3,20 +3,20 @@
     "code": "7347",
     "name": "マーキュリアホールディングス",
     "sector": "証券、商品先物取引業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 835.0,
     "min_s_kabu_yen": 835,
     "unit_lot_yen": 83500,
     "dps_yen": 22.0,
     "dividend_yield_pct": 2.63,
-    "raw_annual_return_pct": 10.71,
-    "capped_annual_return_pct": 10.71,
-    "geometric_growth_pct": 4.49,
+    "raw_annual_return_pct": 10.99,
+    "capped_annual_return_pct": 10.99,
+    "geometric_growth_pct": 4.77,
     "annual_volatility_pct": 35.28,
     "max_drawdown_pct": -42.34,
     "monthly_var_95_pct": -12.11,
-    "sharpe_ratio": 0.17,
-    "quant_score": 40.1,
+    "sharpe_ratio": 0.18,
+    "quant_score": 40.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124746,
-        "upper_90_yen": 172615,
-        "lower_10_yen": 91009
+        "median_yen": 124941,
+        "upper_90_yen": 172889,
+        "lower_10_yen": 91149
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 258701,
-        "upper_90_yen": 407453,
-        "lower_10_yen": 167632
+        "median_yen": 259489,
+        "upper_90_yen": 408754,
+        "lower_10_yen": 168116
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 402545,
-        "upper_90_yen": 703373,
-        "lower_10_yen": 237670
+        "median_yen": 404383,
+        "upper_90_yen": 706807,
+        "lower_10_yen": 238671
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 557007,
-        "upper_90_yen": 1065312,
-        "lower_10_yen": 303668
+        "median_yen": 560417,
+        "upper_90_yen": 1072387,
+        "lower_10_yen": 305348
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 722871,
-        "upper_90_yen": 1500324,
-        "lower_10_yen": 366969
+        "median_yen": 728449,
+        "upper_90_yen": 1513022,
+        "lower_10_yen": 369485
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 900980,
-        "upper_90_yen": 2016986,
-        "lower_10_yen": 428415
+        "median_yen": 909401,
+        "upper_90_yen": 2037849,
+        "lower_10_yen": 431922
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1092237,
-        "upper_90_yen": 2625271,
-        "lower_10_yen": 488589
+        "median_yen": 1104267,
+        "upper_90_yen": 2657501,
+        "lower_10_yen": 493242
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1297612,
-        "upper_90_yen": 3336568,
-        "lower_10_yen": 547921
+        "median_yen": 1314115,
+        "upper_90_yen": 3384151,
+        "lower_10_yen": 553878
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1518149,
-        "upper_90_yen": 4163773,
-        "lower_10_yen": 606746
+        "median_yen": 1540099,
+        "upper_90_yen": 4231613,
+        "lower_10_yen": 614169
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1754965,
-        "upper_90_yen": 5121408,
-        "lower_10_yen": 665335
+        "median_yen": 1783459,
+        "upper_90_yen": 5215490,
+        "lower_10_yen": 674390
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "マーキュリアホールディングス(7347)を1株(835円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小835円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.28%、幾何成長率は4.49%",
+      "過去5年の年率ボラティリティは35.28%、幾何成長率は4.77%",
       "新NISAで月1万円の配当金を得るには5,455株（約4,554,925円）が必要"
     ],
-    "accumulation_strategy_analysis": "マーキュリアホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約835円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,754,965円となっています。",
+    "accumulation_strategy_analysis": "マーキュリアホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約835円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,783,459円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり22.0円（利回り2.63%）です。月次95%VaR（最大想定損失率）は-12.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 835.0
   }
 }

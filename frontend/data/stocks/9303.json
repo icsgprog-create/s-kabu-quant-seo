@@ -3,152 +3,153 @@
     "code": "9303",
     "name": "住友倉庫",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3830.0,
-    "min_s_kabu_yen": 3830,
-    "unit_lot_yen": 383000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3820.0,
+    "min_s_kabu_yen": 3820,
+    "unit_lot_yen": 382000,
     "dps_yen": 103.0,
-    "dividend_yield_pct": 2.69,
-    "raw_annual_return_pct": 17.7,
-    "capped_annual_return_pct": 17.7,
-    "geometric_growth_pct": 15.91,
-    "annual_volatility_pct": 18.9,
+    "dividend_yield_pct": 2.7,
+    "raw_annual_return_pct": 17.52,
+    "capped_annual_return_pct": 17.52,
+    "geometric_growth_pct": 15.73,
+    "annual_volatility_pct": 18.89,
     "max_drawdown_pct": -17.24,
     "monthly_var_95_pct": -6.31,
-    "sharpe_ratio": 0.93,
-    "quant_score": 75.9,
+    "sharpe_ratio": 0.92,
+    "quant_score": 75.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 117,
-        "nisa_required_capital_yen": 448110,
+        "nisa_required_capital_yen": 446940,
         "specific_required_shares": 147,
-        "specific_required_capital_yen": 563010
+        "specific_required_capital_yen": 561540
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 583,
-        "nisa_required_capital_yen": 2232890,
+        "nisa_required_capital_yen": 2227060,
         "specific_required_shares": 732,
-        "specific_required_capital_yen": 2803560
+        "specific_required_capital_yen": 2796240
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1166,
-        "nisa_required_capital_yen": 4465780,
+        "nisa_required_capital_yen": 4454120,
         "specific_required_shares": 1463,
-        "specific_required_capital_yen": 5603290
+        "specific_required_capital_yen": 5588660
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3496,
-        "nisa_required_capital_yen": 13389680,
+        "nisa_required_capital_yen": 13354720,
         "specific_required_shares": 4387,
-        "specific_required_capital_yen": 16802210
+        "specific_required_capital_yen": 16758340
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5826,
-        "nisa_required_capital_yen": 22313580,
+        "nisa_required_capital_yen": 22255320,
         "specific_required_shares": 7311,
-        "specific_required_capital_yen": 28001130
+        "specific_required_capital_yen": 27928020
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132910,
-        "upper_90_yen": 158245,
-        "lower_10_yen": 111931
+        "median_yen": 132784,
+        "upper_90_yen": 158090,
+        "lower_10_yen": 111829
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 292990,
-        "upper_90_yen": 374601,
-        "lower_10_yen": 230468
+        "median_yen": 292439,
+        "upper_90_yen": 373865,
+        "lower_10_yen": 230055
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 485793,
-        "upper_90_yen": 658474,
-        "lower_10_yen": 361480
+        "median_yen": 484404,
+        "upper_90_yen": 656495,
+        "lower_10_yen": 360502
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 718010,
-        "upper_90_yen": 1025043,
-        "lower_10_yen": 508637
+        "median_yen": 715217,
+        "upper_90_yen": 1020835,
+        "lower_10_yen": 506774
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 997697,
-        "upper_90_yen": 1493991,
-        "lower_10_yen": 675490
+        "median_yen": 992740,
+        "upper_90_yen": 1486139,
+        "lower_10_yen": 672342
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1334558,
-        "upper_90_yen": 2090112,
-        "lower_10_yen": 865888
+        "median_yen": 1326425,
+        "upper_90_yen": 2076617,
+        "lower_10_yen": 860952
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1740280,
-        "upper_90_yen": 2844351,
-        "lower_10_yen": 1084176
+        "median_yen": 1727638,
+        "upper_90_yen": 2822443,
+        "lower_10_yen": 1076822
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2228941,
-        "upper_90_yen": 3795178,
-        "lower_10_yen": 1335355
+        "median_yen": 2210045,
+        "upper_90_yen": 3761061,
+        "lower_10_yen": 1324797
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2817495,
-        "upper_90_yen": 4990319,
-        "lower_10_yen": 1625233
+        "median_yen": 2790077,
+        "upper_90_yen": 4938844,
+        "lower_10_yen": 1610490
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3526362,
-        "upper_90_yen": 6488902,
-        "lower_10_yen": 1960587
+        "median_yen": 3487490,
+        "upper_90_yen": 6413145,
+        "lower_10_yen": 1940441
       }
     ]
   },
   "seo": {
-    "seo_title": "住友倉庫(9303)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "住友倉庫(9303)を1株(3,830円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "9303",
+    "seo_title": "住友倉庫(9303)の1株投資・配当利回りと長期積立シミュレーション",
+    "meta_description": "住友倉庫(9303)の単元未満株投資データ。利回り2.7%、1株3,820円、10年資産中央値348.7万円、ボラティリティ18.89%の低変動率を解説。",
     "summary_points": [
-      "最小3,830円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.9%、幾何成長率は15.91%",
-      "新NISAで月1万円の配当金を得るには1,166株（約4,465,780円）が必要"
+      "1株3,820円から購入可能",
+      "配当利回り2.70%、年間配当金103.0円",
+      "年率ボラティリティ18.89%、幾何平均成長率15.73%"
     ],
-    "accumulation_strategy_analysis": "住友倉庫は単元未満株（S株・かぶミニ等）を利用することで1株（約3,830円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,526,362円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり103.0円（利回り2.69%）です。月次95%VaR（最大想定損失率）は-6.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "住友倉庫(9303)は1株3,820円から単元未満株での投資が可能です。月1万円の積立シミュレーションでは、資本4,454,120円で約1,166株の積み増しが想定されます。幾何平均成長率は15.73%と堅調であり、10年後の試算中央値は3,487,490円となっています。",
+    "dividend_and_risk_commentary": "配当利回りは2.70%、年間配当額は103.0円です。年率ボラティリティは18.89%と20%を下回り、月次VaR（95%）も-6.31%と、倉庫・運輸関連業の特性を反映した比較的安定した値動きが観測されています。",
     "faqs": [
       {
-        "question": "住友倉庫は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,830円から購入可能です。"
+        "question": "住友倉庫のボラティリティ水準はどのくらいですか？",
+        "answer": "年率ボラティリティは18.89%と、相対的に安定した値動きを示しています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,166株（元本目安：約4,465,780円）が必要です。"
+        "question": "1株あたりの年間配当額はいくらですか？",
+        "answer": "年間配当は1株あたり103.0円となっています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3830.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3820.0
   }
 }

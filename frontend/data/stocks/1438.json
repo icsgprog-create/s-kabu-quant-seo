@@ -3,152 +3,152 @@
     "code": "1438",
     "name": "岐阜造園",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2763.0,
-    "min_s_kabu_yen": 2763,
-    "unit_lot_yen": 276300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2764.0,
+    "min_s_kabu_yen": 2764,
+    "unit_lot_yen": 276400,
     "dps_yen": 40.0,
     "dividend_yield_pct": 1.45,
-    "raw_annual_return_pct": 22.81,
+    "raw_annual_return_pct": 22.79,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 14.12,
-    "annual_volatility_pct": 34.28,
+    "geometric_growth_pct": 14.13,
+    "annual_volatility_pct": 34.26,
     "max_drawdown_pct": -25.76,
     "monthly_var_95_pct": -9.66,
     "sharpe_ratio": 0.43,
-    "quant_score": 37.9,
+    "quant_score": 38.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 828900,
+        "nisa_required_capital_yen": 829200,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 1041651
+        "specific_required_capital_yen": 1042028
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 4144500,
+        "nisa_required_capital_yen": 4146000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 5202729
+        "specific_required_capital_yen": 5204612
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 8289000,
+        "nisa_required_capital_yen": 8292000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 10402695
+        "specific_required_capital_yen": 10406460
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 24867000,
+        "nisa_required_capital_yen": 24876000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 31208085
+        "specific_required_capital_yen": 31219380
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 41445000,
+        "nisa_required_capital_yen": 41460000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 52013475
+        "specific_required_capital_yen": 52032300
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130692,
-        "upper_90_yen": 179558,
-        "lower_10_yen": 95972
+        "median_yen": 130696,
+        "upper_90_yen": 179536,
+        "lower_10_yen": 95989
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283407,
-        "upper_90_yen": 443362,
-        "lower_10_yen": 184610
+        "median_yen": 283423,
+        "upper_90_yen": 443291,
+        "lower_10_yen": 184657
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 461854,
-        "upper_90_yen": 803359,
-        "lower_10_yen": 273204
+        "median_yen": 461894,
+        "upper_90_yen": 803213,
+        "lower_10_yen": 273293
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 670371,
-        "upper_90_yen": 1280657,
-        "lower_10_yen": 364402
+        "median_yen": 670448,
+        "upper_90_yen": 1280408,
+        "lower_10_yen": 364543
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 914024,
-        "upper_90_yen": 1902847,
-        "lower_10_yen": 459901
+        "median_yen": 914158,
+        "upper_90_yen": 1902463,
+        "lower_10_yen": 460108
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1198733,
-        "upper_90_yen": 2704626,
-        "lower_10_yen": 561073
+        "median_yen": 1198949,
+        "upper_90_yen": 2704071,
+        "lower_10_yen": 561359
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1531416,
-        "upper_90_yen": 3729088,
-        "lower_10_yen": 669175
+        "median_yen": 1531745,
+        "upper_90_yen": 3728322,
+        "lower_10_yen": 669556
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1920159,
-        "upper_90_yen": 5029465,
-        "lower_10_yen": 785449
+        "median_yen": 1920638,
+        "upper_90_yen": 5028447,
+        "lower_10_yen": 785943
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2374406,
-        "upper_90_yen": 6671305,
-        "lower_10_yen": 911184
+        "median_yen": 2375085,
+        "upper_90_yen": 6669992,
+        "lower_10_yen": 911811
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2905196,
-        "upper_90_yen": 8735147,
-        "lower_10_yen": 1047752
+        "median_yen": 2906135,
+        "upper_90_yen": 8733497,
+        "lower_10_yen": 1048536
       }
     ]
   },
   "seo": {
     "seo_title": "岐阜造園(1438)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "岐阜造園(1438)を1株(2,763円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "岐阜造園(1438)を1株(2,764円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,763円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.28%、幾何成長率は14.12%",
-      "新NISAで月1万円の配当金を得るには3,000株（約8,289,000円）が必要"
+      "最小2,764円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.26%、幾何成長率は14.13%",
+      "新NISAで月1万円の配当金を得るには3,000株（約8,292,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "岐阜造園は単元未満株（S株・かぶミニ等）を利用することで1株（約2,763円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,905,196円となっています。",
+    "accumulation_strategy_analysis": "岐阜造園は単元未満株（S株・かぶミニ等）を利用することで1株（約2,764円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,906,135円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り1.45%）です。月次95%VaR（最大想定損失率）は-9.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "岐阜造園は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,763円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,764円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約8,289,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約8,292,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2763.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2764.0
   }
 }

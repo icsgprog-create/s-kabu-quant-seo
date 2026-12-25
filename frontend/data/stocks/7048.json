@@ -3,16 +3,16 @@
     "code": "7048",
     "name": "ベルトラ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 123.0,
     "min_s_kabu_yen": 123,
     "unit_lot_yen": 12300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -26.66,
+    "raw_annual_return_pct": -26.14,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -29.36,
-    "annual_volatility_pct": 53.6,
+    "annual_volatility_pct": 53.59,
     "max_drawdown_pct": -84.86,
     "monthly_var_95_pct": -23.53,
     "sharpe_ratio": -0.57,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102719,
-        "upper_90_yen": 166317,
-        "lower_10_yen": 64874
+        "median_yen": 102722,
+        "upper_90_yen": 166304,
+        "lower_10_yen": 64882
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 179300,
-        "upper_90_yen": 344695,
-        "lower_10_yen": 97964
+        "median_yen": 179311,
+        "upper_90_yen": 344667,
+        "lower_10_yen": 97982
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 236394,
-        "upper_90_yen": 514515,
-        "lower_10_yen": 117234
+        "median_yen": 236414,
+        "upper_90_yen": 514473,
+        "lower_10_yen": 117259
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 278960,
-        "upper_90_yen": 668930,
-        "lower_10_yen": 129000
+        "median_yen": 278989,
+        "upper_90_yen": 668879,
+        "lower_10_yen": 129031
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 310694,
-        "upper_90_yen": 805620,
-        "lower_10_yen": 136384
+        "median_yen": 310733,
+        "upper_90_yen": 805564,
+        "lower_10_yen": 136419
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 334354,
-        "upper_90_yen": 924438,
-        "lower_10_yen": 141103
+        "median_yen": 334400,
+        "upper_90_yen": 924381,
+        "lower_10_yen": 141142
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 351993,
-        "upper_90_yen": 1026345,
-        "lower_10_yen": 144161
+        "median_yen": 352047,
+        "upper_90_yen": 1026291,
+        "lower_10_yen": 144202
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 365143,
-        "upper_90_yen": 1112843,
-        "lower_10_yen": 146162
+        "median_yen": 365203,
+        "upper_90_yen": 1112794,
+        "lower_10_yen": 146206
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 374947,
-        "upper_90_yen": 1185651,
-        "lower_10_yen": 147484
+        "median_yen": 375013,
+        "upper_90_yen": 1185609,
+        "lower_10_yen": 147529
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 382257,
-        "upper_90_yen": 1246511,
-        "lower_10_yen": 148363
+        "median_yen": 382327,
+        "upper_90_yen": 1246477,
+        "lower_10_yen": 148408
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ベルトラ(7048)を1株(123円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小123円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.6%、幾何成長率は-29.36%",
+      "過去5年の年率ボラティリティは53.59%、幾何成長率は-29.36%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベルトラは単元未満株（S株・かぶミニ等）を利用することで1株（約123円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は382,257円となっています。",
+    "accumulation_strategy_analysis": "ベルトラは単元未満株（S株・かぶミニ等）を利用することで1株（約123円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は382,327円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 123.0
   }
 }

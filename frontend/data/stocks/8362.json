@@ -3,152 +3,152 @@
     "code": "8362",
     "name": "福井銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 4805.0,
-    "min_s_kabu_yen": 4805,
-    "unit_lot_yen": 480500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 4665.0,
+    "min_s_kabu_yen": 4665,
+    "unit_lot_yen": 466500,
     "dps_yen": 154.0,
-    "dividend_yield_pct": 3.2,
-    "raw_annual_return_pct": 28.33,
+    "dividend_yield_pct": 3.3,
+    "raw_annual_return_pct": 27.87,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 14.05,
-    "annual_volatility_pct": 34.5,
+    "geometric_growth_pct": 14.04,
+    "annual_volatility_pct": 34.53,
     "max_drawdown_pct": -45.75,
     "monthly_var_95_pct": -12.49,
     "sharpe_ratio": 0.47,
-    "quant_score": 52.9,
+    "quant_score": 53.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 78,
-        "nisa_required_capital_yen": 374790,
+        "nisa_required_capital_yen": 363870,
         "specific_required_shares": 98,
-        "specific_required_capital_yen": 470890
+        "specific_required_capital_yen": 457170
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 390,
-        "nisa_required_capital_yen": 1873950,
+        "nisa_required_capital_yen": 1819350,
         "specific_required_shares": 489,
-        "specific_required_capital_yen": 2349645
+        "specific_required_capital_yen": 2281185
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 780,
-        "nisa_required_capital_yen": 3747900,
+        "nisa_required_capital_yen": 3638700,
         "specific_required_shares": 978,
-        "specific_required_capital_yen": 4699290
+        "specific_required_capital_yen": 4562370
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2338,
-        "nisa_required_capital_yen": 11234090,
+        "nisa_required_capital_yen": 10906770,
         "specific_required_shares": 2934,
-        "specific_required_capital_yen": 14097870
+        "specific_required_capital_yen": 13687110
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3897,
-        "nisa_required_capital_yen": 18725085,
+        "nisa_required_capital_yen": 18179505,
         "specific_required_shares": 4890,
-        "specific_required_capital_yen": 23496450
+        "specific_required_capital_yen": 22811850
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131918,
-        "upper_90_yen": 181702,
-        "lower_10_yen": 96637
+        "median_yen": 131982,
+        "upper_90_yen": 181838,
+        "lower_10_yen": 96659
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288677,
-        "upper_90_yen": 453525,
-        "lower_10_yen": 187279
+        "median_yen": 288954,
+        "upper_90_yen": 454146,
+        "lower_10_yen": 187387
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 474955,
-        "upper_90_yen": 831109,
-        "lower_10_yen": 279325
+        "median_yen": 475649,
+        "upper_90_yen": 832778,
+        "lower_10_yen": 279589
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 696312,
-        "upper_90_yen": 1340614,
-        "lower_10_yen": 375604
+        "median_yen": 697693,
+        "upper_90_yen": 1344189,
+        "lower_10_yen": 376107
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 959352,
-        "upper_90_yen": 2016511,
-        "lower_10_yen": 478063
+        "median_yen": 961782,
+        "upper_90_yen": 2023263,
+        "lower_10_yen": 478901
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1271926,
-        "upper_90_yen": 2902812,
-        "lower_10_yen": 588380
+        "median_yen": 1275875,
+        "upper_90_yen": 2914572,
+        "lower_10_yen": 589667
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1643360,
-        "upper_90_yen": 4055122,
-        "lower_10_yen": 708181
+        "median_yen": 1649442,
+        "upper_90_yen": 4074482,
+        "lower_10_yen": 710054
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2084739,
-        "upper_90_yen": 5543358,
-        "lower_10_yen": 839155
+        "median_yen": 2093742,
+        "upper_90_yen": 5573936,
+        "lower_10_yen": 841775
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2609234,
-        "upper_90_yen": 7455183,
-        "lower_10_yen": 983115
+        "median_yen": 2622170,
+        "upper_90_yen": 7501965,
+        "lower_10_yen": 986673
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3232497,
-        "upper_90_yen": 9900284,
-        "lower_10_yen": 1142053
+        "median_yen": 3250655,
+        "upper_90_yen": 9970077,
+        "lower_10_yen": 1146779
       }
     ]
   },
   "seo": {
     "seo_title": "福井銀行(8362)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "福井銀行(8362)を1株(4,805円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "福井銀行(8362)を1株(4,665円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,805円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.5%、幾何成長率は14.05%",
-      "新NISAで月1万円の配当金を得るには780株（約3,747,900円）が必要"
+      "最小4,665円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは34.53%、幾何成長率は14.04%",
+      "新NISAで月1万円の配当金を得るには780株（約3,638,700円）が必要"
     ],
-    "accumulation_strategy_analysis": "福井銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約4,805円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,232,497円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり154.0円（利回り3.2%）です。月次95%VaR（最大想定損失率）は-12.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "福井銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約4,665円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,250,655円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり154.0円（利回り3.3%）です。月次95%VaR（最大想定損失率）は-12.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "福井銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,805円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,665円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、780株（元本目安：約3,747,900円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、780株（元本目安：約3,638,700円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 4805.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 4665.0
   }
 }

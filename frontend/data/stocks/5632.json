@@ -3,16 +3,16 @@
     "code": "5632",
     "name": "三菱製鋼",
     "sector": "鉄鋼",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2218.0,
-    "min_s_kabu_yen": 2218,
-    "unit_lot_yen": 221800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2221.0,
+    "min_s_kabu_yen": 2221,
+    "unit_lot_yen": 222100,
     "dps_yen": 93.0,
     "dividend_yield_pct": 4.19,
-    "raw_annual_return_pct": 19.96,
-    "capped_annual_return_pct": 19.96,
-    "geometric_growth_pct": 12.99,
-    "annual_volatility_pct": 37.32,
+    "raw_annual_return_pct": 20.32,
+    "capped_annual_return_pct": 20.0,
+    "geometric_growth_pct": 13.04,
+    "annual_volatility_pct": 37.31,
     "max_drawdown_pct": -35.14,
     "monthly_var_95_pct": -12.8,
     "sharpe_ratio": 0.43,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 130,
-        "nisa_required_capital_yen": 288340,
+        "nisa_required_capital_yen": 288730,
         "specific_required_shares": 162,
-        "specific_required_capital_yen": 359316
+        "specific_required_capital_yen": 359802
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 646,
-        "nisa_required_capital_yen": 1432828,
+        "nisa_required_capital_yen": 1434766,
         "specific_required_shares": 810,
-        "specific_required_capital_yen": 1796580
+        "specific_required_capital_yen": 1799010
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1291,
-        "nisa_required_capital_yen": 2863438,
+        "nisa_required_capital_yen": 2867311,
         "specific_required_shares": 1620,
-        "specific_required_capital_yen": 3593160
+        "specific_required_capital_yen": 3598020
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3871,
-        "nisa_required_capital_yen": 8585878,
+        "nisa_required_capital_yen": 8597491,
         "specific_required_shares": 4858,
-        "specific_required_capital_yen": 10775044
+        "specific_required_capital_yen": 10789618
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6452,
-        "nisa_required_capital_yen": 14310536,
+        "nisa_required_capital_yen": 14329892,
         "specific_required_shares": 8097,
-        "specific_required_capital_yen": 17959146
+        "specific_required_capital_yen": 17983437
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131869,
-        "upper_90_yen": 186508,
-        "lower_10_yen": 94220
+        "median_yen": 131899,
+        "upper_90_yen": 186539,
+        "lower_10_yen": 94247
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288464,
-        "upper_90_yen": 470546,
-        "lower_10_yen": 180822
+        "median_yen": 288597,
+        "upper_90_yen": 470727,
+        "lower_10_yen": 180917
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 474424,
-        "upper_90_yen": 869869,
-        "lower_10_yen": 267583
+        "median_yen": 474756,
+        "upper_90_yen": 870413,
+        "lower_10_yen": 267785
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 695253,
-        "upper_90_yen": 1413948,
-        "lower_10_yen": 357333
+        "median_yen": 695915,
+        "upper_90_yen": 1415198,
+        "lower_10_yen": 357686
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 957491,
-        "upper_90_yen": 2141725,
-        "lower_10_yen": 451923
+        "median_yen": 958655,
+        "upper_90_yen": 2144205,
+        "lower_10_yen": 452478
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1268903,
-        "upper_90_yen": 3103100,
-        "lower_10_yen": 552882
+        "median_yen": 1270792,
+        "upper_90_yen": 3107587,
+        "lower_10_yen": 553697
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1638708,
-        "upper_90_yen": 4361369,
-        "lower_10_yen": 661646
+        "median_yen": 1641616,
+        "upper_90_yen": 4368983,
+        "lower_10_yen": 662790
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2077857,
-        "upper_90_yen": 5996431,
-        "lower_10_yen": 779668
+        "median_yen": 2082158,
+        "upper_90_yen": 6008763,
+        "lower_10_yen": 781220
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2599353,
-        "upper_90_yen": 8108843,
-        "lower_10_yen": 908482
+        "median_yen": 2605528,
+        "upper_90_yen": 8128121,
+        "lower_10_yen": 910537
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3218636,
-        "upper_90_yen": 10824899,
-        "lower_10_yen": 1049753
+        "median_yen": 3227297,
+        "upper_90_yen": 10854201,
+        "lower_10_yen": 1052421
       }
     ]
   },
   "seo": {
     "seo_title": "三菱製鋼(5632)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三菱製鋼(5632)を1株(2,218円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三菱製鋼(5632)を1株(2,221円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,218円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.32%、幾何成長率は12.99%",
-      "新NISAで月1万円の配当金を得るには1,291株（約2,863,438円）が必要"
+      "最小2,221円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.31%、幾何成長率は13.04%",
+      "新NISAで月1万円の配当金を得るには1,291株（約2,867,311円）が必要"
     ],
-    "accumulation_strategy_analysis": "三菱製鋼は単元未満株（S株・かぶミニ等）を利用することで1株（約2,218円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,218,636円となっています。",
+    "accumulation_strategy_analysis": "三菱製鋼は単元未満株（S株・かぶミニ等）を利用することで1株（約2,221円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,227,297円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり93.0円（利回り4.19%）です。月次95%VaR（最大想定損失率）は-12.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三菱製鋼は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,218円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,221円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,291株（元本目安：約2,863,438円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,291株（元本目安：約2,867,311円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2218.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2221.0
   }
 }

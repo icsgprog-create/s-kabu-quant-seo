@@ -3,152 +3,152 @@
     "code": "8830",
     "name": "住友不動産",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3680.0,
-    "min_s_kabu_yen": 3680,
-    "unit_lot_yen": 368000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3682.0,
+    "min_s_kabu_yen": 3682,
+    "unit_lot_yen": 368200,
     "dps_yen": 50.0,
     "dividend_yield_pct": 1.36,
-    "raw_annual_return_pct": 17.17,
-    "capped_annual_return_pct": 17.17,
-    "geometric_growth_pct": 11.68,
+    "raw_annual_return_pct": 17.05,
+    "capped_annual_return_pct": 17.05,
+    "geometric_growth_pct": 11.55,
     "annual_volatility_pct": 33.15,
     "max_drawdown_pct": -41.92,
     "monthly_var_95_pct": -12.13,
     "sharpe_ratio": 0.36,
-    "quant_score": 36.8,
+    "quant_score": 36.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 883200,
+        "nisa_required_capital_yen": 883680,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 1111360
+        "specific_required_capital_yen": 1111964
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 4416000,
+        "nisa_required_capital_yen": 4418400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 5542080
+        "specific_required_capital_yen": 5545092
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 8832000,
+        "nisa_required_capital_yen": 8836800,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 11084160
+        "specific_required_capital_yen": 11090184
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 26496000,
+        "nisa_required_capital_yen": 26510400,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 33252480
+        "specific_required_capital_yen": 33270552
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 44160000,
+        "nisa_required_capital_yen": 44184000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 55420800
+        "specific_required_capital_yen": 55450920
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128871,
-        "upper_90_yen": 175081,
-        "lower_10_yen": 95649
+        "median_yen": 128781,
+        "upper_90_yen": 174951,
+        "lower_10_yen": 95586
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 275687,
-        "upper_90_yen": 424084,
-        "lower_10_yen": 182427
+        "median_yen": 275309,
+        "upper_90_yen": 423456,
+        "lower_10_yen": 182197
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 442947,
-        "upper_90_yen": 753722,
-        "lower_10_yen": 267421
+        "median_yen": 442029,
+        "upper_90_yen": 752018,
+        "lower_10_yen": 266920
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 633499,
-        "upper_90_yen": 1178085,
-        "lower_10_yen": 353075
+        "median_yen": 631725,
+        "upper_90_yen": 1174459,
+        "lower_10_yen": 352192
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 850584,
-        "upper_90_yen": 1715504,
-        "lower_10_yen": 440836
+        "median_yen": 847562,
+        "upper_90_yen": 1708767,
+        "lower_10_yen": 439453
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1097898,
-        "upper_90_yen": 2388554,
-        "lower_10_yen": 531774
+        "median_yen": 1093143,
+        "upper_90_yen": 2377070,
+        "lower_10_yen": 529757
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1379651,
-        "upper_90_yen": 3224559,
-        "lower_10_yen": 626785
+        "median_yen": 1372567,
+        "upper_90_yen": 3206128,
+        "lower_10_yen": 623988
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1700637,
-        "upper_90_yen": 4256360,
-        "lower_10_yen": 726691
+        "median_yen": 1690498,
+        "upper_90_yen": 4228058,
+        "lower_10_yen": 722948
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2066321,
-        "upper_90_yen": 5523272,
-        "lower_10_yen": 832289
+        "median_yen": 2052242,
+        "upper_90_yen": 5481258,
+        "lower_10_yen": 827413
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2482925,
-        "upper_90_yen": 7072242,
-        "lower_10_yen": 944381
+        "median_yen": 2463837,
+        "upper_90_yen": 7011520,
+        "lower_10_yen": 938163
       }
     ]
   },
   "seo": {
     "seo_title": "住友不動産(8830)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "住友不動産(8830)を1株(3,680円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "住友不動産(8830)を1株(3,682円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,680円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.15%、幾何成長率は11.68%",
-      "新NISAで月1万円の配当金を得るには2,400株（約8,832,000円）が必要"
+      "最小3,682円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.15%、幾何成長率は11.55%",
+      "新NISAで月1万円の配当金を得るには2,400株（約8,836,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "住友不動産は単元未満株（S株・かぶミニ等）を利用することで1株（約3,680円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,482,925円となっています。",
+    "accumulation_strategy_analysis": "住友不動産は単元未満株（S株・かぶミニ等）を利用することで1株（約3,682円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,463,837円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り1.36%）です。月次95%VaR（最大想定損失率）は-12.13%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "住友不動産は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,680円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,682円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約8,832,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約8,836,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3680.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3682.0
   }
 }

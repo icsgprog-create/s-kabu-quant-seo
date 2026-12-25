@@ -3,152 +3,152 @@
     "code": "8365",
     "name": "富山銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1839.0,
-    "min_s_kabu_yen": 1839,
-    "unit_lot_yen": 183900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1818.0,
+    "min_s_kabu_yen": 1818,
+    "unit_lot_yen": 181800,
     "dps_yen": 57.5,
-    "dividend_yield_pct": 3.13,
-    "raw_annual_return_pct": 3.54,
-    "capped_annual_return_pct": 3.54,
-    "geometric_growth_pct": -0.09,
+    "dividend_yield_pct": 3.16,
+    "raw_annual_return_pct": 3.44,
+    "capped_annual_return_pct": 3.44,
+    "geometric_growth_pct": -0.18,
     "annual_volatility_pct": 26.92,
     "max_drawdown_pct": -35.16,
     "monthly_var_95_pct": -9.53,
-    "sharpe_ratio": 0.08,
-    "quant_score": 50.0,
+    "sharpe_ratio": 0.07,
+    "quant_score": 50.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 209,
-        "nisa_required_capital_yen": 384351,
+        "nisa_required_capital_yen": 379962,
         "specific_required_shares": 262,
-        "specific_required_capital_yen": 481818
+        "specific_required_capital_yen": 476316
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1044,
-        "nisa_required_capital_yen": 1919916,
+        "nisa_required_capital_yen": 1897992,
         "specific_required_shares": 1310,
-        "specific_required_capital_yen": 2409090
+        "specific_required_capital_yen": 2381580
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2087,
-        "nisa_required_capital_yen": 3837993,
+        "nisa_required_capital_yen": 3794166,
         "specific_required_shares": 2620,
-        "specific_required_capital_yen": 4818180
+        "specific_required_capital_yen": 4763160
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6261,
-        "nisa_required_capital_yen": 11513979,
+        "nisa_required_capital_yen": 11382498,
         "specific_required_shares": 7858,
-        "specific_required_capital_yen": 14450862
+        "specific_required_capital_yen": 14285844
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10435,
-        "nisa_required_capital_yen": 19189965,
+        "nisa_required_capital_yen": 18970830,
         "specific_required_shares": 13096,
-        "specific_required_capital_yen": 24083544
+        "specific_required_capital_yen": 23808528
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121997,
-        "upper_90_yen": 156036,
-        "lower_10_yen": 95913
+        "median_yen": 121959,
+        "upper_90_yen": 155989,
+        "lower_10_yen": 95881
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247761,
-        "upper_90_yen": 348895,
-        "lower_10_yen": 178057
+        "median_yen": 247609,
+        "upper_90_yen": 348683,
+        "lower_10_yen": 177947
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 377408,
-        "upper_90_yen": 573561,
-        "lower_10_yen": 252945
+        "median_yen": 377063,
+        "upper_90_yen": 573027,
+        "lower_10_yen": 252719
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 511058,
-        "upper_90_yen": 829367,
-        "lower_10_yen": 322821
+        "median_yen": 510435,
+        "upper_90_yen": 828322,
+        "lower_10_yen": 322445
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 648833,
-        "upper_90_yen": 1116758,
-        "lower_10_yen": 388906
+        "median_yen": 647845,
+        "upper_90_yen": 1114974,
+        "lower_10_yen": 388349
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 790863,
-        "upper_90_yen": 1436714,
-        "lower_10_yen": 451981
+        "median_yen": 789414,
+        "upper_90_yen": 1433923,
+        "lower_10_yen": 451214
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 937277,
-        "upper_90_yen": 1790549,
-        "lower_10_yen": 512589
+        "median_yen": 935268,
+        "upper_90_yen": 1786441,
+        "lower_10_yen": 511584
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1088211,
-        "upper_90_yen": 2179821,
-        "lower_10_yen": 571131
+        "median_yen": 1085538,
+        "upper_90_yen": 2174040,
+        "lower_10_yen": 569861
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1243806,
-        "upper_90_yen": 2606287,
-        "lower_10_yen": 627916
+        "median_yen": 1240356,
+        "upper_90_yen": 2598429,
+        "lower_10_yen": 626356
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1404204,
-        "upper_90_yen": 3071883,
-        "lower_10_yen": 683187
+        "median_yen": 1399860,
+        "upper_90_yen": 3061489,
+        "lower_10_yen": 681312
       }
     ]
   },
   "seo": {
     "seo_title": "富山銀行(8365)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "富山銀行(8365)を1株(1,839円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "富山銀行(8365)を1株(1,818円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,839円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.92%、幾何成長率は-0.09%",
-      "新NISAで月1万円の配当金を得るには2,087株（約3,837,993円）が必要"
+      "最小1,818円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.92%、幾何成長率は-0.18%",
+      "新NISAで月1万円の配当金を得るには2,087株（約3,794,166円）が必要"
     ],
-    "accumulation_strategy_analysis": "富山銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,839円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,404,204円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.5円（利回り3.13%）です。月次95%VaR（最大想定損失率）は-9.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "富山銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約1,818円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,399,860円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.5円（利回り3.16%）です。月次95%VaR（最大想定損失率）は-9.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "富山銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,839円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,818円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,087株（元本目安：約3,837,993円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,087株（元本目安：約3,794,166円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1839.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1818.0
   }
 }

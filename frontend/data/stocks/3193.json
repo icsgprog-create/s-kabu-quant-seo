@@ -3,152 +3,152 @@
     "code": "3193",
     "name": "エターナルホスピタリティグループ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1096.0,
-    "min_s_kabu_yen": 1096,
-    "unit_lot_yen": 109600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1112.0,
+    "min_s_kabu_yen": 1112,
+    "unit_lot_yen": 111200,
     "dps_yen": 34.5,
-    "dividend_yield_pct": 3.15,
-    "raw_annual_return_pct": 5.4,
-    "capped_annual_return_pct": 5.4,
-    "geometric_growth_pct": -0.98,
+    "dividend_yield_pct": 3.1,
+    "raw_annual_return_pct": 6.03,
+    "capped_annual_return_pct": 6.03,
+    "geometric_growth_pct": -0.36,
     "annual_volatility_pct": 35.74,
     "max_drawdown_pct": -53.02,
     "monthly_var_95_pct": -15.29,
-    "sharpe_ratio": 0.03,
+    "sharpe_ratio": 0.05,
     "quant_score": 40.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 348,
-        "nisa_required_capital_yen": 381408,
+        "nisa_required_capital_yen": 386976,
         "specific_required_shares": 437,
-        "specific_required_capital_yen": 478952
+        "specific_required_capital_yen": 485944
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1740,
-        "nisa_required_capital_yen": 1907040,
+        "nisa_required_capital_yen": 1934880,
         "specific_required_shares": 2183,
-        "specific_required_capital_yen": 2392568
+        "specific_required_capital_yen": 2427496
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3479,
-        "nisa_required_capital_yen": 3812984,
+        "nisa_required_capital_yen": 3868648,
         "specific_required_shares": 4366,
-        "specific_required_capital_yen": 4785136
+        "specific_required_capital_yen": 4854992
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10435,
-        "nisa_required_capital_yen": 11436760,
+        "nisa_required_capital_yen": 11603720,
         "specific_required_shares": 13096,
-        "specific_required_capital_yen": 14353216
+        "specific_required_capital_yen": 14562752
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17392,
-        "nisa_required_capital_yen": 19061632,
+        "nisa_required_capital_yen": 19339904,
         "specific_required_shares": 21826,
-        "specific_required_capital_yen": 23921296
+        "specific_required_capital_yen": 24270512
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121417,
-        "upper_90_yen": 168497,
-        "lower_10_yen": 88349
+        "median_yen": 121800,
+        "upper_90_yen": 169052,
+        "lower_10_yen": 88614
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245488,
-        "upper_90_yen": 387435,
-        "lower_10_yen": 158861
+        "median_yen": 246986,
+        "upper_90_yen": 389969,
+        "lower_10_yen": 159757
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 372273,
-        "upper_90_yen": 650561,
-        "lower_10_yen": 220056
+        "median_yen": 375653,
+        "upper_90_yen": 657008,
+        "lower_10_yen": 221859
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 501830,
-        "upper_90_yen": 957363,
-        "lower_10_yen": 274833
+        "median_yen": 507898,
+        "upper_90_yen": 970177,
+        "lower_10_yen": 277772
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 634220,
-        "upper_90_yen": 1308800,
-        "lower_10_yen": 324753
+        "median_yen": 643820,
+        "upper_90_yen": 1330986,
+        "lower_10_yen": 329025
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 769505,
-        "upper_90_yen": 1706540,
-        "lower_10_yen": 370804
+        "median_yen": 783521,
+        "upper_90_yen": 1741702,
+        "lower_10_yen": 376580
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 907748,
-        "upper_90_yen": 2152705,
-        "lower_10_yen": 413667
+        "median_yen": 927107,
+        "upper_90_yen": 2205094,
+        "lower_10_yen": 421100
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1049014,
-        "upper_90_yen": 2649747,
-        "lower_10_yen": 453840
+        "median_yen": 1074685,
+        "upper_90_yen": 2724325,
+        "lower_10_yen": 463070
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1193369,
-        "upper_90_yen": 3200396,
-        "lower_10_yen": 491703
+        "median_yen": 1226366,
+        "upper_90_yen": 3302894,
+        "lower_10_yen": 502856
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1340881,
-        "upper_90_yen": 3807630,
-        "lower_10_yen": 527553
+        "median_yen": 1382265,
+        "upper_90_yen": 3944620,
+        "lower_10_yen": 540747
       }
     ]
   },
   "seo": {
     "seo_title": "エターナルホスピタリティグループ(3193)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エターナルホスピタリティグループ(3193)を1株(1,096円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エターナルホスピタリティグループ(3193)を1株(1,112円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,096円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.74%、幾何成長率は-0.98%",
-      "新NISAで月1万円の配当金を得るには3,479株（約3,812,984円）が必要"
+      "最小1,112円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.74%、幾何成長率は-0.36%",
+      "新NISAで月1万円の配当金を得るには3,479株（約3,868,648円）が必要"
     ],
-    "accumulation_strategy_analysis": "エターナルホスピタリティグループは単元未満株（S株・かぶミニ等）を利用することで1株（約1,096円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,340,881円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.5円（利回り3.15%）です。月次95%VaR（最大想定損失率）は-15.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エターナルホスピタリティグループは単元未満株（S株・かぶミニ等）を利用することで1株（約1,112円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,382,265円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.5円（利回り3.1%）です。月次95%VaR（最大想定損失率）は-15.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エターナルホスピタリティグループは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,096円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,112円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,479株（元本目安：約3,812,984円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,479株（元本目安：約3,868,648円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1096.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1112.0
   }
 }

@@ -3,20 +3,20 @@
     "code": "2435",
     "name": "シダー",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 199.0,
     "min_s_kabu_yen": 199,
     "unit_lot_yen": 19900,
     "dps_yen": 8.0,
     "dividend_yield_pct": 4.02,
-    "raw_annual_return_pct": 3.42,
-    "capped_annual_return_pct": 3.42,
-    "geometric_growth_pct": -8.43,
-    "annual_volatility_pct": 48.69,
+    "raw_annual_return_pct": 3.86,
+    "capped_annual_return_pct": 3.86,
+    "geometric_growth_pct": -7.99,
+    "annual_volatility_pct": 48.68,
     "max_drawdown_pct": -58.09,
     "monthly_var_95_pct": -12.1,
-    "sharpe_ratio": -0.11,
-    "quant_score": 34.4,
+    "sharpe_ratio": -0.1,
+    "quant_score": 34.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117175,
-        "upper_90_yen": 183089,
-        "lower_10_yen": 76366
+        "median_yen": 117457,
+        "upper_90_yen": 183542,
+        "lower_10_yen": 76543
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 229292,
-        "upper_90_yen": 425984,
-        "lower_10_yen": 128394
+        "median_yen": 230346,
+        "upper_90_yen": 428094,
+        "lower_10_yen": 128933
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 336569,
-        "upper_90_yen": 715881,
-        "lower_10_yen": 168219
+        "median_yen": 338845,
+        "upper_90_yen": 721255,
+        "lower_10_yen": 169217
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 439215,
-        "upper_90_yen": 1047902,
-        "lower_10_yen": 200025
+        "median_yen": 443125,
+        "upper_90_yen": 1058499,
+        "lower_10_yen": 201535
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 537429,
-        "upper_90_yen": 1419083,
-        "lower_10_yen": 226058
+        "median_yen": 543349,
+        "upper_90_yen": 1437190,
+        "lower_10_yen": 228107
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 631404,
-        "upper_90_yen": 1827280,
-        "lower_10_yen": 247725
+        "median_yen": 639675,
+        "upper_90_yen": 1855495,
+        "lower_10_yen": 250321
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 721322,
-        "upper_90_yen": 2270783,
-        "lower_10_yen": 265978
+        "median_yen": 732256,
+        "upper_90_yen": 2311999,
+        "lower_10_yen": 269120
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 807359,
-        "upper_90_yen": 2748134,
-        "lower_10_yen": 281501
+        "median_yen": 821236,
+        "upper_90_yen": 2805528,
+        "lower_10_yen": 285180
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 889681,
-        "upper_90_yen": 3258035,
-        "lower_10_yen": 294805
+        "median_yen": 906756,
+        "upper_90_yen": 3335055,
+        "lower_10_yen": 299004
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 968450,
-        "upper_90_yen": 3799296,
-        "lower_10_yen": 306277
+        "median_yen": 988950,
+        "upper_90_yen": 3899650,
+        "lower_10_yen": 310980
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "シダー(2435)を1株(199円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小199円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは48.69%、幾何成長率は-8.43%",
+      "過去5年の年率ボラティリティは48.68%、幾何成長率は-7.99%",
       "新NISAで月1万円の配当金を得るには15,000株（約2,985,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "シダーは単元未満株（S株・かぶミニ等）を利用することで1株（約199円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は968,450円となっています。",
+    "accumulation_strategy_analysis": "シダーは単元未満株（S株・かぶミニ等）を利用することで1株（約199円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は988,950円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.0円（利回り4.02%）です。月次95%VaR（最大想定損失率）は-12.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 199.0
   }
 }

@@ -3,20 +3,20 @@
     "code": "7022",
     "name": "サノヤスホールディングス",
     "sector": "機械",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 261.0,
     "min_s_kabu_yen": 261,
     "unit_lot_yen": 26100,
     "dps_yen": 7.5,
     "dividend_yield_pct": 2.87,
-    "raw_annual_return_pct": 18.07,
-    "capped_annual_return_pct": 18.07,
-    "geometric_growth_pct": 7.23,
-    "annual_volatility_pct": 46.56,
+    "raw_annual_return_pct": 18.56,
+    "capped_annual_return_pct": 18.56,
+    "geometric_growth_pct": 7.73,
+    "annual_volatility_pct": 46.55,
     "max_drawdown_pct": -54.86,
     "monthly_var_95_pct": -15.36,
-    "sharpe_ratio": 0.2,
-    "quant_score": 32.9,
+    "sharpe_ratio": 0.21,
+    "quant_score": 33.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126806,
-        "upper_90_yen": 195249,
-        "lower_10_yen": 83719
+        "median_yen": 127151,
+        "upper_90_yen": 195791,
+        "lower_10_yen": 83941
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267096,
-        "upper_90_yen": 489900,
-        "lower_10_yen": 150839
+        "median_yen": 268520,
+        "upper_90_yen": 492672,
+        "lower_10_yen": 151585
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 422305,
-        "upper_90_yen": 892365,
-        "lower_10_yen": 210869
+        "median_yen": 425697,
+        "upper_90_yen": 900159,
+        "lower_10_yen": 212389
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 594019,
-        "upper_90_yen": 1420991,
-        "lower_10_yen": 266764
+        "median_yen": 600451,
+        "upper_90_yen": 1438000,
+        "lower_10_yen": 269288
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 783994,
-        "upper_90_yen": 2099531,
-        "lower_10_yen": 320039
+        "median_yen": 794746,
+        "upper_90_yen": 2131752,
+        "lower_10_yen": 323791
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 994172,
-        "upper_90_yen": 2956975,
-        "lower_10_yen": 371626
+        "median_yen": 1010767,
+        "upper_90_yen": 3012723,
+        "lower_10_yen": 376832
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1226700,
-        "upper_90_yen": 4028056,
-        "lower_10_yen": 422164
+        "median_yen": 1250945,
+        "upper_90_yen": 4118602,
+        "lower_10_yen": 429053
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1483955,
-        "upper_90_yen": 5354056,
-        "lower_10_yen": 472123
+        "median_yen": 1517979,
+        "upper_90_yen": 5494413,
+        "lower_10_yen": 480933
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1768568,
-        "upper_90_yen": 6983811,
-        "lower_10_yen": 521869
+        "median_yen": 1814875,
+        "upper_90_yen": 7193711,
+        "lower_10_yen": 532850
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2083447,
-        "upper_90_yen": 8974937,
-        "lower_10_yen": 571703
+        "median_yen": 2144970,
+        "upper_90_yen": 9280018,
+        "lower_10_yen": 585118
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "サノヤスホールディングス(7022)を1株(261円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小261円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは46.56%、幾何成長率は7.23%",
+      "過去5年の年率ボラティリティは46.55%、幾何成長率は7.73%",
       "新NISAで月1万円の配当金を得るには16,000株（約4,176,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "サノヤスホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約261円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,083,447円となっています。",
+    "accumulation_strategy_analysis": "サノヤスホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約261円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,144,970円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.5円（利回り2.87%）です。月次95%VaR（最大想定損失率）は-15.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 261.0
   }
 }

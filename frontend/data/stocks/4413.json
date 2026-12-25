@@ -3,13 +3,13 @@
     "code": "4413",
     "name": "ボードルア",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2944.0,
-    "min_s_kabu_yen": 2944,
-    "unit_lot_yen": 294400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2941.0,
+    "min_s_kabu_yen": 2941,
+    "unit_lot_yen": 294100,
     "dps_yen": 7.58,
     "dividend_yield_pct": 0.26,
-    "raw_annual_return_pct": 37.05,
+    "raw_annual_return_pct": 36.71,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 7.24,
     "annual_volatility_pct": 50.51,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1584,
-        "nisa_required_capital_yen": 4663296,
+        "nisa_required_capital_yen": 4658544,
         "specific_required_shares": 1987,
-        "specific_required_capital_yen": 5849728
+        "specific_required_capital_yen": 5843767
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 7916,
-        "nisa_required_capital_yen": 23304704,
+        "nisa_required_capital_yen": 23280956,
         "specific_required_shares": 9934,
-        "specific_required_capital_yen": 29245696
+        "specific_required_capital_yen": 29215894
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 15832,
-        "nisa_required_capital_yen": 46609408,
+        "nisa_required_capital_yen": 46561912,
         "specific_required_shares": 19868,
-        "specific_required_capital_yen": 58491392
+        "specific_required_capital_yen": 58431788
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 47494,
-        "nisa_required_capital_yen": 139822336,
+        "nisa_required_capital_yen": 139679854,
         "specific_required_shares": 59602,
-        "specific_required_capital_yen": 175468288
+        "specific_required_capital_yen": 175289482
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 79156,
-        "nisa_required_capital_yen": 233035264,
+        "nisa_required_capital_yen": 232797796,
         "specific_required_shares": 99336,
-        "specific_required_capital_yen": 292445184
+        "specific_required_capital_yen": 292147176
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125004,
-        "upper_90_yen": 199597,
-        "lower_10_yen": 79819
+        "median_yen": 125006,
+        "upper_90_yen": 199592,
+        "lower_10_yen": 79823
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 259743,
-        "upper_90_yen": 500873,
-        "lower_10_yen": 140424
+        "median_yen": 259750,
+        "upper_90_yen": 500860,
+        "lower_10_yen": 140433
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 404976,
-        "upper_90_yen": 909048,
-        "lower_10_yen": 192276
+        "median_yen": 404991,
+        "upper_90_yen": 909026,
+        "lower_10_yen": 192293
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 561519,
-        "upper_90_yen": 1439056,
-        "lower_10_yen": 238626
+        "median_yen": 561547,
+        "upper_90_yen": 1439025,
+        "lower_10_yen": 238652
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 730254,
-        "upper_90_yen": 2110290,
-        "lower_10_yen": 281124
+        "median_yen": 730299,
+        "upper_90_yen": 2110256,
+        "lower_10_yen": 281158
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 912129,
-        "upper_90_yen": 2946067,
-        "lower_10_yen": 320764
+        "median_yen": 912197,
+        "upper_90_yen": 2946037,
+        "lower_10_yen": 320808
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1108168,
-        "upper_90_yen": 3973768,
-        "lower_10_yen": 358210
+        "median_yen": 1108266,
+        "upper_90_yen": 3973757,
+        "lower_10_yen": 358264
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1319475,
-        "upper_90_yen": 5225222,
-        "lower_10_yen": 393929
+        "median_yen": 1319609,
+        "upper_90_yen": 5225251,
+        "lower_10_yen": 393995
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1547238,
-        "upper_90_yen": 6737234,
-        "lower_10_yen": 428274
+        "median_yen": 1547417,
+        "upper_90_yen": 6737332,
+        "lower_10_yen": 428351
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1792739,
-        "upper_90_yen": 8552208,
-        "lower_10_yen": 461511
+        "median_yen": 1792971,
+        "upper_90_yen": 8552414,
+        "lower_10_yen": 461601
       }
     ]
   },
   "seo": {
     "seo_title": "ボードルア(4413)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ボードルア(4413)を1株(2,944円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ボードルア(4413)を1株(2,941円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,944円（1株）から単元未満株で購入可能",
+      "最小2,941円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは50.51%、幾何成長率は7.24%",
-      "新NISAで月1万円の配当金を得るには15,832株（約46,609,408円）が必要"
+      "新NISAで月1万円の配当金を得るには15,832株（約46,561,912円）が必要"
     ],
-    "accumulation_strategy_analysis": "ボードルアは単元未満株（S株・かぶミニ等）を利用することで1株（約2,944円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,792,739円となっています。",
+    "accumulation_strategy_analysis": "ボードルアは単元未満株（S株・かぶミニ等）を利用することで1株（約2,941円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,792,971円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.58円（利回り0.26%）です。月次95%VaR（最大想定損失率）は-16.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ボードルアは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,944円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,941円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、15,832株（元本目安：約46,609,408円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、15,832株（元本目安：約46,561,912円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2944.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2941.0
   }
 }

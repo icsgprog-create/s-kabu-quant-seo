@@ -3,152 +3,152 @@
     "code": "9319",
     "name": "中央倉庫",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1624.0,
-    "min_s_kabu_yen": 1624,
-    "unit_lot_yen": 162400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1616.0,
+    "min_s_kabu_yen": 1616,
+    "unit_lot_yen": 161600,
     "dps_yen": 42.0,
-    "dividend_yield_pct": 2.59,
-    "raw_annual_return_pct": 13.17,
-    "capped_annual_return_pct": 13.17,
-    "geometric_growth_pct": 10.2,
+    "dividend_yield_pct": 2.6,
+    "raw_annual_return_pct": 12.94,
+    "capped_annual_return_pct": 12.94,
+    "geometric_growth_pct": 9.98,
     "annual_volatility_pct": 24.34,
     "max_drawdown_pct": -32.67,
     "monthly_var_95_pct": -8.23,
     "sharpe_ratio": 0.48,
-    "quant_score": 58.5,
+    "quant_score": 58.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 286,
-        "nisa_required_capital_yen": 464464,
+        "nisa_required_capital_yen": 462176,
         "specific_required_shares": 359,
-        "specific_required_capital_yen": 583016
+        "specific_required_capital_yen": 580144
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1429,
-        "nisa_required_capital_yen": 2320696,
+        "nisa_required_capital_yen": 2309264,
         "specific_required_shares": 1793,
-        "specific_required_capital_yen": 2911832
+        "specific_required_capital_yen": 2897488
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2858,
-        "nisa_required_capital_yen": 4641392,
+        "nisa_required_capital_yen": 4618528,
         "specific_required_shares": 3586,
-        "specific_required_capital_yen": 5823664
+        "specific_required_capital_yen": 5794976
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 13920928,
+        "nisa_required_capital_yen": 13852352,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 17469368
+        "specific_required_capital_yen": 17383312
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 14286,
-        "nisa_required_capital_yen": 23200464,
+        "nisa_required_capital_yen": 23086176,
         "specific_required_shares": 17928,
-        "specific_required_capital_yen": 29115072
+        "specific_required_capital_yen": 28971648
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128695,
-        "upper_90_yen": 161028,
-        "lower_10_yen": 103316
+        "median_yen": 128544,
+        "upper_90_yen": 160833,
+        "lower_10_yen": 103200
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274948,
-        "upper_90_yen": 376517,
-        "lower_10_yen": 202710
+        "median_yen": 274317,
+        "upper_90_yen": 375609,
+        "lower_10_yen": 202269
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 441154,
-        "upper_90_yen": 649973,
-        "lower_10_yen": 303810
+        "median_yen": 439626,
+        "upper_90_yen": 647585,
+        "lower_10_yen": 302826
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 630036,
-        "upper_90_yen": 989928,
-        "lower_10_yen": 408815
+        "median_yen": 627091,
+        "upper_90_yen": 984983,
+        "lower_10_yen": 407044
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 844688,
-        "upper_90_yen": 1407483,
-        "lower_10_yen": 519209
+        "median_yen": 839682,
+        "upper_90_yen": 1398521,
+        "lower_10_yen": 516380
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1088624,
-        "upper_90_yen": 1916167,
-        "lower_10_yen": 636230
+        "median_yen": 1080764,
+        "upper_90_yen": 1901246,
+        "lower_10_yen": 632034
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1365842,
-        "upper_90_yen": 2532135,
-        "lower_10_yen": 761030
+        "median_yen": 1354158,
+        "upper_90_yen": 2508709,
+        "lower_10_yen": 755115
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1680880,
-        "upper_90_yen": 3274523,
-        "lower_10_yen": 894755
+        "median_yen": 1664193,
+        "upper_90_yen": 3239295,
+        "lower_10_yen": 886718
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2038900,
-        "upper_90_yen": 4165895,
-        "lower_10_yen": 1038588
+        "median_yen": 2015781,
+        "upper_90_yen": 4114642,
+        "lower_10_yen": 1027968
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2445765,
-        "upper_90_yen": 5232803,
-        "lower_10_yen": 1193779
+        "median_yen": 2414490,
+        "upper_90_yen": 5160148,
+        "lower_10_yen": 1180050
       }
     ]
   },
   "seo": {
     "seo_title": "中央倉庫(9319)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中央倉庫(9319)を1株(1,624円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "中央倉庫(9319)を1株(1,616円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,624円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.34%、幾何成長率は10.2%",
-      "新NISAで月1万円の配当金を得るには2,858株（約4,641,392円）が必要"
+      "最小1,616円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.34%、幾何成長率は9.98%",
+      "新NISAで月1万円の配当金を得るには2,858株（約4,618,528円）が必要"
     ],
-    "accumulation_strategy_analysis": "中央倉庫は単元未満株（S株・かぶミニ等）を利用することで1株（約1,624円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,445,765円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り2.59%）です。月次95%VaR（最大想定損失率）は-8.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中央倉庫は単元未満株（S株・かぶミニ等）を利用することで1株（約1,616円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,414,490円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り2.6%）です。月次95%VaR（最大想定損失率）は-8.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "中央倉庫は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,624円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,616円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約4,641,392円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,858株（元本目安：約4,618,528円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1624.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1616.0
   }
 }

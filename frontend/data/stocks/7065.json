@@ -3,16 +3,16 @@
     "code": "7065",
     "name": "ユーピーアール",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 747.0,
     "min_s_kabu_yen": 747,
     "unit_lot_yen": 74700,
     "dps_yen": 37.0,
     "dividend_yield_pct": 4.95,
-    "raw_annual_return_pct": -23.88,
+    "raw_annual_return_pct": -23.16,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -26.51,
-    "annual_volatility_pct": 47.98,
+    "geometric_growth_pct": -26.5,
+    "annual_volatility_pct": 47.95,
     "max_drawdown_pct": -77.55,
     "monthly_var_95_pct": -25.47,
     "sharpe_ratio": -0.47,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106981,
-        "upper_90_yen": 164993,
-        "lower_10_yen": 70615
+        "median_yen": 106988,
+        "upper_90_yen": 164965,
+        "lower_10_yen": 70634
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 193218,
-        "upper_90_yen": 349052,
-        "lower_10_yen": 111228
+        "median_yen": 193240,
+        "upper_90_yen": 348985,
+        "lower_10_yen": 111271
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 262732,
-        "upper_90_yen": 533670,
-        "lower_10_yen": 137484
+        "median_yen": 262776,
+        "upper_90_yen": 533565,
+        "lower_10_yen": 137548
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 318767,
-        "upper_90_yen": 711409,
-        "lower_10_yen": 155189
+        "median_yen": 318835,
+        "upper_90_yen": 711272,
+        "lower_10_yen": 155272
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 363936,
-        "upper_90_yen": 878471,
-        "lower_10_yen": 167423
+        "median_yen": 364029,
+        "upper_90_yen": 878311,
+        "lower_10_yen": 167520
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 400346,
-        "upper_90_yen": 1032965,
-        "lower_10_yen": 176016
+        "median_yen": 400464,
+        "upper_90_yen": 1032790,
+        "lower_10_yen": 176126
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 429696,
-        "upper_90_yen": 1174134,
-        "lower_10_yen": 182125
+        "median_yen": 429837,
+        "upper_90_yen": 1173954,
+        "lower_10_yen": 182245
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 453355,
-        "upper_90_yen": 1301934,
-        "lower_10_yen": 186509
+        "median_yen": 453518,
+        "upper_90_yen": 1301757,
+        "lower_10_yen": 186638
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 472426,
-        "upper_90_yen": 1416767,
-        "lower_10_yen": 189680
+        "median_yen": 472609,
+        "upper_90_yen": 1416600,
+        "lower_10_yen": 189814
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 487799,
-        "upper_90_yen": 1519311,
-        "lower_10_yen": 191986
+        "median_yen": 487999,
+        "upper_90_yen": 1519160,
+        "lower_10_yen": 192126
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ユーピーアール(7065)を1株(747円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小747円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは47.98%、幾何成長率は-26.51%",
+      "過去5年の年率ボラティリティは47.95%、幾何成長率は-26.5%",
       "新NISAで月1万円の配当金を得るには3,244株（約2,423,268円）が必要"
     ],
-    "accumulation_strategy_analysis": "ユーピーアールは単元未満株（S株・かぶミニ等）を利用することで1株（約747円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は487,799円となっています。",
+    "accumulation_strategy_analysis": "ユーピーアールは単元未満株（S株・かぶミニ等）を利用することで1株（約747円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は487,999円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり37.0円（利回り4.95%）です。月次95%VaR（最大想定損失率）は-25.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 747.0
   }
 }

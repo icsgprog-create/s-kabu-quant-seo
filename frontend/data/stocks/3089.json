@@ -3,152 +3,152 @@
     "code": "3089",
     "name": "テクノアルファ",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 884.0,
-    "min_s_kabu_yen": 884,
-    "unit_lot_yen": 88400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 880.0,
+    "min_s_kabu_yen": 880,
+    "unit_lot_yen": 88000,
     "dps_yen": 35.0,
-    "dividend_yield_pct": 3.96,
-    "raw_annual_return_pct": -1.15,
-    "capped_annual_return_pct": -1.15,
-    "geometric_growth_pct": -5.93,
-    "annual_volatility_pct": 30.9,
+    "dividend_yield_pct": 3.98,
+    "raw_annual_return_pct": -1.86,
+    "capped_annual_return_pct": -1.86,
+    "geometric_growth_pct": -6.62,
+    "annual_volatility_pct": 30.87,
     "max_drawdown_pct": -37.6,
     "monthly_var_95_pct": -11.46,
-    "sharpe_ratio": -0.1,
-    "quant_score": 48.4,
+    "sharpe_ratio": -0.12,
+    "quant_score": 48.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 343,
-        "nisa_required_capital_yen": 303212,
+        "nisa_required_capital_yen": 301840,
         "specific_required_shares": 431,
-        "specific_required_capital_yen": 381004
+        "specific_required_capital_yen": 379280
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 1516060,
+        "nisa_required_capital_yen": 1509200,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 1902368
+        "specific_required_capital_yen": 1893760
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3429,
-        "nisa_required_capital_yen": 3031236,
+        "nisa_required_capital_yen": 3017520,
         "specific_required_shares": 4303,
-        "specific_required_capital_yen": 3803852
+        "specific_required_capital_yen": 3786640
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10286,
-        "nisa_required_capital_yen": 9092824,
+        "nisa_required_capital_yen": 9051680,
         "specific_required_shares": 12908,
-        "specific_required_capital_yen": 11410672
+        "specific_required_capital_yen": 11359040
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 15154412,
+        "nisa_required_capital_yen": 15085840,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 19018376
+        "specific_required_capital_yen": 18932320
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118730,
-        "upper_90_yen": 157374,
-        "lower_10_yen": 90232
+        "median_yen": 118296,
+        "upper_90_yen": 156731,
+        "lower_10_yen": 89941
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 235145,
-        "upper_90_yen": 347464,
-        "lower_10_yen": 161681
+        "median_yen": 233504,
+        "upper_90_yen": 344743,
+        "lower_10_yen": 160688
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 349292,
-        "upper_90_yen": 561953,
-        "lower_10_yen": 222506
+        "median_yen": 345704,
+        "upper_90_yen": 555430,
+        "lower_10_yen": 220516
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 461215,
-        "upper_90_yen": 797698,
-        "lower_10_yen": 275691
+        "median_yen": 454975,
+        "upper_90_yen": 785410,
+        "lower_10_yen": 272482
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 570957,
-        "upper_90_yen": 1052851,
-        "lower_10_yen": 322925
+        "median_yen": 561394,
+        "upper_90_yen": 1032622,
+        "lower_10_yen": 318325
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 678560,
-        "upper_90_yen": 1326141,
-        "lower_10_yen": 365317
+        "median_yen": 665034,
+        "upper_90_yen": 1295598,
+        "lower_10_yen": 359194
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 784066,
-        "upper_90_yen": 1616616,
-        "lower_10_yen": 403658
+        "median_yen": 765968,
+        "upper_90_yen": 1573203,
+        "lower_10_yen": 395911
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 887516,
-        "upper_90_yen": 1923517,
-        "lower_10_yen": 438544
+        "median_yen": 864267,
+        "upper_90_yen": 1864505,
+        "lower_10_yen": 429096
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 988950,
-        "upper_90_yen": 2246216,
-        "lower_10_yen": 470440
+        "median_yen": 960001,
+        "upper_90_yen": 2168715,
+        "lower_10_yen": 459234
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1088408,
-        "upper_90_yen": 2584175,
-        "lower_10_yen": 499719
+        "median_yen": 1053234,
+        "upper_90_yen": 2485141,
+        "lower_10_yen": 486715
       }
     ]
   },
   "seo": {
     "seo_title": "テクノアルファ(3089)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "テクノアルファ(3089)を1株(884円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "テクノアルファ(3089)を1株(880円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小884円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.9%、幾何成長率は-5.93%",
-      "新NISAで月1万円の配当金を得るには3,429株（約3,031,236円）が必要"
+      "最小880円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.87%、幾何成長率は-6.62%",
+      "新NISAで月1万円の配当金を得るには3,429株（約3,017,520円）が必要"
     ],
-    "accumulation_strategy_analysis": "テクノアルファは単元未満株（S株・かぶミニ等）を利用することで1株（約884円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,088,408円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り3.96%）です。月次95%VaR（最大想定損失率）は-11.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "テクノアルファは単元未満株（S株・かぶミニ等）を利用することで1株（約880円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,053,234円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り3.98%）です。月次95%VaR（最大想定損失率）は-11.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "テクノアルファは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約884円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約880円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約3,031,236円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,429株（元本目安：約3,017,520円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 884.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 880.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "9023",
     "name": "東京地下鉄",
     "sector": "陸運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1468.0,
-    "min_s_kabu_yen": 1468,
-    "unit_lot_yen": 146800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1473.5,
+    "min_s_kabu_yen": 1474,
+    "unit_lot_yen": 147350,
     "dps_yen": 43.0,
-    "dividend_yield_pct": 2.93,
-    "raw_annual_return_pct": -5.04,
-    "capped_annual_return_pct": -5.04,
-    "geometric_growth_pct": -7.38,
-    "annual_volatility_pct": 21.66,
+    "dividend_yield_pct": 2.92,
+    "raw_annual_return_pct": -4.85,
+    "capped_annual_return_pct": -4.85,
+    "geometric_growth_pct": -7.2,
+    "annual_volatility_pct": 21.64,
     "max_drawdown_pct": -35.72,
     "monthly_var_95_pct": -9.44,
-    "sharpe_ratio": -0.25,
-    "quant_score": 46.8,
+    "sharpe_ratio": -0.24,
+    "quant_score": 46.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 280,
-        "nisa_required_capital_yen": 411040,
+        "nisa_required_capital_yen": 412580,
         "specific_required_shares": 351,
-        "specific_required_capital_yen": 515268
+        "specific_required_capital_yen": 517198
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1396,
-        "nisa_required_capital_yen": 2049328,
+        "nisa_required_capital_yen": 2057006,
         "specific_required_shares": 1752,
-        "specific_required_capital_yen": 2571936
+        "specific_required_capital_yen": 2581572
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2791,
-        "nisa_required_capital_yen": 4097188,
+        "nisa_required_capital_yen": 4112538,
         "specific_required_shares": 3503,
-        "specific_required_capital_yen": 5142404
+        "specific_required_capital_yen": 5161670
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8373,
-        "nisa_required_capital_yen": 12291564,
+        "nisa_required_capital_yen": 12337616,
         "specific_required_shares": 10507,
-        "specific_required_capital_yen": 15424276
+        "specific_required_capital_yen": 15482064
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13954,
-        "nisa_required_capital_yen": 20484472,
+        "nisa_required_capital_yen": 20561219,
         "specific_required_shares": 17511,
-        "specific_required_capital_yen": 25706148
+        "specific_required_capital_yen": 25802458
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117150,
-        "upper_90_yen": 142562,
-        "lower_10_yen": 96615
+        "median_yen": 117261,
+        "upper_90_yen": 142676,
+        "lower_10_yen": 96720
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 229198,
-        "upper_90_yen": 300488,
-        "lower_10_yen": 176197
+        "median_yen": 229612,
+        "upper_90_yen": 300986,
+        "lower_10_yen": 176539
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 336367,
-        "upper_90_yen": 467184,
-        "lower_10_yen": 245138
+        "median_yen": 337260,
+        "upper_90_yen": 468365,
+        "lower_10_yen": 245815
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 438868,
-        "upper_90_yen": 639915,
-        "lower_10_yen": 305992
+        "median_yen": 440401,
+        "upper_90_yen": 642097,
+        "lower_10_yen": 307075
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 536905,
-        "upper_90_yen": 816974,
-        "lower_10_yen": 360294
+        "median_yen": 539224,
+        "upper_90_yen": 820484,
+        "lower_10_yen": 361840
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 630673,
-        "upper_90_yen": 997145,
-        "lower_10_yen": 409108
+        "median_yen": 633910,
+        "upper_90_yen": 1002317,
+        "lower_10_yen": 411160
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 720357,
-        "upper_90_yen": 1179496,
-        "lower_10_yen": 453228
+        "median_yen": 724631,
+        "upper_90_yen": 1186664,
+        "lower_10_yen": 455817
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 806136,
-        "upper_90_yen": 1363281,
-        "lower_10_yen": 493272
+        "median_yen": 811554,
+        "upper_90_yen": 1372780,
+        "lower_10_yen": 496422
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 888178,
-        "upper_90_yen": 1547887,
-        "lower_10_yen": 529740
+        "median_yen": 894838,
+        "upper_90_yen": 1560048,
+        "lower_10_yen": 533468
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 966648,
-        "upper_90_yen": 1732800,
-        "lower_10_yen": 563045
+        "median_yen": 974635,
+        "upper_90_yen": 1747950,
+        "lower_10_yen": 567361
       }
     ]
   },
   "seo": {
     "seo_title": "東京地下鉄(9023)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "東京地下鉄(9023)を1株(1,468円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "東京地下鉄(9023)を1株(1,474円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,468円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.66%、幾何成長率は-7.38%",
-      "新NISAで月1万円の配当金を得るには2,791株（約4,097,188円）が必要"
+      "最小1,474円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.64%、幾何成長率は-7.2%",
+      "新NISAで月1万円の配当金を得るには2,791株（約4,112,538円）が必要"
     ],
-    "accumulation_strategy_analysis": "東京地下鉄は単元未満株（S株・かぶミニ等）を利用することで1株（約1,468円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は966,648円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り2.93%）です。月次95%VaR（最大想定損失率）は-9.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "東京地下鉄は単元未満株（S株・かぶミニ等）を利用することで1株（約1,474円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は974,635円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり43.0円（利回り2.92%）です。月次95%VaR（最大想定損失率）は-9.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "東京地下鉄は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,468円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,474円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約4,097,188円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,791株（元本目安：約4,112,538円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1468.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1473.5
   }
 }

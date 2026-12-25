@@ -3,20 +3,20 @@
     "code": "5838",
     "name": "楽天銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 4061.0,
-    "min_s_kabu_yen": 4061,
-    "unit_lot_yen": 406100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3973.0,
+    "min_s_kabu_yen": 3973,
+    "unit_lot_yen": 397300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 20.32,
-    "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 5.69,
-    "annual_volatility_pct": 53.5,
+    "raw_annual_return_pct": 19.7,
+    "capped_annual_return_pct": 19.7,
+    "geometric_growth_pct": 5.4,
+    "annual_volatility_pct": 53.48,
     "max_drawdown_pct": -61.26,
-    "monthly_var_95_pct": -23.52,
-    "sharpe_ratio": 0.09,
-    "quant_score": 7.2,
+    "monthly_var_95_pct": -23.5,
+    "sharpe_ratio": 0.08,
+    "quant_score": 7.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123772,
-        "upper_90_yen": 203141,
-        "lower_10_yen": 77072
+        "median_yen": 123574,
+        "upper_90_yen": 202761,
+        "lower_10_yen": 76969
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254789,
-        "upper_90_yen": 510297,
-        "lower_10_yen": 133316
+        "median_yen": 253999,
+        "upper_90_yen": 508427,
+        "lower_10_yen": 132978
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 393475,
-        "upper_90_yen": 924542,
-        "lower_10_yen": 179927
+        "median_yen": 391655,
+        "upper_90_yen": 919433,
+        "lower_10_yen": 179260
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 540279,
-        "upper_90_yen": 1458638,
-        "lower_10_yen": 220389
+        "median_yen": 536943,
+        "upper_90_yen": 1447775,
+        "lower_10_yen": 219323
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 695677,
-        "upper_90_yen": 2129284,
-        "lower_10_yen": 256474
+        "median_yen": 690285,
+        "upper_90_yen": 2109225,
+        "lower_10_yen": 254948
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 860171,
-        "upper_90_yen": 2956378,
-        "lower_10_yen": 289247
+        "median_yen": 852130,
+        "upper_90_yen": 2922557,
+        "lower_10_yen": 287210
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1034295,
-        "upper_90_yen": 3962971,
-        "lower_10_yen": 319412
+        "median_yen": 1022947,
+        "upper_90_yen": 3909466,
+        "lower_10_yen": 316819
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1218610,
-        "upper_90_yen": 5175451,
-        "lower_10_yen": 347467
+        "median_yen": 1203234,
+        "upper_90_yen": 5094715,
+        "lower_10_yen": 344278
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1413715,
-        "upper_90_yen": 6623837,
-        "lower_10_yen": 373778
+        "median_yen": 1393517,
+        "upper_90_yen": 6506382,
+        "lower_10_yen": 369956
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1620241,
-        "upper_90_yen": 8342151,
-        "lower_10_yen": 398626
+        "median_yen": 1594349,
+        "upper_90_yen": 8176178,
+        "lower_10_yen": 394135
       }
     ]
   },
   "seo": {
     "seo_title": "楽天銀行(5838)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "楽天銀行(5838)を1株(4,061円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "楽天銀行(5838)を1株(3,973円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,061円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.5%、幾何成長率は5.69%",
+      "最小3,973円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは53.48%、幾何成長率は5.4%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "楽天銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約4,061円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,620,241円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "楽天銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約3,973円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,594,349円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "楽天銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,061円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,973円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 4061.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3973.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8337",
     "name": "千葉興業銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2293.0,
-    "min_s_kabu_yen": 2293,
-    "unit_lot_yen": 229300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2255.0,
+    "min_s_kabu_yen": 2255,
+    "unit_lot_yen": 225500,
     "dps_yen": 10.0,
     "dividend_yield_pct": 0.44,
-    "raw_annual_return_pct": 45.58,
+    "raw_annual_return_pct": 45.16,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 10.82,
-    "annual_volatility_pct": 42.84,
+    "annual_volatility_pct": 42.85,
     "max_drawdown_pct": -41.21,
     "monthly_var_95_pct": -13.17,
     "sharpe_ratio": 0.24,
-    "quant_score": 16.6,
+    "quant_score": 16.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2751600,
+        "nisa_required_capital_yen": 2706000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3453258
+        "specific_required_capital_yen": 3396030
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 13758000,
+        "nisa_required_capital_yen": 13530000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 17266290
+        "specific_required_capital_yen": 16980150
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 27516000,
+        "nisa_required_capital_yen": 27060000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 34532580
+        "specific_required_capital_yen": 33960300
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 82548000,
+        "nisa_required_capital_yen": 81180000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 103593154
+        "specific_required_capital_yen": 101876390
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 137580000,
+        "nisa_required_capital_yen": 135300000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 172656021
+        "specific_required_capital_yen": 169794735
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127613,
-        "upper_90_yen": 189790,
-        "lower_10_yen": 87007
+        "median_yen": 127616,
+        "upper_90_yen": 189808,
+        "lower_10_yen": 87003
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270436,
-        "upper_90_yen": 472488,
-        "lower_10_yen": 159459
+        "median_yen": 270447,
+        "upper_90_yen": 472560,
+        "lower_10_yen": 159450
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 430280,
-        "upper_90_yen": 856590,
-        "lower_10_yen": 226143
+        "median_yen": 430307,
+        "upper_90_yen": 856763,
+        "lower_10_yen": 226129
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 609174,
-        "upper_90_yen": 1359997,
-        "lower_10_yen": 289828
+        "median_yen": 609226,
+        "upper_90_yen": 1360339,
+        "lower_10_yen": 289811
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 809389,
-        "upper_90_yen": 2005945,
-        "lower_10_yen": 351971
+        "median_yen": 809477,
+        "upper_90_yen": 2006543,
+        "lower_10_yen": 351952
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1033465,
-        "upper_90_yen": 2822942,
-        "lower_10_yen": 413497
+        "median_yen": 1033602,
+        "upper_90_yen": 2823916,
+        "lower_10_yen": 413476
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1284247,
-        "upper_90_yen": 3845368,
-        "lower_10_yen": 475067
+        "median_yen": 1284448,
+        "upper_90_yen": 3846873,
+        "lower_10_yen": 475047
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1564916,
-        "upper_90_yen": 5114356,
-        "lower_10_yen": 537196
+        "median_yen": 1565202,
+        "upper_90_yen": 5116595,
+        "lower_10_yen": 537176
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1879036,
-        "upper_90_yen": 6678921,
-        "lower_10_yen": 600308
+        "median_yen": 1879427,
+        "upper_90_yen": 6682155,
+        "lower_10_yen": 600291
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2230593,
-        "upper_90_yen": 8597301,
-        "lower_10_yen": 664776
+        "median_yen": 2231116,
+        "upper_90_yen": 8601862,
+        "lower_10_yen": 664762
       }
     ]
   },
   "seo": {
     "seo_title": "千葉興業銀行(8337)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "千葉興業銀行(8337)を1株(2,293円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "千葉興業銀行(8337)を1株(2,255円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,293円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.84%、幾何成長率は10.82%",
-      "新NISAで月1万円の配当金を得るには12,000株（約27,516,000円）が必要"
+      "最小2,255円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.85%、幾何成長率は10.82%",
+      "新NISAで月1万円の配当金を得るには12,000株（約27,060,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "千葉興業銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,293円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,230,593円となっています。",
+    "accumulation_strategy_analysis": "千葉興業銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約2,255円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,231,116円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.44%）です。月次95%VaR（最大想定損失率）は-13.17%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "千葉興業銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,293円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,255円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約27,516,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約27,060,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2293.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2255.0
   }
 }

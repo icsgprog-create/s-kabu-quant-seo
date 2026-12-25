@@ -3,152 +3,152 @@
     "code": "8093",
     "name": "極東貿易",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1846.0,
-    "min_s_kabu_yen": 1846,
-    "unit_lot_yen": 184600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1827.0,
+    "min_s_kabu_yen": 1827,
+    "unit_lot_yen": 182700,
     "dps_yen": 76.0,
-    "dividend_yield_pct": 4.12,
-    "raw_annual_return_pct": 12.66,
-    "capped_annual_return_pct": 12.66,
-    "geometric_growth_pct": 9.5,
+    "dividend_yield_pct": 4.16,
+    "raw_annual_return_pct": 12.21,
+    "capped_annual_return_pct": 12.21,
+    "geometric_growth_pct": 9.05,
     "annual_volatility_pct": 25.15,
     "max_drawdown_pct": -39.4,
     "monthly_var_95_pct": -11.0,
-    "sharpe_ratio": 0.5,
+    "sharpe_ratio": 0.49,
     "quant_score": 70.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 158,
-        "nisa_required_capital_yen": 291668,
+        "nisa_required_capital_yen": 288666,
         "specific_required_shares": 199,
-        "specific_required_capital_yen": 367354
+        "specific_required_capital_yen": 363573
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 790,
-        "nisa_required_capital_yen": 1458340,
+        "nisa_required_capital_yen": 1443330,
         "specific_required_shares": 991,
-        "specific_required_capital_yen": 1829386
+        "specific_required_capital_yen": 1810557
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1579,
-        "nisa_required_capital_yen": 2914834,
+        "nisa_required_capital_yen": 2884833,
         "specific_required_shares": 1982,
-        "specific_required_capital_yen": 3658772
+        "specific_required_capital_yen": 3621114
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4737,
-        "nisa_required_capital_yen": 8744502,
+        "nisa_required_capital_yen": 8654499,
         "specific_required_shares": 5945,
-        "specific_required_capital_yen": 10974470
+        "specific_required_capital_yen": 10861515
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7895,
-        "nisa_required_capital_yen": 14574170,
+        "nisa_required_capital_yen": 14424165,
         "specific_required_shares": 9908,
-        "specific_required_capital_yen": 18290168
+        "specific_required_capital_yen": 18101916
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129286,
-        "upper_90_yen": 163014,
-        "lower_10_yen": 103028
+        "median_yen": 128996,
+        "upper_90_yen": 162634,
+        "lower_10_yen": 102806
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 277435,
-        "upper_90_yen": 384146,
-        "lower_10_yen": 202422
+        "median_yen": 276212,
+        "upper_90_yen": 382363,
+        "lower_10_yen": 201579
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 447199,
-        "upper_90_yen": 668131,
-        "lower_10_yen": 303991
+        "median_yen": 444223,
+        "upper_90_yen": 663403,
+        "lower_10_yen": 302104
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 641730,
-        "upper_90_yen": 1025172,
-        "lower_10_yen": 410045
+        "median_yen": 635966,
+        "upper_90_yen": 1015308,
+        "lower_10_yen": 406642
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 864644,
-        "upper_90_yen": 1468505,
-        "lower_10_yen": 522182
+        "median_yen": 854791,
+        "upper_90_yen": 1450493,
+        "lower_10_yen": 516727
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1120081,
-        "upper_90_yen": 2014346,
-        "lower_10_yen": 641765
+        "median_yen": 1104526,
+        "upper_90_yen": 1984127,
+        "lower_10_yen": 633646
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1412786,
-        "upper_90_yen": 2682216,
-        "lower_10_yen": 770090
+        "median_yen": 1389536,
+        "upper_90_yen": 2634413,
+        "lower_10_yen": 758602
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1748195,
-        "upper_90_yen": 3495444,
-        "lower_10_yen": 908466
+        "median_yen": 1714803,
+        "upper_90_yen": 3423017,
+        "lower_10_yen": 892799
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2132541,
-        "upper_90_yen": 4481804,
-        "lower_10_yen": 1058268
+        "median_yen": 2086014,
+        "upper_90_yen": 4375630,
+        "lower_10_yen": 1037488
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2572962,
-        "upper_90_yen": 5674287,
-        "lower_10_yen": 1220966
+        "median_yen": 2509658,
+        "upper_90_yen": 5522639,
+        "lower_10_yen": 1193995
       }
     ]
   },
   "seo": {
     "seo_title": "極東貿易(8093)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "極東貿易(8093)を1株(1,846円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "極東貿易(8093)を1株(1,827円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,846円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.15%、幾何成長率は9.5%",
-      "新NISAで月1万円の配当金を得るには1,579株（約2,914,834円）が必要"
+      "最小1,827円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.15%、幾何成長率は9.05%",
+      "新NISAで月1万円の配当金を得るには1,579株（約2,884,833円）が必要"
     ],
-    "accumulation_strategy_analysis": "極東貿易は単元未満株（S株・かぶミニ等）を利用することで1株（約1,846円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,572,962円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり76.0円（利回り4.12%）です。月次95%VaR（最大想定損失率）は-11.0%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "極東貿易は単元未満株（S株・かぶミニ等）を利用することで1株（約1,827円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,509,658円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり76.0円（利回り4.16%）です。月次95%VaR（最大想定損失率）は-11.0%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "極東貿易は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,846円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,827円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,579株（元本目安：約2,914,834円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,579株（元本目安：約2,884,833円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1846.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1827.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "9308",
     "name": "乾汽船",
     "sector": "海運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2222.0,
-    "min_s_kabu_yen": 2222,
-    "unit_lot_yen": 222200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2095.0,
+    "min_s_kabu_yen": 2095,
+    "unit_lot_yen": 209500,
     "dps_yen": 12.93,
-    "dividend_yield_pct": 0.58,
-    "raw_annual_return_pct": 6.08,
-    "capped_annual_return_pct": 6.08,
-    "geometric_growth_pct": -1.5,
-    "annual_volatility_pct": 38.95,
+    "dividend_yield_pct": 0.62,
+    "raw_annual_return_pct": 4.47,
+    "capped_annual_return_pct": 4.47,
+    "geometric_growth_pct": -3.14,
+    "annual_volatility_pct": 39.03,
     "max_drawdown_pct": -65.01,
     "monthly_var_95_pct": -14.29,
-    "sharpe_ratio": -0.05,
-    "quant_score": 14.5,
+    "sharpe_ratio": -0.09,
+    "quant_score": 13.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 929,
-        "nisa_required_capital_yen": 2064238,
+        "nisa_required_capital_yen": 1946255,
         "specific_required_shares": 1165,
-        "specific_required_capital_yen": 2588630
+        "specific_required_capital_yen": 2440675
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4641,
-        "nisa_required_capital_yen": 10312302,
+        "nisa_required_capital_yen": 9722895,
         "specific_required_shares": 5824,
-        "specific_required_capital_yen": 12940928
+        "specific_required_capital_yen": 12201280
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9281,
-        "nisa_required_capital_yen": 20622382,
+        "nisa_required_capital_yen": 19443695,
         "specific_required_shares": 11647,
-        "specific_required_capital_yen": 25879634
+        "specific_required_capital_yen": 24400465
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 27843,
-        "nisa_required_capital_yen": 61867146,
+        "nisa_required_capital_yen": 58331085,
         "specific_required_shares": 34941,
-        "specific_required_capital_yen": 77638902
+        "specific_required_capital_yen": 73201395
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 46404,
-        "nisa_required_capital_yen": 103109688,
+        "nisa_required_capital_yen": 97216380,
         "specific_required_shares": 58234,
-        "specific_required_capital_yen": 129395948
+        "specific_required_capital_yen": 122000230
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 119403,
-        "upper_90_yen": 170576,
-        "lower_10_yen": 84558
+        "median_yen": 118371,
+        "upper_90_yen": 169143,
+        "lower_10_yen": 83812
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 237710,
-        "upper_90_yen": 390194,
-        "lower_10_yen": 148506
+        "median_yen": 233788,
+        "upper_90_yen": 383606,
+        "lower_10_yen": 146138
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 354931,
-        "upper_90_yen": 649893,
-        "lower_10_yen": 201525
+        "median_yen": 346324,
+        "upper_90_yen": 633271,
+        "lower_10_yen": 196967
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 471078,
-        "upper_90_yen": 947014,
-        "lower_10_yen": 246994
+        "median_yen": 456050,
+        "upper_90_yen": 914454,
+        "lower_10_yen": 239849
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 586158,
-        "upper_90_yen": 1280437,
-        "lower_10_yen": 286759
+        "median_yen": 563038,
+        "upper_90_yen": 1225046,
+        "lower_10_yen": 276744
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 700182,
-        "upper_90_yen": 1649709,
-        "lower_10_yen": 322000
+        "median_yen": 667356,
+        "upper_90_yen": 1563634,
+        "lower_10_yen": 308914
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 813160,
-        "upper_90_yen": 2054742,
-        "lower_10_yen": 353538
+        "median_yen": 769069,
+        "upper_90_yen": 1929175,
+        "lower_10_yen": 337239
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 925102,
-        "upper_90_yen": 2495670,
-        "lower_10_yen": 381977
+        "median_yen": 868244,
+        "upper_90_yen": 2320849,
+        "lower_10_yen": 362368
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1036016,
-        "upper_90_yen": 2972772,
-        "lower_10_yen": 407778
+        "median_yen": 964943,
+        "upper_90_yen": 2737980,
+        "lower_10_yen": 384798
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1145913,
-        "upper_90_yen": 3486428,
-        "lower_10_yen": 431303
+        "median_yen": 1059229,
+        "upper_90_yen": 3179993,
+        "lower_10_yen": 404921
       }
     ]
   },
   "seo": {
     "seo_title": "乾汽船(9308)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "乾汽船(9308)を1株(2,222円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "乾汽船(9308)を1株(2,095円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,222円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは38.95%、幾何成長率は-1.5%",
-      "新NISAで月1万円の配当金を得るには9,281株（約20,622,382円）が必要"
+      "最小2,095円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.03%、幾何成長率は-3.14%",
+      "新NISAで月1万円の配当金を得るには9,281株（約19,443,695円）が必要"
     ],
-    "accumulation_strategy_analysis": "乾汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約2,222円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,145,913円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.93円（利回り0.58%）です。月次95%VaR（最大想定損失率）は-14.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "乾汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約2,095円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,059,229円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.93円（利回り0.62%）です。月次95%VaR（最大想定損失率）は-14.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "乾汽船は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,222円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,095円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,281株（元本目安：約20,622,382円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,281株（元本目安：約19,443,695円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2222.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2095.0
   }
 }

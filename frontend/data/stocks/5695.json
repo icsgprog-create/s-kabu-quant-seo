@@ -3,152 +3,152 @@
     "code": "5695",
     "name": "パウダーテック",
     "sector": "鉄鋼",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2131.0,
-    "min_s_kabu_yen": 2131,
-    "unit_lot_yen": 213100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2133.0,
+    "min_s_kabu_yen": 2133,
+    "unit_lot_yen": 213300,
     "dps_yen": 100.0,
     "dividend_yield_pct": 4.69,
-    "raw_annual_return_pct": 0.84,
-    "capped_annual_return_pct": 0.84,
-    "geometric_growth_pct": -1.26,
+    "raw_annual_return_pct": 0.98,
+    "capped_annual_return_pct": 0.98,
+    "geometric_growth_pct": -1.13,
     "annual_volatility_pct": 20.52,
     "max_drawdown_pct": -36.64,
     "monthly_var_95_pct": -8.03,
     "sharpe_ratio": 0.12,
-    "quant_score": 70.0,
+    "quant_score": 70.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 255720,
+        "nisa_required_capital_yen": 255960,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 321781
+        "specific_required_capital_yen": 322083
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1278600,
+        "nisa_required_capital_yen": 1279800,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1604643
+        "specific_required_capital_yen": 1606149
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2557200,
+        "nisa_required_capital_yen": 2559600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3209286
+        "specific_required_capital_yen": 3212298
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 7671600,
+        "nisa_required_capital_yen": 7678800,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 9627858
+        "specific_required_capital_yen": 9636894
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 12786000,
+        "nisa_required_capital_yen": 12798000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 16046430
+        "specific_required_capital_yen": 16061490
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122258,
-        "upper_90_yen": 147422,
-        "lower_10_yen": 101715
+        "median_yen": 122342,
+        "upper_90_yen": 147525,
+        "lower_10_yen": 101784
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248784,
-        "upper_90_yen": 322683,
-        "lower_10_yen": 193145
+        "median_yen": 249116,
+        "upper_90_yen": 323126,
+        "lower_10_yen": 193394
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 379729,
-        "upper_90_yen": 521790,
-        "lower_10_yen": 279310
+        "median_yen": 380482,
+        "upper_90_yen": 522870,
+        "lower_10_yen": 279839
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 515245,
-        "upper_90_yen": 744074,
-        "lower_10_yen": 361962
+        "median_yen": 516607,
+        "upper_90_yen": 746146,
+        "lower_10_yen": 362864
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 655494,
-        "upper_90_yen": 989713,
-        "lower_10_yen": 442063
+        "median_yen": 657664,
+        "upper_90_yen": 993191,
+        "lower_10_yen": 443429
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 800639,
-        "upper_90_yen": 1259286,
-        "lower_10_yen": 520233
+        "median_yen": 803830,
+        "upper_90_yen": 1264650,
+        "lower_10_yen": 522152
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 950853,
-        "upper_90_yen": 1553620,
-        "lower_10_yen": 596912
+        "median_yen": 955291,
+        "upper_90_yen": 1561415,
+        "lower_10_yen": 599471
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1106311,
-        "upper_90_yen": 1873715,
-        "lower_10_yen": 672427
+        "median_yen": 1112239,
+        "upper_90_yen": 1884562,
+        "lower_10_yen": 675713
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1267198,
-        "upper_90_yen": 2220716,
-        "lower_10_yen": 747034
+        "median_yen": 1274873,
+        "upper_90_yen": 2235314,
+        "lower_10_yen": 751135
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1433702,
-        "upper_90_yen": 2595892,
-        "lower_10_yen": 820940
+        "median_yen": 1443398,
+        "upper_90_yen": 2615022,
+        "lower_10_yen": 825942
       }
     ]
   },
   "seo": {
     "seo_title": "パウダーテック(5695)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "パウダーテック(5695)を1株(2,131円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "パウダーテック(5695)を1株(2,133円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,131円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.52%、幾何成長率は-1.26%",
-      "新NISAで月1万円の配当金を得るには1,200株（約2,557,200円）が必要"
+      "最小2,133円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.52%、幾何成長率は-1.13%",
+      "新NISAで月1万円の配当金を得るには1,200株（約2,559,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "パウダーテックは単元未満株（S株・かぶミニ等）を利用することで1株（約2,131円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,433,702円となっています。",
+    "accumulation_strategy_analysis": "パウダーテックは単元未満株（S株・かぶミニ等）を利用することで1株（約2,133円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,443,398円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り4.69%）です。月次95%VaR（最大想定損失率）は-8.03%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "パウダーテックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,131円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,133円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約2,557,200円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約2,559,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2131.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2133.0
   }
 }

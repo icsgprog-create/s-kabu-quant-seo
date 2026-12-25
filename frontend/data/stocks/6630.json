@@ -3,19 +3,19 @@
     "code": "6630",
     "name": "ヤーマン",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 494.0,
     "min_s_kabu_yen": 494,
     "unit_lot_yen": 49400,
     "dps_yen": 9.0,
     "dividend_yield_pct": 1.82,
-    "raw_annual_return_pct": -12.25,
-    "capped_annual_return_pct": -12.25,
-    "geometric_growth_pct": -18.89,
-    "annual_volatility_pct": 36.45,
+    "raw_annual_return_pct": -11.83,
+    "capped_annual_return_pct": -11.83,
+    "geometric_growth_pct": -18.46,
+    "annual_volatility_pct": 36.44,
     "max_drawdown_pct": -71.39,
     "monthly_var_95_pct": -16.89,
-    "sharpe_ratio": -0.5,
+    "sharpe_ratio": -0.48,
     "quant_score": 23.1,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109534,
-        "upper_90_yen": 152182,
-        "lower_10_yen": 79652
+        "median_yen": 109781,
+        "upper_90_yen": 152528,
+        "lower_10_yen": 79830
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 201878,
-        "upper_90_yen": 316491,
-        "lower_10_yen": 131706
+        "median_yen": 202731,
+        "upper_90_yen": 317894,
+        "lower_10_yen": 132231
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 279731,
-        "upper_90_yen": 480045,
-        "lower_10_yen": 168831
+        "median_yen": 281429,
+        "upper_90_yen": 483194,
+        "lower_10_yen": 169766
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 345366,
-        "upper_90_yen": 637849,
-        "lower_10_yen": 196166
+        "median_yen": 348062,
+        "upper_90_yen": 643358,
+        "lower_10_yen": 197523
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 400701,
-        "upper_90_yen": 787355,
-        "lower_10_yen": 216667
+        "median_yen": 404479,
+        "upper_90_yen": 795743,
+        "lower_10_yen": 218430
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 447353,
-        "upper_90_yen": 927260,
-        "lower_10_yen": 232235
+        "median_yen": 452246,
+        "upper_90_yen": 938948,
+        "lower_10_yen": 234376
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 486683,
-        "upper_90_yen": 1056995,
-        "lower_10_yen": 244167
+        "median_yen": 492689,
+        "upper_90_yen": 1072308,
+        "lower_10_yen": 246650
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 519842,
-        "upper_90_yen": 1176451,
-        "lower_10_yen": 253376
+        "median_yen": 526932,
+        "upper_90_yen": 1195624,
+        "lower_10_yen": 256164
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 547796,
-        "upper_90_yen": 1285820,
-        "lower_10_yen": 260525
+        "median_yen": 555924,
+        "upper_90_yen": 1309007,
+        "lower_10_yen": 263582
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 571364,
-        "upper_90_yen": 1385483,
-        "lower_10_yen": 266101
+        "median_yen": 580472,
+        "upper_90_yen": 1412768,
+        "lower_10_yen": 269392
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ヤーマン(6630)を1株(494円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小494円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは36.45%、幾何成長率は-18.89%",
+      "過去5年の年率ボラティリティは36.44%、幾何成長率は-18.46%",
       "新NISAで月1万円の配当金を得るには13,334株（約6,586,996円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヤーマンは単元未満株（S株・かぶミニ等）を利用することで1株（約494円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は571,364円となっています。",
+    "accumulation_strategy_analysis": "ヤーマンは単元未満株（S株・かぶミニ等）を利用することで1株（約494円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は580,472円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり9.0円（利回り1.82%）です。月次95%VaR（最大想定損失率）は-16.89%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 494.0
   }
 }

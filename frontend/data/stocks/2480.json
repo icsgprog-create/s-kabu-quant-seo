@@ -3,152 +3,152 @@
     "code": "2480",
     "name": "システム・ロケーション",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1702.0,
-    "min_s_kabu_yen": 1702,
-    "unit_lot_yen": 170200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1700.0,
+    "min_s_kabu_yen": 1700,
+    "unit_lot_yen": 170000,
     "dps_yen": 38.0,
-    "dividend_yield_pct": 2.23,
-    "raw_annual_return_pct": 2.92,
-    "capped_annual_return_pct": 2.92,
-    "geometric_growth_pct": -0.78,
-    "annual_volatility_pct": 27.22,
+    "dividend_yield_pct": 2.24,
+    "raw_annual_return_pct": 3.26,
+    "capped_annual_return_pct": 3.26,
+    "geometric_growth_pct": -0.44,
+    "annual_volatility_pct": 27.21,
     "max_drawdown_pct": -40.24,
     "monthly_var_95_pct": -7.72,
-    "sharpe_ratio": 0.02,
-    "quant_score": 41.1,
+    "sharpe_ratio": 0.03,
+    "quant_score": 41.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 316,
-        "nisa_required_capital_yen": 537832,
+        "nisa_required_capital_yen": 537200,
         "specific_required_shares": 397,
-        "specific_required_capital_yen": 675694
+        "specific_required_capital_yen": 674900
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1579,
-        "nisa_required_capital_yen": 2687458,
+        "nisa_required_capital_yen": 2684300,
         "specific_required_shares": 1982,
-        "specific_required_capital_yen": 3373364
+        "specific_required_capital_yen": 3369400
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3158,
-        "nisa_required_capital_yen": 5374916,
+        "nisa_required_capital_yen": 5368600,
         "specific_required_shares": 3963,
-        "specific_required_capital_yen": 6745026
+        "specific_required_capital_yen": 6737100
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9474,
-        "nisa_required_capital_yen": 16124748,
+        "nisa_required_capital_yen": 16105800,
         "specific_required_shares": 11889,
-        "specific_required_capital_yen": 20235078
+        "specific_required_capital_yen": 20211300
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15790,
-        "nisa_required_capital_yen": 26874580,
+        "nisa_required_capital_yen": 26843000,
         "specific_required_shares": 19815,
-        "specific_required_capital_yen": 33725130
+        "specific_required_capital_yen": 33685500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120947,
-        "upper_90_yen": 155072,
-        "lower_10_yen": 94866
+        "median_yen": 121173,
+        "upper_90_yen": 155356,
+        "lower_10_yen": 95046
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 243659,
-        "upper_90_yen": 344124,
-        "lower_10_yen": 174650
+        "median_yen": 244537,
+        "upper_90_yen": 345384,
+        "lower_10_yen": 175267
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 368162,
-        "upper_90_yen": 561182,
-        "lower_10_yen": 246136
+        "median_yen": 370133,
+        "upper_90_yen": 564300,
+        "lower_10_yen": 247395
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 494482,
-        "upper_90_yen": 804700,
-        "lower_10_yen": 311709
+        "median_yen": 498001,
+        "upper_90_yen": 810736,
+        "lower_10_yen": 313789
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 622647,
-        "upper_90_yen": 1074230,
-        "lower_10_yen": 372686
+        "median_yen": 628183,
+        "upper_90_yen": 1084424,
+        "lower_10_yen": 375745
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 752682,
-        "upper_90_yen": 1369821,
-        "lower_10_yen": 429916
+        "median_yen": 760719,
+        "upper_90_yen": 1385598,
+        "lower_10_yen": 434096
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 884615,
-        "upper_90_yen": 1691806,
-        "lower_10_yen": 483997
+        "median_yen": 895652,
+        "upper_90_yen": 1714782,
+        "lower_10_yen": 489427
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1018473,
-        "upper_90_yen": 2040701,
-        "lower_10_yen": 535371
+        "median_yen": 1033027,
+        "upper_90_yen": 2072695,
+        "lower_10_yen": 542172
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1154286,
-        "upper_90_yen": 2417156,
-        "lower_10_yen": 584382
+        "median_yen": 1172887,
+        "upper_90_yen": 2460200,
+        "lower_10_yen": 592666
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1292081,
-        "upper_90_yen": 2821925,
-        "lower_10_yen": 631303
+        "median_yen": 1315276,
+        "upper_90_yen": 2878272,
+        "lower_10_yen": 641174
       }
     ]
   },
   "seo": {
     "seo_title": "システム・ロケーション(2480)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "システム・ロケーション(2480)を1株(1,702円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "システム・ロケーション(2480)を1株(1,700円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,702円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.22%、幾何成長率は-0.78%",
-      "新NISAで月1万円の配当金を得るには3,158株（約5,374,916円）が必要"
+      "最小1,700円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは27.21%、幾何成長率は-0.44%",
+      "新NISAで月1万円の配当金を得るには3,158株（約5,368,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "システム・ロケーションは単元未満株（S株・かぶミニ等）を利用することで1株（約1,702円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,292,081円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり38.0円（利回り2.23%）です。月次95%VaR（最大想定損失率）は-7.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "システム・ロケーションは単元未満株（S株・かぶミニ等）を利用することで1株（約1,700円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,315,276円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり38.0円（利回り2.24%）です。月次95%VaR（最大想定損失率）は-7.72%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "システム・ロケーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,702円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,700円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約5,374,916円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,158株（元本目安：約5,368,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1702.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1700.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6265",
     "name": "コンバム",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3165.0,
-    "min_s_kabu_yen": 3165,
-    "unit_lot_yen": 316500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3355.0,
+    "min_s_kabu_yen": 3355,
+    "unit_lot_yen": 335500,
     "dps_yen": 65.0,
-    "dividend_yield_pct": 2.05,
-    "raw_annual_return_pct": 10.55,
-    "capped_annual_return_pct": 10.55,
-    "geometric_growth_pct": 6.29,
-    "annual_volatility_pct": 29.2,
+    "dividend_yield_pct": 1.94,
+    "raw_annual_return_pct": 11.41,
+    "capped_annual_return_pct": 11.41,
+    "geometric_growth_pct": 7.11,
+    "annual_volatility_pct": 29.31,
     "max_drawdown_pct": -34.98,
     "monthly_var_95_pct": -8.62,
-    "sharpe_ratio": 0.25,
-    "quant_score": 43.5,
+    "sharpe_ratio": 0.27,
+    "quant_score": 43.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 185,
-        "nisa_required_capital_yen": 585525,
+        "nisa_required_capital_yen": 620675,
         "specific_required_shares": 232,
-        "specific_required_capital_yen": 734280
+        "specific_required_capital_yen": 778360
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 2924460,
+        "nisa_required_capital_yen": 3100020,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 3668235
+        "specific_required_capital_yen": 3888445
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1847,
-        "nisa_required_capital_yen": 5845755,
+        "nisa_required_capital_yen": 6196685,
         "specific_required_shares": 2317,
-        "specific_required_capital_yen": 7333305
+        "specific_required_capital_yen": 7773535
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5539,
-        "nisa_required_capital_yen": 17530935,
+        "nisa_required_capital_yen": 18583345,
         "specific_required_shares": 6951,
-        "specific_required_capital_yen": 21999915
+        "specific_required_capital_yen": 23320605
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 9231,
-        "nisa_required_capital_yen": 29216115,
+        "nisa_required_capital_yen": 30970005,
         "specific_required_shares": 11585,
-        "specific_required_capital_yen": 36666525
+        "specific_required_capital_yen": 38867675
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125583,
-        "upper_90_yen": 164256,
-        "lower_10_yen": 96640
+        "median_yen": 126070,
+        "upper_90_yen": 165083,
+        "lower_10_yen": 96906
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 262093,
-        "upper_90_yen": 381506,
-        "lower_10_yen": 182580
+        "median_yen": 264077,
+        "upper_90_yen": 385109,
+        "lower_10_yen": 183636
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 410480,
-        "upper_90_yen": 651104,
-        "lower_10_yen": 264346
+        "median_yen": 415153,
+        "upper_90_yen": 660211,
+        "lower_10_yen": 266696
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 571778,
-        "upper_90_yen": 977502,
-        "lower_10_yen": 344120
+        "median_yen": 580533,
+        "upper_90_yen": 995756,
+        "lower_10_yen": 348275
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 747109,
-        "upper_90_yen": 1366986,
-        "lower_10_yen": 423099
+        "median_yen": 761574,
+        "upper_90_yen": 1399119,
+        "lower_10_yen": 429583
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 937695,
-        "upper_90_yen": 1827196,
-        "lower_10_yen": 502067
+        "median_yen": 959757,
+        "upper_90_yen": 1879241,
+        "lower_10_yen": 511432
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1144863,
-        "upper_90_yen": 2367046,
-        "lower_10_yen": 581604
+        "median_yen": 1176707,
+        "upper_90_yen": 2446587,
+        "lower_10_yen": 594429
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1370057,
-        "upper_90_yen": 2996759,
-        "lower_10_yen": 662166
+        "median_yen": 1414199,
+        "upper_90_yen": 3113222,
+        "lower_10_yen": 679070
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1614843,
-        "upper_90_yen": 3727965,
-        "lower_10_yen": 744142
+        "median_yen": 1674180,
+        "upper_90_yen": 3892958,
+        "lower_10_yen": 765783
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1880927,
-        "upper_90_yen": 4573833,
-        "lower_10_yen": 827869
+        "median_yen": 1958778,
+        "upper_90_yen": 4801548,
+        "lower_10_yen": 854955
       }
     ]
   },
   "seo": {
     "seo_title": "コンバム(6265)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "コンバム(6265)を1株(3,165円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "コンバム(6265)を1株(3,355円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,165円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.2%、幾何成長率は6.29%",
-      "新NISAで月1万円の配当金を得るには1,847株（約5,845,755円）が必要"
+      "最小3,355円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.31%、幾何成長率は7.11%",
+      "新NISAで月1万円の配当金を得るには1,847株（約6,196,685円）が必要"
     ],
-    "accumulation_strategy_analysis": "コンバムは単元未満株（S株・かぶミニ等）を利用することで1株（約3,165円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,880,927円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り2.05%）です。月次95%VaR（最大想定損失率）は-8.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "コンバムは単元未満株（S株・かぶミニ等）を利用することで1株（約3,355円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,958,778円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり65.0円（利回り1.94%）です。月次95%VaR（最大想定損失率）は-8.62%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "コンバムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,165円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,355円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約5,845,755円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,847株（元本目安：約6,196,685円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3165.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3355.0
   }
 }

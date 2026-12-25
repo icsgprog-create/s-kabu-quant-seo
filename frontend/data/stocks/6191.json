@@ -3,152 +3,152 @@
     "code": "6191",
     "name": "エアトリ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1946.0,
-    "min_s_kabu_yen": 1946,
-    "unit_lot_yen": 194600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1999.0,
+    "min_s_kabu_yen": 1999,
+    "unit_lot_yen": 199900,
     "dps_yen": 160.0,
-    "dividend_yield_pct": 8.22,
-    "raw_annual_return_pct": -8.04,
-    "capped_annual_return_pct": -8.04,
-    "geometric_growth_pct": -20.12,
-    "annual_volatility_pct": 49.16,
+    "dividend_yield_pct": 8.0,
+    "raw_annual_return_pct": -6.61,
+    "capped_annual_return_pct": -6.61,
+    "geometric_growth_pct": -18.69,
+    "annual_volatility_pct": 49.13,
     "max_drawdown_pct": -80.49,
-    "monthly_var_95_pct": -17.94,
-    "sharpe_ratio": -0.26,
+    "monthly_var_95_pct": -17.84,
+    "sharpe_ratio": -0.24,
     "quant_score": 40.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 75,
-        "nisa_required_capital_yen": 145950,
+        "nisa_required_capital_yen": 149925,
         "specific_required_shares": 95,
-        "specific_required_capital_yen": 184870
+        "specific_required_capital_yen": 189905
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 375,
-        "nisa_required_capital_yen": 729750,
+        "nisa_required_capital_yen": 749625,
         "specific_required_shares": 471,
-        "specific_required_capital_yen": 916566
+        "specific_required_capital_yen": 941529
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 1459500,
+        "nisa_required_capital_yen": 1499250,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 1833132
+        "specific_required_capital_yen": 1883058
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2250,
-        "nisa_required_capital_yen": 4378500,
+        "nisa_required_capital_yen": 4497750,
         "specific_required_shares": 2824,
-        "specific_required_capital_yen": 5495504
+        "specific_required_capital_yen": 5645176
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 3750,
-        "nisa_required_capital_yen": 7297500,
+        "nisa_required_capital_yen": 7496250,
         "specific_required_shares": 4707,
-        "specific_required_capital_yen": 9159822
+        "specific_required_capital_yen": 9409293
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112574,
-        "upper_90_yen": 176165,
-        "lower_10_yen": 73289
+        "median_yen": 113307,
+        "upper_90_yen": 177356,
+        "lower_10_yen": 73747
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 212515,
-        "upper_90_yen": 393954,
-        "lower_10_yen": 119401
+        "median_yen": 215136,
+        "upper_90_yen": 399229,
+        "lower_10_yen": 120735
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 301241,
-        "upper_90_yen": 635724,
-        "lower_10_yen": 152068
+        "median_yen": 306648,
+        "upper_90_yen": 648516,
+        "lower_10_yen": 154438
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 380012,
-        "upper_90_yen": 893134,
-        "lower_10_yen": 176229
+        "median_yen": 388890,
+        "upper_90_yen": 917158,
+        "lower_10_yen": 179674
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 449943,
-        "upper_90_yen": 1160570,
-        "lower_10_yen": 194548
+        "median_yen": 462799,
+        "upper_90_yen": 1199662,
+        "lower_10_yen": 199045
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 512027,
-        "upper_90_yen": 1433840,
-        "lower_10_yen": 208674
+        "median_yen": 529221,
+        "upper_90_yen": 1491852,
+        "lower_10_yen": 214167
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 567144,
-        "upper_90_yen": 1709676,
-        "lower_10_yen": 219701
+        "median_yen": 588914,
+        "upper_90_yen": 1790385,
+        "lower_10_yen": 226118
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 616077,
-        "upper_90_yen": 1985465,
-        "lower_10_yen": 228393
+        "median_yen": 642559,
+        "upper_90_yen": 2092513,
+        "lower_10_yen": 235653
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 659518,
-        "upper_90_yen": 2259102,
-        "lower_10_yen": 235296
+        "median_yen": 690770,
+        "upper_90_yen": 2395948,
+        "lower_10_yen": 243320
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 698085,
-        "upper_90_yen": 2528886,
-        "lower_10_yen": 240814
+        "median_yen": 734096,
+        "upper_90_yen": 2698767,
+        "lower_10_yen": 249525
       }
     ]
   },
   "seo": {
     "seo_title": "エアトリ(6191)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エアトリ(6191)を1株(1,946円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エアトリ(6191)を1株(1,999円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,946円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは49.16%、幾何成長率は-20.12%",
-      "新NISAで月1万円の配当金を得るには750株（約1,459,500円）が必要"
+      "最小1,999円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは49.13%、幾何成長率は-18.69%",
+      "新NISAで月1万円の配当金を得るには750株（約1,499,250円）が必要"
     ],
-    "accumulation_strategy_analysis": "エアトリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,946円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は698,085円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり160.0円（利回り8.22%）です。月次95%VaR（最大想定損失率）は-17.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エアトリは単元未満株（S株・かぶミニ等）を利用することで1株（約1,999円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は734,096円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり160.0円（利回り8.0%）です。月次95%VaR（最大想定損失率）は-17.84%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エアトリは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,946円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,999円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、750株（元本目安：約1,459,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、750株（元本目安：約1,499,250円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1946.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1999.0
   }
 }

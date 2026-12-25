@@ -3,152 +3,152 @@
     "code": "6858",
     "name": "小野測器",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 769.0,
-    "min_s_kabu_yen": 769,
-    "unit_lot_yen": 76900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 764.0,
+    "min_s_kabu_yen": 764,
+    "unit_lot_yen": 76400,
     "dps_yen": 27.0,
-    "dividend_yield_pct": 3.51,
-    "raw_annual_return_pct": 12.12,
-    "capped_annual_return_pct": 12.12,
-    "geometric_growth_pct": 6.67,
+    "dividend_yield_pct": 3.53,
+    "raw_annual_return_pct": 12.16,
+    "capped_annual_return_pct": 12.16,
+    "geometric_growth_pct": 6.71,
     "annual_volatility_pct": 33.01,
     "max_drawdown_pct": -36.01,
     "monthly_var_95_pct": -11.69,
     "sharpe_ratio": 0.28,
-    "quant_score": 52.0,
+    "quant_score": 52.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 342205,
+        "nisa_required_capital_yen": 339980,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 429102
+        "specific_required_capital_yen": 426312
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 1709487,
+        "nisa_required_capital_yen": 1698372,
         "specific_required_shares": 2789,
-        "specific_required_capital_yen": 2144741
+        "specific_required_capital_yen": 2130796
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 3418205,
+        "nisa_required_capital_yen": 3395980,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 4289482
+        "specific_required_capital_yen": 4261592
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 10253846,
+        "nisa_required_capital_yen": 10187176,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 12867677
+        "specific_required_capital_yen": 12784012
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 17089487,
+        "nisa_required_capital_yen": 16978372,
         "specific_required_shares": 27888,
-        "specific_required_capital_yen": 21445872
+        "specific_required_capital_yen": 21306432
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126858,
-        "upper_90_yen": 171997,
-        "lower_10_yen": 94341
+        "median_yen": 126900,
+        "upper_90_yen": 172055,
+        "lower_10_yen": 94372
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267311,
-        "upper_90_yen": 409586,
-        "lower_10_yen": 177575
+        "median_yen": 267484,
+        "upper_90_yen": 409863,
+        "lower_10_yen": 177683
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 422817,
-        "upper_90_yen": 715093,
-        "lower_10_yen": 256845
+        "median_yen": 423228,
+        "upper_90_yen": 715835,
+        "lower_10_yen": 257075
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 594989,
-        "upper_90_yen": 1097140,
-        "lower_10_yen": 334516
+        "median_yen": 595767,
+        "upper_90_yen": 1098690,
+        "lower_10_yen": 334914
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 785613,
-        "upper_90_yen": 1567154,
-        "lower_10_yen": 411891
+        "median_yen": 786911,
+        "upper_90_yen": 1569979,
+        "lower_10_yen": 412501
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 996666,
-        "upper_90_yen": 2138998,
-        "lower_10_yen": 489837
+        "median_yen": 998668,
+        "upper_90_yen": 2143717,
+        "lower_10_yen": 490709
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1230338,
-        "upper_90_yen": 2829058,
-        "lower_10_yen": 569010
+        "median_yen": 1233260,
+        "upper_90_yen": 2836476,
+        "lower_10_yen": 570195
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1489053,
-        "upper_90_yen": 3656487,
-        "lower_10_yen": 649943
+        "median_yen": 1493149,
+        "upper_90_yen": 3667637,
+        "lower_10_yen": 651498
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1775496,
-        "upper_90_yen": 4643551,
-        "lower_10_yen": 733103
+        "median_yen": 1781064,
+        "upper_90_yen": 4659746,
+        "lower_10_yen": 735088
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2092636,
-        "upper_90_yen": 5816053,
-        "lower_10_yen": 818917
+        "median_yen": 2100026,
+        "upper_90_yen": 5838946,
+        "lower_10_yen": 821398
       }
     ]
   },
   "seo": {
     "seo_title": "小野測器(6858)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "小野測器(6858)を1株(769円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "小野測器(6858)を1株(764円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小769円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.01%、幾何成長率は6.67%",
-      "新NISAで月1万円の配当金を得るには4,445株（約3,418,205円）が必要"
+      "最小764円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.01%、幾何成長率は6.71%",
+      "新NISAで月1万円の配当金を得るには4,445株（約3,395,980円）が必要"
     ],
-    "accumulation_strategy_analysis": "小野測器は単元未満株（S株・かぶミニ等）を利用することで1株（約769円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,092,636円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り3.51%）です。月次95%VaR（最大想定損失率）は-11.69%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "小野測器は単元未満株（S株・かぶミニ等）を利用することで1株（約764円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,100,026円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り3.53%）です。月次95%VaR（最大想定損失率）は-11.69%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "小野測器は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約769円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約764円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約3,418,205円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約3,395,980円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 769.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 764.0
   }
 }

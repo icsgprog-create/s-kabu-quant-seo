@@ -3,152 +3,152 @@
     "code": "7280",
     "name": "ミツバ",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1153.0,
-    "min_s_kabu_yen": 1153,
-    "unit_lot_yen": 115300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1163.0,
+    "min_s_kabu_yen": 1163,
+    "unit_lot_yen": 116300,
     "dps_yen": 25.0,
-    "dividend_yield_pct": 2.17,
-    "raw_annual_return_pct": 20.25,
+    "dividend_yield_pct": 2.15,
+    "raw_annual_return_pct": 20.83,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 9.42,
-    "annual_volatility_pct": 45.99,
+    "geometric_growth_pct": 9.43,
+    "annual_volatility_pct": 45.98,
     "max_drawdown_pct": -58.01,
     "monthly_var_95_pct": -15.47,
     "sharpe_ratio": 0.23,
-    "quant_score": 28.1,
+    "quant_score": 27.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 480,
-        "nisa_required_capital_yen": 553440,
+        "nisa_required_capital_yen": 558240,
         "specific_required_shares": 603,
-        "specific_required_capital_yen": 695259
+        "specific_required_capital_yen": 701289
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 2767200,
+        "nisa_required_capital_yen": 2791200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 3472836
+        "specific_required_capital_yen": 3502956
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 5534400,
+        "nisa_required_capital_yen": 5582400,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 6945672
+        "specific_required_capital_yen": 7005912
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 14400,
-        "nisa_required_capital_yen": 16603200,
+        "nisa_required_capital_yen": 16747200,
         "specific_required_shares": 18072,
-        "specific_required_capital_yen": 20837016
+        "specific_required_capital_yen": 21017736
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 27672000,
+        "nisa_required_capital_yen": 27912000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 34727207
+        "specific_required_capital_yen": 35028397
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127847,
-        "upper_90_yen": 195899,
+        "median_yen": 127837,
+        "upper_90_yen": 195866,
         "lower_10_yen": 84782
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 271406,
-        "upper_90_yen": 494767,
-        "lower_10_yen": 154066
+        "median_yen": 271363,
+        "upper_90_yen": 494624,
+        "lower_10_yen": 154061
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 432609,
-        "upper_90_yen": 908011,
-        "lower_10_yen": 217129
+        "median_yen": 432506,
+        "upper_90_yen": 907639,
+        "lower_10_yen": 217111
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 613624,
-        "upper_90_yen": 1457745,
-        "lower_10_yen": 276854
+        "median_yen": 613426,
+        "upper_90_yen": 1456970,
+        "lower_10_yen": 276817
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 816885,
-        "upper_90_yen": 2172623,
-        "lower_10_yen": 334739
+        "median_yen": 816552,
+        "upper_90_yen": 2171201,
+        "lower_10_yen": 334677
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1045126,
-        "upper_90_yen": 3088000,
-        "lower_10_yen": 391723
+        "median_yen": 1044608,
+        "upper_90_yen": 3085593,
+        "lower_10_yen": 391630
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1301419,
-        "upper_90_yen": 4246826,
-        "lower_10_yen": 448468
+        "median_yen": 1300655,
+        "upper_90_yen": 4242975,
+        "lower_10_yen": 448337
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1589210,
-        "upper_90_yen": 5700906,
-        "lower_10_yen": 505482
+        "median_yen": 1588128,
+        "upper_90_yen": 5695002,
+        "lower_10_yen": 505305
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1912370,
-        "upper_90_yen": 7512481,
-        "lower_10_yen": 563178
+        "median_yen": 1910883,
+        "upper_90_yen": 7503718,
+        "lower_10_yen": 562948
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2275246,
-        "upper_90_yen": 9756123,
-        "lower_10_yen": 621912
+        "median_yen": 2273252,
+        "upper_90_yen": 9743449,
+        "lower_10_yen": 621620
       }
     ]
   },
   "seo": {
     "seo_title": "ミツバ(7280)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ミツバ(7280)を1株(1,153円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ミツバ(7280)を1株(1,163円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,153円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは45.99%、幾何成長率は9.42%",
-      "新NISAで月1万円の配当金を得るには4,800株（約5,534,400円）が必要"
+      "最小1,163円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは45.98%、幾何成長率は9.43%",
+      "新NISAで月1万円の配当金を得るには4,800株（約5,582,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "ミツバは単元未満株（S株・かぶミニ等）を利用することで1株（約1,153円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,275,246円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り2.17%）です。月次95%VaR（最大想定損失率）は-15.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ミツバは単元未満株（S株・かぶミニ等）を利用することで1株（約1,163円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,273,252円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり25.0円（利回り2.15%）です。月次95%VaR（最大想定損失率）は-15.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ミツバは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,153円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,163円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約5,534,400円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,800株（元本目安：約5,582,400円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1153.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1163.0
   }
 }

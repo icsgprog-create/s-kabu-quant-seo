@@ -3,152 +3,152 @@
     "code": "9504",
     "name": "中国電力",
     "sector": "電気・ガス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1180.0,
-    "min_s_kabu_yen": 1180,
-    "unit_lot_yen": 118000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1182.5,
+    "min_s_kabu_yen": 1183,
+    "unit_lot_yen": 118250,
     "dps_yen": 37.0,
-    "dividend_yield_pct": 3.14,
-    "raw_annual_return_pct": 7.35,
-    "capped_annual_return_pct": 7.35,
-    "geometric_growth_pct": 2.7,
-    "annual_volatility_pct": 30.48,
+    "dividend_yield_pct": 3.13,
+    "raw_annual_return_pct": 7.65,
+    "capped_annual_return_pct": 7.65,
+    "geometric_growth_pct": 3.01,
+    "annual_volatility_pct": 30.47,
     "max_drawdown_pct": -44.25,
     "monthly_var_95_pct": -12.52,
-    "sharpe_ratio": 0.16,
-    "quant_score": 48.6,
+    "sharpe_ratio": 0.17,
+    "quant_score": 48.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 325,
-        "nisa_required_capital_yen": 383500,
+        "nisa_required_capital_yen": 384312,
         "specific_required_shares": 408,
-        "specific_required_capital_yen": 481440
+        "specific_required_capital_yen": 482460
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1622,
-        "nisa_required_capital_yen": 1913960,
+        "nisa_required_capital_yen": 1918015,
         "specific_required_shares": 2036,
-        "specific_required_capital_yen": 2402480
+        "specific_required_capital_yen": 2407570
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 3827920,
+        "nisa_required_capital_yen": 3836030,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 4803780
+        "specific_required_capital_yen": 4813958
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9730,
-        "nisa_required_capital_yen": 11481400,
+        "nisa_required_capital_yen": 11505725,
         "specific_required_shares": 12211,
-        "specific_required_capital_yen": 14408980
+        "specific_required_capital_yen": 14439508
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 16217,
-        "nisa_required_capital_yen": 19136060,
+        "nisa_required_capital_yen": 19176602,
         "specific_required_shares": 20351,
-        "specific_required_capital_yen": 24014180
+        "specific_required_capital_yen": 24065058
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123874,
-        "upper_90_yen": 163859,
-        "lower_10_yen": 94311
+        "median_yen": 124077,
+        "upper_90_yen": 164130,
+        "lower_10_yen": 94463
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 255198,
-        "upper_90_yen": 377079,
-        "lower_10_yen": 175363
+        "median_yen": 256010,
+        "upper_90_yen": 378327,
+        "lower_10_yen": 175895
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 394420,
-        "upper_90_yen": 636650,
-        "lower_10_yen": 250129
+        "median_yen": 396296,
+        "upper_90_yen": 639859,
+        "lower_10_yen": 251239
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 542015,
-        "upper_90_yen": 944596,
-        "lower_10_yen": 320932
+        "median_yen": 545464,
+        "upper_90_yen": 951053,
+        "lower_10_yen": 322805
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 698486,
-        "upper_90_yen": 1304450,
-        "lower_10_yen": 389016
+        "median_yen": 704077,
+        "upper_90_yen": 1315783,
+        "lower_10_yen": 391830
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 864367,
-        "upper_90_yen": 1720661,
-        "lower_10_yen": 455166
+        "median_yen": 872732,
+        "upper_90_yen": 1738890,
+        "lower_10_yen": 459097
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1040225,
-        "upper_90_yen": 2198424,
-        "lower_10_yen": 519928
+        "median_yen": 1052065,
+        "upper_90_yen": 2226014,
+        "lower_10_yen": 525150
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1226658,
-        "upper_90_yen": 2743623,
-        "lower_10_yen": 583706
+        "median_yen": 1242754,
+        "upper_90_yen": 2783552,
+        "lower_10_yen": 590396
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1424304,
-        "upper_90_yen": 3362835,
-        "lower_10_yen": 646816
+        "median_yen": 1445515,
+        "upper_90_yen": 3418665,
+        "lower_10_yen": 655152
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1633836,
-        "upper_90_yen": 4063349,
-        "lower_10_yen": 709510
+        "median_yen": 1661114,
+        "upper_90_yen": 4139310,
+        "lower_10_yen": 719675
       }
     ]
   },
   "seo": {
     "seo_title": "中国電力(9504)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中国電力(9504)を1株(1,180円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "中国電力(9504)を1株(1,183円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,180円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.48%、幾何成長率は2.7%",
-      "新NISAで月1万円の配当金を得るには3,244株（約3,827,920円）が必要"
+      "最小1,183円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.47%、幾何成長率は3.01%",
+      "新NISAで月1万円の配当金を得るには3,244株（約3,836,030円）が必要"
     ],
-    "accumulation_strategy_analysis": "中国電力は単元未満株（S株・かぶミニ等）を利用することで1株（約1,180円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,633,836円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり37.0円（利回り3.14%）です。月次95%VaR（最大想定損失率）は-12.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中国電力は単元未満株（S株・かぶミニ等）を利用することで1株（約1,183円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,661,114円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり37.0円（利回り3.13%）です。月次95%VaR（最大想定損失率）は-12.52%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "中国電力は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,180円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,183円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,244株（元本目安：約3,827,920円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,244株（元本目安：約3,836,030円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1180.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1182.5
   }
 }

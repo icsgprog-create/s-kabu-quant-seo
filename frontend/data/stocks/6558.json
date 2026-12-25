@@ -3,19 +3,19 @@
     "code": "6558",
     "name": "クックビズ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 527.0,
-    "min_s_kabu_yen": 527,
-    "unit_lot_yen": 52700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 553.0,
+    "min_s_kabu_yen": 553,
+    "unit_lot_yen": 55300,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -13.96,
-    "capped_annual_return_pct": -13.96,
-    "geometric_growth_pct": -23.84,
-    "annual_volatility_pct": 44.45,
+    "raw_annual_return_pct": -12.22,
+    "capped_annual_return_pct": -12.22,
+    "geometric_growth_pct": -22.11,
+    "annual_volatility_pct": 44.47,
     "max_drawdown_pct": -70.69,
-    "monthly_var_95_pct": -19.37,
-    "sharpe_ratio": -0.56,
+    "monthly_var_95_pct": -19.29,
+    "sharpe_ratio": -0.52,
     "quant_score": 0.5,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 105712,
-        "upper_90_yen": 157712,
-        "lower_10_yen": 71952
+        "median_yen": 106674,
+        "upper_90_yen": 159273,
+        "lower_10_yen": 72550
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 189002,
-        "upper_90_yen": 325752,
-        "lower_10_yen": 113419
+        "median_yen": 192192,
+        "upper_90_yen": 331921,
+        "lower_10_yen": 115098
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 254626,
-        "upper_90_yen": 487902,
-        "lower_10_yen": 140049
+        "median_yen": 260749,
+        "upper_90_yen": 501434,
+        "lower_10_yen": 142899
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 306332,
-        "upper_90_yen": 638523,
-        "lower_10_yen": 157832
+        "median_yen": 315710,
+        "upper_90_yen": 661654,
+        "lower_10_yen": 161788
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 347070,
-        "upper_90_yen": 775356,
-        "lower_10_yen": 169979
+        "median_yen": 359771,
+        "upper_90_yen": 809757,
+        "lower_10_yen": 174916
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 379168,
-        "upper_90_yen": 897802,
-        "lower_10_yen": 178404
+        "median_yen": 395093,
+        "upper_90_yen": 944611,
+        "lower_10_yen": 184179
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 404458,
-        "upper_90_yen": 1006162,
-        "lower_10_yen": 184312
+        "median_yen": 423410,
+        "upper_90_yen": 1066044,
+        "lower_10_yen": 190789
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 424384,
-        "upper_90_yen": 1101235,
-        "lower_10_yen": 188492
+        "median_yen": 446111,
+        "upper_90_yen": 1174454,
+        "lower_10_yen": 195547
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 440084,
-        "upper_90_yen": 1184072,
-        "lower_10_yen": 191470
+        "median_yen": 464310,
+        "upper_90_yen": 1270566,
+        "lower_10_yen": 198996
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 452454,
-        "upper_90_yen": 1255834,
-        "lower_10_yen": 193603
+        "median_yen": 478900,
+        "upper_90_yen": 1355287,
+        "lower_10_yen": 201510
       }
     ]
   },
   "seo": {
     "seo_title": "クックビズ(6558)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クックビズ(6558)を1株(527円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クックビズ(6558)を1株(553円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小527円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.45%、幾何成長率は-23.84%",
+      "最小553円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.47%、幾何成長率は-22.11%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "クックビズは単元未満株（S株・かぶミニ等）を利用することで1株（約527円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は452,454円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クックビズは単元未満株（S株・かぶミニ等）を利用することで1株（約553円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は478,900円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-19.29%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クックビズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約527円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約553円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 527.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 553.0
   }
 }

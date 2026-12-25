@@ -3,20 +3,20 @@
     "code": "3435",
     "name": "サンコーテクノ",
     "sector": "金属製品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1389.0,
     "min_s_kabu_yen": 1389,
     "unit_lot_yen": 138900,
     "dps_yen": 42.0,
     "dividend_yield_pct": 3.02,
-    "raw_annual_return_pct": 11.39,
-    "capped_annual_return_pct": 11.39,
-    "geometric_growth_pct": 8.55,
+    "raw_annual_return_pct": 11.48,
+    "capped_annual_return_pct": 11.48,
+    "geometric_growth_pct": 8.64,
     "annual_volatility_pct": 23.8,
     "max_drawdown_pct": -31.83,
     "monthly_var_95_pct": -7.42,
-    "sharpe_ratio": 0.44,
-    "quant_score": 61.5,
+    "sharpe_ratio": 0.45,
+    "quant_score": 61.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127838,
-        "upper_90_yen": 159125,
-        "lower_10_yen": 103144
+        "median_yen": 127900,
+        "upper_90_yen": 159204,
+        "lower_10_yen": 103194
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 271368,
-        "upper_90_yen": 368777,
-        "lower_10_yen": 201532
+        "median_yen": 271628,
+        "upper_90_yen": 369142,
+        "lower_10_yen": 201717
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 432518,
-        "upper_90_yen": 630996,
-        "lower_10_yen": 300643
+        "median_yen": 433141,
+        "upper_90_yen": 631950,
+        "lower_10_yen": 301054
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 613449,
-        "upper_90_yen": 952425,
-        "lower_10_yen": 402544
+        "median_yen": 614642,
+        "upper_90_yen": 954385,
+        "lower_10_yen": 403277
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 816589,
-        "upper_90_yen": 1341812,
-        "lower_10_yen": 508566
+        "median_yen": 818603,
+        "upper_90_yen": 1345336,
+        "lower_10_yen": 509729
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1044666,
-        "upper_90_yen": 1809757,
-        "lower_10_yen": 619769
+        "median_yen": 1047803,
+        "upper_90_yen": 1815574,
+        "lower_10_yen": 621484
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1300741,
-        "upper_90_yen": 2368797,
-        "lower_10_yen": 737102
+        "median_yen": 1305367,
+        "upper_90_yen": 2377849,
+        "lower_10_yen": 739501
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1588249,
-        "upper_90_yen": 3033604,
-        "lower_10_yen": 861472
+        "median_yen": 1594803,
+        "upper_90_yen": 3047093,
+        "lower_10_yen": 864709
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1911050,
-        "upper_90_yen": 3821269,
-        "lower_10_yen": 993792
+        "median_yen": 1920056,
+        "upper_90_yen": 3840715,
+        "lower_10_yen": 998039
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2273476,
-        "upper_90_yen": 4751638,
-        "lower_10_yen": 1135004
+        "median_yen": 2285559,
+        "upper_90_yen": 4778949,
+        "lower_10_yen": 1140455
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "サンコーテクノ(3435)を1株(1,389円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,389円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.8%、幾何成長率は8.55%",
+      "過去5年の年率ボラティリティは23.8%、幾何成長率は8.64%",
       "新NISAで月1万円の配当金を得るには2,858株（約3,969,762円）が必要"
     ],
-    "accumulation_strategy_analysis": "サンコーテクノは単元未満株（S株・かぶミニ等）を利用することで1株（約1,389円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,273,476円となっています。",
+    "accumulation_strategy_analysis": "サンコーテクノは単元未満株（S株・かぶミニ等）を利用することで1株（約1,389円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,285,559円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り3.02%）です。月次95%VaR（最大想定損失率）は-7.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1389.0
   }
 }

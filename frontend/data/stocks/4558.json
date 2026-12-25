@@ -3,15 +3,15 @@
     "code": "4558",
     "name": "中京医薬品",
     "sector": "医薬品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 175.0,
     "min_s_kabu_yen": 175,
     "unit_lot_yen": 17500,
     "dps_yen": 5.0,
     "dividend_yield_pct": 2.86,
-    "raw_annual_return_pct": -6.1,
-    "capped_annual_return_pct": -6.1,
-    "geometric_growth_pct": -9.82,
+    "raw_annual_return_pct": -5.95,
+    "capped_annual_return_pct": -5.95,
+    "geometric_growth_pct": -9.66,
     "annual_volatility_pct": 27.27,
     "max_drawdown_pct": -43.58,
     "monthly_var_95_pct": -7.78,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115583,
-        "upper_90_yen": 148006,
-        "lower_10_yen": 90781
+        "median_yen": 115678,
+        "upper_90_yen": 148128,
+        "lower_10_yen": 90854
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 223396,
-        "upper_90_yen": 314082,
-        "lower_10_yen": 160888
+        "median_yen": 223743,
+        "upper_90_yen": 314591,
+        "lower_10_yen": 161125
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323960,
-        "upper_90_yen": 489465,
-        "lower_10_yen": 218609
+        "median_yen": 324695,
+        "upper_90_yen": 490647,
+        "lower_10_yen": 219071
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 417763,
-        "upper_90_yen": 670415,
-        "lower_10_yen": 267270
+        "median_yen": 419004,
+        "upper_90_yen": 672567,
+        "lower_10_yen": 267996
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 505260,
-        "upper_90_yen": 854588,
-        "lower_10_yen": 308861
+        "median_yen": 507107,
+        "upper_90_yen": 858007,
+        "lower_10_yen": 309877
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 586874,
-        "upper_90_yen": 1040318,
-        "lower_10_yen": 344741
+        "median_yen": 589411,
+        "upper_90_yen": 1045297,
+        "lower_10_yen": 346062
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 663001,
-        "upper_90_yen": 1226348,
-        "lower_10_yen": 375905
+        "median_yen": 666298,
+        "upper_90_yen": 1233176,
+        "lower_10_yen": 377540
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 734010,
-        "upper_90_yen": 1411699,
-        "lower_10_yen": 403118
+        "median_yen": 738126,
+        "upper_90_yen": 1420653,
+        "lower_10_yen": 405068
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 800245,
-        "upper_90_yen": 1595590,
-        "lower_10_yen": 426982
+        "median_yen": 805226,
+        "upper_90_yen": 1606934,
+        "lower_10_yen": 429245
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 862027,
-        "upper_90_yen": 1777390,
-        "lower_10_yen": 447983
+        "median_yen": 867911,
+        "upper_90_yen": 1791377,
+        "lower_10_yen": 450555
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "中京医薬品(4558)を1株(175円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小175円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.27%、幾何成長率は-9.82%",
+      "過去5年の年率ボラティリティは27.27%、幾何成長率は-9.66%",
       "新NISAで月1万円の配当金を得るには24,000株（約4,200,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "中京医薬品は単元未満株（S株・かぶミニ等）を利用することで1株（約175円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は862,027円となっています。",
+    "accumulation_strategy_analysis": "中京医薬品は単元未満株（S株・かぶミニ等）を利用することで1株（約175円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は867,911円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り2.86%）です。月次95%VaR（最大想定損失率）は-7.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 175.0
   }
 }

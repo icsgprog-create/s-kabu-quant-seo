@@ -3,13 +3,13 @@
     "code": "4833",
     "name": "Ｄｅｆ　ｃｏｎｓｕｌｔｉｎｇ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 40.0,
     "min_s_kabu_yen": 40,
     "unit_lot_yen": 4000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -32.91,
+    "raw_annual_return_pct": -32.72,
     "capped_annual_return_pct": -15.0,
     "geometric_growth_pct": -53.49,
     "annual_volatility_pct": 87.74,
@@ -59,71 +59,71 @@
         "year": 1,
         "principal_yen": 120000,
         "median_yen": 90881,
-        "upper_90_yen": 198971,
-        "lower_10_yen": 44086
+        "upper_90_yen": 198970,
+        "lower_10_yen": 44087
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 144111,
-        "upper_90_yen": 410220,
-        "lower_10_yen": 57732
+        "median_yen": 144112,
+        "upper_90_yen": 410219,
+        "lower_10_yen": 57733
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 175289,
-        "upper_90_yen": 594973,
-        "lower_10_yen": 63047
+        "median_yen": 175290,
+        "upper_90_yen": 594972,
+        "lower_10_yen": 63048
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 193550,
+        "median_yen": 193552,
         "upper_90_yen": 744824,
-        "lower_10_yen": 65289
+        "lower_10_yen": 65290
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 204246,
-        "upper_90_yen": 861127,
-        "lower_10_yen": 66278
+        "median_yen": 204248,
+        "upper_90_yen": 861128,
+        "lower_10_yen": 66279
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 210511,
-        "upper_90_yen": 948734,
-        "lower_10_yen": 66729
+        "median_yen": 210513,
+        "upper_90_yen": 948737,
+        "lower_10_yen": 66730
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 214180,
-        "upper_90_yen": 1013292,
-        "lower_10_yen": 66938
+        "median_yen": 214182,
+        "upper_90_yen": 1013295,
+        "lower_10_yen": 66939
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 216329,
-        "upper_90_yen": 1060058,
-        "lower_10_yen": 67037
+        "median_yen": 216332,
+        "upper_90_yen": 1060063,
+        "lower_10_yen": 67038
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 217588,
-        "upper_90_yen": 1093475,
-        "lower_10_yen": 67085
+        "median_yen": 217591,
+        "upper_90_yen": 1093480,
+        "lower_10_yen": 67086
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 218325,
-        "upper_90_yen": 1117081,
-        "lower_10_yen": 67108
+        "median_yen": 218328,
+        "upper_90_yen": 1117088,
+        "lower_10_yen": 67109
       }
     ]
   },
@@ -135,7 +135,7 @@
       "過去5年の年率ボラティリティは87.74%、幾何成長率は-53.49%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "Ｄｅｆ　ｃｏｎｓｕｌｔｉｎｇは単元未満株（S株・かぶミニ等）を利用することで1株（約40円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は218,325円となっています。",
+    "accumulation_strategy_analysis": "Ｄｅｆ　ｃｏｎｓｕｌｔｉｎｇは単元未満株（S株・かぶミニ等）を利用することで1株（約40円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は218,328円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-31.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 40.0
   }
 }

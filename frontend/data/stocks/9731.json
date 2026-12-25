@@ -3,152 +3,152 @@
     "code": "9731",
     "name": "白洋舎",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2830.0,
-    "min_s_kabu_yen": 2830,
-    "unit_lot_yen": 283000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2836.0,
+    "min_s_kabu_yen": 2836,
+    "unit_lot_yen": 283600,
     "dps_yen": 100.0,
     "dividend_yield_pct": 3.53,
-    "raw_annual_return_pct": 13.05,
-    "capped_annual_return_pct": 13.05,
-    "geometric_growth_pct": 6.86,
+    "raw_annual_return_pct": 13.23,
+    "capped_annual_return_pct": 13.23,
+    "geometric_growth_pct": 7.04,
     "annual_volatility_pct": 35.21,
     "max_drawdown_pct": -35.59,
     "monthly_var_95_pct": -11.39,
     "sharpe_ratio": 0.27,
-    "quant_score": 49.7,
+    "quant_score": 49.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 339600,
+        "nisa_required_capital_yen": 340320,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 427330
+        "specific_required_capital_yen": 428236
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1698000,
+        "nisa_required_capital_yen": 1701600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 2130990
+        "specific_required_capital_yen": 2135508
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 3396000,
+        "nisa_required_capital_yen": 3403200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 4261980
+        "specific_required_capital_yen": 4271016
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 10188000,
+        "nisa_required_capital_yen": 10209600,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 12785940
+        "specific_required_capital_yen": 12813048
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 16980000,
+        "nisa_required_capital_yen": 17016000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 21309900
+        "specific_required_capital_yen": 21355080
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127003,
-        "upper_90_yen": 175771,
-        "lower_10_yen": 92632
+        "median_yen": 127124,
+        "upper_90_yen": 175944,
+        "lower_10_yen": 92717
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267909,
-        "upper_90_yen": 422622,
-        "lower_10_yen": 173287
+        "median_yen": 268409,
+        "upper_90_yen": 423459,
+        "lower_10_yen": 173589
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 424242,
-        "upper_90_yen": 743864,
-        "lower_10_yen": 249493
+        "median_yen": 425434,
+        "upper_90_yen": 746120,
+        "lower_10_yen": 250133
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 597688,
-        "upper_90_yen": 1149684,
-        "lower_10_yen": 323712
+        "median_yen": 599950,
+        "upper_90_yen": 1154435,
+        "lower_10_yen": 324811
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 790123,
-        "upper_90_yen": 1653492,
-        "lower_10_yen": 397283
+        "median_yen": 793907,
+        "upper_90_yen": 1662216,
+        "lower_10_yen": 398965
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1003624,
-        "upper_90_yen": 2271582,
-        "lower_10_yen": 471087
+        "median_yen": 1009470,
+        "upper_90_yen": 2286256,
+        "lower_10_yen": 473484
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1240499,
-        "upper_90_yen": 3023280,
-        "lower_10_yen": 545778
+        "median_yen": 1249047,
+        "upper_90_yen": 3046502,
+        "lower_10_yen": 549031
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1503305,
-        "upper_90_yen": 3931285,
-        "lower_10_yen": 621885
+        "median_yen": 1515312,
+        "upper_90_yen": 3966419,
+        "lower_10_yen": 626143
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1794881,
-        "upper_90_yen": 5022112,
-        "lower_10_yen": 699862
+        "median_yen": 1811238,
+        "upper_90_yen": 5073469,
+        "lower_10_yen": 705286
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2118378,
-        "upper_90_yen": 6326644,
-        "lower_10_yen": 780118
+        "median_yen": 2140129,
+        "upper_90_yen": 6399691,
+        "lower_10_yen": 786884
       }
     ]
   },
   "seo": {
     "seo_title": "白洋舎(9731)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "白洋舎(9731)を1株(2,830円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "白洋舎(9731)を1株(2,836円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,830円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.21%、幾何成長率は6.86%",
-      "新NISAで月1万円の配当金を得るには1,200株（約3,396,000円）が必要"
+      "最小2,836円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.21%、幾何成長率は7.04%",
+      "新NISAで月1万円の配当金を得るには1,200株（約3,403,200円）が必要"
     ],
-    "accumulation_strategy_analysis": "白洋舎は単元未満株（S株・かぶミニ等）を利用することで1株（約2,830円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,118,378円となっています。",
+    "accumulation_strategy_analysis": "白洋舎は単元未満株（S株・かぶミニ等）を利用することで1株（約2,836円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,140,129円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り3.53%）です。月次95%VaR（最大想定損失率）は-11.39%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "白洋舎は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,830円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,836円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約3,396,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約3,403,200円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2830.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2836.0
   }
 }

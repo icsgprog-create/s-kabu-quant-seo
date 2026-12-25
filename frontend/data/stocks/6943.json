@@ -3,20 +3,20 @@
     "code": "6943",
     "name": "ＮＫＫスイッチズ",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 7000.0,
     "min_s_kabu_yen": 7000,
     "unit_lot_yen": 700000,
     "dps_yen": 230.0,
     "dividend_yield_pct": 3.29,
-    "raw_annual_return_pct": 6.51,
-    "capped_annual_return_pct": 6.51,
-    "geometric_growth_pct": 2.34,
-    "annual_volatility_pct": 28.89,
+    "raw_annual_return_pct": 7.11,
+    "capped_annual_return_pct": 7.11,
+    "geometric_growth_pct": 2.95,
+    "annual_volatility_pct": 28.86,
     "max_drawdown_pct": -36.35,
-    "monthly_var_95_pct": -13.05,
-    "sharpe_ratio": 0.16,
-    "quant_score": 51.4,
+    "monthly_var_95_pct": -12.93,
+    "sharpe_ratio": 0.18,
+    "quant_score": 52.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123728,
-        "upper_90_yen": 161261,
-        "lower_10_yen": 95535
+        "median_yen": 124141,
+        "upper_90_yen": 161775,
+        "lower_10_yen": 95868
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 254612,
-        "upper_90_yen": 368452,
-        "lower_10_yen": 178371
+        "median_yen": 256268,
+        "upper_90_yen": 370842,
+        "lower_10_yen": 179526
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 393067,
-        "upper_90_yen": 618336,
-        "lower_10_yen": 255172
+        "median_yen": 396894,
+        "upper_90_yen": 624493,
+        "lower_10_yen": 257577
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 539531,
-        "upper_90_yen": 912424,
-        "lower_10_yen": 328174
+        "median_yen": 546565,
+        "upper_90_yen": 924805,
+        "lower_10_yen": 332231
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 694467,
-        "upper_90_yen": 1253605,
-        "lower_10_yen": 398577
+        "median_yen": 705864,
+        "upper_90_yen": 1275305,
+        "lower_10_yen": 404676
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 858365,
-        "upper_90_yen": 1645583,
-        "lower_10_yen": 467143
+        "median_yen": 875410,
+        "upper_90_yen": 1680417,
+        "lower_10_yen": 475670
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1031744,
-        "upper_90_yen": 2092699,
-        "lower_10_yen": 534403
+        "median_yen": 1055862,
+        "upper_90_yen": 2145306,
+        "lower_10_yen": 545745
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1215151,
-        "upper_90_yen": 2599873,
-        "lower_10_yen": 600753
+        "median_yen": 1247922,
+        "upper_90_yen": 2675829,
+        "lower_10_yen": 615300
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1409168,
-        "upper_90_yen": 3172592,
-        "lower_10_yen": 666501
+        "median_yen": 1452335,
+        "upper_90_yen": 3278539,
+        "lower_10_yen": 684651
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1614407,
-        "upper_90_yen": 3816920,
-        "lower_10_yen": 731895
+        "median_yen": 1669898,
+        "upper_90_yen": 3960717,
+        "lower_10_yen": 754058
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ＮＫＫスイッチズ(6943)を1株(7,000円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小7,000円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは28.89%、幾何成長率は2.34%",
+      "過去5年の年率ボラティリティは28.86%、幾何成長率は2.95%",
       "新NISAで月1万円の配当金を得るには522株（約3,654,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＮＫＫスイッチズは単元未満株（S株・かぶミニ等）を利用することで1株（約7,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,614,407円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり230.0円（利回り3.29%）です。月次95%VaR（最大想定損失率）は-13.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＮＫＫスイッチズは単元未満株（S株・かぶミニ等）を利用することで1株（約7,000円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,669,898円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり230.0円（利回り3.29%）です。月次95%VaR（最大想定損失率）は-12.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＮＫＫスイッチズは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 7000.0
   }
 }

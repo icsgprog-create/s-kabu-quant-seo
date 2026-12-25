@@ -3,20 +3,20 @@
     "code": "7955",
     "name": "クリナップ",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 857.0,
     "min_s_kabu_yen": 857,
     "unit_lot_yen": 85700,
     "dps_yen": 33.0,
     "dividend_yield_pct": 3.85,
-    "raw_annual_return_pct": 13.67,
-    "capped_annual_return_pct": 13.67,
-    "geometric_growth_pct": 10.87,
-    "annual_volatility_pct": 23.69,
+    "raw_annual_return_pct": 13.56,
+    "capped_annual_return_pct": 13.56,
+    "geometric_growth_pct": 10.76,
+    "annual_volatility_pct": 23.68,
     "max_drawdown_pct": -22.09,
     "monthly_var_95_pct": -6.97,
-    "sharpe_ratio": 0.58,
-    "quant_score": 71.6,
+    "sharpe_ratio": 0.57,
+    "quant_score": 71.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130076,
-        "upper_90_yen": 161826,
-        "lower_10_yen": 104999
+        "median_yen": 129995,
+        "upper_90_yen": 161720,
+        "lower_10_yen": 104936
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280779,
-        "upper_90_yen": 381610,
-        "lower_10_yen": 208463
+        "median_yen": 280433,
+        "upper_90_yen": 381113,
+        "lower_10_yen": 208223
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 455379,
-        "upper_90_yen": 665100,
-        "lower_10_yen": 316080
+        "median_yen": 454531,
+        "upper_90_yen": 663778,
+        "lower_10_yen": 315533
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 657668,
-        "upper_90_yen": 1023522,
-        "lower_10_yen": 430311
+        "median_yen": 656010,
+        "upper_90_yen": 1020753,
+        "lower_10_yen": 429310
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 892035,
-        "upper_90_yen": 1471397,
-        "lower_10_yen": 553003
+        "median_yen": 889175,
+        "upper_90_yen": 1466315,
+        "lower_10_yen": 551378
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1163567,
-        "upper_90_yen": 2026606,
-        "lower_10_yen": 685845
+        "median_yen": 1159010,
+        "upper_90_yen": 2018034,
+        "lower_10_yen": 683394
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1478157,
-        "upper_90_yen": 2710841,
-        "lower_10_yen": 830526
+        "median_yen": 1471282,
+        "upper_90_yen": 2697197,
+        "lower_10_yen": 827015
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1842635,
-        "upper_90_yen": 3550243,
-        "lower_10_yen": 988826
+        "median_yen": 1832664,
+        "upper_90_yen": 3529436,
+        "lower_10_yen": 983978
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2264910,
-        "upper_90_yen": 4576217,
-        "lower_10_yen": 1162667
+        "median_yen": 2250882,
+        "upper_90_yen": 4545505,
+        "lower_10_yen": 1156156
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2754148,
-        "upper_90_yen": 5826413,
-        "lower_10_yen": 1354158
+        "median_yen": 2734872,
+        "upper_90_yen": 5782232,
+        "lower_10_yen": 1345602
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "クリナップ(7955)を1株(857円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小857円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.69%、幾何成長率は10.87%",
+      "過去5年の年率ボラティリティは23.68%、幾何成長率は10.76%",
       "新NISAで月1万円の配当金を得るには3,637株（約3,116,909円）が必要"
     ],
-    "accumulation_strategy_analysis": "クリナップは単元未満株（S株・かぶミニ等）を利用することで1株（約857円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,754,148円となっています。",
+    "accumulation_strategy_analysis": "クリナップは単元未満株（S株・かぶミニ等）を利用することで1株（約857円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,734,872円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり33.0円（利回り3.85%）です。月次95%VaR（最大想定損失率）は-6.97%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 857.0
   }
 }

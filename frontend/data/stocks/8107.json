@@ -3,7 +3,7 @@
     "code": "8107",
     "name": "キムラタン",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 20.0,
     "min_s_kabu_yen": 20,
     "unit_lot_yen": 2000,
@@ -14,7 +14,7 @@
     "geometric_growth_pct": -17.18,
     "annual_volatility_pct": 60.36,
     "max_drawdown_pct": -69.23,
-    "monthly_var_95_pct": -17.44,
+    "monthly_var_95_pct": -17.59,
     "sharpe_ratio": -0.3,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -136,7 +136,7 @@
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
     "accumulation_strategy_analysis": "キムラタンは単元未満株（S株・かぶミニ等）を利用することで1株（約20円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は568,966円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-17.44%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-17.59%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "キムラタンは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 20.0
   }
 }

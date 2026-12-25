@@ -3,152 +3,153 @@
     "code": "1904",
     "name": "大成温調",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1174.0,
-    "min_s_kabu_yen": 1174,
-    "unit_lot_yen": 117400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1179.0,
+    "min_s_kabu_yen": 1179,
+    "unit_lot_yen": 117900,
     "dps_yen": 47.75,
-    "dividend_yield_pct": 4.07,
-    "raw_annual_return_pct": 22.05,
+    "dividend_yield_pct": 4.05,
+    "raw_annual_return_pct": 22.16,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 16.59,
     "annual_volatility_pct": 26.11,
     "max_drawdown_pct": -43.47,
     "monthly_var_95_pct": -7.79,
     "sharpe_ratio": 0.75,
-    "quant_score": 75.2,
+    "quant_score": 75.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 252,
-        "nisa_required_capital_yen": 295848,
+        "nisa_required_capital_yen": 297108,
         "specific_required_shares": 316,
-        "specific_required_capital_yen": 370984
+        "specific_required_capital_yen": 372564
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1257,
-        "nisa_required_capital_yen": 1475718,
+        "nisa_required_capital_yen": 1482003,
         "specific_required_shares": 1577,
-        "specific_required_capital_yen": 1851398
+        "specific_required_capital_yen": 1859283
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2514,
-        "nisa_required_capital_yen": 2951436,
+        "nisa_required_capital_yen": 2964006,
         "specific_required_shares": 3154,
-        "specific_required_capital_yen": 3702796
+        "specific_required_capital_yen": 3718566
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7540,
-        "nisa_required_capital_yen": 8851960,
+        "nisa_required_capital_yen": 8889660,
         "specific_required_shares": 9462,
-        "specific_required_capital_yen": 11108388
+        "specific_required_capital_yen": 11155698
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12566,
-        "nisa_required_capital_yen": 14752484,
+        "nisa_required_capital_yen": 14815314,
         "specific_required_shares": 15769,
-        "specific_required_capital_yen": 18512806
+        "specific_required_capital_yen": 18591651
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 134445,
-        "upper_90_yen": 171294,
-        "lower_10_yen": 106064
+        "median_yen": 134432,
+        "upper_90_yen": 171277,
+        "lower_10_yen": 106054
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 299739,
-        "upper_90_yen": 422052,
-        "lower_10_yen": 215189
+        "median_yen": 299681,
+        "upper_90_yen": 421968,
+        "lower_10_yen": 215149
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 502962,
-        "upper_90_yen": 769022,
-        "lower_10_yen": 334327
+        "median_yen": 502815,
+        "upper_90_yen": 768785,
+        "lower_10_yen": 334234
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 752817,
-        "upper_90_yen": 1238686,
-        "lower_10_yen": 467333
+        "median_yen": 752516,
+        "upper_90_yen": 1238162,
+        "lower_10_yen": 467158
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1060004,
-        "upper_90_yen": 1866284,
-        "lower_10_yen": 617767
+        "median_yen": 1059461,
+        "upper_90_yen": 1865268,
+        "lower_10_yen": 617473
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1437679,
-        "upper_90_yen": 2697601,
-        "lower_10_yen": 789420
+        "median_yen": 1436772,
+        "upper_90_yen": 2695790,
+        "lower_10_yen": 788960
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1902015,
-        "upper_90_yen": 3791663,
-        "lower_10_yen": 986561
+        "median_yen": 1900582,
+        "upper_90_yen": 3788616,
+        "lower_10_yen": 985876
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2472899,
-        "upper_90_yen": 5224290,
-        "lower_10_yen": 1214120
+        "median_yen": 2470720,
+        "upper_90_yen": 5219381,
+        "lower_10_yen": 1213137
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 3174778,
-        "upper_90_yen": 7092667,
-        "lower_10_yen": 1477861
+        "median_yen": 3171561,
+        "upper_90_yen": 7085005,
+        "lower_10_yen": 1476486
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 4037712,
-        "upper_90_yen": 9521158,
-        "lower_10_yen": 1784568
+        "median_yen": 4033068,
+        "upper_90_yen": 9509500,
+        "lower_10_yen": 1782684
       }
     ]
   },
   "seo": {
-    "seo_title": "大成温調(1904)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大成温調(1904)を1株(1,174円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "1904",
+    "seo_title": "大成温調(1904)の配当と成長率分析｜新NISA単元未満株シミュレーション",
+    "meta_description": "大成温調(1904)の配当利回り4.05%、幾何平均成長率16.59%の定量シミュレーション。1株1,179円からの積立投資と月次VaR-7.79%のリスク分析。",
     "summary_points": [
-      "最小1,174円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.11%、幾何成長率は16.59%",
-      "新NISAで月1万円の配当金を得るには2,514株（約2,951,436円）が必要"
+      "幾何平均成長率16.59%と高い資本成長実績を記録",
+      "配当利回り4.05%、年間配当金は47.75円",
+      "1株約1,179円から買付でき、10年積立中央値は約403.3万円"
     ],
-    "accumulation_strategy_analysis": "大成温調は単元未満株（S株・かぶミニ等）を利用することで1株（約1,174円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は4,037,712円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり47.75円（利回り4.07%）です。月次95%VaR（最大想定損失率）は-7.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "大成温調は1株約1,179円で購入でき、少額投資での分散が容易です。過去データによる幾何平均成長率は16.59%と極めて高く、月1万円を10年間積み立てた場合の資産額中央値は約403.3万円（累計元本約296.4万円・2,514株）に達します。成長性と配当利回りの双方が試算上の資産伸長に寄与しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.05%、DPSは47.75円です。年率ボラティリティは26.11%、月次VaRは-7.79%と、建設設備セクター特有の周期的な株価変動が見られます。民間設備投資需要の変動や工事採算性の悪化が業績および配当に波及するリスクが存在します。",
     "faqs": [
       {
-        "question": "大成温調は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,174円から購入可能です。"
+        "question": "大成温調の配当利回りと配当額は？",
+        "answer": "配当利回りは約4.05%、1株あたり年間配当金は47.75円です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,514株（元本目安：約2,951,436円）が必要です。"
+        "question": "10年積立を行った場合のシミュレーション中央値は？",
+        "answer": "月1万円積立を10年間継続した場合、過去データに基づく資産額中央値は約403.3万円です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1174.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1179.0
   }
 }

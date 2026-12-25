@@ -3,152 +3,152 @@
     "code": "7021",
     "name": "ニッチツ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2394.0,
-    "min_s_kabu_yen": 2394,
-    "unit_lot_yen": 239400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2368.0,
+    "min_s_kabu_yen": 2368,
+    "unit_lot_yen": 236800,
     "dps_yen": 33.0,
-    "dividend_yield_pct": 1.38,
-    "raw_annual_return_pct": 13.41,
-    "capped_annual_return_pct": 13.41,
-    "geometric_growth_pct": 9.1,
-    "annual_volatility_pct": 29.39,
+    "dividend_yield_pct": 1.39,
+    "raw_annual_return_pct": 13.86,
+    "capped_annual_return_pct": 13.86,
+    "geometric_growth_pct": 9.55,
+    "annual_volatility_pct": 29.35,
     "max_drawdown_pct": -36.17,
     "monthly_var_95_pct": -11.95,
-    "sharpe_ratio": 0.32,
-    "quant_score": 39.7,
+    "sharpe_ratio": 0.34,
+    "quant_score": 40.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 364,
-        "nisa_required_capital_yen": 871416,
+        "nisa_required_capital_yen": 861952,
         "specific_required_shares": 457,
-        "specific_required_capital_yen": 1094058
+        "specific_required_capital_yen": 1082176
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1819,
-        "nisa_required_capital_yen": 4354686,
+        "nisa_required_capital_yen": 4307392,
         "specific_required_shares": 2282,
-        "specific_required_capital_yen": 5463108
+        "specific_required_capital_yen": 5403776
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3637,
-        "nisa_required_capital_yen": 8706978,
+        "nisa_required_capital_yen": 8612416,
         "specific_required_shares": 4564,
-        "specific_required_capital_yen": 10926216
+        "specific_required_capital_yen": 10807552
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 26118540,
+        "nisa_required_capital_yen": 25834880,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 32776254
+        "specific_required_capital_yen": 32420288
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 18182,
-        "nisa_required_capital_yen": 43527708,
+        "nisa_required_capital_yen": 43054976,
         "specific_required_shares": 22818,
-        "specific_required_capital_yen": 54626292
+        "specific_required_capital_yen": 54033024
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127063,
-        "upper_90_yen": 166552,
-        "lower_10_yen": 97573
+        "median_yen": 127392,
+        "upper_90_yen": 166949,
+        "lower_10_yen": 97845
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 268156,
-        "upper_90_yen": 391807,
-        "lower_10_yen": 186121
+        "median_yen": 269518,
+        "upper_90_yen": 393741,
+        "lower_10_yen": 187084
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 424830,
-        "upper_90_yen": 677578,
-        "lower_10_yen": 272116
+        "median_yen": 428082,
+        "upper_90_yen": 682772,
+        "lower_10_yen": 274174
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 598804,
-        "upper_90_yen": 1031236,
-        "lower_10_yen": 357770
+        "median_yen": 604986,
+        "upper_90_yen": 1042102,
+        "lower_10_yen": 361338
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 791988,
-        "upper_90_yen": 1462579,
-        "lower_10_yen": 444347
+        "median_yen": 802350,
+        "upper_90_yen": 1482379,
+        "lower_10_yen": 449868
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1006505,
-        "upper_90_yen": 1983492,
-        "lower_10_yen": 532734
+        "median_yen": 1022541,
+        "upper_90_yen": 2016534,
+        "lower_10_yen": 540684
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1244710,
-        "upper_90_yen": 2608002,
-        "lower_10_yen": 623632
+        "median_yen": 1268198,
+        "upper_90_yen": 2659880,
+        "lower_10_yen": 634529
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1509218,
-        "upper_90_yen": 3352480,
-        "lower_10_yen": 717647
+        "median_yen": 1542268,
+        "upper_90_yen": 3430362,
+        "lower_10_yen": 732056
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1802934,
-        "upper_90_yen": 4235928,
-        "lower_10_yen": 815331
+        "median_yen": 1848037,
+        "upper_90_yen": 4348906,
+        "lower_10_yen": 833877
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2129084,
-        "upper_90_yen": 5280324,
-        "lower_10_yen": 917214
+        "median_yen": 2189170,
+        "upper_90_yen": 5439830,
+        "lower_10_yen": 940582
       }
     ]
   },
   "seo": {
     "seo_title": "ニッチツ(7021)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニッチツ(7021)を1株(2,394円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ニッチツ(7021)を1株(2,368円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,394円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.39%、幾何成長率は9.1%",
-      "新NISAで月1万円の配当金を得るには3,637株（約8,706,978円）が必要"
+      "最小2,368円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.35%、幾何成長率は9.55%",
+      "新NISAで月1万円の配当金を得るには3,637株（約8,612,416円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニッチツは単元未満株（S株・かぶミニ等）を利用することで1株（約2,394円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,129,084円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり33.0円（利回り1.38%）です。月次95%VaR（最大想定損失率）は-11.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニッチツは単元未満株（S株・かぶミニ等）を利用することで1株（約2,368円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,189,170円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり33.0円（利回り1.39%）です。月次95%VaR（最大想定損失率）は-11.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ニッチツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,394円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,368円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,637株（元本目安：約8,706,978円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,637株（元本目安：約8,612,416円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2394.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2368.0
   }
 }

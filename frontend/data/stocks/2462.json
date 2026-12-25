@@ -3,152 +3,152 @@
     "code": "2462",
     "name": "ライク",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1442.0,
-    "min_s_kabu_yen": 1442,
-    "unit_lot_yen": 144200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1450.0,
+    "min_s_kabu_yen": 1450,
+    "unit_lot_yen": 145000,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 4.16,
-    "raw_annual_return_pct": -0.09,
-    "capped_annual_return_pct": -0.09,
-    "geometric_growth_pct": -3.39,
-    "annual_volatility_pct": 25.67,
+    "dividend_yield_pct": 4.14,
+    "raw_annual_return_pct": 0.29,
+    "capped_annual_return_pct": 0.29,
+    "geometric_growth_pct": -3.01,
+    "annual_volatility_pct": 25.66,
     "max_drawdown_pct": -45.94,
     "monthly_var_95_pct": -10.48,
-    "sharpe_ratio": -0.01,
-    "quant_score": 57.4,
+    "sharpe_ratio": 0.01,
+    "quant_score": 57.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 288400,
+        "nisa_required_capital_yen": 290000,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 361942
+        "specific_required_capital_yen": 363950
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 1442000,
+        "nisa_required_capital_yen": 1450000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 1809710
+        "specific_required_capital_yen": 1819750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 2884000,
+        "nisa_required_capital_yen": 2900000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 3619420
+        "specific_required_capital_yen": 3639500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 8652000,
+        "nisa_required_capital_yen": 8700000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 10858260
+        "specific_required_capital_yen": 10918500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 14420000,
+        "nisa_required_capital_yen": 14500000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 18097100
+        "specific_required_capital_yen": 18197500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120505,
-        "upper_90_yen": 152291,
-        "lower_10_yen": 95834
+        "median_yen": 120738,
+        "upper_90_yen": 152589,
+        "lower_10_yen": 96018
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 241946,
-        "upper_90_yen": 334813,
-        "lower_10_yen": 176754
+        "median_yen": 242850,
+        "upper_90_yen": 336109,
+        "lower_10_yen": 177389
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 364331,
-        "upper_90_yen": 541512,
-        "lower_10_yen": 249282
+        "median_yen": 366351,
+        "upper_90_yen": 544675,
+        "lower_10_yen": 250584
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 487667,
-        "upper_90_yen": 770537,
-        "lower_10_yen": 315744
+        "median_yen": 491256,
+        "upper_90_yen": 776588,
+        "lower_10_yen": 317900
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 611961,
-        "upper_90_yen": 1021078,
-        "lower_10_yen": 377437
+        "median_yen": 617583,
+        "upper_90_yen": 1031191,
+        "lower_10_yen": 380610
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 737222,
-        "upper_90_yen": 1292792,
-        "lower_10_yen": 435206
+        "median_yen": 745347,
+        "upper_90_yen": 1308292,
+        "lower_10_yen": 439542
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 863456,
-        "upper_90_yen": 1585590,
-        "lower_10_yen": 489648
+        "median_yen": 874564,
+        "upper_90_yen": 1607960,
+        "lower_10_yen": 495280
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 990671,
-        "upper_90_yen": 1899549,
-        "lower_10_yen": 541211
+        "median_yen": 1005251,
+        "upper_90_yen": 1930427,
+        "lower_10_yen": 548260
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1118875,
-        "upper_90_yen": 2234853,
-        "lower_10_yen": 590242
+        "median_yen": 1137425,
+        "upper_90_yen": 2276046,
+        "lower_10_yen": 598820
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1248075,
-        "upper_90_yen": 2591770,
-        "lower_10_yen": 637023
+        "median_yen": 1271102,
+        "upper_90_yen": 2645253,
+        "lower_10_yen": 647231
       }
     ]
   },
   "seo": {
     "seo_title": "ライク(2462)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ライク(2462)を1株(1,442円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ライク(2462)を1株(1,450円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,442円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.67%、幾何成長率は-3.39%",
-      "新NISAで月1万円の配当金を得るには2,000株（約2,884,000円）が必要"
+      "最小1,450円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.66%、幾何成長率は-3.01%",
+      "新NISAで月1万円の配当金を得るには2,000株（約2,900,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ライクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,442円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,248,075円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り4.16%）です。月次95%VaR（最大想定損失率）は-10.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ライクは単元未満株（S株・かぶミニ等）を利用することで1株（約1,450円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,271,102円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り4.14%）です。月次95%VaR（最大想定損失率）は-10.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ライクは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,442円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,450円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約2,884,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約2,900,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1442.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1450.0
   }
 }

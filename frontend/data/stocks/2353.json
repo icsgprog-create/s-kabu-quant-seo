@@ -3,152 +3,152 @@
     "code": "2353",
     "name": "日本駐車場開発",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 256.0,
-    "min_s_kabu_yen": 256,
-    "unit_lot_yen": 25600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 258.0,
+    "min_s_kabu_yen": 258,
+    "unit_lot_yen": 25800,
     "dps_yen": 9.0,
-    "dividend_yield_pct": 3.52,
-    "raw_annual_return_pct": 15.5,
-    "capped_annual_return_pct": 15.5,
-    "geometric_growth_pct": 10.6,
+    "dividend_yield_pct": 3.49,
+    "raw_annual_return_pct": 15.8,
+    "capped_annual_return_pct": 15.8,
+    "geometric_growth_pct": 10.91,
     "annual_volatility_pct": 31.29,
     "max_drawdown_pct": -44.33,
     "monthly_var_95_pct": -9.57,
-    "sharpe_ratio": 0.42,
+    "sharpe_ratio": 0.43,
     "quant_score": 57.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1334,
-        "nisa_required_capital_yen": 341504,
+        "nisa_required_capital_yen": 344172,
         "specific_required_shares": 1674,
-        "specific_required_capital_yen": 428544
+        "specific_required_capital_yen": 431892
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6667,
-        "nisa_required_capital_yen": 1706752,
+        "nisa_required_capital_yen": 1720086,
         "specific_required_shares": 8367,
-        "specific_required_capital_yen": 2141952
+        "specific_required_capital_yen": 2158686
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 3413504,
+        "nisa_required_capital_yen": 3440172,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 4283648
+        "specific_required_capital_yen": 4317114
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 10240000,
+        "nisa_required_capital_yen": 10320000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 12850688
+        "specific_required_capital_yen": 12951084
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 66667,
-        "nisa_required_capital_yen": 17066752,
+        "nisa_required_capital_yen": 17200086,
         "specific_required_shares": 83663,
-        "specific_required_capital_yen": 21417728
+        "specific_required_capital_yen": 21585054
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129645,
-        "upper_90_yen": 173139,
-        "lower_10_yen": 97799
+        "median_yen": 129844,
+        "upper_90_yen": 173415,
+        "lower_10_yen": 97942
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 278953,
-        "upper_90_yen": 418990,
-        "lower_10_yen": 188673
+        "median_yen": 279793,
+        "upper_90_yen": 420331,
+        "lower_10_yen": 189204
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 450904,
-        "upper_90_yen": 745240,
-        "lower_10_yen": 279419
+        "median_yen": 452962,
+        "upper_90_yen": 748898,
+        "lower_10_yen": 280591
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 648934,
-        "upper_90_yen": 1166912,
-        "lower_10_yen": 372507
+        "median_yen": 652945,
+        "upper_90_yen": 1174736,
+        "lower_10_yen": 374596
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 876996,
-        "upper_90_yen": 1703543,
-        "lower_10_yen": 469503
+        "median_yen": 883895,
+        "upper_90_yen": 1718166,
+        "lower_10_yen": 472818
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1139647,
-        "upper_90_yen": 2379324,
-        "lower_10_yen": 571647
+        "median_yen": 1150607,
+        "upper_90_yen": 2404400,
+        "lower_10_yen": 576541
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1442131,
-        "upper_90_yen": 3223758,
-        "lower_10_yen": 680055
+        "median_yen": 1458618,
+        "upper_90_yen": 3264266,
+        "lower_10_yen": 686929
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1790491,
-        "upper_90_yen": 4272591,
-        "lower_10_yen": 795810
+        "median_yen": 1814323,
+        "upper_90_yen": 4335220,
+        "lower_10_yen": 805124
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2191682,
-        "upper_90_yen": 5568982,
-        "lower_10_yen": 920014
+        "median_yen": 2225108,
+        "upper_90_yen": 5662611,
+        "lower_10_yen": 932299
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2653719,
-        "upper_90_yen": 7164919,
-        "lower_10_yen": 1053824
+        "median_yen": 2699501,
+        "upper_90_yen": 7301230,
+        "lower_10_yen": 1069687
       }
     ]
   },
   "seo": {
     "seo_title": "日本駐車場開発(2353)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日本駐車場開発(2353)を1株(256円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日本駐車場開発(2353)を1株(258円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小256円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.29%、幾何成長率は10.6%",
-      "新NISAで月1万円の配当金を得るには13,334株（約3,413,504円）が必要"
+      "最小258円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.29%、幾何成長率は10.91%",
+      "新NISAで月1万円の配当金を得るには13,334株（約3,440,172円）が必要"
     ],
-    "accumulation_strategy_analysis": "日本駐車場開発は単元未満株（S株・かぶミニ等）を利用することで1株（約256円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,653,719円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり9.0円（利回り3.52%）です。月次95%VaR（最大想定損失率）は-9.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日本駐車場開発は単元未満株（S株・かぶミニ等）を利用することで1株（約258円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,699,501円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり9.0円（利回り3.49%）です。月次95%VaR（最大想定損失率）は-9.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日本駐車場開発は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約256円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約258円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、13,334株（元本目安：約3,413,504円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、13,334株（元本目安：約3,440,172円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 256.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 258.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8194",
     "name": "ライフコーポレーション",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2736.0,
-    "min_s_kabu_yen": 2736,
-    "unit_lot_yen": 273600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2727.0,
+    "min_s_kabu_yen": 2727,
+    "unit_lot_yen": 272700,
     "dps_yen": 68.0,
     "dividend_yield_pct": 2.49,
-    "raw_annual_return_pct": 12.2,
-    "capped_annual_return_pct": 12.2,
-    "geometric_growth_pct": 8.91,
+    "raw_annual_return_pct": 12.13,
+    "capped_annual_return_pct": 12.13,
+    "geometric_growth_pct": 8.84,
     "annual_volatility_pct": 25.66,
     "max_drawdown_pct": -35.86,
-    "monthly_var_95_pct": -10.55,
+    "monthly_var_95_pct": -10.54,
     "sharpe_ratio": 0.4,
-    "quant_score": 54.3,
+    "quant_score": 54.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 177,
-        "nisa_required_capital_yen": 484272,
+        "nisa_required_capital_yen": 482679,
         "specific_required_shares": 222,
-        "specific_required_capital_yen": 607392
+        "specific_required_capital_yen": 605394
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 883,
-        "nisa_required_capital_yen": 2415888,
+        "nisa_required_capital_yen": 2407941,
         "specific_required_shares": 1108,
-        "specific_required_capital_yen": 3031488
+        "specific_required_capital_yen": 3021516
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 4829040,
+        "nisa_required_capital_yen": 4813155,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 6060240
+        "specific_required_capital_yen": 6040305
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5295,
-        "nisa_required_capital_yen": 14487120,
+        "nisa_required_capital_yen": 14439465,
         "specific_required_shares": 6644,
-        "specific_required_capital_yen": 18177984
+        "specific_required_capital_yen": 18118188
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8824,
-        "nisa_required_capital_yen": 24142464,
+        "nisa_required_capital_yen": 24063048,
         "specific_required_shares": 11074,
-        "specific_required_capital_yen": 30298464
+        "specific_required_capital_yen": 30198798
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127707,
-        "upper_90_yen": 161727,
-        "lower_10_yen": 101347
+        "median_yen": 127666,
+        "upper_90_yen": 161675,
+        "lower_10_yen": 101315
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270823,
-        "upper_90_yen": 377064,
-        "lower_10_yen": 196605
+        "median_yen": 270653,
+        "upper_90_yen": 376817,
+        "lower_10_yen": 196487
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 431209,
-        "upper_90_yen": 648163,
-        "lower_10_yen": 291575
+        "median_yen": 430801,
+        "upper_90_yen": 647517,
+        "lower_10_yen": 291316
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 610947,
-        "upper_90_yen": 982143,
-        "lower_10_yen": 388366
+        "median_yen": 610169,
+        "upper_90_yen": 980811,
+        "lower_10_yen": 387907
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 812374,
-        "upper_90_yen": 1388385,
-        "lower_10_yen": 488288
+        "median_yen": 811064,
+        "upper_90_yen": 1385986,
+        "lower_10_yen": 487564
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1038105,
-        "upper_90_yen": 1878274,
-        "lower_10_yen": 592343
+        "median_yen": 1036068,
+        "upper_90_yen": 1874303,
+        "lower_10_yen": 591282
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1291075,
-        "upper_90_yen": 2465279,
-        "lower_10_yen": 701398
+        "median_yen": 1288077,
+        "upper_90_yen": 2459087,
+        "lower_10_yen": 699921
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1574569,
-        "upper_90_yen": 3165181,
-        "lower_10_yen": 816261
+        "median_yen": 1570330,
+        "upper_90_yen": 3155936,
+        "lower_10_yen": 814279
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1892270,
-        "upper_90_yen": 3996369,
-        "lower_10_yen": 937726
+        "median_yen": 1886457,
+        "upper_90_yen": 3983019,
+        "lower_10_yen": 935140
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2248308,
-        "upper_90_yen": 4980211,
-        "lower_10_yen": 1066601
+        "median_yen": 2240523,
+        "upper_90_yen": 4961435,
+        "lower_10_yen": 1063299
       }
     ]
   },
   "seo": {
     "seo_title": "ライフコーポレーション(8194)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ライフコーポレーション(8194)を1株(2,736円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ライフコーポレーション(8194)を1株(2,727円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,736円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.66%、幾何成長率は8.91%",
-      "新NISAで月1万円の配当金を得るには1,765株（約4,829,040円）が必要"
+      "最小2,727円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.66%、幾何成長率は8.84%",
+      "新NISAで月1万円の配当金を得るには1,765株（約4,813,155円）が必要"
     ],
-    "accumulation_strategy_analysis": "ライフコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約2,736円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,248,308円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.0円（利回り2.49%）です。月次95%VaR（最大想定損失率）は-10.55%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ライフコーポレーションは単元未満株（S株・かぶミニ等）を利用することで1株（約2,727円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,240,523円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.0円（利回り2.49%）です。月次95%VaR（最大想定損失率）は-10.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ライフコーポレーションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,736円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,727円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,765株（元本目安：約4,829,040円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,765株（元本目安：約4,813,155円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2736.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2727.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "6963",
     "name": "ローム",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3215.0,
-    "min_s_kabu_yen": 3215,
-    "unit_lot_yen": 321500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3169.0,
+    "min_s_kabu_yen": 3169,
+    "unit_lot_yen": 316900,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 1.56,
-    "raw_annual_return_pct": 5.74,
-    "capped_annual_return_pct": 5.74,
-    "geometric_growth_pct": -3.76,
+    "dividend_yield_pct": 1.58,
+    "raw_annual_return_pct": 5.51,
+    "capped_annual_return_pct": 5.51,
+    "geometric_growth_pct": -4.0,
     "annual_volatility_pct": 43.6,
     "max_drawdown_pct": -67.34,
     "monthly_var_95_pct": -19.54,
-    "sharpe_ratio": -0.07,
-    "quant_score": 17.0,
+    "sharpe_ratio": -0.08,
+    "quant_score": 17.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 771600,
+        "nisa_required_capital_yen": 760560,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 970930
+        "specific_required_capital_yen": 957038
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 3858000,
+        "nisa_required_capital_yen": 3802800,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 4841790
+        "specific_required_capital_yen": 4772514
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 7716000,
+        "nisa_required_capital_yen": 7605600,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 9683580
+        "specific_required_capital_yen": 9545028
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 23148000,
+        "nisa_required_capital_yen": 22816800,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 29050740
+        "specific_required_capital_yen": 28635084
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 38580000,
+        "nisa_required_capital_yen": 38028000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 48417900
+        "specific_required_capital_yen": 47725140
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118576,
-        "upper_90_yen": 176816,
-        "lower_10_yen": 80685
+        "median_yen": 118440,
+        "upper_90_yen": 176608,
+        "lower_10_yen": 80595
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 234564,
-        "upper_90_yen": 408620,
-        "lower_10_yen": 138970
+        "median_yen": 234049,
+        "upper_90_yen": 407662,
+        "lower_10_yen": 138688
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 348020,
-        "upper_90_yen": 684989,
-        "lower_10_yen": 185665
+        "median_yen": 346893,
+        "upper_90_yen": 682560,
+        "lower_10_yen": 185128
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 458999,
-        "upper_90_yen": 1002545,
-        "lower_10_yen": 224521
+        "median_yen": 457040,
+        "upper_90_yen": 997762,
+        "lower_10_yen": 223689
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 567555,
-        "upper_90_yen": 1359611,
-        "lower_10_yen": 257572
+        "median_yen": 564553,
+        "upper_90_yen": 1351434,
+        "lower_10_yen": 256419
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 673742,
-        "upper_90_yen": 1755240,
-        "lower_10_yen": 286106
+        "median_yen": 669495,
+        "upper_90_yen": 1742476,
+        "lower_10_yen": 284615
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 777610,
-        "upper_90_yen": 2188869,
-        "lower_10_yen": 311010
+        "median_yen": 771929,
+        "upper_90_yen": 2170172,
+        "lower_10_yen": 309172
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 879211,
-        "upper_90_yen": 2660162,
-        "lower_10_yen": 332932
+        "median_yen": 871913,
+        "upper_90_yen": 2634036,
+        "lower_10_yen": 330742
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 978594,
-        "upper_90_yen": 3168926,
-        "lower_10_yen": 352360
+        "median_yen": 969507,
+        "upper_90_yen": 3133722,
+        "lower_10_yen": 349817
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1075808,
-        "upper_90_yen": 3715061,
-        "lower_10_yen": 369676
+        "median_yen": 1064768,
+        "upper_90_yen": 3668976,
+        "lower_10_yen": 366783
       }
     ]
   },
   "seo": {
     "seo_title": "ローム(6963)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ローム(6963)を1株(3,215円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ローム(6963)を1株(3,169円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,215円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは43.6%、幾何成長率は-3.76%",
-      "新NISAで月1万円の配当金を得るには2,400株（約7,716,000円）が必要"
+      "最小3,169円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは43.6%、幾何成長率は-4.0%",
+      "新NISAで月1万円の配当金を得るには2,400株（約7,605,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "ロームは単元未満株（S株・かぶミニ等）を利用することで1株（約3,215円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,075,808円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り1.56%）です。月次95%VaR（最大想定損失率）は-19.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ロームは単元未満株（S株・かぶミニ等）を利用することで1株（約3,169円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,064,768円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り1.58%）です。月次95%VaR（最大想定損失率）は-19.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ロームは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,215円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,169円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約7,716,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約7,605,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3215.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3169.0
   }
 }

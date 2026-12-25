@@ -3,152 +3,152 @@
     "code": "7267",
     "name": "本田技研工業",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1874.5,
-    "min_s_kabu_yen": 1875,
-    "unit_lot_yen": 187450,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1870.0,
+    "min_s_kabu_yen": 1870,
+    "unit_lot_yen": 187000,
     "dps_yen": 70.0,
-    "dividend_yield_pct": 3.73,
-    "raw_annual_return_pct": 15.54,
-    "capped_annual_return_pct": 15.54,
-    "geometric_growth_pct": 10.66,
+    "dividend_yield_pct": 3.74,
+    "raw_annual_return_pct": 15.45,
+    "capped_annual_return_pct": 15.45,
+    "geometric_growth_pct": 10.57,
     "annual_volatility_pct": 31.24,
     "max_drawdown_pct": -34.18,
     "monthly_var_95_pct": -11.15,
     "sharpe_ratio": 0.43,
-    "quant_score": 59.3,
+    "quant_score": 59.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 172,
-        "nisa_required_capital_yen": 322414,
+        "nisa_required_capital_yen": 321640,
         "specific_required_shares": 216,
-        "specific_required_capital_yen": 404892
+        "specific_required_capital_yen": 403920
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 858,
-        "nisa_required_capital_yen": 1608321,
+        "nisa_required_capital_yen": 1604460,
         "specific_required_shares": 1076,
-        "specific_required_capital_yen": 2016962
+        "specific_required_capital_yen": 2012120
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 3214768,
+        "nisa_required_capital_yen": 3207050,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 4033924
+        "specific_required_capital_yen": 4024240
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5143,
-        "nisa_required_capital_yen": 9640554,
+        "nisa_required_capital_yen": 9617410,
         "specific_required_shares": 6454,
-        "specific_required_capital_yen": 12098023
+        "specific_required_capital_yen": 12068980
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 16068214,
+        "nisa_required_capital_yen": 16029640,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 20163996
+        "specific_required_capital_yen": 20115590
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129842,
-        "upper_90_yen": 173332,
-        "lower_10_yen": 97983
+        "median_yen": 129782,
+        "upper_90_yen": 173249,
+        "lower_10_yen": 97940
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279785,
-        "upper_90_yen": 420043,
-        "lower_10_yen": 189313
+        "median_yen": 279530,
+        "upper_90_yen": 419638,
+        "lower_10_yen": 189152
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 452941,
-        "upper_90_yen": 748253,
-        "lower_10_yen": 280785
+        "median_yen": 452318,
+        "upper_90_yen": 747148,
+        "lower_10_yen": 280430
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 652903,
-        "upper_90_yen": 1173541,
-        "lower_10_yen": 374893
+        "median_yen": 651688,
+        "upper_90_yen": 1171176,
+        "lower_10_yen": 374259
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 883823,
-        "upper_90_yen": 1716167,
-        "lower_10_yen": 473235
+        "median_yen": 881732,
+        "upper_90_yen": 1711743,
+        "lower_10_yen": 472228
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1150492,
-        "upper_90_yen": 2401270,
-        "lower_10_yen": 577095
+        "median_yen": 1147169,
+        "upper_90_yen": 2393679,
+        "lower_10_yen": 575608
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1458445,
-        "upper_90_yen": 3259584,
-        "lower_10_yen": 687641
+        "median_yen": 1453442,
+        "upper_90_yen": 3247313,
+        "lower_10_yen": 685551
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1814074,
-        "upper_90_yen": 4328446,
-        "lower_10_yen": 806016
+        "median_yen": 1806836,
+        "upper_90_yen": 4309462,
+        "lower_10_yen": 803182
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2224758,
-        "upper_90_yen": 5653060,
-        "lower_10_yen": 933395
+        "median_yen": 2214600,
+        "upper_90_yen": 5624659,
+        "lower_10_yen": 929654
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2699022,
-        "upper_90_yen": 7288031,
-        "lower_10_yen": 1071014
+        "median_yen": 2685097,
+        "upper_90_yen": 7246654,
+        "lower_10_yen": 1066181
       }
     ]
   },
   "seo": {
     "seo_title": "本田技研工業(7267)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "本田技研工業(7267)を1株(1,875円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "本田技研工業(7267)を1株(1,870円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,875円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.24%、幾何成長率は10.66%",
-      "新NISAで月1万円の配当金を得るには1,715株（約3,214,768円）が必要"
+      "最小1,870円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.24%、幾何成長率は10.57%",
+      "新NISAで月1万円の配当金を得るには1,715株（約3,207,050円）が必要"
     ],
-    "accumulation_strategy_analysis": "本田技研工業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,875円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,699,022円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り3.73%）です。月次95%VaR（最大想定損失率）は-11.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "本田技研工業は単元未満株（S株・かぶミニ等）を利用することで1株（約1,870円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,685,097円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり70.0円（利回り3.74%）です。月次95%VaR（最大想定損失率）は-11.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "本田技研工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,875円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,870円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約3,214,768円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,715株（元本目安：約3,207,050円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1874.5
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1870.0
   }
 }

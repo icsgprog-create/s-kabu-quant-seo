@@ -3,20 +3,20 @@
     "code": "7475",
     "name": "アルビス",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 3750.0,
     "min_s_kabu_yen": 3750,
     "unit_lot_yen": 375000,
     "dps_yen": 35.0,
     "dividend_yield_pct": 0.93,
-    "raw_annual_return_pct": 13.7,
-    "capped_annual_return_pct": 13.7,
-    "geometric_growth_pct": 11.56,
-    "annual_volatility_pct": 20.7,
+    "raw_annual_return_pct": 13.36,
+    "capped_annual_return_pct": 13.36,
+    "geometric_growth_pct": 11.22,
+    "annual_volatility_pct": 20.69,
     "max_drawdown_pct": -26.64,
     "monthly_var_95_pct": -4.81,
-    "sharpe_ratio": 0.56,
-    "quant_score": 50.6,
+    "sharpe_ratio": 0.54,
+    "quant_score": 50.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128482,
-        "upper_90_yen": 155417,
-        "lower_10_yen": 106561
+        "median_yen": 128247,
+        "upper_90_yen": 155105,
+        "lower_10_yen": 106383
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274058,
-        "upper_90_yen": 357817,
-        "lower_10_yen": 211365
+        "median_yen": 273073,
+        "upper_90_yen": 356418,
+        "lower_10_yen": 210672
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 439000,
-        "upper_90_yen": 609721,
-        "lower_10_yen": 319429
+        "median_yen": 436621,
+        "upper_90_yen": 606122,
+        "lower_10_yen": 317852
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 625885,
-        "upper_90_yen": 917790,
-        "lower_10_yen": 432846
+        "median_yen": 621312,
+        "upper_90_yen": 910475,
+        "lower_10_yen": 429974
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 837633,
-        "upper_90_yen": 1290701,
-        "lower_10_yen": 553120
+        "median_yen": 829878,
+        "upper_90_yen": 1277650,
+        "lower_10_yen": 548485
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1077551,
-        "upper_90_yen": 1738962,
-        "lower_10_yen": 681563
+        "median_yen": 1065407,
+        "upper_90_yen": 1717537,
+        "lower_10_yen": 674627
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1349386,
-        "upper_90_yen": 2275038,
-        "lower_10_yen": 819437
+        "median_yen": 1331384,
+        "upper_90_yen": 2241833,
+        "lower_10_yen": 809588
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1657386,
-        "upper_90_yen": 2913574,
-        "lower_10_yen": 968030
+        "median_yen": 1631745,
+        "upper_90_yen": 2864248,
+        "lower_10_yen": 954562
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2006361,
-        "upper_90_yen": 3671711,
-        "lower_10_yen": 1128693
+        "median_yen": 1970935,
+        "upper_90_yen": 3600769,
+        "lower_10_yen": 1110796
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2401762,
-        "upper_90_yen": 4569452,
-        "lower_10_yen": 1302870
+        "median_yen": 2353973,
+        "upper_90_yen": 4469996,
+        "lower_10_yen": 1279614
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "アルビス(7475)を1株(3,750円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,750円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.7%、幾何成長率は11.56%",
+      "過去5年の年率ボラティリティは20.69%、幾何成長率は11.22%",
       "新NISAで月1万円の配当金を得るには3,429株（約12,858,750円）が必要"
     ],
-    "accumulation_strategy_analysis": "アルビスは単元未満株（S株・かぶミニ等）を利用することで1株（約3,750円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,401,762円となっています。",
+    "accumulation_strategy_analysis": "アルビスは単元未満株（S株・かぶミニ等）を利用することで1株（約3,750円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,353,973円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり35.0円（利回り0.93%）です。月次95%VaR（最大想定損失率）は-4.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 3750.0
   }
 }

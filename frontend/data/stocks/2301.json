@@ -3,20 +3,20 @@
     "code": "2301",
     "name": "学情",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1614.0,
     "min_s_kabu_yen": 1614,
     "unit_lot_yen": 161400,
     "dps_yen": 75.0,
     "dividend_yield_pct": 4.65,
-    "raw_annual_return_pct": 11.72,
-    "capped_annual_return_pct": 11.72,
-    "geometric_growth_pct": 7.13,
-    "annual_volatility_pct": 30.29,
+    "raw_annual_return_pct": 12.43,
+    "capped_annual_return_pct": 12.43,
+    "geometric_growth_pct": 7.85,
+    "annual_volatility_pct": 30.25,
     "max_drawdown_pct": -32.8,
     "monthly_var_95_pct": -11.92,
-    "sharpe_ratio": 0.36,
-    "quant_score": 65.8,
+    "sharpe_ratio": 0.38,
+    "quant_score": 66.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127976,
-        "upper_90_yen": 169228,
-        "lower_10_yen": 97455
+        "median_yen": 128490,
+        "upper_90_yen": 169868,
+        "lower_10_yen": 97867
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 271945,
-        "upper_90_yen": 402467,
-        "lower_10_yen": 186504
+        "median_yen": 274089,
+        "upper_90_yen": 405608,
+        "lower_10_yen": 187976
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 433904,
-        "upper_90_yen": 703466,
-        "lower_10_yen": 273757
+        "median_yen": 439074,
+        "upper_90_yen": 711984,
+        "lower_10_yen": 276931
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 616102,
-        "upper_90_yen": 1082101,
-        "lower_10_yen": 361507
+        "median_yen": 626029,
+        "upper_90_yen": 1100125,
+        "lower_10_yen": 367060
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 821068,
-        "upper_90_yen": 1551306,
-        "lower_10_yen": 451105
+        "median_yen": 837877,
+        "upper_90_yen": 1584543,
+        "lower_10_yen": 459770
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1051646,
-        "upper_90_yen": 2126847,
-        "lower_10_yen": 543533
+        "median_yen": 1077934,
+        "upper_90_yen": 2182995,
+        "lower_10_yen": 556118
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1311038,
-        "upper_90_yen": 2827536,
-        "lower_10_yen": 639605
+        "median_yen": 1349955,
+        "upper_90_yen": 2916797,
+        "lower_10_yen": 657004
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1602844,
-        "upper_90_yen": 3675617,
-        "lower_10_yen": 740051
+        "median_yen": 1658197,
+        "upper_90_yen": 3811328,
+        "lower_10_yen": 763264
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1931115,
-        "upper_90_yen": 4697271,
-        "lower_10_yen": 845567
+        "median_yen": 2007483,
+        "upper_90_yen": 4896680,
+        "lower_10_yen": 875711
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2300407,
-        "upper_90_yen": 5923232,
-        "lower_10_yen": 956844
+        "median_yen": 2403277,
+        "upper_90_yen": 6208438,
+        "lower_10_yen": 995172
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "学情(2301)を1株(1,614円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,614円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.29%、幾何成長率は7.13%",
+      "過去5年の年率ボラティリティは30.25%、幾何成長率は7.85%",
       "新NISAで月1万円の配当金を得るには1,600株（約2,582,400円）が必要"
     ],
-    "accumulation_strategy_analysis": "学情は単元未満株（S株・かぶミニ等）を利用することで1株（約1,614円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,300,407円となっています。",
+    "accumulation_strategy_analysis": "学情は単元未満株（S株・かぶミニ等）を利用することで1株（約1,614円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,403,277円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り4.65%）です。月次95%VaR（最大想定損失率）は-11.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1614.0
   }
 }

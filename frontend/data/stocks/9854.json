@@ -3,20 +3,20 @@
     "code": "9854",
     "name": "愛眼",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 272.0,
     "min_s_kabu_yen": 272,
     "unit_lot_yen": 27200,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 8.74,
-    "capped_annual_return_pct": 8.74,
-    "geometric_growth_pct": 4.01,
+    "raw_annual_return_pct": 8.86,
+    "capped_annual_return_pct": 8.86,
+    "geometric_growth_pct": 4.13,
     "annual_volatility_pct": 30.75,
     "max_drawdown_pct": -35.71,
     "monthly_var_95_pct": -8.75,
     "sharpe_ratio": 0.1,
-    "quant_score": 21.7,
+    "quant_score": 21.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122646,
-        "upper_90_yen": 162570,
-        "lower_10_yen": 93196
+        "median_yen": 122723,
+        "upper_90_yen": 162674,
+        "lower_10_yen": 93253
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250316,
-        "upper_90_yen": 370698,
-        "lower_10_yen": 171677
+        "median_yen": 250619,
+        "upper_90_yen": 371171,
+        "lower_10_yen": 171874
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 383215,
-        "upper_90_yen": 619802,
-        "lower_10_yen": 242671
+        "median_yen": 383908,
+        "upper_90_yen": 621001,
+        "lower_10_yen": 243076
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 521558,
-        "upper_90_yen": 910282,
-        "lower_10_yen": 308617
+        "median_yen": 522815,
+        "upper_90_yen": 912660,
+        "lower_10_yen": 309293
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 665568,
-        "upper_90_yen": 1243876,
-        "lower_10_yen": 370829
+        "median_yen": 667578,
+        "upper_90_yen": 1247991,
+        "lower_10_yen": 371831
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 815477,
-        "upper_90_yen": 1623032,
-        "lower_10_yen": 430134
+        "median_yen": 818444,
+        "upper_90_yen": 1629557,
+        "lower_10_yen": 431516
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 971526,
-        "upper_90_yen": 2050689,
-        "lower_10_yen": 487103
+        "median_yen": 975670,
+        "upper_90_yen": 2060426,
+        "lower_10_yen": 488917
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1133967,
-        "upper_90_yen": 2530197,
-        "lower_10_yen": 542156
+        "median_yen": 1139524,
+        "upper_90_yen": 2544088,
+        "lower_10_yen": 544451
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1303062,
-        "upper_90_yen": 3065276,
-        "lower_10_yen": 595613
+        "median_yen": 1310285,
+        "upper_90_yen": 3084421,
+        "lower_10_yen": 598437
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1479083,
-        "upper_90_yen": 3660004,
-        "lower_10_yen": 647727
+        "median_yen": 1488246,
+        "upper_90_yen": 3685677,
+        "lower_10_yen": 651127
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "愛眼(9854)を1株(272円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小272円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.75%、幾何成長率は4.01%",
+      "過去5年の年率ボラティリティは30.75%、幾何成長率は4.13%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "愛眼は単元未満株（S株・かぶミニ等）を利用することで1株（約272円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,479,083円となっています。",
+    "accumulation_strategy_analysis": "愛眼は単元未満株（S株・かぶミニ等）を利用することで1株（約272円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,488,246円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-8.75%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 272.0
   }
 }

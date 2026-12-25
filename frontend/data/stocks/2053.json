@@ -3,152 +3,153 @@
     "code": "2053",
     "name": "中部飼料",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1980.0,
-    "min_s_kabu_yen": 1980,
-    "unit_lot_yen": 198000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1987.0,
+    "min_s_kabu_yen": 1987,
+    "unit_lot_yen": 198700,
     "dps_yen": 73.0,
-    "dividend_yield_pct": 3.69,
-    "raw_annual_return_pct": 17.96,
-    "capped_annual_return_pct": 17.96,
-    "geometric_growth_pct": 15.14,
+    "dividend_yield_pct": 3.67,
+    "raw_annual_return_pct": 18.16,
+    "capped_annual_return_pct": 18.16,
+    "geometric_growth_pct": 15.34,
     "annual_volatility_pct": 23.74,
     "max_drawdown_pct": -22.76,
     "monthly_var_95_pct": -6.31,
-    "sharpe_ratio": 0.75,
-    "quant_score": 74.5,
+    "sharpe_ratio": 0.76,
+    "quant_score": 74.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 165,
-        "nisa_required_capital_yen": 326700,
+        "nisa_required_capital_yen": 327855,
         "specific_required_shares": 207,
-        "specific_required_capital_yen": 409860
+        "specific_required_capital_yen": 411309
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 822,
-        "nisa_required_capital_yen": 1627560,
+        "nisa_required_capital_yen": 1633314,
         "specific_required_shares": 1032,
-        "specific_required_capital_yen": 2043360
+        "specific_required_capital_yen": 2050584
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1644,
-        "nisa_required_capital_yen": 3255120,
+        "nisa_required_capital_yen": 3266628,
         "specific_required_shares": 2063,
-        "specific_required_capital_yen": 4084740
+        "specific_required_capital_yen": 4099181
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4932,
-        "nisa_required_capital_yen": 9765360,
+        "nisa_required_capital_yen": 9799884,
         "specific_required_shares": 6189,
-        "specific_required_capital_yen": 12254220
+        "specific_required_capital_yen": 12297543
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8220,
-        "nisa_required_capital_yen": 16275600,
+        "nisa_required_capital_yen": 16333140,
         "specific_required_shares": 10315,
-        "specific_required_capital_yen": 20423700
+        "specific_required_capital_yen": 20495905
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133079,
-        "upper_90_yen": 165776,
-        "lower_10_yen": 107285
+        "median_yen": 133215,
+        "upper_90_yen": 165949,
+        "lower_10_yen": 107393
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 293727,
-        "upper_90_yen": 400380,
-        "lower_10_yen": 217430
+        "median_yen": 294324,
+        "upper_90_yen": 401222,
+        "lower_10_yen": 217854
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 487657,
-        "upper_90_yen": 715729,
-        "lower_10_yen": 336781
+        "median_yen": 489167,
+        "upper_90_yen": 718050,
+        "lower_10_yen": 337770
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 721763,
-        "upper_90_yen": 1131221,
-        "lower_10_yen": 468757
+        "median_yen": 724807,
+        "upper_90_yen": 1136253,
+        "lower_10_yen": 470615
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1004369,
-        "upper_90_yen": 1672268,
-        "lower_10_yen": 616433
+        "median_yen": 1009788,
+        "upper_90_yen": 1681827,
+        "lower_10_yen": 619538
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1345521,
-        "upper_90_yen": 2371207,
-        "lower_10_yen": 783007
+        "median_yen": 1354441,
+        "upper_90_yen": 2387907,
+        "lower_10_yen": 787828
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1757349,
-        "upper_90_yen": 3268818,
-        "lower_10_yen": 972011
+        "median_yen": 1771259,
+        "upper_90_yen": 3296351,
+        "lower_10_yen": 979131
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2254495,
-        "upper_90_yen": 4416314,
-        "lower_10_yen": 1187451
+        "median_yen": 2275354,
+        "upper_90_yen": 4459825,
+        "lower_10_yen": 1197594
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2854635,
-        "upper_90_yen": 5877860,
-        "lower_10_yen": 1433935
+        "median_yen": 2885000,
+        "upper_90_yen": 5944439,
+        "lower_10_yen": 1447997
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3579103,
-        "upper_90_yen": 7733726,
-        "lower_10_yen": 1716801
+        "median_yen": 3622299,
+        "upper_90_yen": 7833055,
+        "lower_10_yen": 1735890
       }
     ]
   },
   "seo": {
-    "seo_title": "中部飼料(2053)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中部飼料(2053)を1株(1,980円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "2053",
+    "seo_title": "中部飼料(2053)の成長率15.34%・配当3.67%と新NISA長期積立",
+    "meta_description": "中部飼料(2053)の単元未満株および長期積立シミュレーション。幾何平均成長率15.34%、配当利回り3.67%、10年積立中央値約362万円を解説。",
     "summary_points": [
-      "最小1,980円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは23.74%、幾何成長率は15.14%",
-      "新NISAで月1万円の配当金を得るには1,644株（約3,255,120円）が必要"
+      "幾何平均成長率15.34%の高成長実績",
+      "1株1,987円から単元未満株として投資可能",
+      "10年積立シミュレーション資産中央値は3,622,299円"
     ],
-    "accumulation_strategy_analysis": "中部飼料は単元未満株（S株・かぶミニ等）を利用することで1株（約1,980円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,579,103円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり73.0円（利回り3.69%）です。月次95%VaR（最大想定損失率）は-6.31%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中部飼料(2053)は最低投資額1,987円から1株購入が可能です。幾何平均成長率は15.34%と高く、長期的な株価上昇トレンドが確認できます。月1万円を10年積み立てた場合、投資元本約326.7万円に対して約1,644株を取得し、資産中央値は3,622,299円に達します。配合飼料の大手として食糧インフラの一角を担い、堅実な事業運営が評価されています。",
+    "dividend_and_risk_commentary": "配当利回りは3.67%、1株配当は73.0円となっています。年率ボラティリティは23.74%、月次VaR(95%)は-6.31%とバランスの取れた数値です。配合飼料価格は穀物相場や為替の影響を受けやすいため、原料コスト変動に伴う業績サイクルを理解した積立継続が重要です。",
     "faqs": [
       {
-        "question": "中部飼料は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,980円から購入可能です。"
+        "question": "中部飼料の過去の幾何平均成長率は？",
+        "answer": "幾何平均成長率は約15.34%と算出されています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,644株（元本目安：約3,255,120円）が必要です。"
+        "question": "1株から購入する場合の最低金額は？",
+        "answer": "1株あたり1,987円前後から購入可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1980.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1987.0
   }
 }

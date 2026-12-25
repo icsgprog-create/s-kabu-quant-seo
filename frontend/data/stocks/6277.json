@@ -3,20 +3,20 @@
     "code": "6277",
     "name": "ホソカワミクロン",
     "sector": "機械",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 5900.0,
     "min_s_kabu_yen": 5900,
     "unit_lot_yen": 590000,
     "dps_yen": 140.0,
     "dividend_yield_pct": 2.37,
-    "raw_annual_return_pct": 14.27,
-    "capped_annual_return_pct": 14.27,
-    "geometric_growth_pct": 9.02,
-    "annual_volatility_pct": 32.42,
+    "raw_annual_return_pct": 14.52,
+    "capped_annual_return_pct": 14.52,
+    "geometric_growth_pct": 9.26,
+    "annual_volatility_pct": 32.41,
     "max_drawdown_pct": -32.22,
     "monthly_var_95_pct": -12.05,
-    "sharpe_ratio": 0.32,
-    "quant_score": 44.6,
+    "sharpe_ratio": 0.33,
+    "quant_score": 44.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127705,
-        "upper_90_yen": 172239,
-        "lower_10_yen": 95443
+        "median_yen": 127879,
+        "upper_90_yen": 172476,
+        "lower_10_yen": 95571
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270817,
-        "upper_90_yen": 412076,
-        "lower_10_yen": 181039
+        "median_yen": 271540,
+        "upper_90_yen": 413222,
+        "lower_10_yen": 181500
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 431194,
-        "upper_90_yen": 723378,
-        "lower_10_yen": 263779
+        "median_yen": 432931,
+        "upper_90_yen": 726467,
+        "lower_10_yen": 264769
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 610919,
-        "upper_90_yen": 1116537,
-        "lower_10_yen": 346020
+        "median_yen": 614239,
+        "upper_90_yen": 1123049,
+        "lower_10_yen": 347743
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 812327,
-        "upper_90_yen": 1605171,
-        "lower_10_yen": 429103
+        "median_yen": 817922,
+        "upper_90_yen": 1617147,
+        "lower_10_yen": 431774
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1038032,
-        "upper_90_yen": 2205876,
-        "lower_10_yen": 513963
+        "median_yen": 1046743,
+        "upper_90_yen": 2226060,
+        "lower_10_yen": 517817
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1290967,
-        "upper_90_yen": 2938438,
-        "lower_10_yen": 601342
+        "median_yen": 1303803,
+        "upper_90_yen": 2970458,
+        "lower_10_yen": 606635
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1574417,
-        "upper_90_yen": 3826236,
-        "lower_10_yen": 691883
+        "median_yen": 1592587,
+        "upper_90_yen": 3874817,
+        "lower_10_yen": 698894
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1892062,
-        "upper_90_yen": 4896757,
-        "lower_10_yen": 786174
+        "median_yen": 1917010,
+        "upper_90_yen": 4967990,
+        "lower_10_yen": 795214
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2248028,
-        "upper_90_yen": 6182230,
-        "lower_10_yen": 884783
+        "median_yen": 2281471,
+        "upper_90_yen": 6283893,
+        "lower_10_yen": 896195
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ホソカワミクロン(6277)を1株(5,900円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小5,900円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは32.42%、幾何成長率は9.02%",
+      "過去5年の年率ボラティリティは32.41%、幾何成長率は9.26%",
       "新NISAで月1万円の配当金を得るには858株（約5,062,200円）が必要"
     ],
-    "accumulation_strategy_analysis": "ホソカワミクロンは単元未満株（S株・かぶミニ等）を利用することで1株（約5,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,248,028円となっています。",
+    "accumulation_strategy_analysis": "ホソカワミクロンは単元未満株（S株・かぶミニ等）を利用することで1株（約5,900円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,281,471円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり140.0円（利回り2.37%）です。月次95%VaR（最大想定損失率）は-12.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 5900.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "7782",
     "name": "シンシア",
     "sector": "精密機器",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 544.0,
     "min_s_kabu_yen": 544,
     "unit_lot_yen": 54400,
     "dps_yen": 17.0,
     "dividend_yield_pct": 3.12,
-    "raw_annual_return_pct": 0.72,
-    "capped_annual_return_pct": 0.72,
-    "geometric_growth_pct": -5.09,
+    "raw_annual_return_pct": 0.65,
+    "capped_annual_return_pct": 0.65,
+    "geometric_growth_pct": -5.16,
     "annual_volatility_pct": 34.08,
     "max_drawdown_pct": -48.26,
-    "monthly_var_95_pct": -11.49,
+    "monthly_var_95_pct": -11.45,
     "sharpe_ratio": -0.09,
     "quant_score": 38.7,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118731,
-        "upper_90_yen": 162070,
-        "lower_10_yen": 87758
+        "median_yen": 118687,
+        "upper_90_yen": 162007,
+        "lower_10_yen": 87728
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 235152,
-        "upper_90_yen": 362026,
-        "lower_10_yen": 155719
+        "median_yen": 234986,
+        "upper_90_yen": 361750,
+        "lower_10_yen": 155618
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 349307,
-        "upper_90_yen": 590925,
-        "lower_10_yen": 212738
+        "median_yen": 348943,
+        "upper_90_yen": 590249,
+        "lower_10_yen": 212540
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 461240,
-        "upper_90_yen": 845481,
-        "lower_10_yen": 262013
+        "median_yen": 460606,
+        "upper_90_yen": 844188,
+        "lower_10_yen": 261696
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 570995,
-        "upper_90_yen": 1123812,
-        "lower_10_yen": 305330
+        "median_yen": 570022,
+        "upper_90_yen": 1121655,
+        "lower_10_yen": 304880
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 678613,
-        "upper_90_yen": 1424656,
-        "lower_10_yen": 343855
+        "median_yen": 677235,
+        "upper_90_yen": 1421360,
+        "lower_10_yen": 343261
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 784138,
-        "upper_90_yen": 1747088,
-        "lower_10_yen": 378412
+        "median_yen": 782290,
+        "upper_90_yen": 1742352,
+        "lower_10_yen": 377664
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 887608,
-        "upper_90_yen": 2090388,
-        "lower_10_yen": 409614
+        "median_yen": 885230,
+        "upper_90_yen": 2083885,
+        "lower_10_yen": 408707
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 989065,
-        "upper_90_yen": 2453972,
-        "lower_10_yen": 437939
+        "median_yen": 986098,
+        "upper_90_yen": 2445352,
+        "lower_10_yen": 436867
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1088548,
-        "upper_90_yen": 2837349,
-        "lower_10_yen": 463764
+        "median_yen": 1084935,
+        "upper_90_yen": 2826236,
+        "lower_10_yen": 462526
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "シンシア(7782)を1株(544円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小544円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは34.08%、幾何成長率は-5.09%",
+      "過去5年の年率ボラティリティは34.08%、幾何成長率は-5.16%",
       "新NISAで月1万円の配当金を得るには7,059株（約3,840,096円）が必要"
     ],
-    "accumulation_strategy_analysis": "シンシアは単元未満株（S株・かぶミニ等）を利用することで1株（約544円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,088,548円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り3.12%）です。月次95%VaR（最大想定損失率）は-11.49%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "シンシアは単元未満株（S株・かぶミニ等）を利用することで1株（約544円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,084,935円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり17.0円（利回り3.12%）です。月次95%VaR（最大想定損失率）は-11.45%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "シンシアは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 544.0
   }
 }

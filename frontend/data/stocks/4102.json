@@ -3,15 +3,15 @@
     "code": "4102",
     "name": "丸尾カルシウム",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1473.0,
-    "min_s_kabu_yen": 1473,
-    "unit_lot_yen": 147300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1470.0,
+    "min_s_kabu_yen": 1470,
+    "unit_lot_yen": 147000,
     "dps_yen": 60.0,
-    "dividend_yield_pct": 4.07,
-    "raw_annual_return_pct": 5.34,
-    "capped_annual_return_pct": 5.34,
-    "geometric_growth_pct": 3.8,
+    "dividend_yield_pct": 4.08,
+    "raw_annual_return_pct": 5.32,
+    "capped_annual_return_pct": 5.32,
+    "geometric_growth_pct": 3.77,
     "annual_volatility_pct": 17.57,
     "max_drawdown_pct": -14.94,
     "monthly_var_95_pct": -4.36,
@@ -21,134 +21,135 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 200,
-        "nisa_required_capital_yen": 294600,
+        "nisa_required_capital_yen": 294000,
         "specific_required_shares": 251,
-        "specific_required_capital_yen": 369723
+        "specific_required_capital_yen": 368970
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 1473000,
+        "nisa_required_capital_yen": 1470000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 1848615
+        "specific_required_capital_yen": 1844850
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 2946000,
+        "nisa_required_capital_yen": 2940000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 3697230
+        "specific_required_capital_yen": 3689700
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 8838000,
+        "nisa_required_capital_yen": 8820000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 11091690
+        "specific_required_capital_yen": 11069100
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 10000,
-        "nisa_required_capital_yen": 14730000,
+        "nisa_required_capital_yen": 14700000,
         "specific_required_shares": 12550,
-        "specific_required_capital_yen": 18486150
+        "specific_required_capital_yen": 18448500
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125259,
-        "upper_90_yen": 147092,
-        "lower_10_yen": 106917
+        "median_yen": 125247,
+        "upper_90_yen": 147078,
+        "lower_10_yen": 106907
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 260775,
-        "upper_90_yen": 326266,
-        "lower_10_yen": 209484
+        "median_yen": 260728,
+        "upper_90_yen": 326206,
+        "lower_10_yen": 209447
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 407389,
-        "upper_90_yen": 536213,
-        "lower_10_yen": 311913
+        "median_yen": 407278,
+        "upper_90_yen": 536062,
+        "lower_10_yen": 311831
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 566009,
-        "upper_90_yen": 778576,
-        "lower_10_yen": 415756
+        "median_yen": 565802,
+        "upper_90_yen": 778279,
+        "lower_10_yen": 415611
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 737619,
-        "upper_90_yen": 1055926,
-        "lower_10_yen": 521964
+        "median_yen": 737279,
+        "upper_90_yen": 1055416,
+        "lower_10_yen": 521736
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 923282,
-        "upper_90_yen": 1371439,
-        "lower_10_yen": 631237
+        "median_yen": 922766,
+        "upper_90_yen": 1370633,
+        "lower_10_yen": 630905
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1124149,
-        "upper_90_yen": 1728803,
-        "lower_10_yen": 744159
+        "median_yen": 1123409,
+        "upper_90_yen": 1727600,
+        "lower_10_yen": 743700
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1341465,
-        "upper_90_yen": 2132195,
-        "lower_10_yen": 861248
+        "median_yen": 1340446,
+        "upper_90_yen": 2130477,
+        "lower_10_yen": 860637
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1576577,
-        "upper_90_yen": 2586303,
-        "lower_10_yen": 982991
+        "median_yen": 1575215,
+        "upper_90_yen": 2583927,
+        "lower_10_yen": 982202
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1830942,
-        "upper_90_yen": 3096345,
-        "lower_10_yen": 1109861
+        "median_yen": 1829167,
+        "upper_90_yen": 3093144,
+        "lower_10_yen": 1108864
       }
     ]
   },
   "seo": {
-    "seo_title": "丸尾カルシウム(4102)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "丸尾カルシウム(4102)を1株(1,473円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "4102",
+    "seo_title": "丸尾カルシウム(4102)の低ボラ4.08%配当・1株投資と新NISAデータ",
+    "meta_description": "丸尾カルシウム(4102)の単元未満株と長期積立シミュレーション。配当利回り4.08%、低ボラティリティ17.57%、月次VaR-4.36%の安定指標を解説。",
     "summary_points": [
-      "最小1,473円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.57%、幾何成長率は3.8%",
-      "新NISAで月1万円の配当金を得るには2,000株（約2,946,000円）が必要"
+      "1株1,470円と手頃な価格から始められる単元未満株",
+      "年率ボラティリティ17.57%、月次VaR-4.36%と低リスク設計",
+      "配当利回り4.08%、年間配当金60.0円"
     ],
-    "accumulation_strategy_analysis": "丸尾カルシウムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,473円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,830,942円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり60.0円（利回り4.07%）です。月次95%VaR（最大想定損失率）は-4.36%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "丸尾カルシウム(4102)は1株あたり1,470円と少額から投資が可能です。幾何平均成長率は3.77%と緩やかですが、年率ボラティリティ17.57%は対象銘柄群の中で最も低く、月次VaR(95%)も-4.36%に留まります。月1万円積立シミュレーションでは、10年元本294.0万円で約2,000株を買い増し、資産中央値は1,829,167円となります。値動きの穏やかさを重視する積立に適しています。",
+    "dividend_and_risk_commentary": "配当利回りは4.08%(年間60.0円)を確保しており、安定したインカムゲインが見込めます。炭酸カルシウム製造という基盤産業を支える特性上、業績の大幅な急拡大は見込みにくいものの、下値耐性の高さが客観的な数値から確認できます。",
     "faqs": [
       {
-        "question": "丸尾カルシウムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,473円から購入可能です。"
+        "question": "丸尾カルシウムのリスク指標の特徴は？",
+        "answer": "年率ボラティリティが17.57%、月次VaR(95%)が-4.36%と、全体的に変動リスクが低いのが特徴です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,000株（元本目安：約2,946,000円）が必要です。"
+        "question": "1株単位での購入に必要な資金は？",
+        "answer": "1株あたり1,470円前後から投資可能です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1473.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1470.0
   }
 }

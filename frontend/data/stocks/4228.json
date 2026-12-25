@@ -3,152 +3,152 @@
     "code": "4228",
     "name": "積水化成品工業",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 760.0,
-    "min_s_kabu_yen": 760,
-    "unit_lot_yen": 76000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 752.0,
+    "min_s_kabu_yen": 752,
+    "unit_lot_yen": 75200,
     "dps_yen": 23.0,
-    "dividend_yield_pct": 3.03,
-    "raw_annual_return_pct": 12.34,
-    "capped_annual_return_pct": 12.34,
-    "geometric_growth_pct": 7.32,
-    "annual_volatility_pct": 31.69,
+    "dividend_yield_pct": 3.06,
+    "raw_annual_return_pct": 12.13,
+    "capped_annual_return_pct": 12.13,
+    "geometric_growth_pct": 7.1,
+    "annual_volatility_pct": 31.7,
     "max_drawdown_pct": -42.38,
     "monthly_var_95_pct": -9.42,
     "sharpe_ratio": 0.29,
-    "quant_score": 49.9,
+    "quant_score": 50.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 396720,
+        "nisa_required_capital_yen": 392544,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 497800
+        "specific_required_capital_yen": 492560
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2609,
-        "nisa_required_capital_yen": 1982840,
+        "nisa_required_capital_yen": 1961968,
         "specific_required_shares": 3274,
-        "specific_required_capital_yen": 2488240
+        "specific_required_capital_yen": 2462048
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 3965680,
+        "nisa_required_capital_yen": 3923936,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 4976480
+        "specific_required_capital_yen": 4924096
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15653,
-        "nisa_required_capital_yen": 11896280,
+        "nisa_required_capital_yen": 11771056,
         "specific_required_shares": 19643,
-        "specific_required_capital_yen": 14928680
+        "specific_required_capital_yen": 14771536
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 26087,
-        "nisa_required_capital_yen": 19826120,
+        "nisa_required_capital_yen": 19617424,
         "specific_required_shares": 32738,
-        "specific_required_capital_yen": 24880880
+        "specific_required_capital_yen": 24618976
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126971,
-        "upper_90_yen": 170044,
-        "lower_10_yen": 95533
+        "median_yen": 126844,
+        "upper_90_yen": 169872,
+        "lower_10_yen": 95439
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 267776,
-        "upper_90_yen": 403257,
-        "lower_10_yen": 180737
+        "median_yen": 267254,
+        "upper_90_yen": 402439,
+        "lower_10_yen": 180400
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 423924,
-        "upper_90_yen": 701832,
-        "lower_10_yen": 262509
+        "median_yen": 422680,
+        "upper_90_yen": 699653,
+        "lower_10_yen": 261790
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 597086,
-        "upper_90_yen": 1073995,
-        "lower_10_yen": 343156
+        "median_yen": 594729,
+        "upper_90_yen": 1069454,
+        "lower_10_yen": 341913
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 789115,
-        "upper_90_yen": 1530657,
-        "lower_10_yen": 423967
+        "median_yen": 785180,
+        "upper_90_yen": 1522401,
+        "lower_10_yen": 422051
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1002069,
-        "upper_90_yen": 2085058,
-        "lower_10_yen": 505816
+        "median_yen": 995998,
+        "upper_90_yen": 2071300,
+        "lower_10_yen": 503071
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1238226,
-        "upper_90_yen": 2752841,
-        "lower_10_yen": 589375
+        "median_yen": 1229364,
+        "upper_90_yen": 2731266,
+        "lower_10_yen": 585633
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1500116,
-        "upper_90_yen": 3552295,
-        "lower_10_yen": 675205
+        "median_yen": 1487688,
+        "upper_90_yen": 3519936,
+        "lower_10_yen": 670284
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1790541,
-        "upper_90_yen": 4504679,
-        "lower_10_yen": 763804
+        "median_yen": 1773639,
+        "upper_90_yen": 4457777,
+        "lower_10_yen": 757506
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2112611,
-        "upper_90_yen": 5634624,
-        "lower_10_yen": 855637
+        "median_yen": 2090173,
+        "upper_90_yen": 5568460,
+        "lower_10_yen": 847748
       }
     ]
   },
   "seo": {
     "seo_title": "積水化成品工業(4228)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "積水化成品工業(4228)を1株(760円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "積水化成品工業(4228)を1株(752円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小760円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.69%、幾何成長率は7.32%",
-      "新NISAで月1万円の配当金を得るには5,218株（約3,965,680円）が必要"
+      "最小752円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは31.7%、幾何成長率は7.1%",
+      "新NISAで月1万円の配当金を得るには5,218株（約3,923,936円）が必要"
     ],
-    "accumulation_strategy_analysis": "積水化成品工業は単元未満株（S株・かぶミニ等）を利用することで1株（約760円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,112,611円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り3.03%）です。月次95%VaR（最大想定損失率）は-9.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "積水化成品工業は単元未満株（S株・かぶミニ等）を利用することで1株（約752円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,090,173円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り3.06%）です。月次95%VaR（最大想定損失率）は-9.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "積水化成品工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約760円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約752円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約3,965,680円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約3,923,936円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 760.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 752.0
   }
 }

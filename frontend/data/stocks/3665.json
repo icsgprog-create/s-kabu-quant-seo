@@ -3,152 +3,152 @@
     "code": "3665",
     "name": "エニグモ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 422.0,
-    "min_s_kabu_yen": 422,
-    "unit_lot_yen": 42200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 425.0,
+    "min_s_kabu_yen": 425,
+    "unit_lot_yen": 42500,
     "dps_yen": 30.0,
-    "dividend_yield_pct": 7.11,
-    "raw_annual_return_pct": -8.17,
-    "capped_annual_return_pct": -8.17,
-    "geometric_growth_pct": -15.15,
-    "annual_volatility_pct": 37.38,
+    "dividend_yield_pct": 7.06,
+    "raw_annual_return_pct": -7.5,
+    "capped_annual_return_pct": -7.5,
+    "geometric_growth_pct": -14.48,
+    "annual_volatility_pct": 37.36,
     "max_drawdown_pct": -64.14,
-    "monthly_var_95_pct": -17.1,
-    "sharpe_ratio": -0.24,
+    "monthly_var_95_pct": -17.09,
+    "sharpe_ratio": -0.23,
     "quant_score": 47.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 168800,
+        "nisa_required_capital_yen": 170000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 211844
+        "specific_required_capital_yen": 213350
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 844000,
+        "nisa_required_capital_yen": 850000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 1059220
+        "specific_required_capital_yen": 1066750
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 1688000,
+        "nisa_required_capital_yen": 1700000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 2118440
+        "specific_required_capital_yen": 2133500
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 5064000,
+        "nisa_required_capital_yen": 5100000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 6355320
+        "specific_required_capital_yen": 6400500
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 8440000,
+        "nisa_required_capital_yen": 8500000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 10591778
+        "specific_required_capital_yen": 10667075
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 114914,
-        "upper_90_yen": 161448,
-        "lower_10_yen": 82675
+        "median_yen": 115297,
+        "upper_90_yen": 161991,
+        "lower_10_yen": 82947
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 220944,
-        "upper_90_yen": 353193,
-        "lower_10_yen": 141492
+        "median_yen": 222345,
+        "upper_90_yen": 355545,
+        "lower_10_yen": 142338
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 318778,
-        "upper_90_yen": 562901,
-        "lower_10_yen": 187220
+        "median_yen": 321734,
+        "upper_90_yen": 568531,
+        "lower_10_yen": 188805
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 409050,
-        "upper_90_yen": 785070,
-        "lower_10_yen": 223949
+        "median_yen": 414012,
+        "upper_90_yen": 795565,
+        "lower_10_yen": 226362
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 492343,
-        "upper_90_yen": 1016100,
-        "lower_10_yen": 254010
+        "median_yen": 499689,
+        "upper_90_yen": 1033112,
+        "lower_10_yen": 257295
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 569198,
-        "upper_90_yen": 1253325,
-        "lower_10_yen": 278930
+        "median_yen": 579235,
+        "upper_90_yen": 1278538,
+        "lower_10_yen": 283100
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 640111,
-        "upper_90_yen": 1494654,
-        "lower_10_yen": 299783
+        "median_yen": 653091,
+        "upper_90_yen": 1529756,
+        "lower_10_yen": 304828
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 705543,
-        "upper_90_yen": 1738389,
-        "lower_10_yen": 317360
+        "median_yen": 721662,
+        "upper_90_yen": 1785051,
+        "lower_10_yen": 323258
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 765917,
-        "upper_90_yen": 1983123,
-        "lower_10_yen": 332261
+        "median_yen": 785328,
+        "upper_90_yen": 2042981,
+        "lower_10_yen": 338981
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 821624,
-        "upper_90_yen": 2227677,
-        "lower_10_yen": 344957
+        "median_yen": 844438,
+        "upper_90_yen": 2302320,
+        "lower_10_yen": 352461
       }
     ]
   },
   "seo": {
     "seo_title": "エニグモ(3665)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エニグモ(3665)を1株(422円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エニグモ(3665)を1株(425円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小422円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.38%、幾何成長率は-15.15%",
-      "新NISAで月1万円の配当金を得るには4,000株（約1,688,000円）が必要"
+      "最小425円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.36%、幾何成長率は-14.48%",
+      "新NISAで月1万円の配当金を得るには4,000株（約1,700,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "エニグモは単元未満株（S株・かぶミニ等）を利用することで1株（約422円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は821,624円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り7.11%）です。月次95%VaR（最大想定損失率）は-17.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エニグモは単元未満株（S株・かぶミニ等）を利用することで1株（約425円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は844,438円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り7.06%）です。月次95%VaR（最大想定損失率）は-17.09%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エニグモは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約422円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約425円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約1,688,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約1,700,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 422.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 425.0
   }
 }

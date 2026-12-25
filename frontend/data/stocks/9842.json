@@ -3,152 +3,152 @@
     "code": "9842",
     "name": "アークランズ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1868.0,
-    "min_s_kabu_yen": 1868,
-    "unit_lot_yen": 186800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1866.0,
+    "min_s_kabu_yen": 1866,
+    "unit_lot_yen": 186600,
     "dps_yen": 40.0,
     "dividend_yield_pct": 2.14,
-    "raw_annual_return_pct": 5.28,
-    "capped_annual_return_pct": 5.28,
-    "geometric_growth_pct": 2.66,
+    "raw_annual_return_pct": 5.12,
+    "capped_annual_return_pct": 5.12,
+    "geometric_growth_pct": 2.5,
     "annual_volatility_pct": 22.9,
     "max_drawdown_pct": -21.5,
     "monthly_var_95_pct": -7.77,
-    "sharpe_ratio": 0.17,
-    "quant_score": 48.4,
+    "sharpe_ratio": 0.16,
+    "quant_score": 48.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 560400,
+        "nisa_required_capital_yen": 559800,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 704236
+        "specific_required_capital_yen": 703482
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 2802000,
+        "nisa_required_capital_yen": 2799000,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 3517444
+        "specific_required_capital_yen": 3513678
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 5604000,
+        "nisa_required_capital_yen": 5598000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 7033020
+        "specific_required_capital_yen": 7025490
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 16812000,
+        "nisa_required_capital_yen": 16794000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 21099060
+        "specific_required_capital_yen": 21076470
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 28020000,
+        "nisa_required_capital_yen": 27990000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 35165100
+        "specific_required_capital_yen": 35127450
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123172,
-        "upper_90_yen": 151857,
-        "lower_10_yen": 100306
+        "median_yen": 123068,
+        "upper_90_yen": 151722,
+        "lower_10_yen": 100225
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252400,
-        "upper_90_yen": 337801,
-        "lower_10_yen": 190223
+        "median_yen": 251987,
+        "upper_90_yen": 337213,
+        "lower_10_yen": 189931
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 387981,
-        "upper_90_yen": 554271,
-        "lower_10_yen": 275201
+        "median_yen": 387035,
+        "upper_90_yen": 552821,
+        "lower_10_yen": 274579
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 530228,
-        "upper_90_yen": 801427,
-        "lower_10_yen": 357110
+        "median_yen": 528503,
+        "upper_90_yen": 798611,
+        "lower_10_yen": 356044
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 679468,
-        "upper_90_yen": 1080425,
-        "lower_10_yen": 436972
+        "median_yen": 676696,
+        "upper_90_yen": 1075635,
+        "lower_10_yen": 435351
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 836046,
-        "upper_90_yen": 1392940,
-        "lower_10_yen": 515447
+        "median_yen": 831935,
+        "upper_90_yen": 1385458,
+        "lower_10_yen": 513159
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1000321,
-        "upper_90_yen": 1741012,
-        "lower_10_yen": 592999
+        "median_yen": 994553,
+        "upper_90_yen": 1729996,
+        "lower_10_yen": 589934
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1172673,
-        "upper_90_yen": 2126975,
-        "lower_10_yen": 669981
+        "median_yen": 1164903,
+        "upper_90_yen": 2111448,
+        "lower_10_yen": 666027
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1353498,
-        "upper_90_yen": 2553430,
-        "lower_10_yen": 746670
+        "median_yen": 1343351,
+        "upper_90_yen": 2532266,
+        "lower_10_yen": 741714
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1543214,
-        "upper_90_yen": 3023236,
-        "lower_10_yen": 823295
+        "median_yen": 1530282,
+        "upper_90_yen": 2995142,
+        "lower_10_yen": 817220
       }
     ]
   },
   "seo": {
     "seo_title": "アークランズ(9842)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アークランズ(9842)を1株(1,868円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アークランズ(9842)を1株(1,866円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,868円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.9%、幾何成長率は2.66%",
-      "新NISAで月1万円の配当金を得るには3,000株（約5,604,000円）が必要"
+      "最小1,866円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは22.9%、幾何成長率は2.5%",
+      "新NISAで月1万円の配当金を得るには3,000株（約5,598,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "アークランズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,868円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,543,214円となっています。",
+    "accumulation_strategy_analysis": "アークランズは単元未満株（S株・かぶミニ等）を利用することで1株（約1,866円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,530,282円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り2.14%）です。月次95%VaR（最大想定損失率）は-7.77%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アークランズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,868円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,866円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約5,604,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約5,598,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1868.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1866.0
   }
 }

@@ -3,18 +3,18 @@
     "code": "4487",
     "name": "スペースマーケット",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 169.0,
     "min_s_kabu_yen": 169,
     "unit_lot_yen": 16900,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -32.56,
+    "raw_annual_return_pct": -31.47,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -33.1,
-    "annual_volatility_pct": 60.16,
-    "max_drawdown_pct": -82.57,
-    "monthly_var_95_pct": -25.7,
+    "geometric_growth_pct": -33.07,
+    "annual_volatility_pct": 60.12,
+    "max_drawdown_pct": -82.2,
+    "monthly_var_95_pct": -25.69,
     "sharpe_ratio": -0.57,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 100759,
-        "upper_90_yen": 173016,
-        "lower_10_yen": 60357
+        "median_yen": 100774,
+        "upper_90_yen": 172969,
+        "lower_10_yen": 60388
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 173126,
-        "upper_90_yen": 359872,
-        "lower_10_yen": 88612
+        "median_yen": 173171,
+        "upper_90_yen": 359768,
+        "lower_10_yen": 88676
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 225101,
-        "upper_90_yen": 536458,
-        "lower_10_yen": 103985
+        "median_yen": 225182,
+        "upper_90_yen": 536312,
+        "lower_10_yen": 104073
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 262430,
-        "upper_90_yen": 694955,
-        "lower_10_yen": 112807
+        "median_yen": 262548,
+        "upper_90_yen": 694788,
+        "lower_10_yen": 112914
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 289240,
-        "upper_90_yen": 832993,
-        "lower_10_yen": 118028
+        "median_yen": 289392,
+        "upper_90_yen": 832826,
+        "lower_10_yen": 118148
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 308495,
-        "upper_90_yen": 950782,
-        "lower_10_yen": 121183
+        "median_yen": 308677,
+        "upper_90_yen": 950632,
+        "lower_10_yen": 121312
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 322325,
-        "upper_90_yen": 1049790,
-        "lower_10_yen": 123118
+        "median_yen": 322532,
+        "upper_90_yen": 1049670,
+        "lower_10_yen": 123254
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 332257,
-        "upper_90_yen": 1132045,
-        "lower_10_yen": 124319
+        "median_yen": 332485,
+        "upper_90_yen": 1131964,
+        "lower_10_yen": 124460
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 339391,
-        "upper_90_yen": 1199744,
-        "lower_10_yen": 125072
+        "median_yen": 339636,
+        "upper_90_yen": 1199706,
+        "lower_10_yen": 125216
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 344514,
-        "upper_90_yen": 1255029,
-        "lower_10_yen": 125548
+        "median_yen": 344773,
+        "upper_90_yen": 1255037,
+        "lower_10_yen": 125693
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "スペースマーケット(4487)を1株(169円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小169円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.16%、幾何成長率は-33.1%",
+      "過去5年の年率ボラティリティは60.12%、幾何成長率は-33.07%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "スペースマーケットは単元未満株（S株・かぶミニ等）を利用することで1株（約169円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は344,514円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "スペースマーケットは単元未満株（S株・かぶミニ等）を利用することで1株（約169円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は344,773円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.69%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "スペースマーケットは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 169.0
   }
 }

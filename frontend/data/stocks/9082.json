@@ -3,152 +3,152 @@
     "code": "9082",
     "name": "大和自動車交通",
     "sector": "陸運業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1800.0,
-    "min_s_kabu_yen": 1800,
-    "unit_lot_yen": 180000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1790.0,
+    "min_s_kabu_yen": 1790,
+    "unit_lot_yen": 179000,
     "dps_yen": 10.0,
     "dividend_yield_pct": 0.56,
-    "raw_annual_return_pct": 17.6,
-    "capped_annual_return_pct": 17.6,
-    "geometric_growth_pct": 4.03,
+    "raw_annual_return_pct": 17.46,
+    "capped_annual_return_pct": 17.46,
+    "geometric_growth_pct": 3.89,
     "annual_volatility_pct": 52.09,
     "max_drawdown_pct": -62.22,
     "monthly_var_95_pct": -14.91,
     "sharpe_ratio": 0.07,
-    "quant_score": 11.2,
+    "quant_score": 11.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2160000,
+        "nisa_required_capital_yen": 2148000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 2710800
+        "specific_required_capital_yen": 2695740
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 10800000,
+        "nisa_required_capital_yen": 10740000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 13554000
+        "specific_required_capital_yen": 13478700
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 21600000,
+        "nisa_required_capital_yen": 21480000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 27108000
+        "specific_required_capital_yen": 26957400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 64800000,
+        "nisa_required_capital_yen": 64440000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 81320400
+        "specific_required_capital_yen": 80868620
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 108000000,
+        "nisa_required_capital_yen": 107400000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 135534600
+        "specific_required_capital_yen": 134781630
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123027,
-        "upper_90_yen": 199163,
-        "lower_10_yen": 77583
+        "median_yen": 122937,
+        "upper_90_yen": 199007,
+        "lower_10_yen": 77529
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251825,
-        "upper_90_yen": 494323,
-        "lower_10_yen": 134128
+        "median_yen": 251466,
+        "upper_90_yen": 493547,
+        "lower_10_yen": 133958
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386664,
-        "upper_90_yen": 885549,
-        "lower_10_yen": 180771
+        "median_yen": 385843,
+        "upper_90_yen": 883427,
+        "lower_10_yen": 180442
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 527828,
-        "upper_90_yen": 1381860,
-        "lower_10_yen": 221027
+        "median_yen": 526332,
+        "upper_90_yen": 1377368,
+        "lower_10_yen": 220505
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 675612,
-        "upper_90_yen": 1995466,
-        "lower_10_yen": 256693
+        "median_yen": 673213,
+        "upper_90_yen": 1987222,
+        "lower_10_yen": 255952
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 830328,
-        "upper_90_yen": 2740906,
-        "lower_10_yen": 288857
+        "median_yen": 826775,
+        "upper_90_yen": 2727108,
+        "lower_10_yen": 287877
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 992301,
-        "upper_90_yen": 3634879,
-        "lower_10_yen": 318246
+        "median_yen": 987323,
+        "upper_90_yen": 3613226,
+        "lower_10_yen": 317007
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1161872,
-        "upper_90_yen": 4696266,
-        "lower_10_yen": 345370
+        "median_yen": 1155175,
+        "upper_90_yen": 4663870,
+        "lower_10_yen": 343856
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1339395,
-        "upper_90_yen": 5946256,
-        "lower_10_yen": 370609
+        "median_yen": 1330662,
+        "upper_90_yen": 5899542,
+        "lower_10_yen": 368805
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1525246,
-        "upper_90_yen": 7408518,
-        "lower_10_yen": 394253
+        "median_yen": 1514133,
+        "upper_90_yen": 7343108,
+        "lower_10_yen": 392146
       }
     ]
   },
   "seo": {
     "seo_title": "大和自動車交通(9082)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "大和自動車交通(9082)を1株(1,800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "大和自動車交通(9082)を1株(1,790円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,800円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.09%、幾何成長率は4.03%",
-      "新NISAで月1万円の配当金を得るには12,000株（約21,600,000円）が必要"
+      "最小1,790円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは52.09%、幾何成長率は3.89%",
+      "新NISAで月1万円の配当金を得るには12,000株（約21,480,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "大和自動車交通は単元未満株（S株・かぶミニ等）を利用することで1株（約1,800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,525,246円となっています。",
+    "accumulation_strategy_analysis": "大和自動車交通は単元未満株（S株・かぶミニ等）を利用することで1株（約1,790円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,514,133円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.56%）です。月次95%VaR（最大想定損失率）は-14.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "大和自動車交通は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,800円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,790円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約21,600,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約21,480,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1800.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1790.0
   }
 }

@@ -3,19 +3,19 @@
     "code": "5884",
     "name": "クラダシ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 486.0,
-    "min_s_kabu_yen": 486,
-    "unit_lot_yen": 48600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 485.0,
+    "min_s_kabu_yen": 485,
+    "unit_lot_yen": 48500,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -13.82,
-    "capped_annual_return_pct": -13.82,
-    "geometric_growth_pct": -28.9,
-    "annual_volatility_pct": 54.92,
+    "raw_annual_return_pct": -13.86,
+    "capped_annual_return_pct": -13.86,
+    "geometric_growth_pct": -28.93,
+    "annual_volatility_pct": 54.89,
     "max_drawdown_pct": -73.89,
-    "monthly_var_95_pct": -23.87,
-    "sharpe_ratio": -0.54,
+    "monthly_var_95_pct": -23.86,
+    "sharpe_ratio": -0.55,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102965,
-        "upper_90_yen": 168787,
-        "lower_10_yen": 64303
+        "median_yen": 102952,
+        "upper_90_yen": 168713,
+        "lower_10_yen": 64312
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 180086,
-        "upper_90_yen": 352242,
-        "lower_10_yen": 96943
+        "median_yen": 180043,
+        "upper_90_yen": 352003,
+        "lower_10_yen": 96957
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 237849,
-        "upper_90_yen": 528755,
-        "lower_10_yen": 115922
+        "median_yen": 237769,
+        "upper_90_yen": 528287,
+        "lower_10_yen": 115936
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 281114,
-        "upper_90_yen": 690789,
-        "lower_10_yen": 127508
+        "median_yen": 280995,
+        "upper_90_yen": 690049,
+        "lower_10_yen": 127521
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 313518,
-        "upper_90_yen": 835497,
-        "lower_10_yen": 134781
+        "median_yen": 313363,
+        "upper_90_yen": 834464,
+        "lower_10_yen": 134792
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 337790,
-        "upper_90_yen": 962345,
-        "lower_10_yen": 139433
+        "median_yen": 337600,
+        "upper_90_yen": 961012,
+        "lower_10_yen": 139442
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 355969,
-        "upper_90_yen": 1072021,
-        "lower_10_yen": 142451
+        "median_yen": 355749,
+        "upper_90_yen": 1070391,
+        "lower_10_yen": 142458
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 369585,
-        "upper_90_yen": 1165846,
-        "lower_10_yen": 144430
+        "median_yen": 369339,
+        "upper_90_yen": 1163931,
+        "lower_10_yen": 144436
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 379783,
-        "upper_90_yen": 1245423,
-        "lower_10_yen": 145739
+        "median_yen": 379515,
+        "upper_90_yen": 1243240,
+        "lower_10_yen": 145743
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 387421,
-        "upper_90_yen": 1312439,
-        "lower_10_yen": 146610
+        "median_yen": 387135,
+        "upper_90_yen": 1310009,
+        "lower_10_yen": 146613
       }
     ]
   },
   "seo": {
     "seo_title": "クラダシ(5884)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "クラダシ(5884)を1株(486円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "クラダシ(5884)を1株(485円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小486円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは54.92%、幾何成長率は-28.9%",
+      "最小485円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは54.89%、幾何成長率は-28.93%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "クラダシは単元未満株（S株・かぶミニ等）を利用することで1株（約486円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は387,421円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.87%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "クラダシは単元未満株（S株・かぶミニ等）を利用することで1株（約485円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は387,135円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-23.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "クラダシは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約486円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約485円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 486.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 485.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "2351",
     "name": "ＡＳＪ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 281.0,
-    "min_s_kabu_yen": 281,
-    "unit_lot_yen": 28100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 274.0,
+    "min_s_kabu_yen": 274,
+    "unit_lot_yen": 27400,
     "dps_yen": 3.0,
-    "dividend_yield_pct": 1.07,
-    "raw_annual_return_pct": -15.79,
+    "dividend_yield_pct": 1.09,
+    "raw_annual_return_pct": -15.42,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -27.97,
-    "annual_volatility_pct": 50.93,
+    "geometric_growth_pct": -27.96,
+    "annual_volatility_pct": 50.91,
     "max_drawdown_pct": -68.96,
     "monthly_var_95_pct": -17.11,
     "sharpe_ratio": -0.55,
-    "quant_score": 8.5,
+    "quant_score": 8.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 1124000,
+        "nisa_required_capital_yen": 1096000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 1410620
+        "specific_required_capital_yen": 1375480
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 5620000,
+        "nisa_required_capital_yen": 5480000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 7052819
+        "specific_required_capital_yen": 6877126
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 11240000,
+        "nisa_required_capital_yen": 10960000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 14105638
+        "specific_required_capital_yen": 13754252
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 33720000,
+        "nisa_required_capital_yen": 32880000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 42316633
+        "specific_required_capital_yen": 41262482
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 200000,
-        "nisa_required_capital_yen": 56200000,
+        "nisa_required_capital_yen": 54800000,
         "specific_required_shares": 250989,
-        "specific_required_capital_yen": 70527909
+        "specific_required_capital_yen": 68770986
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 104038,
+        "median_yen": 104060,
         "upper_90_yen": 164538,
-        "lower_10_yen": 67123
+        "lower_10_yen": 67150
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 183536,
-        "upper_90_yen": 342150,
-        "lower_10_yen": 102914
+        "median_yen": 183605,
+        "upper_90_yen": 342190,
+        "lower_10_yen": 102975
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 244281,
-        "upper_90_yen": 513347,
-        "lower_10_yen": 124543
+        "median_yen": 244411,
+        "upper_90_yen": 513475,
+        "lower_10_yen": 124637
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 290698,
-        "upper_90_yen": 671320,
-        "lower_10_yen": 138216
+        "median_yen": 290893,
+        "upper_90_yen": 671577,
+        "lower_10_yen": 138336
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 326166,
-        "upper_90_yen": 813422,
-        "lower_10_yen": 147086
+        "median_yen": 326424,
+        "upper_90_yen": 813839,
+        "lower_10_yen": 147228
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 353268,
-        "upper_90_yen": 939055,
-        "lower_10_yen": 152941
+        "median_yen": 353585,
+        "upper_90_yen": 939656,
+        "lower_10_yen": 153100
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 373977,
-        "upper_90_yen": 1048724,
-        "lower_10_yen": 156857
+        "median_yen": 374348,
+        "upper_90_yen": 1049522,
+        "lower_10_yen": 157029
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 389801,
-        "upper_90_yen": 1143516,
-        "lower_10_yen": 159502
+        "median_yen": 390219,
+        "upper_90_yen": 1144516,
+        "lower_10_yen": 159684
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 401892,
-        "upper_90_yen": 1224799,
-        "lower_10_yen": 161302
+        "median_yen": 402351,
+        "upper_90_yen": 1226001,
+        "lower_10_yen": 161492
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 411131,
-        "upper_90_yen": 1294041,
-        "lower_10_yen": 162536
+        "median_yen": 411625,
+        "upper_90_yen": 1295438,
+        "lower_10_yen": 162732
       }
     ]
   },
   "seo": {
     "seo_title": "ＡＳＪ(2351)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＡＳＪ(2351)を1株(281円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＡＳＪ(2351)を1株(274円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小281円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは50.93%、幾何成長率は-27.97%",
-      "新NISAで月1万円の配当金を得るには40,000株（約11,240,000円）が必要"
+      "最小274円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは50.91%、幾何成長率は-27.96%",
+      "新NISAで月1万円の配当金を得るには40,000株（約10,960,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＡＳＪは単元未満株（S株・かぶミニ等）を利用することで1株（約281円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は411,131円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り1.07%）です。月次95%VaR（最大想定損失率）は-17.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＡＳＪは単元未満株（S株・かぶミニ等）を利用することで1株（約274円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は411,625円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り1.09%）です。月次95%VaR（最大想定損失率）は-17.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＡＳＪは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約281円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約274円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約11,240,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約10,960,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 281.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 274.0
   }
 }

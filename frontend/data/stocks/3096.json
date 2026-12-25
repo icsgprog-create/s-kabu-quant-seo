@@ -3,152 +3,152 @@
     "code": "3096",
     "name": "オーシャンシステム",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1461.0,
-    "min_s_kabu_yen": 1461,
-    "unit_lot_yen": 146100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1462.0,
+    "min_s_kabu_yen": 1462,
+    "unit_lot_yen": 146200,
     "dps_yen": 20.0,
     "dividend_yield_pct": 1.37,
-    "raw_annual_return_pct": 9.43,
-    "capped_annual_return_pct": 9.43,
-    "geometric_growth_pct": 8.48,
-    "annual_volatility_pct": 13.78,
+    "raw_annual_return_pct": 9.59,
+    "capped_annual_return_pct": 9.59,
+    "geometric_growth_pct": 8.64,
+    "annual_volatility_pct": 13.77,
     "max_drawdown_pct": -17.77,
     "monthly_var_95_pct": -5.7,
-    "sharpe_ratio": 0.64,
-    "quant_score": 62.0,
+    "sharpe_ratio": 0.65,
+    "quant_score": 62.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 876600,
+        "nisa_required_capital_yen": 877200,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1100133
+        "specific_required_capital_yen": 1100886
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 4383000,
+        "nisa_required_capital_yen": 4386000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 5500665
+        "specific_required_capital_yen": 5504430
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 8766000,
+        "nisa_required_capital_yen": 8772000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 11001330
+        "specific_required_capital_yen": 11008860
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 26298000,
+        "nisa_required_capital_yen": 26316000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 33002529
+        "specific_required_capital_yen": 33025118
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 43830000,
+        "nisa_required_capital_yen": 43860000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 55005189
+        "specific_required_capital_yen": 55042838
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126629,
-        "upper_90_yen": 143634,
-        "lower_10_yen": 111799
+        "median_yen": 126739,
+        "upper_90_yen": 143755,
+        "lower_10_yen": 111898
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 266370,
-        "upper_90_yen": 317593,
-        "lower_10_yen": 224100
+        "median_yen": 266820,
+        "upper_90_yen": 318128,
+        "lower_10_yen": 224479
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 420581,
-        "upper_90_yen": 521957,
-        "lower_10_yen": 340495
+        "median_yen": 421649,
+        "upper_90_yen": 523296,
+        "lower_10_yen": 341350
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 590759,
-        "upper_90_yen": 759250,
-        "lower_10_yen": 462563
+        "median_yen": 592779,
+        "upper_90_yen": 761893,
+        "lower_10_yen": 464112
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 778559,
-        "upper_90_yen": 1032896,
-        "lower_10_yen": 591466
+        "median_yen": 781925,
+        "upper_90_yen": 1037472,
+        "lower_10_yen": 593953
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 985804,
-        "upper_90_yen": 1347002,
-        "lower_10_yen": 728221
+        "median_yen": 990985,
+        "upper_90_yen": 1354289,
+        "lower_10_yen": 731922
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1214509,
-        "upper_90_yen": 1706317,
-        "lower_10_yen": 873806
+        "median_yen": 1222054,
+        "upper_90_yen": 1717271,
+        "lower_10_yen": 879032
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1466894,
-        "upper_90_yen": 2116256,
-        "lower_10_yen": 1029205
+        "median_yen": 1477450,
+        "upper_90_yen": 2132040,
+        "lower_10_yen": 1036306
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1745414,
-        "upper_90_yen": 2582950,
-        "lower_10_yen": 1195436
+        "median_yen": 1759734,
+        "upper_90_yen": 2604971,
+        "lower_10_yen": 1204809
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2052772,
-        "upper_90_yen": 3113314,
-        "lower_10_yen": 1373570
+        "median_yen": 2071737,
+        "upper_90_yen": 3143263,
+        "lower_10_yen": 1385664
       }
     ]
   },
   "seo": {
     "seo_title": "オーシャンシステム(3096)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "オーシャンシステム(3096)を1株(1,461円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "オーシャンシステム(3096)を1株(1,462円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,461円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは13.78%、幾何成長率は8.48%",
-      "新NISAで月1万円の配当金を得るには6,000株（約8,766,000円）が必要"
+      "最小1,462円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは13.77%、幾何成長率は8.64%",
+      "新NISAで月1万円の配当金を得るには6,000株（約8,772,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "オーシャンシステムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,461円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,052,772円となっています。",
+    "accumulation_strategy_analysis": "オーシャンシステムは単元未満株（S株・かぶミニ等）を利用することで1株（約1,462円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,071,737円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り1.37%）です。月次95%VaR（最大想定損失率）は-5.7%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "オーシャンシステムは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,461円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,462円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約8,766,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約8,772,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1461.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1462.0
   }
 }

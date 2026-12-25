@@ -3,19 +3,19 @@
     "code": "6838",
     "name": "多摩川ホールディングス",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 960.0,
     "min_s_kabu_yen": 960,
     "unit_lot_yen": 96000,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.04,
-    "raw_annual_return_pct": 0.32,
-    "capped_annual_return_pct": 0.32,
-    "geometric_growth_pct": -16.05,
-    "annual_volatility_pct": 57.23,
+    "raw_annual_return_pct": 1.29,
+    "capped_annual_return_pct": 1.29,
+    "geometric_growth_pct": -15.06,
+    "annual_volatility_pct": 57.18,
     "max_drawdown_pct": -66.86,
     "monthly_var_95_pct": -19.25,
-    "sharpe_ratio": -0.28,
+    "sharpe_ratio": -0.26,
     "quant_score": 8.3,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110734,
-        "upper_90_yen": 186563,
-        "lower_10_yen": 67408
+        "median_yen": 111314,
+        "upper_90_yen": 187551,
+        "lower_10_yen": 67754
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 206037,
-        "upper_90_yen": 422501,
-        "lower_10_yen": 106188
+        "median_yen": 208066,
+        "upper_90_yen": 426981,
+        "lower_10_yen": 107139
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 288059,
-        "upper_90_yen": 685887,
-        "lower_10_yen": 131843
+        "median_yen": 292161,
+        "upper_90_yen": 696851,
+        "lower_10_yen": 133459
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 358650,
-        "upper_90_yen": 965967,
-        "lower_10_yen": 149692
+        "median_yen": 365254,
+        "upper_90_yen": 986619,
+        "lower_10_yen": 151955
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 419405,
-        "upper_90_yen": 1255433,
-        "lower_10_yen": 162474
+        "median_yen": 428785,
+        "upper_90_yen": 1289023,
+        "lower_10_yen": 165335
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 471692,
-        "upper_90_yen": 1548869,
-        "lower_10_yen": 171810
+        "median_yen": 484005,
+        "upper_90_yen": 1598574,
+        "lower_10_yen": 175205
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 516694,
-        "upper_90_yen": 1842118,
-        "lower_10_yen": 178728
+        "median_yen": 532000,
+        "upper_90_yen": 1910958,
+        "lower_10_yen": 182592
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 555423,
-        "upper_90_yen": 2131955,
-        "lower_10_yen": 183911
+        "median_yen": 573717,
+        "upper_90_yen": 2222735,
+        "lower_10_yen": 188182
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 588756,
-        "upper_90_yen": 2415873,
-        "lower_10_yen": 187829
+        "median_yen": 609976,
+        "upper_90_yen": 2531145,
+        "lower_10_yen": 192450
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 617444,
-        "upper_90_yen": 2691947,
-        "lower_10_yen": 190814
+        "median_yen": 641492,
+        "upper_90_yen": 2833978,
+        "lower_10_yen": 195734
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "多摩川ホールディングス(6838)を1株(960円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小960円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは57.23%、幾何成長率は-16.05%",
+      "過去5年の年率ボラティリティは57.18%、幾何成長率は-15.06%",
       "新NISAで月1万円の配当金を得るには12,000株（約11,520,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "多摩川ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約960円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は617,444円となっています。",
+    "accumulation_strategy_analysis": "多摩川ホールディングスは単元未満株（S株・かぶミニ等）を利用することで1株（約960円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は641,492円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.04%）です。月次95%VaR（最大想定損失率）は-19.25%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 960.0
   }
 }

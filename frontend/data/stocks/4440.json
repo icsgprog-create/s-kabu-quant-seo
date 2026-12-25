@@ -3,152 +3,152 @@
     "code": "4440",
     "name": "ヴィッツ",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1480.0,
-    "min_s_kabu_yen": 1480,
-    "unit_lot_yen": 148000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1482.0,
+    "min_s_kabu_yen": 1482,
+    "unit_lot_yen": 148200,
     "dps_yen": 3.0,
     "dividend_yield_pct": 0.2,
-    "raw_annual_return_pct": 1.23,
-    "capped_annual_return_pct": 1.23,
-    "geometric_growth_pct": -12.13,
-    "annual_volatility_pct": 51.68,
+    "raw_annual_return_pct": 2.07,
+    "capped_annual_return_pct": 2.07,
+    "geometric_growth_pct": -11.27,
+    "annual_volatility_pct": 51.65,
     "max_drawdown_pct": -53.25,
     "monthly_var_95_pct": -19.73,
-    "sharpe_ratio": -0.25,
+    "sharpe_ratio": -0.23,
     "quant_score": 1.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 5920000,
+        "nisa_required_capital_yen": 5928000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 7429600
+        "specific_required_capital_yen": 7439640
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 29600000,
+        "nisa_required_capital_yen": 29640000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 37146520
+        "specific_required_capital_yen": 37196718
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 40000,
-        "nisa_required_capital_yen": 59200000,
+        "nisa_required_capital_yen": 59280000,
         "specific_required_shares": 50198,
-        "specific_required_capital_yen": 74293040
+        "specific_required_capital_yen": 74393436
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 177600000,
+        "nisa_required_capital_yen": 177840000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 222877640
+        "specific_required_capital_yen": 223178826
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 200000,
-        "nisa_required_capital_yen": 296000000,
+        "nisa_required_capital_yen": 296400000,
         "specific_required_shares": 250989,
-        "specific_required_capital_yen": 371463720
+        "specific_required_capital_yen": 371965698
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112559,
-        "upper_90_yen": 180325,
-        "lower_10_yen": 71720
+        "median_yen": 113075,
+        "upper_90_yen": 181160,
+        "lower_10_yen": 72043
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 212463,
-        "upper_90_yen": 406948,
-        "lower_10_yen": 116026
+        "median_yen": 214302,
+        "upper_90_yen": 410712,
+        "lower_10_yen": 116950
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 301134,
-        "upper_90_yen": 661353,
-        "lower_10_yen": 147043
+        "median_yen": 304924,
+        "upper_90_yen": 670580,
+        "lower_10_yen": 148666
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 379836,
-        "upper_90_yen": 934680,
-        "lower_10_yen": 169763
+        "median_yen": 386051,
+        "upper_90_yen": 952147,
+        "lower_10_yen": 172101
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 449689,
-        "upper_90_yen": 1220881,
-        "lower_10_yen": 186847
+        "median_yen": 458679,
+        "upper_90_yen": 1249484,
+        "lower_10_yen": 189876
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 511689,
-        "upper_90_yen": 1515370,
-        "lower_10_yen": 199921
+        "median_yen": 523697,
+        "upper_90_yen": 1558041,
+        "lower_10_yen": 203599
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 566718,
-        "upper_90_yen": 1814514,
-        "lower_10_yen": 210058
+        "median_yen": 581903,
+        "upper_90_yen": 1874151,
+        "lower_10_yen": 214331
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 615560,
-        "upper_90_yen": 2115364,
-        "lower_10_yen": 217997
+        "median_yen": 634010,
+        "upper_90_yen": 2194779,
+        "lower_10_yen": 222810
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 658911,
-        "upper_90_yen": 2415501,
-        "lower_10_yen": 224265
+        "median_yen": 680658,
+        "upper_90_yen": 2517383,
+        "lower_10_yen": 229562
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 697388,
-        "upper_90_yen": 2712935,
-        "lower_10_yen": 229247
+        "median_yen": 722419,
+        "upper_90_yen": 2839818,
+        "lower_10_yen": 234976
       }
     ]
   },
   "seo": {
     "seo_title": "ヴィッツ(4440)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヴィッツ(4440)を1株(1,480円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ヴィッツ(4440)を1株(1,482円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,480円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは51.68%、幾何成長率は-12.13%",
-      "新NISAで月1万円の配当金を得るには40,000株（約59,200,000円）が必要"
+      "最小1,482円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは51.65%、幾何成長率は-11.27%",
+      "新NISAで月1万円の配当金を得るには40,000株（約59,280,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヴィッツは単元未満株（S株・かぶミニ等）を利用することで1株（約1,480円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は697,388円となっています。",
+    "accumulation_strategy_analysis": "ヴィッツは単元未満株（S株・かぶミニ等）を利用することで1株（約1,482円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は722,419円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり3.0円（利回り0.2%）です。月次95%VaR（最大想定損失率）は-19.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ヴィッツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,480円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,482円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約59,200,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、40,000株（元本目安：約59,280,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1480.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1482.0
   }
 }

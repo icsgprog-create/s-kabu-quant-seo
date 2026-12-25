@@ -3,152 +3,153 @@
     "code": "8091",
     "name": "ニチモウ",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2412.0,
-    "min_s_kabu_yen": 2412,
-    "unit_lot_yen": 241200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2422.0,
+    "min_s_kabu_yen": 2422,
+    "unit_lot_yen": 242200,
     "dps_yen": 100.0,
-    "dividend_yield_pct": 4.15,
-    "raw_annual_return_pct": 18.6,
-    "capped_annual_return_pct": 18.6,
-    "geometric_growth_pct": 15.28,
+    "dividend_yield_pct": 4.13,
+    "raw_annual_return_pct": 18.55,
+    "capped_annual_return_pct": 18.55,
+    "geometric_growth_pct": 15.23,
     "annual_volatility_pct": 25.78,
     "max_drawdown_pct": -28.77,
     "monthly_var_95_pct": -8.69,
     "sharpe_ratio": 0.71,
-    "quant_score": 75.3,
+    "quant_score": 75.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 120,
-        "nisa_required_capital_yen": 289440,
+        "nisa_required_capital_yen": 290640,
         "specific_required_shares": 151,
-        "specific_required_capital_yen": 364212
+        "specific_required_capital_yen": 365722
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 1447200,
+        "nisa_required_capital_yen": 1453200,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 1816236
+        "specific_required_capital_yen": 1823766
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 2894400,
+        "nisa_required_capital_yen": 2906400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 3632472
+        "specific_required_capital_yen": 3647532
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3600,
-        "nisa_required_capital_yen": 8683200,
+        "nisa_required_capital_yen": 8719200,
         "specific_required_shares": 4518,
-        "specific_required_capital_yen": 10897416
+        "specific_required_capital_yen": 10942596
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 14472000,
+        "nisa_required_capital_yen": 14532000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 18162360
+        "specific_required_capital_yen": 18237660
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 133523,
-        "upper_90_yen": 169543,
-        "lower_10_yen": 105682
+        "median_yen": 133473,
+        "upper_90_yen": 169475,
+        "lower_10_yen": 105645
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 295673,
-        "upper_90_yen": 414178,
-        "lower_10_yen": 213319
+        "median_yen": 295453,
+        "upper_90_yen": 413850,
+        "lower_10_yen": 213171
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 492589,
-        "upper_90_yen": 748032,
-        "lower_10_yen": 329568
+        "median_yen": 492031,
+        "upper_90_yen": 747122,
+        "lower_10_yen": 329224
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 731724,
-        "upper_90_yen": 1193863,
-        "lower_10_yen": 457917
+        "median_yen": 730594,
+        "upper_90_yen": 1191876,
+        "lower_10_yen": 457269
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 1022130,
-        "upper_90_yen": 1781692,
-        "lower_10_yen": 601458
+        "median_yen": 1020112,
+        "upper_90_yen": 1777889,
+        "lower_10_yen": 600375
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1374799,
-        "upper_90_yen": 2550060,
-        "lower_10_yen": 763394
+        "median_yen": 1371466,
+        "upper_90_yen": 2543368,
+        "lower_10_yen": 761712
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1803082,
-        "upper_90_yen": 3548022,
-        "lower_10_yen": 947258
+        "median_yen": 1797865,
+        "upper_90_yen": 3536907,
+        "lower_10_yen": 944773
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2323189,
-        "upper_90_yen": 4837764,
-        "lower_10_yen": 1157062
+        "median_yen": 2315336,
+        "upper_90_yen": 4820066,
+        "lower_10_yen": 1153521
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2954809,
-        "upper_90_yen": 6497935,
-        "lower_10_yen": 1397428
+        "median_yen": 2943332,
+        "upper_90_yen": 6470652,
+        "lower_10_yen": 1392517
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3721849,
-        "upper_90_yen": 8627853,
-        "lower_10_yen": 1673724
+        "median_yen": 3705458,
+        "upper_90_yen": 8586845,
+        "lower_10_yen": 1667054
       }
     ]
   },
   "seo": {
-    "seo_title": "ニチモウ(8091)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニチモウ(8091)を1株(2,412円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "8091",
+    "seo_title": "ニチモウ(8091)の配当と積立データ解説｜新NISA水産卸売株の定量分析",
+    "meta_description": "ニチモウ(8091)の配当利回り4.13%、幾何平均成長率15.23%の定量評価。1株2,422円からの新NISA積立や月次VaR-8.69%などリスク指標を詳しく解説。",
     "summary_points": [
-      "最小2,412円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.78%、幾何成長率は15.28%",
-      "新NISAで月1万円の配当金を得るには1,200株（約2,894,400円）が必要"
+      "配当利回り4.13%、年間配当金は100.0円",
+      "幾何平均成長率15.23%と長期的な資本拡大実績",
+      "月次VaR95%は-8.69%と短期的な価格変動への留意が必要"
     ],
-    "accumulation_strategy_analysis": "ニチモウは単元未満株（S株・かぶミニ等）を利用することで1株（約2,412円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,721,849円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり100.0円（利回り4.15%）です。月次95%VaR（最大想定損失率）は-8.69%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニチモウの1株最低投資額は約2,422円です。幾何平均成長率は15.23%と良好な水準にあり、月1万円を10年間積み立てた場合の想定中央値は約370.5万円（累計元本約290.6万円・1,200株）となります。水産・食品関連セクターの特性を踏まえ、時間分散による単元未満株積立が有効です。",
+    "dividend_and_risk_commentary": "配当利回りは4.13%、DPSは100.0円と高水準の配当性向を維持しています。年率ボラティリティは25.78%、月次VaRは-8.69%です。水産資源の漁獲動向や為替相場の変動、食料品需要の景気感応度が収益に及ぼす影響をリスク要因として確認する必要があります。",
     "faqs": [
       {
-        "question": "ニチモウは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,412円から購入可能です。"
+        "question": "ニチモウの年間配当金と利回りは？",
+        "answer": "1株あたり年間100.0円の配当金、配当利回りは約4.13%です。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,200株（元本目安：約2,894,400円）が必要です。"
+        "question": "ニチモウの過去成長率と下落リスク指標は？",
+        "answer": "幾何平均成長率は15.23%、統計的月次VaR（95%信頼区間）は-8.69%です。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2412.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2422.0
   }
 }

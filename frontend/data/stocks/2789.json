@@ -3,152 +3,152 @@
     "code": "2789",
     "name": "カルラ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 476.0,
-    "min_s_kabu_yen": 476,
-    "unit_lot_yen": 47600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 477.0,
+    "min_s_kabu_yen": 477,
+    "unit_lot_yen": 47700,
     "dps_yen": 5.0,
     "dividend_yield_pct": 1.05,
-    "raw_annual_return_pct": 3.46,
-    "capped_annual_return_pct": 3.46,
-    "geometric_growth_pct": 1.88,
+    "raw_annual_return_pct": 3.55,
+    "capped_annual_return_pct": 3.55,
+    "geometric_growth_pct": 1.97,
     "annual_volatility_pct": 17.8,
     "max_drawdown_pct": -25.67,
     "monthly_var_95_pct": -6.76,
     "sharpe_ratio": 0.11,
-    "quant_score": 43.3,
+    "quant_score": 43.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 1142400,
+        "nisa_required_capital_yen": 1144800,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 1433712
+        "specific_required_capital_yen": 1436724
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 5712000,
+        "nisa_required_capital_yen": 5724000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 7168560
+        "specific_required_capital_yen": 7183620
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 11424000,
+        "nisa_required_capital_yen": 11448000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 14336644
+        "specific_required_capital_yen": 14366763
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 34272000,
+        "nisa_required_capital_yen": 34344000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 43009456
+        "specific_required_capital_yen": 43099812
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 57120000,
+        "nisa_required_capital_yen": 57240000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 71682268
+        "specific_required_capital_yen": 71832861
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121925,
-        "upper_90_yen": 143380,
-        "lower_10_yen": 103931
+        "median_yen": 121983,
+        "upper_90_yen": 143451,
+        "lower_10_yen": 103980
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247475,
-        "upper_90_yen": 309920,
-        "lower_10_yen": 198648
+        "median_yen": 247706,
+        "upper_90_yen": 310219,
+        "lower_10_yen": 198826
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 376760,
-        "upper_90_yen": 495864,
-        "lower_10_yen": 288576
+        "median_yen": 377283,
+        "upper_90_yen": 496584,
+        "lower_10_yen": 288957
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 509890,
-        "upper_90_yen": 700352,
-        "lower_10_yen": 375275
+        "median_yen": 510831,
+        "upper_90_yen": 701716,
+        "lower_10_yen": 375929
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 646979,
-        "upper_90_yen": 923251,
-        "lower_10_yen": 459609
+        "median_yen": 648474,
+        "upper_90_yen": 925514,
+        "lower_10_yen": 460604
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 788145,
-        "upper_90_yen": 1164759,
-        "lower_10_yen": 542140
+        "median_yen": 790336,
+        "upper_90_yen": 1168212,
+        "lower_10_yen": 543541
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 933510,
-        "upper_90_yen": 1425276,
-        "lower_10_yen": 623265
+        "median_yen": 936547,
+        "upper_90_yen": 1430244,
+        "lower_10_yen": 625138
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1083198,
-        "upper_90_yen": 1705331,
-        "lower_10_yen": 703284
+        "median_yen": 1087239,
+        "upper_90_yen": 1712177,
+        "lower_10_yen": 705694
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1237338,
-        "upper_90_yen": 2005556,
-        "lower_10_yen": 782432
+        "median_yen": 1242551,
+        "upper_90_yen": 2014684,
+        "lower_10_yen": 785444
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1396063,
-        "upper_90_yen": 2326666,
-        "lower_10_yen": 860898
+        "median_yen": 1402624,
+        "upper_90_yen": 2338522,
+        "lower_10_yen": 864577
       }
     ]
   },
   "seo": {
     "seo_title": "カルラ(2789)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "カルラ(2789)を1株(476円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "カルラ(2789)を1株(477円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小476円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.8%、幾何成長率は1.88%",
-      "新NISAで月1万円の配当金を得るには24,000株（約11,424,000円）が必要"
+      "最小477円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは17.8%、幾何成長率は1.97%",
+      "新NISAで月1万円の配当金を得るには24,000株（約11,448,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "カルラは単元未満株（S株・かぶミニ等）を利用することで1株（約476円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,396,063円となっています。",
+    "accumulation_strategy_analysis": "カルラは単元未満株（S株・かぶミニ等）を利用することで1株（約477円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,402,624円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.05%）です。月次95%VaR（最大想定損失率）は-6.76%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "カルラは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約476円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約477円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約11,424,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約11,448,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 476.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 477.0
   }
 }

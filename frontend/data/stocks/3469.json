@@ -3,152 +3,152 @@
     "code": "3469",
     "name": "デュアルタップ",
     "sector": "不動産業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 801.0,
-    "min_s_kabu_yen": 801,
-    "unit_lot_yen": 80100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 800.0,
+    "min_s_kabu_yen": 800,
+    "unit_lot_yen": 80000,
     "dps_yen": 12.5,
     "dividend_yield_pct": 1.56,
-    "raw_annual_return_pct": 9.16,
-    "capped_annual_return_pct": 9.16,
-    "geometric_growth_pct": 2.93,
-    "annual_volatility_pct": 35.3,
+    "raw_annual_return_pct": 9.92,
+    "capped_annual_return_pct": 9.92,
+    "geometric_growth_pct": 3.7,
+    "annual_volatility_pct": 35.26,
     "max_drawdown_pct": -43.92,
     "monthly_var_95_pct": -15.83,
-    "sharpe_ratio": 0.1,
-    "quant_score": 29.7,
+    "sharpe_ratio": 0.12,
+    "quant_score": 30.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 960,
-        "nisa_required_capital_yen": 768960,
+        "nisa_required_capital_yen": 768000,
         "specific_required_shares": 1205,
-        "specific_required_capital_yen": 965205
+        "specific_required_capital_yen": 964000
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 3844800,
+        "nisa_required_capital_yen": 3840000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 4825224
+        "specific_required_capital_yen": 4819200
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 9600,
-        "nisa_required_capital_yen": 7689600,
+        "nisa_required_capital_yen": 7680000,
         "specific_required_shares": 12048,
-        "specific_required_capital_yen": 9650448
+        "specific_required_capital_yen": 9638400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 28800,
-        "nisa_required_capital_yen": 23068800,
+        "nisa_required_capital_yen": 23040000,
         "specific_required_shares": 36143,
-        "specific_required_capital_yen": 28950543
+        "specific_required_capital_yen": 28914400
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 48000,
-        "nisa_required_capital_yen": 38448000,
+        "nisa_required_capital_yen": 38400000,
         "specific_required_shares": 60238,
-        "specific_required_capital_yen": 48250638
+        "specific_required_capital_yen": 48190400
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122964,
-        "upper_90_yen": 170062,
-        "lower_10_yen": 89758
+        "median_yen": 123484,
+        "upper_90_yen": 170747,
+        "lower_10_yen": 90152
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 251574,
-        "upper_90_yen": 395518,
-        "lower_10_yen": 163327
+        "median_yen": 253639,
+        "upper_90_yen": 398779,
+        "lower_10_yen": 164648
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 386089,
-        "upper_90_yen": 672287,
-        "lower_10_yen": 228814
+        "median_yen": 390825,
+        "upper_90_yen": 680818,
+        "lower_10_yen": 231489
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 526780,
-        "upper_90_yen": 1002046,
-        "lower_10_yen": 288911
+        "median_yen": 535424,
+        "upper_90_yen": 1019405,
+        "lower_10_yen": 293316
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 673930,
-        "upper_90_yen": 1388122,
-        "lower_10_yen": 345050
+        "median_yen": 687835,
+        "upper_90_yen": 1418830,
+        "lower_10_yen": 351527
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 827838,
-        "upper_90_yen": 1834783,
-        "lower_10_yen": 398122
+        "median_yen": 848480,
+        "upper_90_yen": 1884459,
+        "lower_10_yen": 406993
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 988811,
-        "upper_90_yen": 2347026,
-        "lower_10_yen": 448742
+        "median_yen": 1017805,
+        "upper_90_yen": 2422532,
+        "lower_10_yen": 460312
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1157176,
-        "upper_90_yen": 2930489,
-        "lower_10_yen": 497352
+        "median_yen": 1196278,
+        "upper_90_yen": 3040103,
+        "lower_10_yen": 511917
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1333271,
-        "upper_90_yen": 3591435,
-        "lower_10_yen": 544292
+        "median_yen": 1384393,
+        "upper_90_yen": 3745041,
+        "lower_10_yen": 562141
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1517452,
-        "upper_90_yen": 4336754,
-        "lower_10_yen": 589827
+        "median_yen": 1582671,
+        "upper_90_yen": 4546056,
+        "lower_10_yen": 611244
       }
     ]
   },
   "seo": {
     "seo_title": "デュアルタップ(3469)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "デュアルタップ(3469)を1株(801円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "デュアルタップ(3469)を1株(800円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小801円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.3%、幾何成長率は2.93%",
-      "新NISAで月1万円の配当金を得るには9,600株（約7,689,600円）が必要"
+      "最小800円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.26%、幾何成長率は3.7%",
+      "新NISAで月1万円の配当金を得るには9,600株（約7,680,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "デュアルタップは単元未満株（S株・かぶミニ等）を利用することで1株（約801円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,517,452円となっています。",
+    "accumulation_strategy_analysis": "デュアルタップは単元未満株（S株・かぶミニ等）を利用することで1株（約800円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,582,671円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり12.5円（利回り1.56%）です。月次95%VaR（最大想定損失率）は-15.83%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "デュアルタップは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約801円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約800円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、9,600株（元本目安：約7,689,600円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、9,600株（元本目安：約7,680,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 801.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 800.0
   }
 }

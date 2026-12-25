@@ -3,152 +3,152 @@
     "code": "6918",
     "name": "アバールデータ",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3105.0,
-    "min_s_kabu_yen": 3105,
-    "unit_lot_yen": 310500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3045.0,
+    "min_s_kabu_yen": 3045,
+    "unit_lot_yen": 304500,
     "dps_yen": 106.0,
-    "dividend_yield_pct": 3.41,
-    "raw_annual_return_pct": 7.86,
-    "capped_annual_return_pct": 7.86,
-    "geometric_growth_pct": -1.54,
+    "dividend_yield_pct": 3.48,
+    "raw_annual_return_pct": 7.85,
+    "capped_annual_return_pct": 7.85,
+    "geometric_growth_pct": -1.55,
     "annual_volatility_pct": 43.36,
     "max_drawdown_pct": -76.56,
     "monthly_var_95_pct": -19.54,
     "sharpe_ratio": 0.02,
-    "quant_score": 34.5,
+    "quant_score": 35.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 114,
-        "nisa_required_capital_yen": 353970,
+        "nisa_required_capital_yen": 347130,
         "specific_required_shares": 143,
-        "specific_required_capital_yen": 444015
+        "specific_required_capital_yen": 435435
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 567,
-        "nisa_required_capital_yen": 1760535,
+        "nisa_required_capital_yen": 1726515,
         "specific_required_shares": 711,
-        "specific_required_capital_yen": 2207655
+        "specific_required_capital_yen": 2164995
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1133,
-        "nisa_required_capital_yen": 3517965,
+        "nisa_required_capital_yen": 3449985,
         "specific_required_shares": 1421,
-        "specific_required_capital_yen": 4412205
+        "specific_required_capital_yen": 4326945
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3397,
-        "nisa_required_capital_yen": 10547685,
+        "nisa_required_capital_yen": 10343865,
         "specific_required_shares": 4263,
-        "specific_required_capital_yen": 13236615
+        "specific_required_capital_yen": 12980835
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5661,
-        "nisa_required_capital_yen": 17577405,
+        "nisa_required_capital_yen": 17237745,
         "specific_required_shares": 7104,
-        "specific_required_capital_yen": 22057920
+        "specific_required_capital_yen": 21631680
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121224,
-        "upper_90_yen": 180603,
-        "lower_10_yen": 82543
+        "median_yen": 121262,
+        "upper_90_yen": 180665,
+        "lower_10_yen": 82567
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 244736,
-        "upper_90_yen": 426683,
-        "lower_10_yen": 144798
+        "median_yen": 244887,
+        "upper_90_yen": 426973,
+        "lower_10_yen": 144878
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 370580,
-        "upper_90_yen": 731897,
-        "lower_10_yen": 196816
+        "median_yen": 370920,
+        "upper_90_yen": 732650,
+        "lower_10_yen": 196974
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 498799,
-        "upper_90_yen": 1096834,
-        "lower_10_yen": 241947
+        "median_yen": 499408,
+        "upper_90_yen": 1098356,
+        "lower_10_yen": 242199
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 629439,
-        "upper_90_yen": 1523898,
-        "lower_10_yen": 281967
+        "median_yen": 630398,
+        "upper_90_yen": 1526574,
+        "lower_10_yen": 282325
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 762546,
-        "upper_90_yen": 2016417,
-        "lower_10_yen": 317981
+        "median_yen": 763940,
+        "upper_90_yen": 2020713,
+        "lower_10_yen": 318456
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 898165,
-        "upper_90_yen": 2578337,
-        "lower_10_yen": 350745
+        "median_yen": 900084,
+        "upper_90_yen": 2584815,
+        "lower_10_yen": 351346
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1036345,
-        "upper_90_yen": 3214094,
-        "lower_10_yen": 380804
+        "median_yen": 1038880,
+        "upper_90_yen": 3223418,
+        "lower_10_yen": 381538
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1177133,
-        "upper_90_yen": 3928554,
-        "lower_10_yen": 408567
+        "median_yen": 1180379,
+        "upper_90_yen": 3941500,
+        "lower_10_yen": 409442
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1320579,
-        "upper_90_yen": 4726986,
-        "lower_10_yen": 434356
+        "median_yen": 1324635,
+        "upper_90_yen": 4744453,
+        "lower_10_yen": 435376
       }
     ]
   },
   "seo": {
     "seo_title": "アバールデータ(6918)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アバールデータ(6918)を1株(3,105円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アバールデータ(6918)を1株(3,045円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,105円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは43.36%、幾何成長率は-1.54%",
-      "新NISAで月1万円の配当金を得るには1,133株（約3,517,965円）が必要"
+      "最小3,045円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは43.36%、幾何成長率は-1.55%",
+      "新NISAで月1万円の配当金を得るには1,133株（約3,449,985円）が必要"
     ],
-    "accumulation_strategy_analysis": "アバールデータは単元未満株（S株・かぶミニ等）を利用することで1株（約3,105円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,320,579円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり106.0円（利回り3.41%）です。月次95%VaR（最大想定損失率）は-19.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "アバールデータは単元未満株（S株・かぶミニ等）を利用することで1株（約3,045円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,324,635円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり106.0円（利回り3.48%）です。月次95%VaR（最大想定損失率）は-19.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アバールデータは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,105円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,045円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,133株（元本目安：約3,517,965円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,133株（元本目安：約3,449,985円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3105.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3045.0
   }
 }

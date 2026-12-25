@@ -3,152 +3,152 @@
     "code": "7908",
     "name": "きもと",
     "sector": "化学",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 241.0,
-    "min_s_kabu_yen": 241,
-    "unit_lot_yen": 24100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 243.0,
+    "min_s_kabu_yen": 243,
+    "unit_lot_yen": 24300,
     "dps_yen": 7.0,
-    "dividend_yield_pct": 2.9,
-    "raw_annual_return_pct": 4.9,
-    "capped_annual_return_pct": 4.9,
-    "geometric_growth_pct": -1.52,
+    "dividend_yield_pct": 2.88,
+    "raw_annual_return_pct": 5.26,
+    "capped_annual_return_pct": 5.26,
+    "geometric_growth_pct": -1.17,
     "annual_volatility_pct": 35.84,
     "max_drawdown_pct": -34.44,
     "monthly_var_95_pct": -11.5,
-    "sharpe_ratio": 0.01,
+    "sharpe_ratio": 0.02,
     "quant_score": 37.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1715,
-        "nisa_required_capital_yen": 413315,
+        "nisa_required_capital_yen": 416745,
         "specific_required_shares": 2152,
-        "specific_required_capital_yen": 518632
+        "specific_required_capital_yen": 522936
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 8572,
-        "nisa_required_capital_yen": 2065852,
+        "nisa_required_capital_yen": 2082996,
         "specific_required_shares": 10757,
-        "specific_required_capital_yen": 2592437
+        "specific_required_capital_yen": 2613951
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 17143,
-        "nisa_required_capital_yen": 4131463,
+        "nisa_required_capital_yen": 4165749,
         "specific_required_shares": 21514,
-        "specific_required_capital_yen": 5184874
+        "specific_required_capital_yen": 5227902
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 51429,
-        "nisa_required_capital_yen": 12394389,
+        "nisa_required_capital_yen": 12497247,
         "specific_required_shares": 64540,
-        "specific_required_capital_yen": 15554140
+        "specific_required_capital_yen": 15683220
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 85715,
-        "nisa_required_capital_yen": 20657315,
+        "nisa_required_capital_yen": 20828745,
         "specific_required_shares": 107567,
-        "specific_required_capital_yen": 25923647
+        "specific_required_capital_yen": 26138781
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120905,
-        "upper_90_yen": 167909,
-        "lower_10_yen": 87918
+        "median_yen": 121120,
+        "upper_90_yen": 168221,
+        "lower_10_yen": 88066
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 243497,
-        "upper_90_yen": 384560,
-        "lower_10_yen": 157487
+        "median_yen": 244333,
+        "upper_90_yen": 385979,
+        "lower_10_yen": 157985
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 367800,
-        "upper_90_yen": 643046,
-        "lower_10_yen": 217365
+        "median_yen": 369675,
+        "upper_90_yen": 646632,
+        "lower_10_yen": 218363
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 493837,
-        "upper_90_yen": 942220,
-        "lower_10_yen": 270528
+        "median_yen": 497182,
+        "upper_90_yen": 949302,
+        "lower_10_yen": 272145
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 621633,
-        "upper_90_yen": 1282378,
-        "lower_10_yen": 318587
+        "median_yen": 626893,
+        "upper_90_yen": 1294560,
+        "lower_10_yen": 320923
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 751212,
-        "upper_90_yen": 1664485,
-        "lower_10_yen": 362564
+        "median_yen": 758845,
+        "upper_90_yen": 1683668,
+        "lower_10_yen": 365705
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 882599,
-        "upper_90_yen": 2089909,
-        "lower_10_yen": 403168
+        "median_yen": 893077,
+        "upper_90_yen": 2118304,
+        "lower_10_yen": 407189
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1015819,
-        "upper_90_yen": 2560291,
-        "lower_10_yen": 440920
+        "median_yen": 1029628,
+        "upper_90_yen": 2600446,
+        "lower_10_yen": 445885
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1150898,
-        "upper_90_yen": 3077490,
-        "lower_10_yen": 476218
+        "median_yen": 1168538,
+        "upper_90_yen": 3132313,
+        "lower_10_yen": 482183
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1287862,
-        "upper_90_yen": 3643544,
-        "lower_10_yen": 509373
+        "median_yen": 1309849,
+        "upper_90_yen": 3716327,
+        "lower_10_yen": 516391
       }
     ]
   },
   "seo": {
     "seo_title": "きもと(7908)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "きもと(7908)を1株(241円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "きもと(7908)を1株(243円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小241円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.84%、幾何成長率は-1.52%",
-      "新NISAで月1万円の配当金を得るには17,143株（約4,131,463円）が必要"
+      "最小243円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.84%、幾何成長率は-1.17%",
+      "新NISAで月1万円の配当金を得るには17,143株（約4,165,749円）が必要"
     ],
-    "accumulation_strategy_analysis": "きもとは単元未満株（S株・かぶミニ等）を利用することで1株（約241円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,287,862円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り2.9%）です。月次95%VaR（最大想定損失率）は-11.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "きもとは単元未満株（S株・かぶミニ等）を利用することで1株（約243円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,309,849円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり7.0円（利回り2.88%）です。月次95%VaR（最大想定損失率）は-11.5%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "きもとは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約241円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約243円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約4,131,463円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、17,143株（元本目安：約4,165,749円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 241.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 243.0
   }
 }

@@ -3,20 +3,20 @@
     "code": "2907",
     "name": "あじかん",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1486.0,
     "min_s_kabu_yen": 1486,
     "unit_lot_yen": 148600,
     "dps_yen": 52.0,
     "dividend_yield_pct": 3.5,
-    "raw_annual_return_pct": 14.26,
-    "capped_annual_return_pct": 14.26,
-    "geometric_growth_pct": 11.68,
-    "annual_volatility_pct": 22.75,
+    "raw_annual_return_pct": 14.04,
+    "capped_annual_return_pct": 14.04,
+    "geometric_growth_pct": 11.46,
+    "annual_volatility_pct": 22.74,
     "max_drawdown_pct": -21.08,
     "monthly_var_95_pct": -6.15,
-    "sharpe_ratio": 0.62,
-    "quant_score": 70.8,
+    "sharpe_ratio": 0.61,
+    "quant_score": 70.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130404,
-        "upper_90_yen": 160841,
-        "lower_10_yen": 106141
+        "median_yen": 130247,
+        "upper_90_yen": 160634,
+        "lower_10_yen": 106022
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282177,
-        "upper_90_yen": 378914,
-        "lower_10_yen": 211892
+        "median_yen": 281507,
+        "upper_90_yen": 377950,
+        "lower_10_yen": 211426
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 458819,
-        "upper_90_yen": 660285,
-        "lower_10_yen": 322863
+        "median_yen": 457170,
+        "upper_90_yen": 657730,
+        "lower_10_yen": 321794
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 664405,
-        "upper_90_yen": 1016419,
-        "lower_10_yen": 441602
+        "median_yen": 661173,
+        "upper_90_yen": 1011075,
+        "lower_10_yen": 439634
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 903680,
-        "upper_90_yen": 1462130,
-        "lower_10_yen": 570104
+        "median_yen": 898088,
+        "upper_90_yen": 1452329,
+        "lower_10_yen": 566885
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1182163,
-        "upper_90_yen": 2015696,
-        "lower_10_yen": 710244
+        "median_yen": 1173225,
+        "upper_90_yen": 1999161,
+        "lower_10_yen": 705364
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1506278,
-        "upper_90_yen": 2699346,
-        "lower_10_yen": 863947
+        "median_yen": 1492750,
+        "upper_90_yen": 2673019,
+        "lower_10_yen": 856914
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1883503,
-        "upper_90_yen": 3539955,
-        "lower_10_yen": 1033267
+        "median_yen": 1863824,
+        "upper_90_yen": 3499777,
+        "lower_10_yen": 1023503
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2322540,
-        "upper_90_yen": 4569909,
-        "lower_10_yen": 1220454
+        "median_yen": 2294765,
+        "upper_90_yen": 4510550,
+        "lower_10_yen": 1207271
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2833519,
-        "upper_90_yen": 5828169,
-        "lower_10_yen": 1428000
+        "median_yen": 2795229,
+        "upper_90_yen": 5742679,
+        "lower_10_yen": 1410587
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "あじかん(2907)を1株(1,486円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,486円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.75%、幾何成長率は11.68%",
+      "過去5年の年率ボラティリティは22.74%、幾何成長率は11.46%",
       "新NISAで月1万円の配当金を得るには2,308株（約3,429,688円）が必要"
     ],
-    "accumulation_strategy_analysis": "あじかんは単元未満株（S株・かぶミニ等）を利用することで1株（約1,486円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,833,519円となっています。",
+    "accumulation_strategy_analysis": "あじかんは単元未満株（S株・かぶミニ等）を利用することで1株（約1,486円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,795,229円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.0円（利回り3.5%）です。月次95%VaR（最大想定損失率）は-6.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1486.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "8410",
     "name": "セブン銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 337.7,
-    "min_s_kabu_yen": 338,
-    "unit_lot_yen": 33770,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 339.5,
+    "min_s_kabu_yen": 340,
+    "unit_lot_yen": 33950,
     "dps_yen": 11.0,
-    "dividend_yield_pct": 3.26,
-    "raw_annual_return_pct": 11.24,
-    "capped_annual_return_pct": 11.24,
-    "geometric_growth_pct": 9.1,
+    "dividend_yield_pct": 3.24,
+    "raw_annual_return_pct": 11.26,
+    "capped_annual_return_pct": 11.26,
+    "geometric_growth_pct": 9.12,
     "annual_volatility_pct": 20.72,
     "max_drawdown_pct": -29.66,
     "monthly_var_95_pct": -6.93,
     "sharpe_ratio": 0.55,
-    "quant_score": 69.0,
+    "quant_score": 68.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1091,
-        "nisa_required_capital_yen": 368431,
+        "nisa_required_capital_yen": 370394,
         "specific_required_shares": 1370,
-        "specific_required_capital_yen": 462649
+        "specific_required_capital_yen": 465115
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 5455,
-        "nisa_required_capital_yen": 1842154,
+        "nisa_required_capital_yen": 1851972,
         "specific_required_shares": 6846,
-        "specific_required_capital_yen": 2311894
+        "specific_required_capital_yen": 2324217
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 10910,
-        "nisa_required_capital_yen": 3684307,
+        "nisa_required_capital_yen": 3703945,
         "specific_required_shares": 13691,
-        "specific_required_capital_yen": 4623451
+        "specific_required_capital_yen": 4648094
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 32728,
-        "nisa_required_capital_yen": 11052246,
+        "nisa_required_capital_yen": 11111156,
         "specific_required_shares": 41071,
-        "specific_required_capital_yen": 13869677
+        "specific_required_capital_yen": 13943604
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 54546,
-        "nisa_required_capital_yen": 18420185,
+        "nisa_required_capital_yen": 18518367,
         "specific_required_shares": 68452,
-        "specific_required_capital_yen": 23116241
+        "specific_required_capital_yen": 23239454
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128386,
-        "upper_90_yen": 155317,
-        "lower_10_yen": 106471
+        "median_yen": 128389,
+        "upper_90_yen": 155321,
+        "lower_10_yen": 106473
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 273656,
-        "upper_90_yen": 357333,
-        "lower_10_yen": 211034
+        "median_yen": 273667,
+        "upper_90_yen": 357351,
+        "lower_10_yen": 211041
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 438029,
-        "upper_90_yen": 608435,
-        "lower_10_yen": 318697
+        "median_yen": 438056,
+        "upper_90_yen": 608478,
+        "lower_10_yen": 318713
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 624018,
-        "upper_90_yen": 915124,
-        "lower_10_yen": 431535
+        "median_yen": 624070,
+        "upper_90_yen": 915212,
+        "lower_10_yen": 431565
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 834466,
-        "upper_90_yen": 1285877,
-        "lower_10_yen": 551027
+        "median_yen": 834553,
+        "upper_90_yen": 1286033,
+        "lower_10_yen": 551076
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1072587,
-        "upper_90_yen": 1730960,
-        "lower_10_yen": 678457
+        "median_yen": 1072725,
+        "upper_90_yen": 1731215,
+        "lower_10_yen": 678531
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1342023,
-        "upper_90_yen": 2262533,
-        "lower_10_yen": 815055
+        "median_yen": 1342227,
+        "upper_90_yen": 2262926,
+        "lower_10_yen": 815160
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1646890,
-        "upper_90_yen": 2894871,
-        "lower_10_yen": 962068
+        "median_yen": 1647180,
+        "upper_90_yen": 2895453,
+        "lower_10_yen": 962213
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1991849,
-        "upper_90_yen": 3644656,
-        "lower_10_yen": 1120803
+        "median_yen": 1992250,
+        "upper_90_yen": 3645491,
+        "lower_10_yen": 1120996
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2382171,
-        "upper_90_yen": 4531332,
-        "lower_10_yen": 1292652
+        "median_yen": 2382712,
+        "upper_90_yen": 4532501,
+        "lower_10_yen": 1292904
       }
     ]
   },
   "seo": {
     "seo_title": "セブン銀行(8410)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セブン銀行(8410)を1株(338円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セブン銀行(8410)を1株(340円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小338円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.72%、幾何成長率は9.1%",
-      "新NISAで月1万円の配当金を得るには10,910株（約3,684,307円）が必要"
+      "最小340円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは20.72%、幾何成長率は9.12%",
+      "新NISAで月1万円の配当金を得るには10,910株（約3,703,945円）が必要"
     ],
-    "accumulation_strategy_analysis": "セブン銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約338円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,382,171円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.0円（利回り3.26%）です。月次95%VaR（最大想定損失率）は-6.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セブン銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約340円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,382,712円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり11.0円（利回り3.24%）です。月次95%VaR（最大想定損失率）は-6.93%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セブン銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約338円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約340円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、10,910株（元本目安：約3,684,307円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、10,910株（元本目安：約3,703,945円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 337.7
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 339.5
   }
 }

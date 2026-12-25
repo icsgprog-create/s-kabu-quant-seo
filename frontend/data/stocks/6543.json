@@ -3,152 +3,152 @@
     "code": "6543",
     "name": "日宣",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1216.0,
-    "min_s_kabu_yen": 1216,
-    "unit_lot_yen": 121600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1235.0,
+    "min_s_kabu_yen": 1235,
+    "unit_lot_yen": 123500,
     "dps_yen": 34.0,
-    "dividend_yield_pct": 2.8,
-    "raw_annual_return_pct": 17.9,
-    "capped_annual_return_pct": 17.9,
-    "geometric_growth_pct": 14.73,
+    "dividend_yield_pct": 2.75,
+    "raw_annual_return_pct": 18.0,
+    "capped_annual_return_pct": 18.0,
+    "geometric_growth_pct": 14.83,
     "annual_volatility_pct": 25.17,
     "max_drawdown_pct": -17.78,
     "monthly_var_95_pct": -7.32,
     "sharpe_ratio": 0.66,
-    "quant_score": 63.6,
+    "quant_score": 63.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 353,
-        "nisa_required_capital_yen": 429248,
+        "nisa_required_capital_yen": 435955,
         "specific_required_shares": 443,
-        "specific_required_capital_yen": 538688
+        "specific_required_capital_yen": 547105
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1765,
-        "nisa_required_capital_yen": 2146240,
+        "nisa_required_capital_yen": 2179775,
         "specific_required_shares": 2215,
-        "specific_required_capital_yen": 2693440
+        "specific_required_capital_yen": 2735525
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3530,
-        "nisa_required_capital_yen": 4292480,
+        "nisa_required_capital_yen": 4359550,
         "specific_required_shares": 4430,
-        "specific_required_capital_yen": 5386880
+        "specific_required_capital_yen": 5471050
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 10589,
-        "nisa_required_capital_yen": 12876224,
+        "nisa_required_capital_yen": 13077415,
         "specific_required_shares": 13288,
-        "specific_required_capital_yen": 16158208
+        "specific_required_capital_yen": 16410680
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 17648,
-        "nisa_required_capital_yen": 21459968,
+        "nisa_required_capital_yen": 21795280,
         "specific_required_shares": 22147,
-        "specific_required_capital_yen": 26930752
+        "specific_required_capital_yen": 27351545
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132121,
-        "upper_90_yen": 166746,
-        "lower_10_yen": 105188
+        "median_yen": 132159,
+        "upper_90_yen": 166802,
+        "lower_10_yen": 105212
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 289559,
-        "upper_90_yen": 401915,
-        "lower_10_yen": 210736
+        "median_yen": 289723,
+        "upper_90_yen": 402179,
+        "lower_10_yen": 210836
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 477164,
-        "upper_90_yen": 715975,
-        "lower_10_yen": 322897
+        "median_yen": 477574,
+        "upper_90_yen": 716683,
+        "lower_10_yen": 323133
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 700716,
-        "upper_90_yen": 1126589,
-        "lower_10_yen": 444681
+        "median_yen": 701534,
+        "upper_90_yen": 1128094,
+        "lower_10_yen": 445125
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 967104,
-        "upper_90_yen": 1656798,
-        "lower_10_yen": 578583
+        "median_yen": 968546,
+        "upper_90_yen": 1659615,
+        "lower_10_yen": 579323
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1284536,
-        "upper_90_yen": 2335668,
-        "lower_10_yen": 727068
+        "median_yen": 1286883,
+        "upper_90_yen": 2340522,
+        "lower_10_yen": 728210
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1662791,
-        "upper_90_yen": 3199475,
-        "lower_10_yen": 892758
+        "median_yen": 1666413,
+        "upper_90_yen": 3207376,
+        "lower_10_yen": 894432
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2113526,
-        "upper_90_yen": 4293282,
-        "lower_10_yen": 1078549
+        "median_yen": 2118899,
+        "upper_90_yen": 4305617,
+        "lower_10_yen": 1080913
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2650627,
-        "upper_90_yen": 5672926,
-        "lower_10_yen": 1287697
+        "median_yen": 2658363,
+        "upper_90_yen": 5691578,
+        "lower_10_yen": 1290944
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3290644,
-        "upper_90_yen": 7407475,
-        "lower_10_yen": 1523905
+        "median_yen": 3301525,
+        "upper_90_yen": 7434982,
+        "lower_10_yen": 1528268
       }
     ]
   },
   "seo": {
     "seo_title": "日宣(6543)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "日宣(6543)を1株(1,216円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "日宣(6543)を1株(1,235円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,216円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.17%、幾何成長率は14.73%",
-      "新NISAで月1万円の配当金を得るには3,530株（約4,292,480円）が必要"
+      "最小1,235円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.17%、幾何成長率は14.83%",
+      "新NISAで月1万円の配当金を得るには3,530株（約4,359,550円）が必要"
     ],
-    "accumulation_strategy_analysis": "日宣は単元未満株（S株・かぶミニ等）を利用することで1株（約1,216円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,290,644円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.8%）です。月次95%VaR（最大想定損失率）は-7.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "日宣は単元未満株（S株・かぶミニ等）を利用することで1株（約1,235円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,301,525円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり34.0円（利回り2.75%）です。月次95%VaR（最大想定損失率）は-7.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "日宣は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,216円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,235円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約4,292,480円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,530株（元本目安：約4,359,550円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1216.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1235.0
   }
 }

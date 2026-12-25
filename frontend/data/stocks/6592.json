@@ -3,152 +3,152 @@
     "code": "6592",
     "name": "マブチモーター",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1904.5,
-    "min_s_kabu_yen": 1905,
-    "unit_lot_yen": 190450,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1880.0,
+    "min_s_kabu_yen": 1880,
+    "unit_lot_yen": 188000,
     "dps_yen": 68.5,
-    "dividend_yield_pct": 3.6,
-    "raw_annual_return_pct": 17.44,
-    "capped_annual_return_pct": 17.44,
-    "geometric_growth_pct": 14.47,
-    "annual_volatility_pct": 24.37,
+    "dividend_yield_pct": 3.64,
+    "raw_annual_return_pct": 17.05,
+    "capped_annual_return_pct": 17.05,
+    "geometric_growth_pct": 14.07,
+    "annual_volatility_pct": 24.38,
     "max_drawdown_pct": -30.69,
     "monthly_var_95_pct": -8.28,
-    "sharpe_ratio": 0.7,
+    "sharpe_ratio": 0.69,
     "quant_score": 71.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 176,
-        "nisa_required_capital_yen": 335192,
+        "nisa_required_capital_yen": 330880,
         "specific_required_shares": 220,
-        "specific_required_capital_yen": 418990
+        "specific_required_capital_yen": 413600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 876,
-        "nisa_required_capital_yen": 1668342,
+        "nisa_required_capital_yen": 1646880,
         "specific_required_shares": 1100,
-        "specific_required_capital_yen": 2094950
+        "specific_required_capital_yen": 2068000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1752,
-        "nisa_required_capital_yen": 3336684,
+        "nisa_required_capital_yen": 3293760,
         "specific_required_shares": 2199,
-        "specific_required_capital_yen": 4187996
+        "specific_required_capital_yen": 4134120
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5256,
-        "nisa_required_capital_yen": 10010052,
+        "nisa_required_capital_yen": 9881280,
         "specific_required_shares": 6596,
-        "specific_required_capital_yen": 12562082
+        "specific_required_capital_yen": 12400480
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8760,
-        "nisa_required_capital_yen": 16683420,
+        "nisa_required_capital_yen": 16468800,
         "specific_required_shares": 10993,
-        "specific_required_capital_yen": 20936168
+        "specific_required_capital_yen": 20666840
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132513,
-        "upper_90_yen": 166023,
-        "lower_10_yen": 106240
+        "median_yen": 132258,
+        "upper_90_yen": 165703,
+        "lower_10_yen": 106037
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 291258,
-        "upper_90_yen": 400176,
-        "lower_10_yen": 214005
+        "median_yen": 290153,
+        "upper_90_yen": 398617,
+        "lower_10_yen": 213218
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 481428,
-        "upper_90_yen": 713417,
-        "lower_10_yen": 329550
+        "median_yen": 478652,
+        "upper_90_yen": 709138,
+        "lower_10_yen": 327736
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 709245,
-        "upper_90_yen": 1123940,
-        "lower_10_yen": 456048
+        "median_yen": 703690,
+        "upper_90_yen": 1114704,
+        "lower_10_yen": 452675
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 982160,
-        "upper_90_yen": 1655509,
-        "lower_10_yen": 596229
+        "median_yen": 972347,
+        "upper_90_yen": 1638058,
+        "lower_10_yen": 590648
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1309103,
-        "upper_90_yen": 2338199,
-        "lower_10_yen": 752860
+        "median_yen": 1293079,
+        "upper_90_yen": 2307894,
+        "lower_10_yen": 744277
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1700768,
-        "upper_90_yen": 3209691,
-        "lower_10_yen": 928935
+        "median_yen": 1675979,
+        "upper_90_yen": 3160046,
+        "lower_10_yen": 916380
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2169966,
-        "upper_90_yen": 4316985,
-        "lower_10_yen": 1127804
+        "median_yen": 2133099,
+        "upper_90_yen": 4239055,
+        "lower_10_yen": 1110089
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2732049,
-        "upper_90_yen": 5718569,
-        "lower_10_yen": 1353271
+        "median_yen": 2678823,
+        "upper_90_yen": 5600151,
+        "lower_10_yen": 1328946
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3405402,
-        "upper_90_yen": 7487101,
-        "lower_10_yen": 1609699
+        "median_yen": 3330328,
+        "upper_90_yen": 7311701,
+        "lower_10_yen": 1576995
       }
     ]
   },
   "seo": {
     "seo_title": "マブチモーター(6592)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "マブチモーター(6592)を1株(1,905円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "マブチモーター(6592)を1株(1,880円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,905円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.37%、幾何成長率は14.47%",
-      "新NISAで月1万円の配当金を得るには1,752株（約3,336,684円）が必要"
+      "最小1,880円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.38%、幾何成長率は14.07%",
+      "新NISAで月1万円の配当金を得るには1,752株（約3,293,760円）が必要"
     ],
-    "accumulation_strategy_analysis": "マブチモーターは単元未満株（S株・かぶミニ等）を利用することで1株（約1,905円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,405,402円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.5円（利回り3.6%）です。月次95%VaR（最大想定損失率）は-8.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "マブチモーターは単元未満株（S株・かぶミニ等）を利用することで1株（約1,880円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,330,328円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり68.5円（利回り3.64%）です。月次95%VaR（最大想定損失率）は-8.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "マブチモーターは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,905円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,880円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,752株（元本目安：約3,336,684円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,752株（元本目安：約3,293,760円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1904.5
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1880.0
   }
 }

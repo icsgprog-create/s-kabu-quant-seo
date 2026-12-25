@@ -3,152 +3,152 @@
     "code": "6837",
     "name": "京写",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 545.0,
-    "min_s_kabu_yen": 545,
-    "unit_lot_yen": 54500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 543.0,
+    "min_s_kabu_yen": 543,
+    "unit_lot_yen": 54300,
     "dps_yen": 5.0,
     "dividend_yield_pct": 0.92,
-    "raw_annual_return_pct": 9.2,
-    "capped_annual_return_pct": 9.2,
-    "geometric_growth_pct": 2.04,
-    "annual_volatility_pct": 37.83,
+    "raw_annual_return_pct": 8.66,
+    "capped_annual_return_pct": 8.66,
+    "geometric_growth_pct": 1.5,
+    "annual_volatility_pct": 37.82,
     "max_drawdown_pct": -42.44,
     "monthly_var_95_pct": -15.01,
-    "sharpe_ratio": 0.05,
-    "quant_score": 20.8,
+    "sharpe_ratio": 0.04,
+    "quant_score": 20.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 1308000,
+        "nisa_required_capital_yen": 1303200,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 1641540
+        "specific_required_capital_yen": 1635516
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 6540000,
+        "nisa_required_capital_yen": 6516000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 8207700
+        "specific_required_capital_yen": 8177580
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 13080000,
+        "nisa_required_capital_yen": 13032000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 16414855
+        "specific_required_capital_yen": 16354617
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 39240000,
+        "nisa_required_capital_yen": 39096000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 49244020
+        "specific_required_capital_yen": 49063308
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 65400000,
+        "nisa_required_capital_yen": 65160000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 82073185
+        "specific_required_capital_yen": 81771999
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121945,
-        "upper_90_yen": 172603,
-        "lower_10_yen": 87101
+        "median_yen": 121590,
+        "upper_90_yen": 172051,
+        "lower_10_yen": 86872
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247557,
-        "upper_90_yen": 401814,
-        "lower_10_yen": 156160
+        "median_yen": 246165,
+        "upper_90_yen": 399301,
+        "lower_10_yen": 155382
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 376945,
-        "upper_90_yen": 682129,
-        "lower_10_yen": 215998
+        "median_yen": 373800,
+        "upper_90_yen": 675720,
+        "lower_10_yen": 214429
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 510224,
-        "upper_90_yen": 1014145,
-        "lower_10_yen": 269572
+        "median_yen": 504567,
+        "upper_90_yen": 1001355,
+        "lower_10_yen": 267015
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 647509,
-        "upper_90_yen": 1400082,
-        "lower_10_yen": 318460
+        "median_yen": 638546,
+        "upper_90_yen": 1377836,
+        "lower_10_yen": 314745
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 788922,
-        "upper_90_yen": 1843012,
-        "lower_10_yen": 363648
+        "median_yen": 775814,
+        "upper_90_yen": 1807587,
+        "lower_10_yen": 358629
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 934586,
-        "upper_90_yen": 2346594,
-        "lower_10_yen": 405814
+        "median_yen": 916453,
+        "upper_90_yen": 2293555,
+        "lower_10_yen": 399360
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1084630,
-        "upper_90_yen": 2914969,
-        "lower_10_yen": 445449
+        "median_yen": 1060544,
+        "upper_90_yen": 2839097,
+        "lower_10_yen": 437443
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1239184,
-        "upper_90_yen": 3552706,
-        "lower_10_yen": 482926
+        "median_yen": 1208174,
+        "upper_90_yen": 3447921,
+        "lower_10_yen": 473261
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1398386,
-        "upper_90_yen": 4264788,
-        "lower_10_yen": 518537
+        "median_yen": 1359428,
+        "upper_90_yen": 4124065,
+        "lower_10_yen": 507114
       }
     ]
   },
   "seo": {
     "seo_title": "京写(6837)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "京写(6837)を1株(545円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "京写(6837)を1株(543円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小545円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.83%、幾何成長率は2.04%",
-      "新NISAで月1万円の配当金を得るには24,000株（約13,080,000円）が必要"
+      "最小543円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.82%、幾何成長率は1.5%",
+      "新NISAで月1万円の配当金を得るには24,000株（約13,032,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "京写は単元未満株（S株・かぶミニ等）を利用することで1株（約545円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,398,386円となっています。",
+    "accumulation_strategy_analysis": "京写は単元未満株（S株・かぶミニ等）を利用することで1株（約543円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,359,428円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.92%）です。月次95%VaR（最大想定損失率）は-15.01%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "京写は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約545円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約543円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約13,080,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約13,032,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 545.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 543.0
   }
 }

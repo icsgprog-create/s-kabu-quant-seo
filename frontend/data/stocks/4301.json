@@ -3,152 +3,152 @@
     "code": "4301",
     "name": "アミューズ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2037.0,
-    "min_s_kabu_yen": 2037,
-    "unit_lot_yen": 203700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2040.0,
+    "min_s_kabu_yen": 2040,
+    "unit_lot_yen": 204000,
     "dps_yen": 52.0,
     "dividend_yield_pct": 2.55,
-    "raw_annual_return_pct": 2.65,
-    "capped_annual_return_pct": 2.65,
-    "geometric_growth_pct": 0.43,
-    "annual_volatility_pct": 21.08,
+    "raw_annual_return_pct": 2.86,
+    "capped_annual_return_pct": 2.86,
+    "geometric_growth_pct": 0.64,
+    "annual_volatility_pct": 21.07,
     "max_drawdown_pct": -35.61,
     "monthly_var_95_pct": -8.53,
-    "sharpe_ratio": 0.09,
-    "quant_score": 51.7,
+    "sharpe_ratio": 0.1,
+    "quant_score": 51.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 231,
-        "nisa_required_capital_yen": 470547,
+        "nisa_required_capital_yen": 471240,
         "specific_required_shares": 290,
-        "specific_required_capital_yen": 590730
+        "specific_required_capital_yen": 591600
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1154,
-        "nisa_required_capital_yen": 2350698,
+        "nisa_required_capital_yen": 2354160,
         "specific_required_shares": 1449,
-        "specific_required_capital_yen": 2951613
+        "specific_required_capital_yen": 2955960
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2308,
-        "nisa_required_capital_yen": 4701396,
+        "nisa_required_capital_yen": 4708320,
         "specific_required_shares": 2897,
-        "specific_required_capital_yen": 5901189
+        "specific_required_capital_yen": 5909880
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6924,
-        "nisa_required_capital_yen": 14104188,
+        "nisa_required_capital_yen": 14124960,
         "specific_required_shares": 8689,
-        "specific_required_capital_yen": 17699493
+        "specific_required_capital_yen": 17725560
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 11539,
-        "nisa_required_capital_yen": 23504943,
+        "nisa_required_capital_yen": 23539560,
         "specific_required_shares": 14481,
-        "specific_required_capital_yen": 29497797
+        "specific_required_capital_yen": 29541240
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121960,
-        "upper_90_yen": 147810,
-        "lower_10_yen": 100973
+        "median_yen": 122096,
+        "upper_90_yen": 147975,
+        "lower_10_yen": 101085
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 247615,
-        "upper_90_yen": 323409,
-        "lower_10_yen": 190978
+        "median_yen": 248150,
+        "upper_90_yen": 324124,
+        "lower_10_yen": 191380
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 377076,
-        "upper_90_yen": 522514,
-        "lower_10_yen": 275206
+        "median_yen": 378288,
+        "upper_90_yen": 524257,
+        "lower_10_yen": 276054
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 510460,
-        "upper_90_yen": 744261,
-        "lower_10_yen": 355472
+        "median_yen": 512644,
+        "upper_90_yen": 747604,
+        "lower_10_yen": 356911
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 647884,
-        "upper_90_yen": 988649,
-        "lower_10_yen": 432774
+        "median_yen": 651354,
+        "upper_90_yen": 994256,
+        "lower_10_yen": 434944
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 789471,
-        "upper_90_yen": 1256077,
-        "lower_10_yen": 507756
+        "median_yen": 794560,
+        "upper_90_yen": 1264714,
+        "lower_10_yen": 510791
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 935347,
-        "upper_90_yen": 1547189,
-        "lower_10_yen": 580872
+        "median_yen": 942407,
+        "upper_90_yen": 1559723,
+        "lower_10_yen": 584903
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1085643,
-        "upper_90_yen": 1862792,
-        "lower_10_yen": 652460
+        "median_yen": 1095045,
+        "upper_90_yen": 1880206,
+        "lower_10_yen": 657616
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1240492,
-        "upper_90_yen": 2203827,
-        "lower_10_yen": 722782
+        "median_yen": 1252630,
+        "upper_90_yen": 2227221,
+        "lower_10_yen": 729190
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1400032,
-        "upper_90_yen": 2571341,
-        "lower_10_yen": 792050
+        "median_yen": 1415322,
+        "upper_90_yen": 2601944,
+        "lower_10_yen": 799837
       }
     ]
   },
   "seo": {
     "seo_title": "アミューズ(4301)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "アミューズ(4301)を1株(2,037円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "アミューズ(4301)を1株(2,040円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,037円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.08%、幾何成長率は0.43%",
-      "新NISAで月1万円の配当金を得るには2,308株（約4,701,396円）が必要"
+      "最小2,040円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.07%、幾何成長率は0.64%",
+      "新NISAで月1万円の配当金を得るには2,308株（約4,708,320円）が必要"
     ],
-    "accumulation_strategy_analysis": "アミューズは単元未満株（S株・かぶミニ等）を利用することで1株（約2,037円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,400,032円となっています。",
+    "accumulation_strategy_analysis": "アミューズは単元未満株（S株・かぶミニ等）を利用することで1株（約2,040円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,415,322円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.0円（利回り2.55%）です。月次95%VaR（最大想定損失率）は-8.53%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "アミューズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,037円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,040円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,308株（元本目安：約4,701,396円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,308株（元本目安：約4,708,320円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2037.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2040.0
   }
 }

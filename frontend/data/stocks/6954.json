@@ -3,152 +3,152 @@
     "code": "6954",
     "name": "ファナック",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 6232.0,
-    "min_s_kabu_yen": 6232,
-    "unit_lot_yen": 623200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 6118.0,
+    "min_s_kabu_yen": 6118,
+    "unit_lot_yen": 611800,
     "dps_yen": 128.3,
-    "dividend_yield_pct": 2.06,
-    "raw_annual_return_pct": 7.37,
-    "capped_annual_return_pct": 7.37,
-    "geometric_growth_pct": 0.51,
-    "annual_volatility_pct": 37.03,
+    "dividend_yield_pct": 2.1,
+    "raw_annual_return_pct": 7.09,
+    "capped_annual_return_pct": 7.09,
+    "geometric_growth_pct": 0.23,
+    "annual_volatility_pct": 37.04,
     "max_drawdown_pct": -39.38,
     "monthly_var_95_pct": -13.63,
     "sharpe_ratio": 0.04,
-    "quant_score": 30.5,
+    "quant_score": 30.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 94,
-        "nisa_required_capital_yen": 585808,
+        "nisa_required_capital_yen": 575092,
         "specific_required_shares": 118,
-        "specific_required_capital_yen": 735376
+        "specific_required_capital_yen": 721924
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 468,
-        "nisa_required_capital_yen": 2916576,
+        "nisa_required_capital_yen": 2863224,
         "specific_required_shares": 587,
-        "specific_required_capital_yen": 3658184
+        "specific_required_capital_yen": 3591266
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 936,
-        "nisa_required_capital_yen": 5833152,
+        "nisa_required_capital_yen": 5726448,
         "specific_required_shares": 1174,
-        "specific_required_capital_yen": 7316368
+        "specific_required_capital_yen": 7182532
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2806,
-        "nisa_required_capital_yen": 17486992,
+        "nisa_required_capital_yen": 17167108,
         "specific_required_shares": 3522,
-        "specific_required_capital_yen": 21949104
+        "specific_required_capital_yen": 21547596
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4677,
-        "nisa_required_capital_yen": 29147064,
+        "nisa_required_capital_yen": 28613886,
         "specific_required_shares": 5869,
-        "specific_required_capital_yen": 36575608
+        "specific_required_capital_yen": 35906542
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121684,
-        "upper_90_yen": 170932,
-        "lower_10_yen": 87536
+        "median_yen": 121522,
+        "upper_90_yen": 170708,
+        "lower_10_yen": 87419
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246532,
-        "upper_90_yen": 395844,
-        "lower_10_yen": 157052
+        "median_yen": 245901,
+        "upper_90_yen": 394797,
+        "lower_10_yen": 156667
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 374626,
-        "upper_90_yen": 668832,
-        "lower_10_yen": 217269
+        "median_yen": 373203,
+        "upper_90_yen": 666137,
+        "lower_10_yen": 216502
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 506052,
-        "upper_90_yen": 989948,
-        "lower_10_yen": 271130
+        "median_yen": 503497,
+        "upper_90_yen": 984548,
+        "lower_10_yen": 269889
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 640895,
-        "upper_90_yen": 1360795,
-        "lower_10_yen": 320210
+        "median_yen": 636853,
+        "upper_90_yen": 1351387,
+        "lower_10_yen": 318418
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 779245,
-        "upper_90_yen": 1783762,
-        "lower_10_yen": 365502
+        "median_yen": 773344,
+        "upper_90_yen": 1768775,
+        "lower_10_yen": 363090
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 921193,
-        "upper_90_yen": 2261755,
-        "lower_10_yen": 407685
+        "median_yen": 913043,
+        "upper_90_yen": 2239323,
+        "lower_10_yen": 404594
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1066832,
-        "upper_90_yen": 2798082,
-        "lower_10_yen": 447258
+        "median_yen": 1056026,
+        "upper_90_yen": 2766024,
+        "lower_10_yen": 443433
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1216258,
-        "upper_90_yen": 3396406,
-        "lower_10_yen": 484596
+        "median_yen": 1202369,
+        "upper_90_yen": 3352188,
+        "lower_10_yen": 479989
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1369570,
-        "upper_90_yen": 4060713,
-        "lower_10_yen": 519996
+        "median_yen": 1352152,
+        "upper_90_yen": 4001422,
+        "lower_10_yen": 514562
       }
     ]
   },
   "seo": {
     "seo_title": "ファナック(6954)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ファナック(6954)を1株(6,232円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ファナック(6954)を1株(6,118円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小6,232円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.03%、幾何成長率は0.51%",
-      "新NISAで月1万円の配当金を得るには936株（約5,833,152円）が必要"
+      "最小6,118円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.04%、幾何成長率は0.23%",
+      "新NISAで月1万円の配当金を得るには936株（約5,726,448円）が必要"
     ],
-    "accumulation_strategy_analysis": "ファナックは単元未満株（S株・かぶミニ等）を利用することで1株（約6,232円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,369,570円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり128.3円（利回り2.06%）です。月次95%VaR（最大想定損失率）は-13.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ファナックは単元未満株（S株・かぶミニ等）を利用することで1株（約6,118円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,352,152円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり128.3円（利回り2.1%）です。月次95%VaR（最大想定損失率）は-13.63%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ファナックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約6,232円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約6,118円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、936株（元本目安：約5,833,152円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、936株（元本目安：約5,726,448円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 6232.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 6118.0
   }
 }

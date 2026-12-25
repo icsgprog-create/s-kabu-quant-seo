@@ -3,152 +3,152 @@
     "code": "7687",
     "name": "ミクリード",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 472.0,
-    "min_s_kabu_yen": 472,
-    "unit_lot_yen": 47200,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 464.0,
+    "min_s_kabu_yen": 464,
+    "unit_lot_yen": 46400,
     "dps_yen": 8.8,
-    "dividend_yield_pct": 1.86,
-    "raw_annual_return_pct": 10.03,
-    "capped_annual_return_pct": 10.03,
-    "geometric_growth_pct": 2.05,
+    "dividend_yield_pct": 1.9,
+    "raw_annual_return_pct": 9.95,
+    "capped_annual_return_pct": 9.95,
+    "geometric_growth_pct": 1.97,
     "annual_volatility_pct": 39.95,
     "max_drawdown_pct": -57.87,
     "monthly_var_95_pct": -14.8,
     "sharpe_ratio": 0.07,
-    "quant_score": 26.8,
+    "quant_score": 27.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1364,
-        "nisa_required_capital_yen": 643808,
+        "nisa_required_capital_yen": 632896,
         "specific_required_shares": 1712,
-        "specific_required_capital_yen": 808064
+        "specific_required_capital_yen": 794368
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6819,
-        "nisa_required_capital_yen": 3218568,
+        "nisa_required_capital_yen": 3164016,
         "specific_required_shares": 8557,
-        "specific_required_capital_yen": 4038904
+        "specific_required_capital_yen": 3970448
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 13637,
-        "nisa_required_capital_yen": 6436664,
+        "nisa_required_capital_yen": 6327568,
         "specific_required_shares": 17113,
-        "specific_required_capital_yen": 8077336
+        "specific_required_capital_yen": 7940432
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 40910,
-        "nisa_required_capital_yen": 19309520,
+        "nisa_required_capital_yen": 18982240,
         "specific_required_shares": 51339,
-        "specific_required_capital_yen": 24232008
+        "specific_required_capital_yen": 23821296
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 68182,
-        "nisa_required_capital_yen": 32181904,
+        "nisa_required_capital_yen": 31636448,
         "specific_required_shares": 85565,
-        "specific_required_capital_yen": 40386680
+        "specific_required_capital_yen": 39702160
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122577,
-        "upper_90_yen": 177000,
-        "lower_10_yen": 85927
+        "median_yen": 122545,
+        "upper_90_yen": 176955,
+        "lower_10_yen": 85903
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250045,
-        "upper_90_yen": 417593,
-        "lower_10_yen": 153701
+        "median_yen": 249915,
+        "upper_90_yen": 417375,
+        "lower_10_yen": 153623
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 382597,
-        "upper_90_yen": 717473,
-        "lower_10_yen": 212418
+        "median_yen": 382301,
+        "upper_90_yen": 716895,
+        "lower_10_yen": 212262
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 520437,
-        "upper_90_yen": 1078840,
-        "lower_10_yen": 265076
+        "median_yen": 519900,
+        "upper_90_yen": 1077657,
+        "lower_10_yen": 264825
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 663776,
-        "upper_90_yen": 1505762,
-        "lower_10_yen": 313260
+        "median_yen": 662918,
+        "upper_90_yen": 1503658,
+        "lower_10_yen": 312897
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 812833,
-        "upper_90_yen": 2003389,
-        "lower_10_yen": 357951
+        "median_yen": 811568,
+        "upper_90_yen": 1999971,
+        "lower_10_yen": 357463
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 967836,
-        "upper_90_yen": 2577704,
-        "lower_10_yen": 399820
+        "median_yen": 966072,
+        "upper_90_yen": 2572491,
+        "lower_10_yen": 399193
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1129022,
-        "upper_90_yen": 3235434,
-        "lower_10_yen": 439350
+        "median_yen": 1126660,
+        "upper_90_yen": 3227849,
+        "lower_10_yen": 438571
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1296639,
-        "upper_90_yen": 3984030,
-        "lower_10_yen": 476904
+        "median_yen": 1293572,
+        "upper_90_yen": 3973382,
+        "lower_10_yen": 475964
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1470942,
-        "upper_90_yen": 4831669,
-        "lower_10_yen": 512767
+        "median_yen": 1467057,
+        "upper_90_yen": 4817142,
+        "lower_10_yen": 511654
       }
     ]
   },
   "seo": {
     "seo_title": "ミクリード(7687)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ミクリード(7687)を1株(472円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ミクリード(7687)を1株(464円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小472円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.95%、幾何成長率は2.05%",
-      "新NISAで月1万円の配当金を得るには13,637株（約6,436,664円）が必要"
+      "最小464円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.95%、幾何成長率は1.97%",
+      "新NISAで月1万円の配当金を得るには13,637株（約6,327,568円）が必要"
     ],
-    "accumulation_strategy_analysis": "ミクリードは単元未満株（S株・かぶミニ等）を利用することで1株（約472円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,470,942円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.8円（利回り1.86%）です。月次95%VaR（最大想定損失率）は-14.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ミクリードは単元未満株（S株・かぶミニ等）を利用することで1株（約464円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,467,057円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり8.8円（利回り1.9%）です。月次95%VaR（最大想定損失率）は-14.8%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ミクリードは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約472円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約464円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、13,637株（元本目安：約6,436,664円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、13,637株（元本目安：約6,327,568円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 472.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 464.0
   }
 }

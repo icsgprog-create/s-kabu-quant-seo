@@ -3,20 +3,20 @@
     "code": "6230",
     "name": "ＳＡＮＥＩ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 2012.0,
     "min_s_kabu_yen": 2012,
     "unit_lot_yen": 201200,
     "dps_yen": 74.0,
     "dividend_yield_pct": 3.68,
-    "raw_annual_return_pct": 10.44,
-    "capped_annual_return_pct": 10.44,
-    "geometric_growth_pct": 7.31,
+    "raw_annual_return_pct": 10.19,
+    "capped_annual_return_pct": 10.19,
+    "geometric_growth_pct": 7.07,
     "annual_volatility_pct": 24.99,
     "max_drawdown_pct": -30.52,
     "monthly_var_95_pct": -8.57,
-    "sharpe_ratio": 0.4,
-    "quant_score": 64.4,
+    "sharpe_ratio": 0.39,
+    "quant_score": 64.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127425,
-        "upper_90_yen": 160357,
-        "lower_10_yen": 101738
+        "median_yen": 127252,
+        "upper_90_yen": 160122,
+        "lower_10_yen": 101609
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 269656,
-        "upper_90_yen": 372076,
-        "lower_10_yen": 197420
+        "median_yen": 268937,
+        "upper_90_yen": 371004,
+        "lower_10_yen": 196936
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 428413,
-        "upper_90_yen": 636757,
-        "lower_10_yen": 292723
+        "median_yen": 426693,
+        "upper_90_yen": 633981,
+        "lower_10_yen": 291651
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 605615,
-        "upper_90_yen": 960727,
-        "lower_10_yen": 389705
+        "median_yen": 602342,
+        "upper_90_yen": 955062,
+        "lower_10_yen": 387799
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 803406,
-        "upper_90_yen": 1352383,
-        "lower_10_yen": 489639
+        "median_yen": 797915,
+        "upper_90_yen": 1342258,
+        "lower_10_yen": 486628
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1024178,
-        "upper_90_yen": 1821898,
-        "lower_10_yen": 593488
+        "median_yen": 1015670,
+        "upper_90_yen": 1805270,
+        "lower_10_yen": 589078
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1270601,
-        "upper_90_yen": 2381265,
-        "lower_10_yen": 702082
+        "median_yen": 1258125,
+        "upper_90_yen": 2355518,
+        "lower_10_yen": 695945
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1545655,
-        "upper_90_yen": 3044477,
-        "lower_10_yen": 816188
+        "median_yen": 1528080,
+        "upper_90_yen": 3006294,
+        "lower_10_yen": 807960
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1852668,
-        "upper_90_yen": 3827761,
-        "lower_10_yen": 936554
+        "median_yen": 1828654,
+        "upper_90_yen": 3772977,
+        "lower_10_yen": 925828
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2195352,
-        "upper_90_yen": 4749881,
-        "lower_10_yen": 1063932
+        "median_yen": 2163322,
+        "upper_90_yen": 4673311,
+        "lower_10_yen": 1050256
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ＳＡＮＥＩ(6230)を1株(2,012円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小2,012円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.99%、幾何成長率は7.31%",
+      "過去5年の年率ボラティリティは24.99%、幾何成長率は7.07%",
       "新NISAで月1万円の配当金を得るには1,622株（約3,263,464円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＳＡＮＥＩは単元未満株（S株・かぶミニ等）を利用することで1株（約2,012円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,195,352円となっています。",
+    "accumulation_strategy_analysis": "ＳＡＮＥＩは単元未満株（S株・かぶミニ等）を利用することで1株（約2,012円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,163,322円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり74.0円（利回り3.68%）です。月次95%VaR（最大想定損失率）は-8.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 2012.0
   }
 }

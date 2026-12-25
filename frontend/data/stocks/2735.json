@@ -3,152 +3,152 @@
     "code": "2735",
     "name": "ワッツ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 718.0,
-    "min_s_kabu_yen": 718,
-    "unit_lot_yen": 71800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 723.0,
+    "min_s_kabu_yen": 723,
+    "unit_lot_yen": 72300,
     "dps_yen": 18.5,
-    "dividend_yield_pct": 2.58,
-    "raw_annual_return_pct": 2.8,
-    "capped_annual_return_pct": 2.8,
-    "geometric_growth_pct": -0.31,
+    "dividend_yield_pct": 2.56,
+    "raw_annual_return_pct": 2.94,
+    "capped_annual_return_pct": 2.94,
+    "geometric_growth_pct": -0.17,
     "annual_volatility_pct": 24.93,
     "max_drawdown_pct": -29.96,
     "monthly_var_95_pct": -8.94,
-    "sharpe_ratio": 0.05,
-    "quant_score": 47.0,
+    "sharpe_ratio": 0.06,
+    "quant_score": 46.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 649,
-        "nisa_required_capital_yen": 465982,
+        "nisa_required_capital_yen": 469227,
         "specific_required_shares": 815,
-        "specific_required_capital_yen": 585170
+        "specific_required_capital_yen": 589245
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3244,
-        "nisa_required_capital_yen": 2329192,
+        "nisa_required_capital_yen": 2345412,
         "specific_required_shares": 4071,
-        "specific_required_capital_yen": 2922978
+        "specific_required_capital_yen": 2943333
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6487,
-        "nisa_required_capital_yen": 4657666,
+        "nisa_required_capital_yen": 4690101,
         "specific_required_shares": 8141,
-        "specific_required_capital_yen": 5845238
+        "specific_required_capital_yen": 5885943
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 19460,
-        "nisa_required_capital_yen": 13972280,
+        "nisa_required_capital_yen": 14069580,
         "specific_required_shares": 24421,
-        "specific_required_capital_yen": 17534278
+        "specific_required_capital_yen": 17656383
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 32433,
-        "nisa_required_capital_yen": 23286894,
+        "nisa_required_capital_yen": 23449059,
         "specific_required_shares": 40701,
-        "specific_required_capital_yen": 29223318
+        "specific_required_capital_yen": 29426823
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121488,
-        "upper_90_yen": 152538,
-        "lower_10_yen": 97219
+        "median_yen": 121568,
+        "upper_90_yen": 152645,
+        "lower_10_yen": 97279
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245767,
-        "upper_90_yen": 337177,
-        "lower_10_yen": 180986
+        "median_yen": 246079,
+        "upper_90_yen": 337637,
+        "lower_10_yen": 181199
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 372900,
-        "upper_90_yen": 548711,
-        "lower_10_yen": 257458
+        "median_yen": 373605,
+        "upper_90_yen": 549833,
+        "lower_10_yen": 257904
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 502954,
-        "upper_90_yen": 785976,
-        "lower_10_yen": 328789
+        "median_yen": 504218,
+        "upper_90_yen": 788132,
+        "lower_10_yen": 329537
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 635996,
-        "upper_90_yen": 1048824,
-        "lower_10_yen": 396159
+        "median_yen": 637994,
+        "upper_90_yen": 1052445,
+        "lower_10_yen": 397275
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 772094,
-        "upper_90_yen": 1337573,
-        "lower_10_yen": 460332
+        "median_yen": 775008,
+        "upper_90_yen": 1343157,
+        "lower_10_yen": 461876
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 911318,
-        "upper_90_yen": 1652812,
-        "lower_10_yen": 521840
+        "median_yen": 915340,
+        "upper_90_yen": 1660924,
+        "lower_10_yen": 523869
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1053740,
-        "upper_90_yen": 1995318,
-        "lower_10_yen": 581079
+        "median_yen": 1059069,
+        "upper_90_yen": 2006598,
+        "lower_10_yen": 583647
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1199435,
-        "upper_90_yen": 2366007,
-        "lower_10_yen": 638356
+        "median_yen": 1206278,
+        "upper_90_yen": 2381170,
+        "lower_10_yen": 641516
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1348475,
-        "upper_90_yen": 2765912,
-        "lower_10_yen": 693915
+        "median_yen": 1357051,
+        "upper_90_yen": 2785754,
+        "lower_10_yen": 697715
       }
     ]
   },
   "seo": {
     "seo_title": "ワッツ(2735)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ワッツ(2735)を1株(718円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ワッツ(2735)を1株(723円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小718円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.93%、幾何成長率は-0.31%",
-      "新NISAで月1万円の配当金を得るには6,487株（約4,657,666円）が必要"
+      "最小723円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは24.93%、幾何成長率は-0.17%",
+      "新NISAで月1万円の配当金を得るには6,487株（約4,690,101円）が必要"
     ],
-    "accumulation_strategy_analysis": "ワッツは単元未満株（S株・かぶミニ等）を利用することで1株（約718円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,348,475円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.5円（利回り2.58%）です。月次95%VaR（最大想定損失率）は-8.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ワッツは単元未満株（S株・かぶミニ等）を利用することで1株（約723円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,357,051円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり18.5円（利回り2.56%）です。月次95%VaR（最大想定損失率）は-8.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ワッツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約718円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約723円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,487株（元本目安：約4,657,666円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,487株（元本目安：約4,690,101円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 718.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 723.0
   }
 }

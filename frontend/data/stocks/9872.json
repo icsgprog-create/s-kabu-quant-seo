@@ -3,20 +3,20 @@
     "code": "9872",
     "name": "北恵",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 884.0,
     "min_s_kabu_yen": 884,
     "unit_lot_yen": 88400,
     "dps_yen": 28.0,
     "dividend_yield_pct": 3.17,
-    "raw_annual_return_pct": 2.21,
-    "capped_annual_return_pct": 2.21,
-    "geometric_growth_pct": 0.14,
+    "raw_annual_return_pct": 2.32,
+    "capped_annual_return_pct": 2.32,
+    "geometric_growth_pct": 0.25,
     "annual_volatility_pct": 20.34,
     "max_drawdown_pct": -36.64,
-    "monthly_var_95_pct": -10.1,
-    "sharpe_ratio": 0.11,
-    "quant_score": 57.8,
+    "monthly_var_95_pct": -10.05,
+    "sharpe_ratio": 0.12,
+    "quant_score": 58.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122177,
-        "upper_90_yen": 147083,
-        "lower_10_yen": 101809
+        "median_yen": 122249,
+        "upper_90_yen": 147171,
+        "lower_10_yen": 101869
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 248466,
-        "upper_90_yen": 321523,
-        "lower_10_yen": 193323
+        "median_yen": 248750,
+        "upper_90_yen": 321901,
+        "lower_10_yen": 193537
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 379006,
-        "upper_90_yen": 519299,
-        "lower_10_yen": 279532
+        "median_yen": 379651,
+        "upper_90_yen": 520219,
+        "lower_10_yen": 279987
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 513939,
-        "upper_90_yen": 739686,
-        "lower_10_yen": 362179
+        "median_yen": 515105,
+        "upper_90_yen": 741449,
+        "lower_10_yen": 362956
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 653415,
-        "upper_90_yen": 982795,
-        "lower_10_yen": 442223
+        "median_yen": 655270,
+        "upper_90_yen": 985753,
+        "lower_10_yen": 443398
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 797585,
-        "upper_90_yen": 1249134,
-        "lower_10_yen": 520283
+        "median_yen": 800310,
+        "upper_90_yen": 1253689,
+        "lower_10_yen": 521932
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 946607,
-        "upper_90_yen": 1539449,
-        "lower_10_yen": 596794
+        "median_yen": 950395,
+        "upper_90_yen": 1546060,
+        "lower_10_yen": 598993
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1100645,
-        "upper_90_yen": 1854655,
-        "lower_10_yen": 672085
+        "median_yen": 1105701,
+        "upper_90_yen": 1863844,
+        "lower_10_yen": 674906
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1259869,
-        "upper_90_yen": 2195807,
-        "lower_10_yen": 746411
+        "median_yen": 1266408,
+        "upper_90_yen": 2208157,
+        "lower_10_yen": 749928
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1424451,
-        "upper_90_yen": 2564070,
-        "lower_10_yen": 819976
+        "median_yen": 1432704,
+        "upper_90_yen": 2580236,
+        "lower_10_yen": 824264
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "北恵(9872)を1株(884円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小884円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.34%、幾何成長率は0.14%",
+      "過去5年の年率ボラティリティは20.34%、幾何成長率は0.25%",
       "新NISAで月1万円の配当金を得るには4,286株（約3,788,824円）が必要"
     ],
-    "accumulation_strategy_analysis": "北恵は単元未満株（S株・かぶミニ等）を利用することで1株（約884円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,424,451円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り3.17%）です。月次95%VaR（最大想定損失率）は-10.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "北恵は単元未満株（S株・かぶミニ等）を利用することで1株（約884円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,432,704円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり28.0円（利回り3.17%）です。月次95%VaR（最大想定損失率）は-10.05%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "北恵は1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 884.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "2001",
     "name": "ニップン",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2910.0,
-    "min_s_kabu_yen": 2910,
-    "unit_lot_yen": 291000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2940.0,
+    "min_s_kabu_yen": 2940,
+    "unit_lot_yen": 294000,
     "dps_yen": 69.0,
-    "dividend_yield_pct": 2.37,
-    "raw_annual_return_pct": 14.51,
-    "capped_annual_return_pct": 14.51,
-    "geometric_growth_pct": 13.23,
+    "dividend_yield_pct": 2.35,
+    "raw_annual_return_pct": 14.63,
+    "capped_annual_return_pct": 14.63,
+    "geometric_growth_pct": 13.35,
     "annual_volatility_pct": 16.03,
     "max_drawdown_pct": -14.58,
     "monthly_var_95_pct": -4.58,
-    "sharpe_ratio": 0.91,
+    "sharpe_ratio": 0.92,
     "quant_score": 75.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 174,
-        "nisa_required_capital_yen": 506340,
+        "nisa_required_capital_yen": 511560,
         "specific_required_shares": 219,
-        "specific_required_capital_yen": 637290
+        "specific_required_capital_yen": 643860
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 870,
-        "nisa_required_capital_yen": 2531700,
+        "nisa_required_capital_yen": 2557800,
         "specific_required_shares": 1092,
-        "specific_required_capital_yen": 3177720
+        "specific_required_capital_yen": 3210480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1740,
-        "nisa_required_capital_yen": 5063400,
+        "nisa_required_capital_yen": 5115600,
         "specific_required_shares": 2183,
-        "specific_required_capital_yen": 6352530
+        "specific_required_capital_yen": 6418020
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 15184380,
+        "nisa_required_capital_yen": 15340920,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 19054680
+        "specific_required_capital_yen": 19251120
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8696,
-        "nisa_required_capital_yen": 25305360,
+        "nisa_required_capital_yen": 25566240,
         "specific_required_shares": 10913,
-        "specific_required_capital_yen": 31756830
+        "specific_required_capital_yen": 32084220
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130712,
-        "upper_90_yen": 151475,
-        "lower_10_yen": 113014
+        "median_yen": 130781,
+        "upper_90_yen": 151563,
+        "lower_10_yen": 113067
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283493,
-        "upper_90_yen": 348677,
-        "lower_10_yen": 231448
+        "median_yen": 283784,
+        "upper_90_yen": 349070,
+        "lower_10_yen": 231664
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 462067,
-        "upper_90_yen": 596543,
-        "lower_10_yen": 360145
+        "median_yen": 462788,
+        "upper_90_yen": 597559,
+        "lower_10_yen": 360656
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 670790,
-        "upper_90_yen": 903899,
-        "lower_10_yen": 501922
+        "median_yen": 672209,
+        "upper_90_yen": 905981,
+        "lower_10_yen": 502890
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 914750,
-        "upper_90_yen": 1282003,
-        "lower_10_yen": 659361
+        "median_yen": 917217,
+        "upper_90_yen": 1285762,
+        "lower_10_yen": 660982
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1199899,
-        "upper_90_yen": 1744640,
-        "lower_10_yen": 835141
+        "median_yen": 1203858,
+        "upper_90_yen": 1750892,
+        "lower_10_yen": 837656
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1533189,
-        "upper_90_yen": 2308459,
-        "lower_10_yen": 1032184
+        "median_yen": 1539208,
+        "upper_90_yen": 2318291,
+        "lower_10_yen": 1035884
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1922747,
-        "upper_90_yen": 2993472,
-        "lower_10_yen": 1253747
+        "median_yen": 1931543,
+        "upper_90_yen": 3008309,
+        "lower_10_yen": 1258987
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2378074,
-        "upper_90_yen": 3823657,
-        "lower_10_yen": 1503504
+        "median_yen": 2390547,
+        "upper_90_yen": 3845355,
+        "lower_10_yen": 1510712
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2910274,
-        "upper_90_yen": 4827705,
-        "lower_10_yen": 1785623
+        "median_yen": 2927549,
+        "upper_90_yen": 4858666,
+        "lower_10_yen": 1795321
       }
     ]
   },
   "seo": {
     "seo_title": "ニップン(2001)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ニップン(2001)を1株(2,910円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ニップン(2001)を1株(2,940円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,910円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.03%、幾何成長率は13.23%",
-      "新NISAで月1万円の配当金を得るには1,740株（約5,063,400円）が必要"
+      "最小2,940円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.03%、幾何成長率は13.35%",
+      "新NISAで月1万円の配当金を得るには1,740株（約5,115,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニップンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,910円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,910,274円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり69.0円（利回り2.37%）です。月次95%VaR（最大想定損失率）は-4.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ニップンは単元未満株（S株・かぶミニ等）を利用することで1株（約2,940円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,927,549円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり69.0円（利回り2.35%）です。月次95%VaR（最大想定損失率）は-4.58%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ニップンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,910円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,940円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,740株（元本目安：約5,063,400円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,740株（元本目安：約5,115,600円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2910.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2940.0
   }
 }

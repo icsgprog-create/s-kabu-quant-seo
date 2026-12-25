@@ -3,152 +3,152 @@
     "code": "3361",
     "name": "トーエル",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 943.0,
-    "min_s_kabu_yen": 943,
-    "unit_lot_yen": 94300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 933.0,
+    "min_s_kabu_yen": 933,
+    "unit_lot_yen": 93300,
     "dps_yen": 23.0,
-    "dividend_yield_pct": 2.44,
-    "raw_annual_return_pct": 5.75,
-    "capped_annual_return_pct": 5.75,
-    "geometric_growth_pct": 3.42,
+    "dividend_yield_pct": 2.47,
+    "raw_annual_return_pct": 5.41,
+    "capped_annual_return_pct": 5.41,
+    "geometric_growth_pct": 3.08,
     "annual_volatility_pct": 21.58,
     "max_drawdown_pct": -27.76,
     "monthly_var_95_pct": -7.41,
-    "sharpe_ratio": 0.23,
-    "quant_score": 53.6,
+    "sharpe_ratio": 0.21,
+    "quant_score": 53.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 522,
-        "nisa_required_capital_yen": 492246,
+        "nisa_required_capital_yen": 487026,
         "specific_required_shares": 655,
-        "specific_required_capital_yen": 617665
+        "specific_required_capital_yen": 611115
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2609,
-        "nisa_required_capital_yen": 2460287,
+        "nisa_required_capital_yen": 2434197,
         "specific_required_shares": 3274,
-        "specific_required_capital_yen": 3087382
+        "specific_required_capital_yen": 3054642
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5218,
-        "nisa_required_capital_yen": 4920574,
+        "nisa_required_capital_yen": 4868394,
         "specific_required_shares": 6548,
-        "specific_required_capital_yen": 6174764
+        "specific_required_capital_yen": 6109284
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15653,
-        "nisa_required_capital_yen": 14760779,
+        "nisa_required_capital_yen": 14604249,
         "specific_required_shares": 19643,
-        "specific_required_capital_yen": 18523349
+        "specific_required_capital_yen": 18326919
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 26087,
-        "nisa_required_capital_yen": 24600041,
+        "nisa_required_capital_yen": 24339171,
         "specific_required_shares": 32738,
-        "specific_required_capital_yen": 30871934
+        "specific_required_capital_yen": 30544554
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123890,
-        "upper_90_yen": 150915,
-        "lower_10_yen": 102065
+        "median_yen": 123678,
+        "upper_90_yen": 150654,
+        "lower_10_yen": 101893
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 255260,
-        "upper_90_yen": 336018,
-        "lower_10_yen": 195399
+        "median_yen": 254414,
+        "upper_90_yen": 334870,
+        "lower_10_yen": 194772
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 394563,
-        "upper_90_yen": 552506,
-        "lower_10_yen": 285092
+        "median_yen": 392612,
+        "upper_90_yen": 549651,
+        "lower_10_yen": 283749
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 542278,
-        "upper_90_yen": 801105,
-        "lower_10_yen": 372901
+        "median_yen": 538696,
+        "upper_90_yen": 795525,
+        "lower_10_yen": 370582
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 698912,
-        "upper_90_yen": 1083533,
-        "lower_10_yen": 459801
+        "median_yen": 693117,
+        "upper_90_yen": 1073987,
+        "lower_10_yen": 456247
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 865004,
-        "upper_90_yen": 1402065,
-        "lower_10_yen": 546431
+        "median_yen": 856351,
+        "upper_90_yen": 1387069,
+        "lower_10_yen": 541377
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1041126,
-        "upper_90_yen": 1759393,
-        "lower_10_yen": 633259
+        "median_yen": 1028900,
+        "upper_90_yen": 1737190,
+        "lower_10_yen": 626435
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1227882,
-        "upper_90_yen": 2158577,
-        "lower_10_yen": 720650
+        "median_yen": 1211297,
+        "upper_90_yen": 2127104,
+        "lower_10_yen": 711776
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1425914,
-        "upper_90_yen": 2603023,
-        "lower_10_yen": 808905
+        "median_yen": 1404103,
+        "upper_90_yen": 2559877,
+        "lower_10_yen": 797689
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1635905,
-        "upper_90_yen": 3096489,
-        "lower_10_yen": 898279
+        "median_yen": 1607912,
+        "upper_90_yen": 3038885,
+        "lower_10_yen": 884421
       }
     ]
   },
   "seo": {
     "seo_title": "トーエル(3361)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トーエル(3361)を1株(943円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トーエル(3361)を1株(933円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小943円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.58%、幾何成長率は3.42%",
-      "新NISAで月1万円の配当金を得るには5,218株（約4,920,574円）が必要"
+      "最小933円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.58%、幾何成長率は3.08%",
+      "新NISAで月1万円の配当金を得るには5,218株（約4,868,394円）が必要"
     ],
-    "accumulation_strategy_analysis": "トーエルは単元未満株（S株・かぶミニ等）を利用することで1株（約943円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,635,905円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り2.44%）です。月次95%VaR（最大想定損失率）は-7.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トーエルは単元未満株（S株・かぶミニ等）を利用することで1株（約933円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,607,912円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり23.0円（利回り2.47%）です。月次95%VaR（最大想定損失率）は-7.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トーエルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約943円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約933円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約4,920,574円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,218株（元本目安：約4,868,394円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 943.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 933.0
   }
 }

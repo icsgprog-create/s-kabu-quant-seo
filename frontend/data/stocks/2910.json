@@ -3,152 +3,152 @@
     "code": "2910",
     "name": "ロック・フィールド",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1519.0,
-    "min_s_kabu_yen": 1519,
-    "unit_lot_yen": 151900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1495.0,
+    "min_s_kabu_yen": 1495,
+    "unit_lot_yen": 149500,
     "dps_yen": 24.0,
-    "dividend_yield_pct": 1.58,
-    "raw_annual_return_pct": 2.13,
-    "capped_annual_return_pct": 2.13,
-    "geometric_growth_pct": 0.67,
-    "annual_volatility_pct": 17.11,
+    "dividend_yield_pct": 1.61,
+    "raw_annual_return_pct": 1.89,
+    "capped_annual_return_pct": 1.89,
+    "geometric_growth_pct": 0.43,
+    "annual_volatility_pct": 17.12,
     "max_drawdown_pct": -25.6,
     "monthly_var_95_pct": -6.95,
-    "sharpe_ratio": 0.07,
-    "quant_score": 47.4,
+    "sharpe_ratio": 0.06,
+    "quant_score": 47.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 759500,
+        "nisa_required_capital_yen": 747500,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 953932
+        "specific_required_capital_yen": 938860
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2500,
-        "nisa_required_capital_yen": 3797500,
+        "nisa_required_capital_yen": 3737500,
         "specific_required_shares": 3138,
-        "specific_required_capital_yen": 4766622
+        "specific_required_capital_yen": 4691310
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 7595000,
+        "nisa_required_capital_yen": 7475000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 9531725
+        "specific_required_capital_yen": 9381125
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 22785000,
+        "nisa_required_capital_yen": 22425000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 28595175
+        "specific_required_capital_yen": 28143375
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 25000,
-        "nisa_required_capital_yen": 37975000,
+        "nisa_required_capital_yen": 37375000,
         "specific_required_shares": 31374,
-        "specific_required_capital_yen": 47657106
+        "specific_required_capital_yen": 46904130
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121474,
-        "upper_90_yen": 141938,
-        "lower_10_yen": 104192
+        "median_yen": 121331,
+        "upper_90_yen": 141786,
+        "lower_10_yen": 104060
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 245710,
-        "upper_90_yen": 304935,
-        "lower_10_yen": 198948
+        "median_yen": 245154,
+        "upper_90_yen": 304274,
+        "lower_10_yen": 198481
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 372773,
-        "upper_90_yen": 485127,
-        "lower_10_yen": 288582
+        "median_yen": 371521,
+        "upper_90_yen": 483527,
+        "lower_10_yen": 287600
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 502727,
-        "upper_90_yen": 681446,
-        "lower_10_yen": 374629
+        "median_yen": 500483,
+        "upper_90_yen": 678413,
+        "lower_10_yen": 372962
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 635637,
-        "upper_90_yen": 893520,
-        "lower_10_yen": 457944
+        "median_yen": 632095,
+        "upper_90_yen": 888494,
+        "lower_10_yen": 455432
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 771570,
-        "upper_90_yen": 1121292,
-        "lower_10_yen": 539083
+        "median_yen": 766410,
+        "upper_90_yen": 1113648,
+        "lower_10_yen": 535572
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 910595,
-        "upper_90_yen": 1364886,
-        "lower_10_yen": 618440
+        "median_yen": 903483,
+        "upper_90_yen": 1353931,
+        "lower_10_yen": 613780
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1052783,
-        "upper_90_yen": 1624539,
-        "lower_10_yen": 696314
+        "median_yen": 1043373,
+        "upper_90_yen": 1609511,
+        "lower_10_yen": 690357
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1198206,
-        "upper_90_yen": 1900574,
-        "lower_10_yen": 772935
+        "median_yen": 1186135,
+        "upper_90_yen": 1880639,
+        "lower_10_yen": 765538
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1346936,
-        "upper_90_yen": 2193377,
-        "lower_10_yen": 848491
+        "median_yen": 1331831,
+        "upper_90_yen": 2167624,
+        "lower_10_yen": 839512
       }
     ]
   },
   "seo": {
     "seo_title": "ロック・フィールド(2910)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ロック・フィールド(2910)を1株(1,519円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ロック・フィールド(2910)を1株(1,495円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,519円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.11%、幾何成長率は0.67%",
-      "新NISAで月1万円の配当金を得るには5,000株（約7,595,000円）が必要"
+      "最小1,495円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは17.12%、幾何成長率は0.43%",
+      "新NISAで月1万円の配当金を得るには5,000株（約7,475,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ロック・フィールドは単元未満株（S株・かぶミニ等）を利用することで1株（約1,519円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,346,936円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り1.58%）です。月次95%VaR（最大想定損失率）は-6.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ロック・フィールドは単元未満株（S株・かぶミニ等）を利用することで1株（約1,495円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,331,831円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり24.0円（利回り1.61%）です。月次95%VaR（最大想定損失率）は-6.95%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ロック・フィールドは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,519円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,495円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約7,595,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、5,000株（元本目安：約7,475,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1519.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1495.0
   }
 }

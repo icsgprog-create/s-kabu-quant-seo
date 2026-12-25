@@ -3,152 +3,152 @@
     "code": "5071",
     "name": "ヴィス",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1340.0,
-    "min_s_kabu_yen": 1340,
-    "unit_lot_yen": 134000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1333.0,
+    "min_s_kabu_yen": 1333,
+    "unit_lot_yen": 133300,
     "dps_yen": 49.0,
-    "dividend_yield_pct": 3.66,
-    "raw_annual_return_pct": 16.21,
-    "capped_annual_return_pct": 16.21,
-    "geometric_growth_pct": 11.65,
-    "annual_volatility_pct": 30.19,
+    "dividend_yield_pct": 3.68,
+    "raw_annual_return_pct": 16.72,
+    "capped_annual_return_pct": 16.72,
+    "geometric_growth_pct": 12.17,
+    "annual_volatility_pct": 30.16,
     "max_drawdown_pct": -35.9,
-    "monthly_var_95_pct": -10.22,
-    "sharpe_ratio": 0.47,
-    "quant_score": 60.9,
+    "monthly_var_95_pct": -10.2,
+    "sharpe_ratio": 0.49,
+    "quant_score": 61.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 245,
-        "nisa_required_capital_yen": 328300,
+        "nisa_required_capital_yen": 326585,
         "specific_required_shares": 308,
-        "specific_required_capital_yen": 412720
+        "specific_required_capital_yen": 410564
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1225,
-        "nisa_required_capital_yen": 1641500,
+        "nisa_required_capital_yen": 1632925,
         "specific_required_shares": 1537,
-        "specific_required_capital_yen": 2059580
+        "specific_required_capital_yen": 2048821
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2449,
-        "nisa_required_capital_yen": 3281660,
+        "nisa_required_capital_yen": 3264517,
         "specific_required_shares": 3074,
-        "specific_required_capital_yen": 4119160
+        "specific_required_capital_yen": 4097642
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7347,
-        "nisa_required_capital_yen": 9844980,
+        "nisa_required_capital_yen": 9793551,
         "specific_required_shares": 9220,
-        "specific_required_capital_yen": 12354800
+        "specific_required_capital_yen": 12290260
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12245,
-        "nisa_required_capital_yen": 16408300,
+        "nisa_required_capital_yen": 16322585,
         "specific_required_shares": 15367,
-        "specific_required_capital_yen": 20591780
+        "specific_required_capital_yen": 20484211
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130499,
-        "upper_90_yen": 172544,
-        "lower_10_yen": 99382
+        "median_yen": 130889,
+        "upper_90_yen": 173030,
+        "lower_10_yen": 99694
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 282583,
-        "upper_90_yen": 418647,
-        "lower_10_yen": 193556
+        "median_yen": 284250,
+        "upper_90_yen": 421093,
+        "lower_10_yen": 194699
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 459821,
-        "upper_90_yen": 747478,
-        "lower_10_yen": 289202
+        "median_yen": 463939,
+        "upper_90_yen": 754277,
+        "lower_10_yen": 291726
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 666372,
-        "upper_90_yen": 1175812,
-        "lower_10_yen": 388893
+        "median_yen": 674478,
+        "upper_90_yen": 1190566,
+        "lower_10_yen": 393413
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 907087,
-        "upper_90_yen": 1725485,
-        "lower_10_yen": 494380
+        "median_yen": 921162,
+        "upper_90_yen": 1753410,
+        "lower_10_yen": 501604
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1187615,
-        "upper_90_yen": 2423747,
-        "lower_10_yen": 607146
+        "median_yen": 1210198,
+        "upper_90_yen": 2472192,
+        "lower_10_yen": 617895
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1514542,
-        "upper_90_yen": 3304148,
-        "lower_10_yen": 728603
+        "median_yen": 1548855,
+        "upper_90_yen": 3383276,
+        "lower_10_yen": 743837
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1895541,
-        "upper_90_yen": 4407760,
-        "lower_10_yen": 860189
+        "median_yen": 1945653,
+        "upper_90_yen": 4531419,
+        "lower_10_yen": 881026
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2339555,
-        "upper_90_yen": 5784700,
-        "lower_10_yen": 1003420
+        "median_yen": 2410574,
+        "upper_90_yen": 5971540,
+        "lower_10_yen": 1031173
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2857008,
-        "upper_90_yen": 7495998,
-        "lower_10_yen": 1159935
+        "median_yen": 2955314,
+        "upper_90_yen": 7770890,
+        "lower_10_yen": 1196142
       }
     ]
   },
   "seo": {
     "seo_title": "ヴィス(5071)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ヴィス(5071)を1株(1,340円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ヴィス(5071)を1株(1,333円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,340円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは30.19%、幾何成長率は11.65%",
-      "新NISAで月1万円の配当金を得るには2,449株（約3,281,660円）が必要"
+      "最小1,333円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは30.16%、幾何成長率は12.17%",
+      "新NISAで月1万円の配当金を得るには2,449株（約3,264,517円）が必要"
     ],
-    "accumulation_strategy_analysis": "ヴィスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,340円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,857,008円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり49.0円（利回り3.66%）です。月次95%VaR（最大想定損失率）は-10.22%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ヴィスは単元未満株（S株・かぶミニ等）を利用することで1株（約1,333円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,955,314円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり49.0円（利回り3.68%）です。月次95%VaR（最大想定損失率）は-10.2%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ヴィスは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,340円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,333円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,449株（元本目安：約3,281,660円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,449株（元本目安：約3,264,517円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1340.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1333.0
   }
 }

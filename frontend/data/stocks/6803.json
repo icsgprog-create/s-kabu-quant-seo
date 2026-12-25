@@ -3,152 +3,152 @@
     "code": "6803",
     "name": "ティアック",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 119.0,
-    "min_s_kabu_yen": 119,
-    "unit_lot_yen": 11900,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 115.0,
+    "min_s_kabu_yen": 115,
+    "unit_lot_yen": 11500,
     "dps_yen": 1.0,
-    "dividend_yield_pct": 0.84,
-    "raw_annual_return_pct": -4.53,
-    "capped_annual_return_pct": -4.53,
-    "geometric_growth_pct": -12.33,
-    "annual_volatility_pct": 39.5,
+    "dividend_yield_pct": 0.87,
+    "raw_annual_return_pct": -4.95,
+    "capped_annual_return_pct": -4.95,
+    "geometric_growth_pct": -12.76,
+    "annual_volatility_pct": 39.52,
     "max_drawdown_pct": -66.78,
     "monthly_var_95_pct": -13.82,
-    "sharpe_ratio": -0.32,
-    "quant_score": 12.2,
+    "sharpe_ratio": -0.33,
+    "quant_score": 12.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 1428000,
+        "nisa_required_capital_yen": 1380000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 1792140
+        "specific_required_capital_yen": 1731900
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 7140000,
+        "nisa_required_capital_yen": 6900000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 8960343
+        "specific_required_capital_yen": 8659155
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 14280000,
+        "nisa_required_capital_yen": 13800000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 17920567
+        "specific_required_capital_yen": 17318195
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 360000,
-        "nisa_required_capital_yen": 42840000,
+        "nisa_required_capital_yen": 41400000,
         "specific_required_shares": 451779,
-        "specific_required_capital_yen": 53761701
+        "specific_required_capital_yen": 51954585
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 600000,
-        "nisa_required_capital_yen": 71400000,
+        "nisa_required_capital_yen": 69000000,
         "specific_required_shares": 752965,
-        "specific_required_capital_yen": 89602835
+        "specific_required_capital_yen": 86590975
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 112821,
-        "upper_90_yen": 161469,
-        "lower_10_yen": 79784
+        "median_yen": 112578,
+        "upper_90_yen": 161138,
+        "lower_10_yen": 79604
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 213398,
-        "upper_90_yen": 349462,
-        "lower_10_yen": 133781
+        "median_yen": 212530,
+        "upper_90_yen": 348025,
+        "lower_10_yen": 133249
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 303058,
-        "upper_90_yen": 550046,
-        "lower_10_yen": 173943
+        "median_yen": 301272,
+        "upper_90_yen": 546647,
+        "lower_10_yen": 172981
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 382987,
-        "upper_90_yen": 756981,
-        "lower_10_yen": 204863
+        "median_yen": 380061,
+        "upper_90_yen": 750747,
+        "lower_10_yen": 203443
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 454242,
-        "upper_90_yen": 966304,
-        "lower_10_yen": 229146
+        "median_yen": 450015,
+        "upper_90_yen": 956381,
+        "lower_10_yen": 227268
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 517762,
-        "upper_90_yen": 1175231,
-        "lower_10_yen": 248477
+        "median_yen": 512122,
+        "upper_90_yen": 1160810,
+        "lower_10_yen": 246155
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 574388,
-        "upper_90_yen": 1381720,
-        "lower_10_yen": 264018
+        "median_yen": 567265,
+        "upper_90_yen": 1362047,
+        "lower_10_yen": 261277
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 624869,
-        "upper_90_yen": 1584245,
-        "lower_10_yen": 276610
+        "median_yen": 616223,
+        "upper_90_yen": 1558633,
+        "lower_10_yen": 273478
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 669870,
-        "upper_90_yen": 1781663,
-        "lower_10_yen": 286874
+        "median_yen": 659690,
+        "upper_90_yen": 1749494,
+        "lower_10_yen": 283384
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 709988,
-        "upper_90_yen": 1973122,
-        "lower_10_yen": 295285
+        "median_yen": 698283,
+        "upper_90_yen": 1933855,
+        "lower_10_yen": 291467
       }
     ]
   },
   "seo": {
     "seo_title": "ティアック(6803)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ティアック(6803)を1株(119円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ティアック(6803)を1株(115円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小119円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは39.5%、幾何成長率は-12.33%",
-      "新NISAで月1万円の配当金を得るには120,000株（約14,280,000円）が必要"
+      "最小115円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは39.52%、幾何成長率は-12.76%",
+      "新NISAで月1万円の配当金を得るには120,000株（約13,800,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ティアックは単元未満株（S株・かぶミニ等）を利用することで1株（約119円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は709,988円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.84%）です。月次95%VaR（最大想定損失率）は-13.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ティアックは単元未満株（S株・かぶミニ等）を利用することで1株（約115円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は698,283円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり1.0円（利回り0.87%）です。月次95%VaR（最大想定損失率）は-13.82%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ティアックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約119円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約115円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、120,000株（元本目安：約14,280,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、120,000株（元本目安：約13,800,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 119.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 115.0
   }
 }

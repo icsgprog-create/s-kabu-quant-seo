@@ -3,19 +3,19 @@
     "code": "6181",
     "name": "タメニー",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 66.0,
     "min_s_kabu_yen": 66,
     "unit_lot_yen": 6600,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -8.14,
-    "capped_annual_return_pct": -8.14,
-    "geometric_growth_pct": -21.86,
-    "annual_volatility_pct": 52.37,
+    "raw_annual_return_pct": -7.31,
+    "capped_annual_return_pct": -7.31,
+    "geometric_growth_pct": -21.01,
+    "annual_volatility_pct": 52.34,
     "max_drawdown_pct": -64.88,
     "monthly_var_95_pct": -22.56,
-    "sharpe_ratio": -0.44,
+    "sharpe_ratio": -0.42,
     "quant_score": 0.0,
     "dividend_roadmap": [
       {
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 106813,
-        "upper_90_yen": 171526,
-        "lower_10_yen": 67944
+        "median_yen": 107287,
+        "upper_90_yen": 172296,
+        "lower_10_yen": 68240
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 192657,
-        "upper_90_yen": 367955,
-        "lower_10_yen": 105691
+        "median_yen": 194243,
+        "upper_90_yen": 371207,
+        "lower_10_yen": 106488
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 261647,
-        "upper_90_yen": 568344,
-        "lower_10_yen": 129531
+        "median_yen": 264721,
+        "upper_90_yen": 575812,
+        "lower_10_yen": 130854
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 317093,
-        "upper_90_yen": 763835,
-        "lower_10_yen": 145298
+        "median_yen": 321843,
+        "upper_90_yen": 777081,
+        "lower_10_yen": 147109
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 361654,
-        "upper_90_yen": 949624,
-        "lower_10_yen": 156008
+        "median_yen": 368140,
+        "upper_90_yen": 969963,
+        "lower_10_yen": 158244
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 397466,
-        "upper_90_yen": 1123087,
-        "lower_10_yen": 163414
+        "median_yen": 405664,
+        "upper_90_yen": 1151557,
+        "lower_10_yen": 166011
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 426248,
-        "upper_90_yen": 1282938,
-        "lower_10_yen": 168604
+        "median_yen": 436077,
+        "upper_90_yen": 1320306,
+        "lower_10_yen": 171500
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 449379,
-        "upper_90_yen": 1428758,
-        "lower_10_yen": 172278
+        "median_yen": 460727,
+        "upper_90_yen": 1475537,
+        "lower_10_yen": 175419
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 467969,
-        "upper_90_yen": 1560696,
-        "lower_10_yen": 174900
+        "median_yen": 480706,
+        "upper_90_yen": 1617169,
+        "lower_10_yen": 178240
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 482910,
-        "upper_90_yen": 1679267,
-        "lower_10_yen": 176784
+        "median_yen": 496898,
+        "upper_90_yen": 1745524,
+        "lower_10_yen": 180285
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "タメニー(6181)を1株(66円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小66円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは52.37%、幾何成長率は-21.86%",
+      "過去5年の年率ボラティリティは52.34%、幾何成長率は-21.01%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "タメニーは単元未満株（S株・かぶミニ等）を利用することで1株（約66円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は482,910円となっています。",
+    "accumulation_strategy_analysis": "タメニーは単元未満株（S株・かぶミニ等）を利用することで1株（約66円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は496,898円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-22.56%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 66.0
   }
 }

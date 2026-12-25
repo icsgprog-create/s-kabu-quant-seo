@@ -3,20 +3,20 @@
     "code": "6467",
     "name": "ニチダイ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 378.0,
     "min_s_kabu_yen": 378,
     "unit_lot_yen": 37800,
     "dps_yen": 6.0,
     "dividend_yield_pct": 1.59,
-    "raw_annual_return_pct": -1.09,
-    "capped_annual_return_pct": -1.09,
-    "geometric_growth_pct": -4.27,
-    "annual_volatility_pct": 25.23,
+    "raw_annual_return_pct": -0.76,
+    "capped_annual_return_pct": -0.76,
+    "geometric_growth_pct": -3.94,
+    "annual_volatility_pct": 25.22,
     "max_drawdown_pct": -37.54,
     "monthly_var_95_pct": -6.6,
-    "sharpe_ratio": -0.15,
-    "quant_score": 33.8,
+    "sharpe_ratio": -0.13,
+    "quant_score": 34.2,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 118272,
-        "upper_90_yen": 148763,
-        "lower_10_yen": 94490
+        "median_yen": 118484,
+        "upper_90_yen": 149024,
+        "lower_10_yen": 94662
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 233414,
-        "upper_90_yen": 320546,
-        "lower_10_yen": 171777
+        "median_yen": 234213,
+        "upper_90_yen": 321661,
+        "lower_10_yen": 172353
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 345507,
-        "upper_90_yen": 508114,
-        "lower_10_yen": 238824
+        "median_yen": 347252,
+        "upper_90_yen": 510775,
+        "lower_10_yen": 239978
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 454634,
-        "upper_90_yen": 708562,
-        "lower_10_yen": 298270
+        "median_yen": 457663,
+        "upper_90_yen": 713537,
+        "lower_10_yen": 300138
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 560871,
-        "upper_90_yen": 920100,
-        "lower_10_yen": 351649
+        "median_yen": 565508,
+        "upper_90_yen": 928217,
+        "lower_10_yen": 354340
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 664297,
-        "upper_90_yen": 1141445,
-        "lower_10_yen": 399995
+        "median_yen": 670846,
+        "upper_90_yen": 1153587,
+        "lower_10_yen": 403594
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 764985,
-        "upper_90_yen": 1371601,
-        "lower_10_yen": 444058
+        "median_yen": 773735,
+        "upper_90_yen": 1388698,
+        "lower_10_yen": 448635
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 863007,
-        "upper_90_yen": 1609753,
-        "lower_10_yen": 484415
+        "median_yen": 874232,
+        "upper_90_yen": 1632776,
+        "lower_10_yen": 490026
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 958434,
-        "upper_90_yen": 1855213,
-        "lower_10_yen": 521524
+        "median_yen": 972394,
+        "upper_90_yen": 1885171,
+        "lower_10_yen": 528212
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1051336,
-        "upper_90_yen": 2107382,
-        "lower_10_yen": 555757
+        "median_yen": 1068273,
+        "upper_90_yen": 2145318,
+        "lower_10_yen": 563557
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ニチダイ(6467)を1株(378円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小378円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.23%、幾何成長率は-4.27%",
+      "過去5年の年率ボラティリティは25.22%、幾何成長率は-3.94%",
       "新NISAで月1万円の配当金を得るには20,000株（約7,560,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ニチダイは単元未満株（S株・かぶミニ等）を利用することで1株（約378円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,051,336円となっています。",
+    "accumulation_strategy_analysis": "ニチダイは単元未満株（S株・かぶミニ等）を利用することで1株（約378円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,068,273円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり6.0円（利回り1.59%）です。月次95%VaR（最大想定損失率）は-6.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 378.0
   }
 }

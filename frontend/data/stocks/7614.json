@@ -3,20 +3,20 @@
     "code": "7614",
     "name": "オーエムツーネットワーク",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 1541.0,
     "min_s_kabu_yen": 1541,
     "unit_lot_yen": 154100,
     "dps_yen": 36.0,
     "dividend_yield_pct": 2.34,
-    "raw_annual_return_pct": 8.1,
-    "capped_annual_return_pct": 8.1,
-    "geometric_growth_pct": 5.59,
+    "raw_annual_return_pct": 7.82,
+    "capped_annual_return_pct": 7.82,
+    "geometric_growth_pct": 5.31,
     "annual_volatility_pct": 22.39,
     "max_drawdown_pct": -25.98,
     "monthly_var_95_pct": -5.73,
-    "sharpe_ratio": 0.31,
-    "quant_score": 54.0,
+    "sharpe_ratio": 0.3,
+    "quant_score": 53.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125296,
-        "upper_90_yen": 153838,
-        "lower_10_yen": 102439
+        "median_yen": 125107,
+        "upper_90_yen": 153587,
+        "lower_10_yen": 102297
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 260925,
-        "upper_90_yen": 347481,
-        "lower_10_yen": 197541
+        "median_yen": 260159,
+        "upper_90_yen": 346376,
+        "lower_10_yen": 197009
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 407740,
-        "upper_90_yen": 579523,
-        "lower_10_yen": 290495
+        "median_yen": 405947,
+        "upper_90_yen": 576752,
+        "lower_10_yen": 289330
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 566663,
-        "upper_90_yen": 852348,
-        "lower_10_yen": 383114
+        "median_yen": 563325,
+        "upper_90_yen": 846866,
+        "lower_10_yen": 381068
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 738692,
-        "upper_90_yen": 1169576,
-        "lower_10_yen": 476439
+        "median_yen": 733213,
+        "upper_90_yen": 1160071,
+        "lower_10_yen": 473253
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 924910,
-        "upper_90_yen": 1535659,
-        "lower_10_yen": 571192
+        "median_yen": 916606,
+        "upper_90_yen": 1520509,
+        "lower_10_yen": 566593
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1126485,
-        "upper_90_yen": 1955777,
-        "lower_10_yen": 667934
+        "median_yen": 1114579,
+        "upper_90_yen": 1933003,
+        "lower_10_yen": 661633
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1344684,
-        "upper_90_yen": 2435825,
-        "lower_10_yen": 767136
+        "median_yen": 1328289,
+        "upper_90_yen": 2403034,
+        "lower_10_yen": 758823
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1580878,
-        "upper_90_yen": 2982444,
-        "lower_10_yen": 869216
+        "median_yen": 1558988,
+        "upper_90_yen": 2936765,
+        "lower_10_yen": 858560
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1836553,
-        "upper_90_yen": 3603071,
-        "lower_10_yen": 974563
+        "median_yen": 1808026,
+        "upper_90_yen": 3541083,
+        "lower_10_yen": 961206
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "オーエムツーネットワーク(7614)を1株(1,541円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小1,541円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは22.39%、幾何成長率は5.59%",
+      "過去5年の年率ボラティリティは22.39%、幾何成長率は5.31%",
       "新NISAで月1万円の配当金を得るには3,334株（約5,137,694円）が必要"
     ],
-    "accumulation_strategy_analysis": "オーエムツーネットワークは単元未満株（S株・かぶミニ等）を利用することで1株（約1,541円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,836,553円となっています。",
+    "accumulation_strategy_analysis": "オーエムツーネットワークは単元未満株（S株・かぶミニ等）を利用することで1株（約1,541円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,808,026円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり36.0円（利回り2.34%）です。月次95%VaR（最大想定損失率）は-5.73%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 1541.0
   }
 }

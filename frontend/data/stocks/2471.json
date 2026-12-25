@@ -3,152 +3,152 @@
     "code": "2471",
     "name": "エスプール",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 211.0,
-    "min_s_kabu_yen": 211,
-    "unit_lot_yen": 21100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 213.0,
+    "min_s_kabu_yen": 213,
+    "unit_lot_yen": 21300,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 4.74,
-    "raw_annual_return_pct": -32.12,
+    "dividend_yield_pct": 4.69,
+    "raw_annual_return_pct": -31.53,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -23.12,
-    "annual_volatility_pct": 40.29,
+    "geometric_growth_pct": -23.11,
+    "annual_volatility_pct": 40.28,
     "max_drawdown_pct": -83.29,
     "monthly_var_95_pct": -22.23,
     "sharpe_ratio": -0.48,
-    "quant_score": 42.6,
+    "quant_score": 42.3,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 253200,
+        "nisa_required_capital_yen": 255600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 317766
+        "specific_required_capital_yen": 320778
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 1266000,
+        "nisa_required_capital_yen": 1278000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 1588830
+        "specific_required_capital_yen": 1603890
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 2532000,
+        "nisa_required_capital_yen": 2556000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 3177660
+        "specific_required_capital_yen": 3207780
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 7596000,
+        "nisa_required_capital_yen": 7668000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 9532558
+        "specific_required_capital_yen": 9622914
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 12660000,
+        "nisa_required_capital_yen": 12780000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 15887667
+        "specific_required_capital_yen": 16038261
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 108782,
-        "upper_90_yen": 156493,
-        "lower_10_yen": 76573
+        "median_yen": 108758,
+        "upper_90_yen": 156447,
+        "lower_10_yen": 76561
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 199303,
-        "upper_90_yen": 327629,
-        "lower_10_yen": 124628
+        "median_yen": 199220,
+        "upper_90_yen": 327457,
+        "lower_10_yen": 124590
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 274627,
-        "upper_90_yen": 498733,
-        "lower_10_yen": 157860
+        "median_yen": 274465,
+        "upper_90_yen": 498357,
+        "lower_10_yen": 157791
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 337307,
-        "upper_90_yen": 664011,
-        "lower_10_yen": 181668
+        "median_yen": 337052,
+        "upper_90_yen": 663366,
+        "lower_10_yen": 181567
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 389465,
-        "upper_90_yen": 820478,
-        "lower_10_yen": 199076
+        "median_yen": 389110,
+        "upper_90_yen": 819509,
+        "lower_10_yen": 198944
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 432866,
-        "upper_90_yen": 966595,
-        "lower_10_yen": 211980
+        "median_yen": 432411,
+        "upper_90_yen": 965259,
+        "lower_10_yen": 211821
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 468982,
-        "upper_90_yen": 1101680,
-        "lower_10_yen": 221644
+        "median_yen": 468427,
+        "upper_90_yen": 1099947,
+        "lower_10_yen": 221461
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 499035,
-        "upper_90_yen": 1225595,
-        "lower_10_yen": 228938
+        "median_yen": 498385,
+        "upper_90_yen": 1223443,
+        "lower_10_yen": 228733
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 524043,
-        "upper_90_yen": 1338550,
-        "lower_10_yen": 234479
+        "median_yen": 523303,
+        "upper_90_yen": 1335969,
+        "lower_10_yen": 234255
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 544853,
-        "upper_90_yen": 1440981,
-        "lower_10_yen": 238709
+        "median_yen": 544030,
+        "upper_90_yen": 1437965,
+        "lower_10_yen": 238469
       }
     ]
   },
   "seo": {
     "seo_title": "エスプール(2471)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "エスプール(2471)を1株(211円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "エスプール(2471)を1株(213円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小211円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは40.29%、幾何成長率は-23.12%",
-      "新NISAで月1万円の配当金を得るには12,000株（約2,532,000円）が必要"
+      "最小213円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは40.28%、幾何成長率は-23.11%",
+      "新NISAで月1万円の配当金を得るには12,000株（約2,556,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "エスプールは単元未満株（S株・かぶミニ等）を利用することで1株（約211円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は544,853円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り4.74%）です。月次95%VaR（最大想定損失率）は-22.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "エスプールは単元未満株（S株・かぶミニ等）を利用することで1株（約213円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は544,030円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り4.69%）です。月次95%VaR（最大想定損失率）は-22.23%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "エスプールは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約211円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約213円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約2,532,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約2,556,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 211.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 213.0
   }
 }

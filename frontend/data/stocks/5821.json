@@ -3,152 +3,152 @@
     "code": "5821",
     "name": "平河ヒューテック",
     "sector": "非鉄金属",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3625.0,
-    "min_s_kabu_yen": 3625,
-    "unit_lot_yen": 362500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3560.0,
+    "min_s_kabu_yen": 3560,
+    "unit_lot_yen": 356000,
     "dps_yen": 52.0,
-    "dividend_yield_pct": 1.43,
-    "raw_annual_return_pct": 24.97,
+    "dividend_yield_pct": 1.46,
+    "raw_annual_return_pct": 24.09,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 13.03,
-    "annual_volatility_pct": 37.33,
+    "geometric_growth_pct": 13.04,
+    "annual_volatility_pct": 37.32,
     "max_drawdown_pct": -38.54,
     "monthly_var_95_pct": -12.41,
     "sharpe_ratio": 0.36,
-    "quant_score": 33.2,
+    "quant_score": 33.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 231,
-        "nisa_required_capital_yen": 837375,
+        "nisa_required_capital_yen": 822360,
         "specific_required_shares": 290,
-        "specific_required_capital_yen": 1051250
+        "specific_required_capital_yen": 1032400
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1154,
-        "nisa_required_capital_yen": 4183250,
+        "nisa_required_capital_yen": 4108240,
         "specific_required_shares": 1449,
-        "specific_required_capital_yen": 5252625
+        "specific_required_capital_yen": 5158440
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2308,
-        "nisa_required_capital_yen": 8366500,
+        "nisa_required_capital_yen": 8216480,
         "specific_required_shares": 2897,
-        "specific_required_capital_yen": 10501625
+        "specific_required_capital_yen": 10313320
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 6924,
-        "nisa_required_capital_yen": 25099500,
+        "nisa_required_capital_yen": 24649440,
         "specific_required_shares": 8689,
-        "specific_required_capital_yen": 31497625
+        "specific_required_capital_yen": 30932840
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 11539,
-        "nisa_required_capital_yen": 41828875,
+        "nisa_required_capital_yen": 41078840,
         "specific_required_shares": 14481,
-        "specific_required_capital_yen": 52493625
+        "specific_required_capital_yen": 51552360
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 129895,
-        "upper_90_yen": 183595,
-        "lower_10_yen": 92874
+        "median_yen": 129915,
+        "upper_90_yen": 183613,
+        "lower_10_yen": 92893
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 280010,
-        "upper_90_yen": 455813,
-        "lower_10_yen": 175913
+        "median_yen": 280097,
+        "upper_90_yen": 455925,
+        "lower_10_yen": 175978
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 453492,
-        "upper_90_yen": 828312,
-        "lower_10_yen": 256859
+        "median_yen": 453707,
+        "upper_90_yen": 828646,
+        "lower_10_yen": 256995
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 653980,
-        "upper_90_yen": 1322279,
-        "lower_10_yen": 338341
+        "median_yen": 654400,
+        "upper_90_yen": 1323037,
+        "lower_10_yen": 338573
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 885677,
-        "upper_90_yen": 1965350,
-        "lower_10_yen": 421907
+        "median_yen": 886401,
+        "upper_90_yen": 1966831,
+        "lower_10_yen": 422265
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1153441,
-        "upper_90_yen": 2792098,
-        "lower_10_yen": 508704
+        "median_yen": 1154593,
+        "upper_90_yen": 2794730,
+        "lower_10_yen": 509219
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1462886,
-        "upper_90_yen": 3845197,
-        "lower_10_yen": 599698
+        "median_yen": 1464623,
+        "upper_90_yen": 3849579,
+        "lower_10_yen": 600405
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1820502,
-        "upper_90_yen": 5177006,
-        "lower_10_yen": 695785
+        "median_yen": 1823017,
+        "upper_90_yen": 5183964,
+        "lower_10_yen": 696724
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2233786,
-        "upper_90_yen": 6851554,
-        "lower_10_yen": 797841
+        "median_yen": 2237320,
+        "upper_90_yen": 6862206,
+        "lower_10_yen": 799059
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2711405,
-        "upper_90_yen": 8946953,
-        "lower_10_yen": 906762
+        "median_yen": 2716253,
+        "upper_90_yen": 8962801,
+        "lower_10_yen": 908309
       }
     ]
   },
   "seo": {
     "seo_title": "平河ヒューテック(5821)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "平河ヒューテック(5821)を1株(3,625円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "平河ヒューテック(5821)を1株(3,560円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,625円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは37.33%、幾何成長率は13.03%",
-      "新NISAで月1万円の配当金を得るには2,308株（約8,366,500円）が必要"
+      "最小3,560円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは37.32%、幾何成長率は13.04%",
+      "新NISAで月1万円の配当金を得るには2,308株（約8,216,480円）が必要"
     ],
-    "accumulation_strategy_analysis": "平河ヒューテックは単元未満株（S株・かぶミニ等）を利用することで1株（約3,625円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,711,405円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.0円（利回り1.43%）です。月次95%VaR（最大想定損失率）は-12.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "平河ヒューテックは単元未満株（S株・かぶミニ等）を利用することで1株（約3,560円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,716,253円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり52.0円（利回り1.46%）です。月次95%VaR（最大想定損失率）は-12.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "平河ヒューテックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,625円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,560円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,308株（元本目安：約8,366,500円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,308株（元本目安：約8,216,480円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3625.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3560.0
   }
 }

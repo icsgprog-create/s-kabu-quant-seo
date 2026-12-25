@@ -3,15 +3,15 @@
     "code": "3571",
     "name": "ソトー",
     "sector": "繊維製品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 668.0,
     "min_s_kabu_yen": 668,
     "unit_lot_yen": 66800,
     "dps_yen": 42.0,
     "dividend_yield_pct": 6.29,
-    "raw_annual_return_pct": 0.65,
-    "capped_annual_return_pct": 0.65,
-    "geometric_growth_pct": -1.4,
+    "raw_annual_return_pct": 0.6,
+    "capped_annual_return_pct": 0.6,
+    "geometric_growth_pct": -1.45,
     "annual_volatility_pct": 20.26,
     "max_drawdown_pct": -24.67,
     "monthly_var_95_pct": -7.54,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123232,
-        "upper_90_yen": 148283,
-        "lower_10_yen": 102734
+        "median_yen": 123198,
+        "upper_90_yen": 148241,
+        "lower_10_yen": 102707
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 252638,
-        "upper_90_yen": 326831,
-        "lower_10_yen": 196610
+        "median_yen": 252504,
+        "upper_90_yen": 326648,
+        "lower_10_yen": 196511
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 388527,
-        "upper_90_yen": 532403,
-        "lower_10_yen": 286487
+        "median_yen": 388219,
+        "upper_90_yen": 531955,
+        "lower_10_yen": 286273
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 531224,
-        "upper_90_yen": 765049,
-        "lower_10_yen": 374046
+        "median_yen": 530662,
+        "upper_90_yen": 764184,
+        "lower_10_yen": 373678
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 681071,
-        "upper_90_yen": 1025696,
-        "lower_10_yen": 460220
+        "median_yen": 680165,
+        "upper_90_yen": 1024233,
+        "lower_10_yen": 459655
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 838424,
-        "upper_90_yen": 1315723,
-        "lower_10_yen": 545613
+        "median_yen": 837080,
+        "upper_90_yen": 1313448,
+        "lower_10_yen": 544811
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1003661,
-        "upper_90_yen": 1636819,
-        "lower_10_yen": 630662
+        "median_yen": 1001773,
+        "upper_90_yen": 1633483,
+        "lower_10_yen": 629582
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1177176,
-        "upper_90_yen": 1990922,
-        "lower_10_yen": 715703
+        "median_yen": 1174631,
+        "upper_90_yen": 1986240,
+        "lower_10_yen": 714301
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1359384,
-        "upper_90_yen": 2380196,
-        "lower_10_yen": 801003
+        "median_yen": 1356057,
+        "upper_90_yen": 2373838,
+        "lower_10_yen": 799236
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1550720,
-        "upper_90_yen": 2807018,
-        "lower_10_yen": 886788
+        "median_yen": 1546476,
+        "upper_90_yen": 2798608,
+        "lower_10_yen": 884612
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "ソトー(3571)を1株(668円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小668円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.26%、幾何成長率は-1.4%",
+      "過去5年の年率ボラティリティは20.26%、幾何成長率は-1.45%",
       "新NISAで月1万円の配当金を得るには2,858株（約1,909,144円）が必要"
     ],
-    "accumulation_strategy_analysis": "ソトーは単元未満株（S株・かぶミニ等）を利用することで1株（約668円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,550,720円となっています。",
+    "accumulation_strategy_analysis": "ソトーは単元未満株（S株・かぶミニ等）を利用することで1株（約668円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,546,476円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり42.0円（利回り6.29%）です。月次95%VaR（最大想定損失率）は-7.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 668.0
   }
 }

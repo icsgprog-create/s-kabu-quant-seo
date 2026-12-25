@@ -3,20 +3,20 @@
     "code": "8218",
     "name": "コメリ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 3955.0,
     "min_s_kabu_yen": 3955,
     "unit_lot_yen": 395500,
     "dps_yen": 57.0,
     "dividend_yield_pct": 1.44,
-    "raw_annual_return_pct": 10.47,
-    "capped_annual_return_pct": 10.47,
-    "geometric_growth_pct": 8.22,
-    "annual_volatility_pct": 21.25,
+    "raw_annual_return_pct": 10.72,
+    "capped_annual_return_pct": 10.72,
+    "geometric_growth_pct": 8.46,
+    "annual_volatility_pct": 21.24,
     "max_drawdown_pct": -27.73,
     "monthly_var_95_pct": -7.15,
-    "sharpe_ratio": 0.41,
-    "quant_score": 50.5,
+    "sharpe_ratio": 0.42,
+    "quant_score": 50.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126493,
-        "upper_90_yen": 153715,
-        "lower_10_yen": 104449
+        "median_yen": 126665,
+        "upper_90_yen": 153920,
+        "lower_10_yen": 104594
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 265812,
-        "upper_90_yen": 349060,
-        "lower_10_yen": 203911
+        "median_yen": 266519,
+        "upper_90_yen": 349995,
+        "lower_10_yen": 204448
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 419256,
-        "upper_90_yen": 585989,
-        "lower_10_yen": 303348
+        "median_yen": 420934,
+        "upper_90_yen": 588391,
+        "lower_10_yen": 304527
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 588258,
-        "upper_90_yen": 868229,
-        "lower_10_yen": 404588
+        "median_yen": 591427,
+        "upper_90_yen": 873072,
+        "lower_10_yen": 406677
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 774396,
-        "upper_90_yen": 1200917,
-        "lower_10_yen": 508767
+        "median_yen": 779671,
+        "upper_90_yen": 1209460,
+        "lower_10_yen": 512055
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 979406,
-        "upper_90_yen": 1590272,
-        "lower_10_yen": 616743
+        "median_yen": 987515,
+        "upper_90_yen": 1604110,
+        "lower_10_yen": 621547
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1205203,
-        "upper_90_yen": 2043545,
-        "lower_10_yen": 729249
+        "median_yen": 1216999,
+        "upper_90_yen": 2064677,
+        "lower_10_yen": 735918
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1453894,
-        "upper_90_yen": 2569071,
-        "lower_10_yen": 846959
+        "median_yen": 1470377,
+        "upper_90_yen": 2599971,
+        "lower_10_yen": 855878
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1727800,
-        "upper_90_yen": 3176357,
-        "lower_10_yen": 970522
+        "median_yen": 1750137,
+        "upper_90_yen": 3220065,
+        "lower_10_yen": 982116
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2029477,
-        "upper_90_yen": 3876202,
-        "lower_10_yen": 1100585
+        "median_yen": 2059025,
+        "upper_90_yen": 3936429,
+        "lower_10_yen": 1115326
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "コメリ(8218)を1株(3,955円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,955円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.25%、幾何成長率は8.22%",
+      "過去5年の年率ボラティリティは21.24%、幾何成長率は8.46%",
       "新NISAで月1万円の配当金を得るには2,106株（約8,329,230円）が必要"
     ],
-    "accumulation_strategy_analysis": "コメリは単元未満株（S株・かぶミニ等）を利用することで1株（約3,955円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,029,477円となっています。",
+    "accumulation_strategy_analysis": "コメリは単元未満株（S株・かぶミニ等）を利用することで1株（約3,955円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,059,025円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり57.0円（利回り1.44%）です。月次95%VaR（最大想定損失率）は-7.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 3955.0
   }
 }

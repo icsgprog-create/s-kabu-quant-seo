@@ -3,18 +3,18 @@
     "code": "504A",
     "name": "イノバセル",
     "sector": "医薬品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 420.0,
-    "min_s_kabu_yen": 420,
-    "unit_lot_yen": 42000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 422.0,
+    "min_s_kabu_yen": 422,
+    "unit_lot_yen": 42200,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -110.04,
+    "raw_annual_return_pct": -108.94,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -52.05,
-    "annual_volatility_pct": 86.09,
+    "geometric_growth_pct": -51.88,
+    "annual_volatility_pct": 85.88,
     "max_drawdown_pct": -64.12,
-    "monthly_var_95_pct": -34.86,
+    "monthly_var_95_pct": -34.85,
     "sharpe_ratio": -0.62,
     "quant_score": 0.0,
     "dividend_roadmap": [
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 91535,
-        "upper_90_yen": 197546,
-        "lower_10_yen": 44944
+        "median_yen": 91615,
+        "upper_90_yen": 197368,
+        "lower_10_yen": 45051
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 145924,
-        "upper_90_yen": 407936,
-        "lower_10_yen": 59239
+        "median_yen": 146149,
+        "upper_90_yen": 407646,
+        "lower_10_yen": 59429
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 178242,
-        "upper_90_yen": 593186,
-        "lower_10_yen": 64933
+        "median_yen": 178610,
+        "upper_90_yen": 592948,
+        "lower_10_yen": 65172
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 197446,
-        "upper_90_yen": 744678,
-        "lower_10_yen": 67385
+        "median_yen": 197932,
+        "upper_90_yen": 744635,
+        "lower_10_yen": 67650
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 208856,
-        "upper_90_yen": 863323,
-        "lower_10_yen": 68488
+        "median_yen": 209434,
+        "upper_90_yen": 863564,
+        "lower_10_yen": 68769
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 215637,
-        "upper_90_yen": 953559,
-        "lower_10_yen": 69000
+        "median_yen": 216280,
+        "upper_90_yen": 954122,
+        "lower_10_yen": 69289
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 219665,
-        "upper_90_yen": 1020724,
-        "lower_10_yen": 69243
+        "median_yen": 220356,
+        "upper_90_yen": 1021609,
+        "lower_10_yen": 69536
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 222059,
-        "upper_90_yen": 1069886,
-        "lower_10_yen": 69359
+        "median_yen": 222781,
+        "upper_90_yen": 1071070,
+        "lower_10_yen": 69655
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 223482,
-        "upper_90_yen": 1105389,
-        "lower_10_yen": 69417
+        "median_yen": 224225,
+        "upper_90_yen": 1106835,
+        "lower_10_yen": 69713
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 224327,
-        "upper_90_yen": 1130744,
-        "lower_10_yen": 69445
+        "median_yen": 225085,
+        "upper_90_yen": 1132410,
+        "lower_10_yen": 69742
       }
     ]
   },
   "seo": {
     "seo_title": "イノバセル(504A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "イノバセル(504A)を1株(420円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "イノバセル(504A)を1株(422円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小420円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは86.09%、幾何成長率は-52.05%",
+      "最小422円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは85.88%、幾何成長率は-51.88%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "イノバセルは単元未満株（S株・かぶミニ等）を利用することで1株（約420円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は224,327円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-34.86%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "イノバセルは単元未満株（S株・かぶミニ等）を利用することで1株（約422円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は225,085円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-34.85%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "イノバセルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約420円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約422円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 420.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 422.0
   }
 }

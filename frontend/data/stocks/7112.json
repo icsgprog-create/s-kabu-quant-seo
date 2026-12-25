@@ -3,16 +3,16 @@
     "code": "7112",
     "name": "キューブ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 500.0,
     "min_s_kabu_yen": 500,
     "unit_lot_yen": 50000,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": -32.04,
+    "raw_annual_return_pct": -32.0,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -29.2,
-    "annual_volatility_pct": 53.3,
+    "geometric_growth_pct": -29.19,
+    "annual_volatility_pct": 53.27,
     "max_drawdown_pct": -80.74,
     "monthly_var_95_pct": -25.1,
     "sharpe_ratio": -0.57,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 102805,
-        "upper_90_yen": 166006,
-        "lower_10_yen": 65087
+        "median_yen": 102812,
+        "upper_90_yen": 165980,
+        "lower_10_yen": 65106
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 179573,
-        "upper_90_yen": 343977,
-        "lower_10_yen": 98413
+        "median_yen": 179596,
+        "upper_90_yen": 343915,
+        "lower_10_yen": 98452
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 236899,
-        "upper_90_yen": 513448,
-        "lower_10_yen": 117879
+        "median_yen": 236942,
+        "upper_90_yen": 513356,
+        "lower_10_yen": 117934
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 279706,
-        "upper_90_yen": 667623,
-        "lower_10_yen": 129797
+        "median_yen": 279770,
+        "upper_90_yen": 667510,
+        "lower_10_yen": 129866
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 311672,
-        "upper_90_yen": 804188,
-        "lower_10_yen": 137295
+        "median_yen": 311756,
+        "upper_90_yen": 804064,
+        "lower_10_yen": 137374
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 335542,
-        "upper_90_yen": 922985,
-        "lower_10_yen": 142100
+        "median_yen": 335644,
+        "upper_90_yen": 922859,
+        "lower_10_yen": 142186
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 353367,
-        "upper_90_yen": 1024958,
-        "lower_10_yen": 145220
+        "median_yen": 353485,
+        "upper_90_yen": 1024837,
+        "lower_10_yen": 145312
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 366677,
-        "upper_90_yen": 1111589,
-        "lower_10_yen": 147268
+        "median_yen": 366809,
+        "upper_90_yen": 1111480,
+        "lower_10_yen": 147363
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 376617,
-        "upper_90_yen": 1184575,
-        "lower_10_yen": 148623
+        "median_yen": 376761,
+        "upper_90_yen": 1184481,
+        "lower_10_yen": 148721
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 384039,
-        "upper_90_yen": 1245644,
-        "lower_10_yen": 149526
+        "median_yen": 384192,
+        "upper_90_yen": 1245568,
+        "lower_10_yen": 149626
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "キューブ(7112)を1株(500円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小500円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは53.3%、幾何成長率は-29.2%",
+      "過去5年の年率ボラティリティは53.27%、幾何成長率は-29.19%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "キューブは単元未満株（S株・かぶミニ等）を利用することで1株（約500円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は384,039円となっています。",
+    "accumulation_strategy_analysis": "キューブは単元未満株（S株・かぶミニ等）を利用することで1株（約500円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は384,192円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-25.1%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 500.0
   }
 }

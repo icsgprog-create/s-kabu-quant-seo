@@ -3,20 +3,20 @@
     "code": "4206",
     "name": "アイカ工業",
     "sector": "化学",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 3967.0,
     "min_s_kabu_yen": 3967,
     "unit_lot_yen": 396700,
     "dps_yen": 144.0,
     "dividend_yield_pct": 3.63,
-    "raw_annual_return_pct": 6.67,
-    "capped_annual_return_pct": 6.67,
-    "geometric_growth_pct": 5.11,
-    "annual_volatility_pct": 17.69,
-    "max_drawdown_pct": -19.44,
+    "raw_annual_return_pct": 6.85,
+    "capped_annual_return_pct": 6.85,
+    "geometric_growth_pct": 5.29,
+    "annual_volatility_pct": 17.68,
+    "max_drawdown_pct": -19.08,
     "monthly_var_95_pct": -6.46,
-    "sharpe_ratio": 0.44,
-    "quant_score": 72.3,
+    "sharpe_ratio": 0.45,
+    "quant_score": 72.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 125858,
-        "upper_90_yen": 147972,
-        "lower_10_yen": 107303
+        "median_yen": 125981,
+        "upper_90_yen": 148114,
+        "lower_10_yen": 107411
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263211,
-        "upper_90_yen": 329923,
-        "lower_10_yen": 211063
+        "median_yen": 263716,
+        "upper_90_yen": 330560,
+        "lower_10_yen": 211465
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 413110,
-        "upper_90_yen": 545096,
-        "lower_10_yen": 315532
+        "median_yen": 414301,
+        "upper_90_yen": 546698,
+        "lower_10_yen": 316422
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 576700,
-        "upper_90_yen": 795766,
-        "lower_10_yen": 422325
+        "median_yen": 578934,
+        "upper_90_yen": 798940,
+        "lower_10_yen": 423907
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 755232,
-        "upper_90_yen": 1085235,
-        "lower_10_yen": 532463
+        "median_yen": 758927,
+        "upper_90_yen": 1090741,
+        "lower_10_yen": 534958
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 950071,
-        "upper_90_yen": 1417518,
-        "lower_10_yen": 646731
+        "median_yen": 955712,
+        "upper_90_yen": 1426297,
+        "lower_10_yen": 650384
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1162707,
-        "upper_90_yen": 1797277,
-        "lower_10_yen": 765809
+        "median_yen": 1170855,
+        "upper_90_yen": 1810478,
+        "lower_10_yen": 770885
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1394763,
-        "upper_90_yen": 2229813,
-        "lower_10_yen": 890326
+        "median_yen": 1406071,
+        "upper_90_yen": 2248831,
+        "lower_10_yen": 897117
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1648016,
-        "upper_90_yen": 2721109,
-        "lower_10_yen": 1020888
+        "median_yen": 1663230,
+        "upper_90_yen": 2747620,
+        "lower_10_yen": 1029716
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1924400,
-        "upper_90_yen": 3277875,
-        "lower_10_yen": 1158103
+        "median_yen": 1944381,
+        "upper_90_yen": 3313886,
+        "lower_10_yen": 1169323
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "アイカ工業(4206)を1株(3,967円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,967円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.69%、幾何成長率は5.11%",
+      "過去5年の年率ボラティリティは17.68%、幾何成長率は5.29%",
       "新NISAで月1万円の配当金を得るには834株（約3,308,478円）が必要"
     ],
-    "accumulation_strategy_analysis": "アイカ工業は単元未満株（S株・かぶミニ等）を利用することで1株（約3,967円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,924,400円となっています。",
+    "accumulation_strategy_analysis": "アイカ工業は単元未満株（S株・かぶミニ等）を利用することで1株（約3,967円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,944,381円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり144.0円（利回り3.63%）です。月次95%VaR（最大想定損失率）は-6.46%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 3967.0
   }
 }

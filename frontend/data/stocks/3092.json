@@ -3,152 +3,152 @@
     "code": "3092",
     "name": "ＺＯＺＯ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1136.0,
-    "min_s_kabu_yen": 1136,
-    "unit_lot_yen": 113600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1129.0,
+    "min_s_kabu_yen": 1129,
+    "unit_lot_yen": 112900,
     "dps_yen": 40.0,
-    "dividend_yield_pct": 3.52,
-    "raw_annual_return_pct": 1.81,
-    "capped_annual_return_pct": 1.81,
-    "geometric_growth_pct": -2.66,
-    "annual_volatility_pct": 29.91,
+    "dividend_yield_pct": 3.54,
+    "raw_annual_return_pct": 2.34,
+    "capped_annual_return_pct": 2.34,
+    "geometric_growth_pct": -2.12,
+    "annual_volatility_pct": 29.87,
     "max_drawdown_pct": -44.31,
-    "monthly_var_95_pct": -11.57,
-    "sharpe_ratio": -0.0,
-    "quant_score": 48.1,
+    "monthly_var_95_pct": -11.54,
+    "sharpe_ratio": 0.01,
+    "quant_score": 48.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 300,
-        "nisa_required_capital_yen": 340800,
+        "nisa_required_capital_yen": 338700,
         "specific_required_shares": 377,
-        "specific_required_capital_yen": 428272
+        "specific_required_capital_yen": 425633
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 1704000,
+        "nisa_required_capital_yen": 1693500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 2139088
+        "specific_required_capital_yen": 2125907
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 3408000,
+        "nisa_required_capital_yen": 3387000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 4277040
+        "specific_required_capital_yen": 4250685
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 9000,
-        "nisa_required_capital_yen": 10224000,
+        "nisa_required_capital_yen": 10161000,
         "specific_required_shares": 11295,
-        "specific_required_capital_yen": 12831120
+        "specific_required_capital_yen": 12752055
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 17040000,
+        "nisa_required_capital_yen": 16935000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 21385200
+        "specific_required_capital_yen": 21253425
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120560,
-        "upper_90_yen": 158446,
-        "lower_10_yen": 92362
+        "median_yen": 120931,
+        "upper_90_yen": 158903,
+        "lower_10_yen": 92662
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 242160,
-        "upper_90_yen": 353961,
-        "lower_10_yen": 168142
+        "median_yen": 243596,
+        "upper_90_yen": 356036,
+        "lower_10_yen": 169143
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 364808,
-        "upper_90_yen": 579858,
-        "lower_10_yen": 234813
+        "median_yen": 368022,
+        "upper_90_yen": 585055,
+        "lower_10_yen": 236824
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 488515,
-        "upper_90_yen": 834316,
-        "lower_10_yen": 295006
+        "median_yen": 494232,
+        "upper_90_yen": 844457,
+        "lower_10_yen": 298284
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 613288,
-        "upper_90_yen": 1116713,
-        "lower_10_yen": 350172
+        "median_yen": 622254,
+        "upper_90_yen": 1133942,
+        "lower_10_yen": 354938
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 739138,
-        "upper_90_yen": 1426970,
-        "lower_10_yen": 401249
+        "median_yen": 752112,
+        "upper_90_yen": 1453755,
+        "lower_10_yen": 407695
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 866073,
-        "upper_90_yen": 1765306,
-        "lower_10_yen": 448894
+        "median_yen": 883833,
+        "upper_90_yen": 1804459,
+        "lower_10_yen": 457191
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 994103,
-        "upper_90_yen": 2132139,
-        "lower_10_yen": 493597
+        "median_yen": 1017444,
+        "upper_90_yen": 2186825,
+        "lower_10_yen": 503898
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1123238,
-        "upper_90_yen": 2528020,
-        "lower_10_yen": 535735
+        "median_yen": 1152972,
+        "upper_90_yen": 2601776,
+        "lower_10_yen": 548179
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1253486,
-        "upper_90_yen": 2953605,
-        "lower_10_yen": 575609
+        "median_yen": 1290444,
+        "upper_90_yen": 3050358,
+        "lower_10_yen": 590322
       }
     ]
   },
   "seo": {
     "seo_title": "ＺＯＺＯ(3092)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＺＯＺＯ(3092)を1株(1,136円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＺＯＺＯ(3092)を1株(1,129円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,136円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.91%、幾何成長率は-2.66%",
-      "新NISAで月1万円の配当金を得るには3,000株（約3,408,000円）が必要"
+      "最小1,129円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは29.87%、幾何成長率は-2.12%",
+      "新NISAで月1万円の配当金を得るには3,000株（約3,387,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＺＯＺＯは単元未満株（S株・かぶミニ等）を利用することで1株（約1,136円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,253,486円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り3.52%）です。月次95%VaR（最大想定損失率）は-11.57%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＺＯＺＯは単元未満株（S株・かぶミニ等）を利用することで1株（約1,129円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,290,444円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り3.54%）です。月次95%VaR（最大想定損失率）は-11.54%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＺＯＺＯは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,136円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,129円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約3,408,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,000株（元本目安：約3,387,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1136.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1129.0
   }
 }

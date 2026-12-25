@@ -3,20 +3,20 @@
     "code": "341A",
     "name": "トヨコー",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1096.0,
-    "min_s_kabu_yen": 1096,
-    "unit_lot_yen": 109600,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 966.0,
+    "min_s_kabu_yen": 966,
+    "unit_lot_yen": 96600,
     "dps_yen": 0.0,
     "dividend_yield_pct": 0.0,
-    "raw_annual_return_pct": 21.79,
-    "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": -15.02,
-    "annual_volatility_pct": 83.69,
+    "raw_annual_return_pct": 14.48,
+    "capped_annual_return_pct": 14.48,
+    "geometric_growth_pct": -20.92,
+    "annual_volatility_pct": 84.15,
     "max_drawdown_pct": -81.78,
-    "monthly_var_95_pct": -47.6,
-    "sharpe_ratio": -0.19,
-    "quant_score": 0.2,
+    "monthly_var_95_pct": -47.33,
+    "sharpe_ratio": -0.26,
+    "quant_score": 0.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,89 +58,89 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 110727,
-        "upper_90_yen": 239370,
-        "lower_10_yen": 54057
+        "median_yen": 107336,
+        "upper_90_yen": 232166,
+        "lower_10_yen": 52413
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 206011,
-        "upper_90_yen": 599000,
-        "lower_10_yen": 79702
+        "median_yen": 194408,
+        "upper_90_yen": 562494,
+        "lower_10_yen": 75732
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 288006,
-        "upper_90_yen": 1051285,
-        "lower_10_yen": 94708
+        "median_yen": 265040,
+        "upper_90_yen": 955104,
+        "lower_10_yen": 88561
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 358565,
-        "upper_90_yen": 1581372,
-        "lower_10_yen": 104163
+        "median_yen": 322337,
+        "upper_90_yen": 1389710,
+        "lower_10_yen": 96167
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 419284,
-        "upper_90_yen": 2177403,
-        "lower_10_yen": 110381
+        "median_yen": 368817,
+        "upper_90_yen": 1851113,
+        "lower_10_yen": 100874
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 471534,
-        "upper_90_yen": 2828941,
-        "lower_10_yen": 114590
+        "median_yen": 406521,
+        "upper_90_yen": 2327248,
+        "lower_10_yen": 103872
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 516498,
-        "upper_90_yen": 3526494,
-        "lower_10_yen": 117499
+        "median_yen": 437107,
+        "upper_90_yen": 2808400,
+        "lower_10_yen": 105824
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 555190,
-        "upper_90_yen": 4261338,
-        "lower_10_yen": 119542
+        "median_yen": 461919,
+        "upper_90_yen": 3286778,
+        "lower_10_yen": 107115
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 588486,
-        "upper_90_yen": 5025443,
-        "lower_10_yen": 120997
+        "median_yen": 482046,
+        "upper_90_yen": 3756200,
+        "lower_10_yen": 107980
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 617138,
-        "upper_90_yen": 5811445,
-        "lower_10_yen": 122044
+        "median_yen": 498373,
+        "upper_90_yen": 4211857,
+        "lower_10_yen": 108567
       }
     ]
   },
   "seo": {
     "seo_title": "トヨコー(341A)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トヨコー(341A)を1株(1,096円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トヨコー(341A)を1株(966円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,096円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは83.69%、幾何成長率は-15.02%",
+      "最小966円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは84.15%、幾何成長率は-20.92%",
       "新NISAで月1万円の配当金を得るには0株（約0円）が必要"
     ],
-    "accumulation_strategy_analysis": "トヨコーは単元未満株（S株・かぶミニ等）を利用することで1株（約1,096円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は617,138円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-47.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トヨコーは単元未満株（S株・かぶミニ等）を利用することで1株（約966円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は498,373円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり0.0円（利回り0.0%）です。月次95%VaR（最大想定損失率）は-47.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トヨコーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,096円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約966円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1096.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 966.0
   }
 }

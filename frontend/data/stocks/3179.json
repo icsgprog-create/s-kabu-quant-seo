@@ -3,152 +3,152 @@
     "code": "3179",
     "name": "シュッピン",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 941.0,
-    "min_s_kabu_yen": 941,
-    "unit_lot_yen": 94100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 949.0,
+    "min_s_kabu_yen": 949,
+    "unit_lot_yen": 94900,
     "dps_yen": 47.0,
-    "dividend_yield_pct": 4.99,
-    "raw_annual_return_pct": 1.08,
-    "capped_annual_return_pct": 1.08,
-    "geometric_growth_pct": -8.87,
-    "annual_volatility_pct": 44.61,
+    "dividend_yield_pct": 4.95,
+    "raw_annual_return_pct": 1.59,
+    "capped_annual_return_pct": 1.59,
+    "geometric_growth_pct": -8.35,
+    "annual_volatility_pct": 44.6,
     "max_drawdown_pct": -46.02,
     "monthly_var_95_pct": -15.81,
-    "sharpe_ratio": -0.11,
+    "sharpe_ratio": -0.1,
     "quant_score": 42.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 256,
-        "nisa_required_capital_yen": 240896,
+        "nisa_required_capital_yen": 242944,
         "specific_required_shares": 321,
-        "specific_required_capital_yen": 302061
+        "specific_required_capital_yen": 304629
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1277,
-        "nisa_required_capital_yen": 1201657,
+        "nisa_required_capital_yen": 1211873,
         "specific_required_shares": 1603,
-        "specific_required_capital_yen": 1508423
+        "specific_required_capital_yen": 1521247
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2554,
-        "nisa_required_capital_yen": 2403314,
+        "nisa_required_capital_yen": 2423746,
         "specific_required_shares": 3205,
-        "specific_required_capital_yen": 3015905
+        "specific_required_capital_yen": 3041545
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7660,
-        "nisa_required_capital_yen": 7208060,
+        "nisa_required_capital_yen": 7269340,
         "specific_required_shares": 9613,
-        "specific_required_capital_yen": 9045833
+        "specific_required_capital_yen": 9122737
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12766,
-        "nisa_required_capital_yen": 12012806,
+        "nisa_required_capital_yen": 12114934,
         "specific_required_shares": 16021,
-        "specific_required_capital_yen": 15075761
+        "specific_required_capital_yen": 15203929
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117513,
-        "upper_90_yen": 176780,
-        "lower_10_yen": 79316
+        "median_yen": 117816,
+        "upper_90_yen": 177256,
+        "lower_10_yen": 79511
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 230557,
-        "upper_90_yen": 406275,
-        "lower_10_yen": 135249
+        "median_yen": 231693,
+        "upper_90_yen": 408443,
+        "lower_10_yen": 135854
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 339302,
-        "upper_90_yen": 676603,
-        "lower_10_yen": 179111
+        "median_yen": 341763,
+        "upper_90_yen": 682057,
+        "lower_10_yen": 180252
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 443911,
-        "upper_90_yen": 983219,
-        "lower_10_yen": 214869
+        "median_yen": 448153,
+        "upper_90_yen": 993873,
+        "lower_10_yen": 216622
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 544542,
-        "upper_90_yen": 1323371,
-        "lower_10_yen": 244684
+        "median_yen": 550987,
+        "upper_90_yen": 1341441,
+        "lower_10_yen": 247092
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 641345,
-        "upper_90_yen": 1695088,
-        "lower_10_yen": 269924
+        "median_yen": 650382,
+        "upper_90_yen": 1723070,
+        "lower_10_yen": 273011
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 734467,
-        "upper_90_yen": 2096818,
-        "lower_10_yen": 291533
+        "median_yen": 746455,
+        "upper_90_yen": 2137479,
+        "lower_10_yen": 295307
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 824047,
-        "upper_90_yen": 2527258,
-        "lower_10_yen": 310192
+        "median_yen": 839316,
+        "upper_90_yen": 2583620,
+        "lower_10_yen": 314653
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 910221,
-        "upper_90_yen": 2985267,
-        "lower_10_yen": 326418
+        "median_yen": 929073,
+        "upper_90_yen": 3060599,
+        "lower_10_yen": 331556
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 993117,
-        "upper_90_yen": 3469815,
-        "lower_10_yen": 340610
+        "median_yen": 1015829,
+        "upper_90_yen": 3567624,
+        "lower_10_yen": 346411
       }
     ]
   },
   "seo": {
     "seo_title": "シュッピン(3179)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "シュッピン(3179)を1株(941円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "シュッピン(3179)を1株(949円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小941円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは44.61%、幾何成長率は-8.87%",
-      "新NISAで月1万円の配当金を得るには2,554株（約2,403,314円）が必要"
+      "最小949円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは44.6%、幾何成長率は-8.35%",
+      "新NISAで月1万円の配当金を得るには2,554株（約2,423,746円）が必要"
     ],
-    "accumulation_strategy_analysis": "シュッピンは単元未満株（S株・かぶミニ等）を利用することで1株（約941円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は993,117円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり47.0円（利回り4.99%）です。月次95%VaR（最大想定損失率）は-15.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "シュッピンは単元未満株（S株・かぶミニ等）を利用することで1株（約949円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,015,829円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり47.0円（利回り4.95%）です。月次95%VaR（最大想定損失率）は-15.81%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "シュッピンは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約941円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約949円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,554株（元本目安：約2,403,314円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,554株（元本目安：約2,423,746円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 941.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 949.0
   }
 }

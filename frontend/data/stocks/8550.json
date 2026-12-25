@@ -3,152 +3,152 @@
     "code": "8550",
     "name": "栃木銀行",
     "sector": "銀行業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 745.0,
-    "min_s_kabu_yen": 745,
-    "unit_lot_yen": 74500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 738.0,
+    "min_s_kabu_yen": 738,
+    "unit_lot_yen": 73800,
     "dps_yen": 29.0,
-    "dividend_yield_pct": 3.89,
-    "raw_annual_return_pct": 30.32,
+    "dividend_yield_pct": 3.93,
+    "raw_annual_return_pct": 30.14,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 11.99,
     "annual_volatility_pct": 40.02,
     "max_drawdown_pct": -41.01,
     "monthly_var_95_pct": -16.92,
     "sharpe_ratio": 0.37,
-    "quant_score": 50.4,
+    "quant_score": 50.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 414,
-        "nisa_required_capital_yen": 308430,
+        "nisa_required_capital_yen": 305532,
         "specific_required_shares": 520,
-        "specific_required_capital_yen": 387400
+        "specific_required_capital_yen": 383760
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2069,
-        "nisa_required_capital_yen": 1541405,
+        "nisa_required_capital_yen": 1526922,
         "specific_required_shares": 2597,
-        "specific_required_capital_yen": 1934765
+        "specific_required_capital_yen": 1916586
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4138,
-        "nisa_required_capital_yen": 3082810,
+        "nisa_required_capital_yen": 3053844,
         "specific_required_shares": 5193,
-        "specific_required_capital_yen": 3868785
+        "specific_required_capital_yen": 3832434
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12414,
-        "nisa_required_capital_yen": 9248430,
+        "nisa_required_capital_yen": 9161532,
         "specific_required_shares": 15579,
-        "specific_required_capital_yen": 11606355
+        "specific_required_capital_yen": 11497302
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20690,
-        "nisa_required_capital_yen": 15414050,
+        "nisa_required_capital_yen": 15269220,
         "specific_required_shares": 25965,
-        "specific_required_capital_yen": 19343925
+        "specific_required_capital_yen": 19162170
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130919,
-        "upper_90_yen": 189872,
-        "lower_10_yen": 91368
+        "median_yen": 130945,
+        "upper_90_yen": 189917,
+        "lower_10_yen": 91383
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 284379,
-        "upper_90_yen": 480457,
-        "lower_10_yen": 172701
+        "median_yen": 284490,
+        "upper_90_yen": 480678,
+        "lower_10_yen": 172757
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 464260,
-        "upper_90_yen": 888664,
-        "lower_10_yen": 252137
+        "median_yen": 464536,
+        "upper_90_yen": 889285,
+        "lower_10_yen": 252261
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 675110,
-        "upper_90_yen": 1443156,
-        "lower_10_yen": 332438
+        "median_yen": 675654,
+        "upper_90_yen": 1444523,
+        "lower_10_yen": 332658
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 922262,
-        "upper_90_yen": 2181620,
-        "lower_10_yen": 415255
+        "median_yen": 923209,
+        "upper_90_yen": 2184252,
+        "lower_10_yen": 415604
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1211965,
-        "upper_90_yen": 3151967,
-        "lower_10_yen": 501833
+        "median_yen": 1213489,
+        "upper_90_yen": 3156616,
+        "lower_10_yen": 502346
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1551547,
-        "upper_90_yen": 4414433,
-        "lower_10_yen": 593250
+        "median_yen": 1553868,
+        "upper_90_yen": 4422168,
+        "lower_10_yen": 593969
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1949593,
-        "upper_90_yen": 6044353,
-        "lower_10_yen": 690528
+        "median_yen": 1952992,
+        "upper_90_yen": 6056668,
+        "lower_10_yen": 691501
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2416170,
-        "upper_90_yen": 8135643,
-        "lower_10_yen": 794690
+        "median_yen": 2421001,
+        "upper_90_yen": 8154599,
+        "lower_10_yen": 795971
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2963078,
-        "upper_90_yen": 10805122,
-        "lower_10_yen": 906801
+        "median_yen": 2969781,
+        "upper_90_yen": 10833529,
+        "lower_10_yen": 908453
       }
     ]
   },
   "seo": {
     "seo_title": "栃木銀行(8550)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "栃木銀行(8550)を1株(745円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "栃木銀行(8550)を1株(738円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小745円（1株）から単元未満株で購入可能",
+      "最小738円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは40.02%、幾何成長率は11.99%",
-      "新NISAで月1万円の配当金を得るには4,138株（約3,082,810円）が必要"
+      "新NISAで月1万円の配当金を得るには4,138株（約3,053,844円）が必要"
     ],
-    "accumulation_strategy_analysis": "栃木銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約745円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,963,078円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り3.89%）です。月次95%VaR（最大想定損失率）は-16.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "栃木銀行は単元未満株（S株・かぶミニ等）を利用することで1株（約738円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,969,781円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり29.0円（利回り3.93%）です。月次95%VaR（最大想定損失率）は-16.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "栃木銀行は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約745円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約738円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,138株（元本目安：約3,082,810円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,138株（元本目安：約3,053,844円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 745.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 738.0
   }
 }

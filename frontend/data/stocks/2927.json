@@ -3,20 +3,20 @@
     "code": "2927",
     "name": "ＡＦＣ－ＨＤアムスライフサイエンス",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 862.0,
     "min_s_kabu_yen": 862,
     "unit_lot_yen": 86200,
     "dps_yen": 40.0,
     "dividend_yield_pct": 4.64,
-    "raw_annual_return_pct": 4.0,
-    "capped_annual_return_pct": 4.0,
-    "geometric_growth_pct": 2.0,
-    "annual_volatility_pct": 20.03,
+    "raw_annual_return_pct": 4.91,
+    "capped_annual_return_pct": 4.91,
+    "geometric_growth_pct": 2.93,
+    "annual_volatility_pct": 19.93,
     "max_drawdown_pct": -24.19,
-    "monthly_var_95_pct": -6.68,
-    "sharpe_ratio": 0.28,
-    "quant_score": 74.1,
+    "monthly_var_95_pct": -6.66,
+    "sharpe_ratio": 0.33,
+    "quant_score": 75.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124414,
-        "upper_90_yen": 149427,
-        "lower_10_yen": 103905
+        "median_yen": 125052,
+        "upper_90_yen": 150070,
+        "lower_10_yen": 104520
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 257365,
-        "upper_90_yen": 332216,
-        "lower_10_yen": 200693
+        "median_yen": 259938,
+        "upper_90_yen": 335225,
+        "lower_10_yen": 202872
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 399436,
-        "upper_90_yen": 546148,
-        "lower_10_yen": 295093
+        "median_yen": 405430,
+        "upper_90_yen": 553853,
+        "lower_10_yen": 299746
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 551255,
-        "upper_90_yen": 792308,
-        "lower_10_yen": 388763
+        "median_yen": 562363,
+        "upper_90_yen": 807676,
+        "lower_10_yen": 396811
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 713490,
-        "upper_90_yen": 1072746,
-        "lower_10_yen": 482646
+        "median_yen": 731637,
+        "upper_90_yen": 1099457,
+        "lower_10_yen": 495043
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 886856,
-        "upper_90_yen": 1390080,
-        "lower_10_yen": 577382
+        "median_yen": 914222,
+        "upper_90_yen": 1432624,
+        "lower_10_yen": 595128
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1072117,
-        "upper_90_yen": 1747382,
-        "lower_10_yen": 673459
+        "median_yen": 1111164,
+        "upper_90_yen": 1811167,
+        "lower_10_yen": 697611
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1270087,
-        "upper_90_yen": 2148132,
-        "lower_10_yen": 771274
+        "median_yen": 1323592,
+        "upper_90_yen": 2239617,
+        "lower_10_yen": 802954
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1481640,
-        "upper_90_yen": 2596215,
-        "lower_10_yen": 871171
+        "median_yen": 1552725,
+        "upper_90_yen": 2723049,
+        "lower_10_yen": 911573
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1707708,
-        "upper_90_yen": 3095928,
-        "lower_10_yen": 973457
+        "median_yen": 1799876,
+        "upper_90_yen": 3267121,
+        "lower_10_yen": 1023860
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ＡＦＣ－ＨＤアムスライフサイエンス(2927)を1株(862円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小862円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは20.03%、幾何成長率は2.0%",
+      "過去5年の年率ボラティリティは19.93%、幾何成長率は2.93%",
       "新NISAで月1万円の配当金を得るには3,000株（約2,586,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＡＦＣ－ＨＤアムスライフサイエンスは単元未満株（S株・かぶミニ等）を利用することで1株（約862円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,707,708円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り4.64%）です。月次95%VaR（最大想定損失率）は-6.68%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＡＦＣ－ＨＤアムスライフサイエンスは単元未満株（S株・かぶミニ等）を利用することで1株（約862円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,799,876円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり40.0円（利回り4.64%）です。月次95%VaR（最大想定損失率）は-6.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＡＦＣ－ＨＤアムスライフサイエンスは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 862.0
   }
 }

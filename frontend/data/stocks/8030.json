@@ -3,152 +3,152 @@
     "code": "8030",
     "name": "中央魚類",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3735.0,
-    "min_s_kabu_yen": 3735,
-    "unit_lot_yen": 373500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3750.0,
+    "min_s_kabu_yen": 3750,
+    "unit_lot_yen": 375000,
     "dps_yen": 120.0,
-    "dividend_yield_pct": 3.21,
-    "raw_annual_return_pct": 7.52,
-    "capped_annual_return_pct": 7.52,
-    "geometric_growth_pct": 5.73,
+    "dividend_yield_pct": 3.2,
+    "raw_annual_return_pct": 7.47,
+    "capped_annual_return_pct": 7.47,
+    "geometric_growth_pct": 5.69,
     "annual_volatility_pct": 18.91,
     "max_drawdown_pct": -27.04,
     "monthly_var_95_pct": -8.02,
     "sharpe_ratio": 0.42,
-    "quant_score": 67.3,
+    "quant_score": 67.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 100,
-        "nisa_required_capital_yen": 373500,
+        "nisa_required_capital_yen": 375000,
         "specific_required_shares": 126,
-        "specific_required_capital_yen": 470610
+        "specific_required_capital_yen": 472500
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 500,
-        "nisa_required_capital_yen": 1867500,
+        "nisa_required_capital_yen": 1875000,
         "specific_required_shares": 628,
-        "specific_required_capital_yen": 2345580
+        "specific_required_capital_yen": 2355000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1000,
-        "nisa_required_capital_yen": 3735000,
+        "nisa_required_capital_yen": 3750000,
         "specific_required_shares": 1255,
-        "specific_required_capital_yen": 4687425
+        "specific_required_capital_yen": 4706250
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 11205000,
+        "nisa_required_capital_yen": 11250000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 14062275
+        "specific_required_capital_yen": 14118750
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5000,
-        "nisa_required_capital_yen": 18675000,
+        "nisa_required_capital_yen": 18750000,
         "specific_required_shares": 6275,
-        "specific_required_capital_yen": 23437125
+        "specific_required_capital_yen": 23531250
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 126001,
-        "upper_90_yen": 149829,
-        "lower_10_yen": 106250
+        "median_yen": 125958,
+        "upper_90_yen": 149776,
+        "lower_10_yen": 106216
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 263795,
-        "upper_90_yen": 335966,
-        "lower_10_yen": 208338
+        "median_yen": 263620,
+        "upper_90_yen": 335730,
+        "lower_10_yen": 208209
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 414486,
-        "upper_90_yen": 557774,
-        "lower_10_yen": 310763
+        "median_yen": 414075,
+        "upper_90_yen": 557183,
+        "lower_10_yen": 310477
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 579281,
-        "upper_90_yen": 817881,
-        "lower_10_yen": 415208
+        "median_yen": 578510,
+        "upper_90_yen": 816713,
+        "lower_10_yen": 414697
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 759500,
-        "upper_90_yen": 1120049,
-        "lower_10_yen": 522723
+        "median_yen": 758225,
+        "upper_90_yen": 1118024,
+        "lower_10_yen": 521916
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 956588,
-        "upper_90_yen": 1468848,
-        "lower_10_yen": 634111
+        "median_yen": 954640,
+        "upper_90_yen": 1465618,
+        "lower_10_yen": 632928
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1172122,
-        "upper_90_yen": 1869586,
-        "lower_10_yen": 750056
+        "median_yen": 1169306,
+        "upper_90_yen": 1864725,
+        "lower_10_yen": 748411
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1407830,
-        "upper_90_yen": 2328319,
-        "lower_10_yen": 871188
+        "median_yen": 1403920,
+        "upper_90_yen": 2321308,
+        "lower_10_yen": 868986
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1665599,
-        "upper_90_yen": 2851898,
-        "lower_10_yen": 998111
+        "median_yen": 1660335,
+        "upper_90_yen": 2842109,
+        "lower_10_yen": 995249
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1947494,
-        "upper_90_yen": 3448033,
-        "lower_10_yen": 1131429
+        "median_yen": 1940577,
+        "upper_90_yen": 3434716,
+        "lower_10_yen": 1127792
       }
     ]
   },
   "seo": {
     "seo_title": "中央魚類(8030)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "中央魚類(8030)を1株(3,735円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "中央魚類(8030)を1株(3,750円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,735円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは18.91%、幾何成長率は5.73%",
-      "新NISAで月1万円の配当金を得るには1,000株（約3,735,000円）が必要"
+      "最小3,750円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは18.91%、幾何成長率は5.69%",
+      "新NISAで月1万円の配当金を得るには1,000株（約3,750,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "中央魚類は単元未満株（S株・かぶミニ等）を利用することで1株（約3,735円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,947,494円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り3.21%）です。月次95%VaR（最大想定損失率）は-8.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "中央魚類は単元未満株（S株・かぶミニ等）を利用することで1株（約3,750円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,940,577円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり120.0円（利回り3.2%）です。月次95%VaR（最大想定損失率）は-8.02%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "中央魚類は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,735円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,750円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,735,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,000株（元本目安：約3,750,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3735.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3750.0
   }
 }

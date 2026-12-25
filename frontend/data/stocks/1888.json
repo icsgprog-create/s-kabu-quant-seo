@@ -3,20 +3,20 @@
     "code": "1888",
     "name": "若築建設",
     "sector": "建設業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 3765.0,
     "min_s_kabu_yen": 3765,
     "unit_lot_yen": 376500,
     "dps_yen": 135.0,
     "dividend_yield_pct": 3.59,
-    "raw_annual_return_pct": 17.82,
-    "capped_annual_return_pct": 17.82,
-    "geometric_growth_pct": 12.84,
+    "raw_annual_return_pct": 17.89,
+    "capped_annual_return_pct": 17.89,
+    "geometric_growth_pct": 12.91,
     "annual_volatility_pct": 31.57,
     "max_drawdown_pct": -45.84,
     "monthly_var_95_pct": -12.51,
     "sharpe_ratio": 0.49,
-    "quant_score": 59.3,
+    "quant_score": 59.4,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131314,
-        "upper_90_yen": 175914,
-        "lower_10_yen": 98760
+        "median_yen": 131362,
+        "upper_90_yen": 175981,
+        "lower_10_yen": 98795
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 286071,
-        "upper_90_yen": 431934,
-        "lower_10_yen": 192515
+        "median_yen": 286279,
+        "upper_90_yen": 432265,
+        "lower_10_yen": 192647
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 468458,
-        "upper_90_yen": 780011,
-        "lower_10_yen": 288211
+        "median_yen": 468975,
+        "upper_90_yen": 780931,
+        "lower_10_yen": 288505
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 683407,
-        "upper_90_yen": 1240838,
-        "lower_10_yen": 388569
+        "median_yen": 684431,
+        "upper_90_yen": 1242841,
+        "lower_10_yen": 389100
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 936733,
-        "upper_90_yen": 1841491,
-        "lower_10_yen": 495488
+        "median_yen": 938522,
+        "upper_90_yen": 1845305,
+        "lower_10_yen": 496343
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1235285,
-        "upper_90_yen": 2616137,
-        "lower_10_yen": 610622
+        "median_yen": 1238175,
+        "upper_90_yen": 2622799,
+        "lower_10_yen": 611903
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1587139,
-        "upper_90_yen": 3607389,
-        "lower_10_yen": 735580
+        "median_yen": 1591560,
+        "upper_90_yen": 3618354,
+        "lower_10_yen": 737406
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2001810,
-        "upper_90_yen": 4868126,
-        "lower_10_yen": 872032
+        "median_yen": 2008313,
+        "upper_90_yen": 4885401,
+        "lower_10_yen": 874545
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2490515,
-        "upper_90_yen": 6463771,
-        "lower_10_yen": 1021769
+        "median_yen": 2499796,
+        "upper_90_yen": 6490092,
+        "lower_10_yen": 1025135
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3066471,
-        "upper_90_yen": 8475101,
-        "lower_10_yen": 1186755
+        "median_yen": 3079409,
+        "upper_90_yen": 8514162,
+        "lower_10_yen": 1191172
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "若築建設(1888)を1株(3,765円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小3,765円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは31.57%、幾何成長率は12.84%",
+      "過去5年の年率ボラティリティは31.57%、幾何成長率は12.91%",
       "新NISAで月1万円の配当金を得るには889株（約3,347,085円）が必要"
     ],
-    "accumulation_strategy_analysis": "若築建設は単元未満株（S株・かぶミニ等）を利用することで1株（約3,765円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,066,471円となっています。",
+    "accumulation_strategy_analysis": "若築建設は単元未満株（S株・かぶミニ等）を利用することで1株（約3,765円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,079,409円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり135.0円（利回り3.59%）です。月次95%VaR（最大想定損失率）は-12.51%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 3765.0
   }
 }

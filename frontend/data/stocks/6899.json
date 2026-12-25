@@ -3,152 +3,152 @@
     "code": "6899",
     "name": "ＡＳＴＩ",
     "sector": "電気機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2084.0,
-    "min_s_kabu_yen": 2084,
-    "unit_lot_yen": 208400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2085.0,
+    "min_s_kabu_yen": 2085,
+    "unit_lot_yen": 208500,
     "dps_yen": 80.0,
     "dividend_yield_pct": 3.84,
-    "raw_annual_return_pct": 7.6,
-    "capped_annual_return_pct": 7.6,
-    "geometric_growth_pct": 2.01,
+    "raw_annual_return_pct": 7.47,
+    "capped_annual_return_pct": 7.47,
+    "geometric_growth_pct": 1.88,
     "annual_volatility_pct": 33.45,
     "max_drawdown_pct": -54.89,
     "monthly_var_95_pct": -13.38,
     "sharpe_ratio": 0.14,
-    "quant_score": 50.9,
+    "quant_score": 50.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 150,
-        "nisa_required_capital_yen": 312600,
+        "nisa_required_capital_yen": 312750,
         "specific_required_shares": 189,
-        "specific_required_capital_yen": 393876
+        "specific_required_capital_yen": 394065
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 750,
-        "nisa_required_capital_yen": 1563000,
+        "nisa_required_capital_yen": 1563750,
         "specific_required_shares": 942,
-        "specific_required_capital_yen": 1963128
+        "specific_required_capital_yen": 1964070
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1500,
-        "nisa_required_capital_yen": 3126000,
+        "nisa_required_capital_yen": 3127500,
         "specific_required_shares": 1883,
-        "specific_required_capital_yen": 3924172
+        "specific_required_capital_yen": 3926055
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4500,
-        "nisa_required_capital_yen": 9378000,
+        "nisa_required_capital_yen": 9382500,
         "specific_required_shares": 5648,
-        "specific_required_capital_yen": 11770432
+        "specific_required_capital_yen": 11776080
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 7500,
-        "nisa_required_capital_yen": 15630000,
+        "nisa_required_capital_yen": 15637500,
         "specific_required_shares": 9413,
-        "specific_required_capital_yen": 19616692
+        "specific_required_capital_yen": 19626105
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 123879,
-        "upper_90_yen": 168452,
-        "lower_10_yen": 91879
+        "median_yen": 123789,
+        "upper_90_yen": 168323,
+        "lower_10_yen": 91817
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 255216,
-        "upper_90_yen": 392024,
-        "lower_10_yen": 169226
+        "median_yen": 254859,
+        "upper_90_yen": 391431,
+        "lower_10_yen": 169010
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 394461,
-        "upper_90_yen": 667893,
-        "lower_10_yen": 239616
+        "median_yen": 393638,
+        "upper_90_yen": 666364,
+        "lower_10_yen": 239167
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 542090,
-        "upper_90_yen": 998796,
-        "lower_10_yen": 305550
+        "median_yen": 540578,
+        "upper_90_yen": 995709,
+        "lower_10_yen": 304796
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 698607,
-        "upper_90_yen": 1389180,
-        "lower_10_yen": 368355
+        "median_yen": 696160,
+        "upper_90_yen": 1383743,
+        "lower_10_yen": 367229
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 864548,
-        "upper_90_yen": 1844576,
-        "lower_10_yen": 428864
+        "median_yen": 860893,
+        "upper_90_yen": 1835800,
+        "lower_10_yen": 427300
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1040480,
-        "upper_90_yen": 2371413,
-        "lower_10_yen": 487649
+        "median_yen": 1035314,
+        "upper_90_yen": 2358083,
+        "lower_10_yen": 485583
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1227005,
-        "upper_90_yen": 2976978,
-        "lower_10_yen": 545131
+        "median_yen": 1219993,
+        "upper_90_yen": 2957623,
+        "lower_10_yen": 542500
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1424761,
-        "upper_90_yen": 3669423,
-        "lower_10_yen": 601633
+        "median_yen": 1415534,
+        "upper_90_yen": 3642273,
+        "lower_10_yen": 598372
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1634423,
-        "upper_90_yen": 4457807,
-        "lower_10_yen": 657412
+        "median_yen": 1622574,
+        "upper_90_yen": 4420753,
+        "lower_10_yen": 653458
       }
     ]
   },
   "seo": {
     "seo_title": "ＡＳＴＩ(6899)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＡＳＴＩ(6899)を1株(2,084円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＡＳＴＩ(6899)を1株(2,085円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,084円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは33.45%、幾何成長率は2.01%",
-      "新NISAで月1万円の配当金を得るには1,500株（約3,126,000円）が必要"
+      "最小2,085円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは33.45%、幾何成長率は1.88%",
+      "新NISAで月1万円の配当金を得るには1,500株（約3,127,500円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＡＳＴＩは単元未満株（S株・かぶミニ等）を利用することで1株（約2,084円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,634,423円となっています。",
+    "accumulation_strategy_analysis": "ＡＳＴＩは単元未満株（S株・かぶミニ等）を利用することで1株（約2,085円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,622,574円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり80.0円（利回り3.84%）です。月次95%VaR（最大想定損失率）は-13.38%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＡＳＴＩは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,084円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,085円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約3,126,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,500株（元本目安：約3,127,500円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2084.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2085.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "2894",
     "name": "石井食品",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 407.0,
-    "min_s_kabu_yen": 407,
-    "unit_lot_yen": 40700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 405.0,
+    "min_s_kabu_yen": 405,
+    "unit_lot_yen": 40500,
     "dps_yen": 4.0,
-    "dividend_yield_pct": 0.98,
-    "raw_annual_return_pct": 11.54,
-    "capped_annual_return_pct": 11.54,
-    "geometric_growth_pct": 10.2,
+    "dividend_yield_pct": 0.99,
+    "raw_annual_return_pct": 11.44,
+    "capped_annual_return_pct": 11.44,
+    "geometric_growth_pct": 10.1,
     "annual_volatility_pct": 16.37,
     "max_drawdown_pct": -18.57,
     "monthly_var_95_pct": -3.92,
     "sharpe_ratio": 0.62,
-    "quant_score": 57.0,
+    "quant_score": 56.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 1221000,
+        "nisa_required_capital_yen": 1215000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 1532355
+        "specific_required_capital_yen": 1524825
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 15000,
-        "nisa_required_capital_yen": 6105000,
+        "nisa_required_capital_yen": 6075000,
         "specific_required_shares": 18825,
-        "specific_required_capital_yen": 7661775
+        "specific_required_capital_yen": 7624125
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 12210000,
+        "nisa_required_capital_yen": 12150000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 15323143
+        "specific_required_capital_yen": 15247845
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 90000,
-        "nisa_required_capital_yen": 36630000,
+        "nisa_required_capital_yen": 36450000,
         "specific_required_shares": 112945,
-        "specific_required_capital_yen": 45968615
+        "specific_required_capital_yen": 45742725
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 150000,
-        "nisa_required_capital_yen": 61050000,
+        "nisa_required_capital_yen": 60750000,
         "specific_required_shares": 188242,
-        "specific_required_capital_yen": 76614494
+        "specific_required_capital_yen": 76238010
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 127560,
-        "upper_90_yen": 148213,
-        "lower_10_yen": 110009
+        "median_yen": 127494,
+        "upper_90_yen": 148136,
+        "lower_10_yen": 109952
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 270216,
-        "upper_90_yen": 333303,
-        "lower_10_yen": 220025
+        "median_yen": 269941,
+        "upper_90_yen": 332960,
+        "lower_10_yen": 219804
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 429753,
-        "upper_90_yen": 556261,
-        "lower_10_yen": 334222
+        "median_yen": 429094,
+        "upper_90_yen": 555389,
+        "lower_10_yen": 333723
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 608169,
-        "upper_90_yen": 821133,
-        "lower_10_yen": 454433
+        "median_yen": 606914,
+        "upper_90_yen": 819385,
+        "lower_10_yen": 453527
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 807698,
-        "upper_90_yen": 1133250,
-        "lower_10_yen": 582013
+        "median_yen": 805588,
+        "upper_90_yen": 1130178,
+        "lower_10_yen": 580555
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1030839,
-        "upper_90_yen": 1499014,
-        "lower_10_yen": 718166
+        "median_yen": 1027563,
+        "upper_90_yen": 1494050,
+        "lower_10_yen": 715990
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1280385,
-        "upper_90_yen": 1925908,
-        "lower_10_yen": 864062
+        "median_yen": 1275571,
+        "upper_90_yen": 1918336,
+        "lower_10_yen": 860979
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1559462,
-        "upper_90_yen": 2422575,
-        "lower_10_yen": 1020894
+        "median_yen": 1552667,
+        "upper_90_yen": 2411507,
+        "lower_10_yen": 1016688
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1871564,
-        "upper_90_yen": 2998952,
-        "lower_10_yen": 1189912
+        "median_yen": 1862260,
+        "upper_90_yen": 2983287,
+        "lower_10_yen": 1184337
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2220599,
-        "upper_90_yen": 3666419,
-        "lower_10_yen": 1372448
+        "median_yen": 2208164,
+        "upper_90_yen": 3644810,
+        "lower_10_yen": 1365223
       }
     ]
   },
   "seo": {
     "seo_title": "石井食品(2894)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "石井食品(2894)を1株(407円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "石井食品(2894)を1株(405円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小407円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは16.37%、幾何成長率は10.2%",
-      "新NISAで月1万円の配当金を得るには30,000株（約12,210,000円）が必要"
+      "最小405円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは16.37%、幾何成長率は10.1%",
+      "新NISAで月1万円の配当金を得るには30,000株（約12,150,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "石井食品は単元未満株（S株・かぶミニ等）を利用することで1株（約407円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,220,599円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり4.0円（利回り0.98%）です。月次95%VaR（最大想定損失率）は-3.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "石井食品は単元未満株（S株・かぶミニ等）を利用することで1株（約405円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,208,164円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり4.0円（利回り0.99%）です。月次95%VaR（最大想定損失率）は-3.92%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "石井食品は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約407円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約405円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、30,000株（元本目安：約12,210,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、30,000株（元本目安：約12,150,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 407.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 405.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3186",
     "name": "ネクステージ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2570.0,
-    "min_s_kabu_yen": 2570,
-    "unit_lot_yen": 257000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2567.0,
+    "min_s_kabu_yen": 2567,
+    "unit_lot_yen": 256700,
     "dps_yen": 45.0,
     "dividend_yield_pct": 1.75,
-    "raw_annual_return_pct": 2.96,
-    "capped_annual_return_pct": 2.96,
-    "geometric_growth_pct": -8.9,
+    "raw_annual_return_pct": 2.78,
+    "capped_annual_return_pct": 2.78,
+    "geometric_growth_pct": -9.08,
     "annual_volatility_pct": 48.7,
     "max_drawdown_pct": -64.06,
     "monthly_var_95_pct": -20.47,
     "sharpe_ratio": -0.17,
-    "quant_score": 14.8,
+    "quant_score": 14.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 267,
-        "nisa_required_capital_yen": 686190,
+        "nisa_required_capital_yen": 685389,
         "specific_required_shares": 335,
-        "specific_required_capital_yen": 860950
+        "specific_required_capital_yen": 859945
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1334,
-        "nisa_required_capital_yen": 3428380,
+        "nisa_required_capital_yen": 3424378,
         "specific_required_shares": 1674,
-        "specific_required_capital_yen": 4302180
+        "specific_required_capital_yen": 4297158
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2667,
-        "nisa_required_capital_yen": 6854190,
+        "nisa_required_capital_yen": 6846189,
         "specific_required_shares": 3347,
-        "specific_required_capital_yen": 8601790
+        "specific_required_capital_yen": 8591749
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 20560000,
+        "nisa_required_capital_yen": 20536000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 25802800
+        "specific_required_capital_yen": 25772680
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 34268380,
+        "nisa_required_capital_yen": 34228378,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 43003810
+        "specific_required_capital_yen": 42953611
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 115467,
-        "upper_90_yen": 180243,
-        "lower_10_yen": 75330
+        "median_yen": 115356,
+        "upper_90_yen": 180056,
+        "lower_10_yen": 75264
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 222969,
-        "upper_90_yen": 413024,
-        "lower_10_yen": 125241
+        "median_yen": 222563,
+        "upper_90_yen": 412186,
+        "lower_10_yen": 125041
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 323055,
-        "upper_90_yen": 683396,
-        "lower_10_yen": 162409
+        "median_yen": 322196,
+        "upper_90_yen": 681319,
+        "lower_10_yen": 162042
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 416236,
-        "upper_90_yen": 984725,
-        "lower_10_yen": 191290
+        "median_yen": 414790,
+        "upper_90_yen": 980732,
+        "lower_10_yen": 190743
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 502990,
-        "upper_90_yen": 1312526,
-        "lower_10_yen": 214290
+        "median_yen": 500842,
+        "upper_90_yen": 1305866,
+        "lower_10_yen": 213559
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 583759,
-        "upper_90_yen": 1663307,
-        "lower_10_yen": 232915
+        "median_yen": 580815,
+        "upper_90_yen": 1653170,
+        "lower_10_yen": 232001
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 658956,
-        "upper_90_yen": 2034158,
-        "lower_10_yen": 248181
+        "median_yen": 655138,
+        "upper_90_yen": 2019689,
+        "lower_10_yen": 247090
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 728966,
-        "upper_90_yen": 2422555,
-        "lower_10_yen": 260814
+        "median_yen": 724211,
+        "upper_90_yen": 2402863,
+        "lower_10_yen": 259555
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 794146,
-        "upper_90_yen": 2826255,
-        "lower_10_yen": 271348
+        "median_yen": 788403,
+        "upper_90_yen": 2800420,
+        "lower_10_yen": 269930
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 854830,
-        "upper_90_yen": 3243231,
-        "lower_10_yen": 280187
+        "median_yen": 848060,
+        "upper_90_yen": 3210317,
+        "lower_10_yen": 278620
       }
     ]
   },
   "seo": {
     "seo_title": "ネクステージ(3186)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ネクステージ(3186)を1株(2,570円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ネクステージ(3186)を1株(2,567円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小2,570円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは48.7%、幾何成長率は-8.9%",
-      "新NISAで月1万円の配当金を得るには2,667株（約6,854,190円）が必要"
+      "最小2,567円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは48.7%、幾何成長率は-9.08%",
+      "新NISAで月1万円の配当金を得るには2,667株（約6,846,189円）が必要"
     ],
-    "accumulation_strategy_analysis": "ネクステージは単元未満株（S株・かぶミニ等）を利用することで1株（約2,570円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は854,830円となっています。",
+    "accumulation_strategy_analysis": "ネクステージは単元未満株（S株・かぶミニ等）を利用することで1株（約2,567円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は848,060円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり45.0円（利回り1.75%）です。月次95%VaR（最大想定損失率）は-20.47%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ネクステージは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,570円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約2,567円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,667株（元本目安：約6,854,190円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,667株（元本目安：約6,846,189円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2570.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2567.0
   }
 }

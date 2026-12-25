@@ -3,55 +3,55 @@
     "code": "6267",
     "name": "ゼネラルパッカー",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 4440.0,
-    "min_s_kabu_yen": 4440,
-    "unit_lot_yen": 444000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 4450.0,
+    "min_s_kabu_yen": 4450,
+    "unit_lot_yen": 445000,
     "dps_yen": 130.0,
-    "dividend_yield_pct": 2.93,
+    "dividend_yield_pct": 2.92,
     "raw_annual_return_pct": 14.65,
     "capped_annual_return_pct": 14.65,
-    "geometric_growth_pct": 11.52,
+    "geometric_growth_pct": 11.53,
     "annual_volatility_pct": 25.0,
     "max_drawdown_pct": -24.34,
     "monthly_var_95_pct": -5.79,
     "sharpe_ratio": 0.54,
-    "quant_score": 61.9,
+    "quant_score": 61.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 93,
-        "nisa_required_capital_yen": 412920,
+        "nisa_required_capital_yen": 413850,
         "specific_required_shares": 116,
-        "specific_required_capital_yen": 515040
+        "specific_required_capital_yen": 516200
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 2051280,
+        "nisa_required_capital_yen": 2055900,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 2575200
+        "specific_required_capital_yen": 2581000
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 924,
-        "nisa_required_capital_yen": 4102560,
+        "nisa_required_capital_yen": 4111800,
         "specific_required_shares": 1159,
-        "specific_required_capital_yen": 5145960
+        "specific_required_capital_yen": 5157550
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 2770,
-        "nisa_required_capital_yen": 12298800,
+        "nisa_required_capital_yen": 12326500,
         "specific_required_shares": 3476,
-        "specific_required_capital_yen": 15433440
+        "specific_required_capital_yen": 15468200
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 20495040,
+        "nisa_required_capital_yen": 20541200,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 25720920
+        "specific_required_capital_yen": 25778850
       }
     ],
     "default_10y_projection": [
@@ -59,96 +59,96 @@
         "year": 1,
         "principal_yen": 120000,
         "median_yen": 129883,
-        "upper_90_yen": 163571,
-        "lower_10_yen": 103622
+        "upper_90_yen": 163570,
+        "lower_10_yen": 103621
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 279962,
-        "upper_90_yen": 387084,
-        "lower_10_yen": 204533
+        "median_yen": 279958,
+        "upper_90_yen": 387078,
+        "lower_10_yen": 204531
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 453375,
-        "upper_90_yen": 676331,
-        "lower_10_yen": 308587
+        "median_yen": 453365,
+        "upper_90_yen": 676316,
+        "lower_10_yen": 308581
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 653751,
-        "upper_90_yen": 1042830,
-        "lower_10_yen": 418205
+        "median_yen": 653732,
+        "upper_90_yen": 1042798,
+        "lower_10_yen": 418194
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 885283,
-        "upper_90_yen": 1501497,
-        "lower_10_yen": 535135
+        "median_yen": 885251,
+        "upper_90_yen": 1501439,
+        "lower_10_yen": 535117
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1152814,
-        "upper_90_yen": 2070703,
-        "lower_10_yen": 660925
+        "median_yen": 1152763,
+        "upper_90_yen": 2070604,
+        "lower_10_yen": 660898
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1461943,
-        "upper_90_yen": 2772719,
-        "lower_10_yen": 797092
+        "median_yen": 1461865,
+        "upper_90_yen": 2772562,
+        "lower_10_yen": 797053
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1819136,
-        "upper_90_yen": 3634370,
-        "lower_10_yen": 945207
+        "median_yen": 1819023,
+        "upper_90_yen": 3634129,
+        "lower_10_yen": 945153
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2231867,
-        "upper_90_yen": 4687855,
-        "lower_10_yen": 1106945
+        "median_yen": 2231709,
+        "upper_90_yen": 4687500,
+        "lower_10_yen": 1106874
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2708772,
-        "upper_90_yen": 5971744,
-        "lower_10_yen": 1284132
+        "median_yen": 2708555,
+        "upper_90_yen": 5971232,
+        "lower_10_yen": 1284039
       }
     ]
   },
   "seo": {
     "seo_title": "ゼネラルパッカー(6267)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ゼネラルパッカー(6267)を1株(4,440円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ゼネラルパッカー(6267)を1株(4,450円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小4,440円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは25.0%、幾何成長率は11.52%",
-      "新NISAで月1万円の配当金を得るには924株（約4,102,560円）が必要"
+      "最小4,450円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは25.0%、幾何成長率は11.53%",
+      "新NISAで月1万円の配当金を得るには924株（約4,111,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "ゼネラルパッカーは単元未満株（S株・かぶミニ等）を利用することで1株（約4,440円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,708,772円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り2.93%）です。月次95%VaR（最大想定損失率）は-5.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ゼネラルパッカーは単元未満株（S株・かぶミニ等）を利用することで1株（約4,450円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,708,555円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり130.0円（利回り2.92%）です。月次95%VaR（最大想定損失率）は-5.79%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ゼネラルパッカーは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約4,440円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約4,450円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約4,102,560円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、924株（元本目安：約4,111,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 4440.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 4450.0
   }
 }

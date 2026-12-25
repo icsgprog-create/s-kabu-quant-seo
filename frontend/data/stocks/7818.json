@@ -3,152 +3,152 @@
     "code": "7818",
     "name": "トランザクション",
     "sector": "その他製品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1167.0,
-    "min_s_kabu_yen": 1167,
-    "unit_lot_yen": 116700,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1174.0,
+    "min_s_kabu_yen": 1174,
+    "unit_lot_yen": 117400,
     "dps_yen": 32.5,
-    "dividend_yield_pct": 2.78,
-    "raw_annual_return_pct": 19.12,
-    "capped_annual_return_pct": 19.12,
-    "geometric_growth_pct": 12.86,
-    "annual_volatility_pct": 35.39,
+    "dividend_yield_pct": 2.77,
+    "raw_annual_return_pct": 19.18,
+    "capped_annual_return_pct": 19.18,
+    "geometric_growth_pct": 12.92,
+    "annual_volatility_pct": 35.4,
     "max_drawdown_pct": -35.61,
     "monthly_var_95_pct": -13.78,
     "sharpe_ratio": 0.41,
-    "quant_score": 47.2,
+    "quant_score": 47.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 370,
-        "nisa_required_capital_yen": 431790,
+        "nisa_required_capital_yen": 434380,
         "specific_required_shares": 464,
-        "specific_required_capital_yen": 541488
+        "specific_required_capital_yen": 544736
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1847,
-        "nisa_required_capital_yen": 2155449,
+        "nisa_required_capital_yen": 2168378,
         "specific_required_shares": 2317,
-        "specific_required_capital_yen": 2703939
+        "specific_required_capital_yen": 2720158
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 3693,
-        "nisa_required_capital_yen": 4309731,
+        "nisa_required_capital_yen": 4335582,
         "specific_required_shares": 4634,
-        "specific_required_capital_yen": 5407878
+        "specific_required_capital_yen": 5440316
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 11077,
-        "nisa_required_capital_yen": 12926859,
+        "nisa_required_capital_yen": 13004398,
         "specific_required_shares": 13901,
-        "specific_required_capital_yen": 16222467
+        "specific_required_capital_yen": 16319774
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 18462,
-        "nisa_required_capital_yen": 21545154,
+        "nisa_required_capital_yen": 21674388,
         "specific_required_shares": 23169,
-        "specific_required_capital_yen": 27038223
+        "specific_required_capital_yen": 27200406
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 130741,
-        "upper_90_yen": 181522,
-        "lower_10_yen": 95061
+        "median_yen": 130773,
+        "upper_90_yen": 181569,
+        "lower_10_yen": 95082
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 283617,
-        "upper_90_yen": 450360,
-        "lower_10_yen": 182238
+        "median_yen": 283752,
+        "upper_90_yen": 450594,
+        "lower_10_yen": 182317
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 462374,
-        "upper_90_yen": 819326,
-        "lower_10_yen": 268988
+        "median_yen": 462708,
+        "upper_90_yen": 819977,
+        "lower_10_yen": 269162
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 671395,
-        "upper_90_yen": 1310861,
-        "lower_10_yen": 357979
+        "median_yen": 672052,
+        "upper_90_yen": 1312282,
+        "lower_10_yen": 358288
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 915801,
-        "upper_90_yen": 1954329,
-        "lower_10_yen": 450898
+        "median_yen": 916944,
+        "upper_90_yen": 1957041,
+        "lower_10_yen": 451390
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1201586,
-        "upper_90_yen": 2786734,
-        "lower_10_yen": 549090
+        "median_yen": 1203420,
+        "upper_90_yen": 2791480,
+        "lower_10_yen": 549818
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1535752,
-        "upper_90_yen": 3854148,
-        "lower_10_yen": 653773
+        "median_yen": 1538542,
+        "upper_90_yen": 3861970,
+        "lower_10_yen": 654797
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1926493,
-        "upper_90_yen": 5213621,
-        "lower_10_yen": 766143
+        "median_yen": 1930569,
+        "upper_90_yen": 5225954,
+        "lower_10_yen": 767535
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2383384,
-        "upper_90_yen": 6935571,
-        "lower_10_yen": 887432
+        "median_yen": 2389165,
+        "upper_90_yen": 6954374,
+        "lower_10_yen": 889273
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2917627,
-        "upper_90_yen": 9106736,
-        "lower_10_yen": 1018948
+        "median_yen": 2925634,
+        "upper_90_yen": 9134649,
+        "lower_10_yen": 1021333
       }
     ]
   },
   "seo": {
     "seo_title": "トランザクション(7818)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トランザクション(7818)を1株(1,167円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "トランザクション(7818)を1株(1,174円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,167円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは35.39%、幾何成長率は12.86%",
-      "新NISAで月1万円の配当金を得るには3,693株（約4,309,731円）が必要"
+      "最小1,174円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは35.4%、幾何成長率は12.92%",
+      "新NISAで月1万円の配当金を得るには3,693株（約4,335,582円）が必要"
     ],
-    "accumulation_strategy_analysis": "トランザクションは単元未満株（S株・かぶミニ等）を利用することで1株（約1,167円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,917,627円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.5円（利回り2.78%）です。月次95%VaR（最大想定損失率）は-13.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トランザクションは単元未満株（S株・かぶミニ等）を利用することで1株（約1,174円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,925,634円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり32.5円（利回り2.77%）です。月次95%VaR（最大想定損失率）は-13.78%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "トランザクションは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,167円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,174円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、3,693株（元本目安：約4,309,731円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、3,693株（元本目安：約4,335,582円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1167.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1174.0
   }
 }

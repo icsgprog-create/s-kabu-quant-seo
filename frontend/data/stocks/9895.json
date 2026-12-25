@@ -3,152 +3,152 @@
     "code": "9895",
     "name": "コンセック",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1208.0,
-    "min_s_kabu_yen": 1208,
-    "unit_lot_yen": 120800,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1206.0,
+    "min_s_kabu_yen": 1206,
+    "unit_lot_yen": 120600,
     "dps_yen": 27.0,
     "dividend_yield_pct": 2.24,
-    "raw_annual_return_pct": 0.36,
-    "capped_annual_return_pct": 0.36,
-    "geometric_growth_pct": -0.78,
-    "annual_volatility_pct": 15.16,
+    "raw_annual_return_pct": 0.61,
+    "capped_annual_return_pct": 0.61,
+    "geometric_growth_pct": -0.54,
+    "annual_volatility_pct": 15.15,
     "max_drawdown_pct": -20.76,
     "monthly_var_95_pct": -4.91,
-    "sharpe_ratio": 0.03,
-    "quant_score": 53.5,
+    "sharpe_ratio": 0.05,
+    "quant_score": 53.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 445,
-        "nisa_required_capital_yen": 537560,
+        "nisa_required_capital_yen": 536670,
         "specific_required_shares": 558,
-        "specific_required_capital_yen": 674064
+        "specific_required_capital_yen": 672948
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2223,
-        "nisa_required_capital_yen": 2685384,
+        "nisa_required_capital_yen": 2680938,
         "specific_required_shares": 2789,
-        "specific_required_capital_yen": 3369112
+        "specific_required_capital_yen": 3363534
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4445,
-        "nisa_required_capital_yen": 5369560,
+        "nisa_required_capital_yen": 5360670,
         "specific_required_shares": 5578,
-        "specific_required_capital_yen": 6738224
+        "specific_required_capital_yen": 6727068
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13334,
-        "nisa_required_capital_yen": 16107472,
+        "nisa_required_capital_yen": 16080804,
         "specific_required_shares": 16733,
-        "specific_required_capital_yen": 20213464
+        "specific_required_capital_yen": 20179998
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 22223,
-        "nisa_required_capital_yen": 26845384,
+        "nisa_required_capital_yen": 26800938,
         "specific_required_shares": 27888,
-        "specific_required_capital_yen": 33688704
+        "specific_required_capital_yen": 33632928
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120948,
-        "upper_90_yen": 138812,
-        "lower_10_yen": 105568
+        "median_yen": 121111,
+        "upper_90_yen": 138987,
+        "lower_10_yen": 105718
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 243662,
-        "upper_90_yen": 294896,
-        "lower_10_yen": 202096
+        "median_yen": 244296,
+        "upper_90_yen": 295642,
+        "lower_10_yen": 202635
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 368170,
-        "upper_90_yen": 464568,
-        "lower_10_yen": 293490
+        "median_yen": 369591,
+        "upper_90_yen": 466347,
+        "lower_10_yen": 294628
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 494496,
-        "upper_90_yen": 646641,
-        "lower_10_yen": 381158
+        "median_yen": 497033,
+        "upper_90_yen": 649974,
+        "lower_10_yen": 383095
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 622669,
-        "upper_90_yen": 840551,
-        "lower_10_yen": 465893
+        "median_yen": 626657,
+        "upper_90_yen": 846017,
+        "lower_10_yen": 468819
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 752713,
-        "upper_90_yen": 1046011,
-        "lower_10_yen": 548216
+        "median_yen": 758502,
+        "upper_90_yen": 1054245,
+        "lower_10_yen": 552312
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 884658,
-        "upper_90_yen": 1262889,
-        "lower_10_yen": 628498
+        "median_yen": 892606,
+        "upper_90_yen": 1274584,
+        "lower_10_yen": 633940
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1018531,
-        "upper_90_yen": 1491149,
-        "lower_10_yen": 707022
+        "median_yen": 1029007,
+        "upper_90_yen": 1507056,
+        "lower_10_yen": 713980
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1154359,
-        "upper_90_yen": 1730822,
-        "lower_10_yen": 784006
+        "median_yen": 1167744,
+        "upper_90_yen": 1751749,
+        "lower_10_yen": 792649
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1292172,
-        "upper_90_yen": 1981986,
-        "lower_10_yen": 859630
+        "median_yen": 1308858,
+        "upper_90_yen": 2008805,
+        "lower_10_yen": 870122
       }
     ]
   },
   "seo": {
     "seo_title": "コンセック(9895)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "コンセック(9895)を1株(1,208円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "コンセック(9895)を1株(1,206円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,208円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.16%、幾何成長率は-0.78%",
-      "新NISAで月1万円の配当金を得るには4,445株（約5,369,560円）が必要"
+      "最小1,206円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは15.15%、幾何成長率は-0.54%",
+      "新NISAで月1万円の配当金を得るには4,445株（約5,360,670円）が必要"
     ],
-    "accumulation_strategy_analysis": "コンセックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,208円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,292,172円となっています。",
+    "accumulation_strategy_analysis": "コンセックは単元未満株（S株・かぶミニ等）を利用することで1株（約1,206円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,308,858円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり27.0円（利回り2.24%）です。月次95%VaR（最大想定損失率）は-4.91%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "コンセックは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,208円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,206円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約5,369,560円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,445株（元本目安：約5,360,670円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1208.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1206.0
   }
 }

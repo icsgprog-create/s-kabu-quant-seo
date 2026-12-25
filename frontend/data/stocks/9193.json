@@ -3,20 +3,20 @@
     "code": "9193",
     "name": "東京汽船",
     "sector": "倉庫・運輸関連業",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 769.0,
     "min_s_kabu_yen": 769,
     "unit_lot_yen": 76900,
     "dps_yen": 50.0,
     "dividend_yield_pct": 6.5,
-    "raw_annual_return_pct": 9.26,
-    "capped_annual_return_pct": 9.26,
-    "geometric_growth_pct": 6.32,
-    "annual_volatility_pct": 24.22,
+    "raw_annual_return_pct": 9.36,
+    "capped_annual_return_pct": 9.36,
+    "geometric_growth_pct": 6.43,
+    "annual_volatility_pct": 24.21,
     "max_drawdown_pct": -40.57,
     "monthly_var_95_pct": -10.15,
     "sharpe_ratio": 0.49,
-    "quant_score": 78.0,
+    "quant_score": 78.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128720,
-        "upper_90_yen": 160876,
-        "lower_10_yen": 103450
+        "median_yen": 128794,
+        "upper_90_yen": 160969,
+        "lower_10_yen": 103508
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 275054,
-        "upper_90_yen": 376060,
-        "lower_10_yen": 203093
+        "median_yen": 275362,
+        "upper_90_yen": 376496,
+        "lower_10_yen": 203312
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 441412,
-        "upper_90_yen": 649075,
-        "lower_10_yen": 304541
+        "median_yen": 442158,
+        "upper_90_yen": 650226,
+        "lower_10_yen": 305029
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 630533,
-        "upper_90_yen": 988446,
-        "lower_10_yen": 409992
+        "median_yen": 631975,
+        "upper_90_yen": 990836,
+        "lower_10_yen": 410870
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 845534,
-        "upper_90_yen": 1405269,
-        "lower_10_yen": 520939
+        "median_yen": 847987,
+        "upper_90_yen": 1409610,
+        "lower_10_yen": 522343
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1089954,
-        "upper_90_yen": 1913064,
-        "lower_10_yen": 638630
+        "median_yen": 1093812,
+        "upper_90_yen": 1920306,
+        "lower_10_yen": 640714
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1367820,
-        "upper_90_yen": 2527976,
-        "lower_10_yen": 764230
+        "median_yen": 1373563,
+        "upper_90_yen": 2539368,
+        "lower_10_yen": 767170
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1683708,
-        "upper_90_yen": 3269133,
-        "lower_10_yen": 898900
+        "median_yen": 1691923,
+        "upper_90_yen": 3286295,
+        "lower_10_yen": 902899
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2042822,
-        "upper_90_yen": 4159098,
-        "lower_10_yen": 1043842
+        "median_yen": 2054220,
+        "upper_90_yen": 4184111,
+        "lower_10_yen": 1049132
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2451075,
-        "upper_90_yen": 5224419,
-        "lower_10_yen": 1200325
+        "median_yen": 2466518,
+        "upper_90_yen": 5259937,
+        "lower_10_yen": 1207173
       }
     ]
   },
@@ -132,10 +132,10 @@
     "meta_description": "東京汽船(9193)を1株(769円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小769円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは24.22%、幾何成長率は6.32%",
+      "過去5年の年率ボラティリティは24.21%、幾何成長率は6.43%",
       "新NISAで月1万円の配当金を得るには2,400株（約1,845,600円）が必要"
     ],
-    "accumulation_strategy_analysis": "東京汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約769円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,451,075円となっています。",
+    "accumulation_strategy_analysis": "東京汽船は単元未満株（S株・かぶミニ等）を利用することで1株（約769円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,466,518円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り6.5%）です。月次95%VaR（最大想定損失率）は-10.15%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 769.0
   }
 }

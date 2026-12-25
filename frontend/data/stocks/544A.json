@@ -3,20 +3,20 @@
     "code": "544A",
     "name": "ＧＭＳグループ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-25",
     "current_price_yen": 259.0,
     "min_s_kabu_yen": 259,
     "unit_lot_yen": 25900,
     "dps_yen": 5.0,
     "dividend_yield_pct": 1.93,
-    "raw_annual_return_pct": -62.12,
+    "raw_annual_return_pct": -61.77,
     "capped_annual_return_pct": -15.0,
-    "geometric_growth_pct": -19.36,
-    "annual_volatility_pct": 29.53,
+    "geometric_growth_pct": -19.34,
+    "annual_volatility_pct": 29.45,
     "max_drawdown_pct": -42.72,
-    "monthly_var_95_pct": -22.41,
-    "sharpe_ratio": -0.62,
-    "quant_score": 30.9,
+    "monthly_var_95_pct": -22.32,
+    "sharpe_ratio": -0.63,
+    "quant_score": 31.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
@@ -58,72 +58,72 @@
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 109327,
-        "upper_90_yen": 142576,
-        "lower_10_yen": 84399
+        "median_yen": 109341,
+        "upper_90_yen": 142489,
+        "lower_10_yen": 84469
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 201168,
-        "upper_90_yen": 289010,
-        "lower_10_yen": 142113
+        "median_yen": 201215,
+        "upper_90_yen": 288788,
+        "lower_10_yen": 142278
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 278319,
-        "upper_90_yen": 429754,
-        "lower_10_yen": 184454
+        "median_yen": 278413,
+        "upper_90_yen": 429384,
+        "lower_10_yen": 184715
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 343130,
-        "upper_90_yen": 561646,
-        "lower_10_yen": 216329
+        "median_yen": 343280,
+        "upper_90_yen": 561130,
+        "lower_10_yen": 216679
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 397575,
-        "upper_90_yen": 683431,
-        "lower_10_yen": 240685
+        "median_yen": 397784,
+        "upper_90_yen": 682777,
+        "lower_10_yen": 241116
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 443312,
-        "upper_90_yen": 794762,
-        "lower_10_yen": 259485
+        "median_yen": 443582,
+        "upper_90_yen": 793982,
+        "lower_10_yen": 259987
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 481734,
-        "upper_90_yen": 895788,
-        "lower_10_yen": 274104
+        "median_yen": 482064,
+        "upper_90_yen": 894897,
+        "lower_10_yen": 274668
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 514010,
-        "upper_90_yen": 986939,
-        "lower_10_yen": 285537
+        "median_yen": 514399,
+        "upper_90_yen": 985952,
+        "lower_10_yen": 286155
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 541124,
-        "upper_90_yen": 1068803,
-        "lower_10_yen": 294521
+        "median_yen": 541568,
+        "upper_90_yen": 1067733,
+        "lower_10_yen": 295184
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 563901,
-        "upper_90_yen": 1142045,
-        "lower_10_yen": 301606
+        "median_yen": 564398,
+        "upper_90_yen": 1140907,
+        "lower_10_yen": 302309
       }
     ]
   },
@@ -132,11 +132,11 @@
     "meta_description": "ＧＭＳグループ(544A)を1株(259円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
       "最小259円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは29.53%、幾何成長率は-19.36%",
+      "過去5年の年率ボラティリティは29.45%、幾何成長率は-19.34%",
       "新NISAで月1万円の配当金を得るには24,000株（約6,216,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＧＭＳグループは単元未満株（S株・かぶミニ等）を利用することで1株（約259円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は563,901円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.93%）です。月次95%VaR（最大想定損失率）は-22.41%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＧＭＳグループは単元未満株（S株・かぶミニ等）を利用することで1株（約259円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は564,398円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り1.93%）です。月次95%VaR（最大想定損失率）は-22.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＧＭＳグループは1株いくらから買えますか？",
@@ -148,7 +148,7 @@
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "snapshot_price_yen": 259.0
   }
 }

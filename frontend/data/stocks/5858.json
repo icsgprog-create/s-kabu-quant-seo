@@ -3,152 +3,152 @@
     "code": "5858",
     "name": "ＳＴＧ",
     "sector": "非鉄金属",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 785.0,
-    "min_s_kabu_yen": 785,
-    "unit_lot_yen": 78500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 786.0,
+    "min_s_kabu_yen": 786,
+    "unit_lot_yen": 78600,
     "dps_yen": 20.0,
-    "dividend_yield_pct": 2.55,
-    "raw_annual_return_pct": -13.62,
-    "capped_annual_return_pct": -13.62,
-    "geometric_growth_pct": -23.03,
+    "dividend_yield_pct": 2.54,
+    "raw_annual_return_pct": -13.6,
+    "capped_annual_return_pct": -13.6,
+    "geometric_growth_pct": -23.0,
     "annual_volatility_pct": 43.36,
     "max_drawdown_pct": -72.76,
     "monthly_var_95_pct": -29.37,
-    "sharpe_ratio": -0.5,
+    "sharpe_ratio": -0.49,
     "quant_score": 22.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 600,
-        "nisa_required_capital_yen": 471000,
+        "nisa_required_capital_yen": 471600,
         "specific_required_shares": 753,
-        "specific_required_capital_yen": 591105
+        "specific_required_capital_yen": 591858
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 3000,
-        "nisa_required_capital_yen": 2355000,
+        "nisa_required_capital_yen": 2358000,
         "specific_required_shares": 3765,
-        "specific_required_capital_yen": 2955525
+        "specific_required_capital_yen": 2959290
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 4710000,
+        "nisa_required_capital_yen": 4716000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 5911050
+        "specific_required_capital_yen": 5918580
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 18000,
-        "nisa_required_capital_yen": 14130000,
+        "nisa_required_capital_yen": 14148000,
         "specific_required_shares": 22589,
-        "specific_required_capital_yen": 17732365
+        "specific_required_capital_yen": 17754954
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 30000,
-        "nisa_required_capital_yen": 23550000,
+        "nisa_required_capital_yen": 23580000,
         "specific_required_shares": 37649,
-        "specific_required_capital_yen": 29554465
+        "specific_required_capital_yen": 29592114
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 107588,
-        "upper_90_yen": 159096,
-        "lower_10_yen": 73823
+        "median_yen": 107600,
+        "upper_90_yen": 159116,
+        "lower_10_yen": 73831
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 195253,
-        "upper_90_yen": 333046,
-        "lower_10_yen": 118191
+        "median_yen": 195295,
+        "upper_90_yen": 333125,
+        "lower_10_yen": 118214
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 266685,
-        "upper_90_yen": 505754,
-        "lower_10_yen": 147810
+        "median_yen": 266768,
+        "upper_90_yen": 505932,
+        "lower_10_yen": 147850
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 324891,
-        "upper_90_yen": 670986,
-        "lower_10_yen": 168351
+        "median_yen": 325019,
+        "upper_90_yen": 671295,
+        "lower_10_yen": 168406
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 372318,
-        "upper_90_yen": 825675,
-        "lower_10_yen": 182913
+        "median_yen": 372494,
+        "upper_90_yen": 826141,
+        "lower_10_yen": 182983
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 410963,
-        "upper_90_yen": 968381,
-        "lower_10_yen": 193390
+        "median_yen": 411187,
+        "upper_90_yen": 969023,
+        "lower_10_yen": 193473
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 442452,
-        "upper_90_yen": 1098613,
-        "lower_10_yen": 201011
+        "median_yen": 442722,
+        "upper_90_yen": 1099445,
+        "lower_10_yen": 201105
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 468110,
-        "upper_90_yen": 1216467,
-        "lower_10_yen": 206602
+        "median_yen": 468423,
+        "upper_90_yen": 1217497,
+        "lower_10_yen": 206705
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 489017,
-        "upper_90_yen": 1322399,
-        "lower_10_yen": 210731
+        "median_yen": 489370,
+        "upper_90_yen": 1323632,
+        "lower_10_yen": 210842
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 506053,
-        "upper_90_yen": 1417084,
-        "lower_10_yen": 213798
+        "median_yen": 506442,
+        "upper_90_yen": 1418518,
+        "lower_10_yen": 213916
       }
     ]
   },
   "seo": {
     "seo_title": "ＳＴＧ(5858)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ＳＴＧ(5858)を1株(785円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ＳＴＧ(5858)を1株(786円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小785円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは43.36%、幾何成長率は-23.03%",
-      "新NISAで月1万円の配当金を得るには6,000株（約4,710,000円）が必要"
+      "最小786円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは43.36%、幾何成長率は-23.0%",
+      "新NISAで月1万円の配当金を得るには6,000株（約4,716,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ＳＴＧは単元未満株（S株・かぶミニ等）を利用することで1株（約785円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は506,053円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り2.55%）です。月次95%VaR（最大想定損失率）は-29.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ＳＴＧは単元未満株（S株・かぶミニ等）を利用することで1株（約786円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は506,442円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり20.0円（利回り2.54%）です。月次95%VaR（最大想定損失率）は-29.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ＳＴＧは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約785円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約786円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約4,710,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、6,000株（元本目安：約4,716,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 785.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 786.0
   }
 }

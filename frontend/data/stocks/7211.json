@@ -3,152 +3,152 @@
     "code": "7211",
     "name": "三菱自動車工業",
     "sector": "輸送用機器",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 317.2,
-    "min_s_kabu_yen": 318,
-    "unit_lot_yen": 31720,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 316.0,
+    "min_s_kabu_yen": 316,
+    "unit_lot_yen": 31600,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 3.15,
-    "raw_annual_return_pct": 1.86,
-    "capped_annual_return_pct": 1.86,
-    "geometric_growth_pct": -7.07,
+    "dividend_yield_pct": 3.16,
+    "raw_annual_return_pct": 1.72,
+    "capped_annual_return_pct": 1.72,
+    "geometric_growth_pct": -7.21,
     "annual_volatility_pct": 42.27,
     "max_drawdown_pct": -56.51,
     "monthly_var_95_pct": -19.66,
     "sharpe_ratio": -0.12,
-    "quant_score": 30.0,
+    "quant_score": 30.1,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 380640,
+        "nisa_required_capital_yen": 379200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 477703
+        "specific_required_capital_yen": 475896
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 1903200,
+        "nisa_required_capital_yen": 1896000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 2388516
+        "specific_required_capital_yen": 2379480
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 3806400,
+        "nisa_required_capital_yen": 3792000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 4777032
+        "specific_required_capital_yen": 4758960
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 11419200,
+        "nisa_required_capital_yen": 11376000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 14330462
+        "specific_required_capital_yen": 14276248
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 19032001,
+        "nisa_required_capital_yen": 18960000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 23884209
+        "specific_required_capital_yen": 23793852
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117486,
-        "upper_90_yen": 172938,
-        "lower_10_yen": 80915
+        "median_yen": 117406,
+        "upper_90_yen": 172813,
+        "lower_10_yen": 80863
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 230455,
-        "upper_90_yen": 393915,
-        "lower_10_yen": 138900
+        "median_yen": 230155,
+        "upper_90_yen": 393355,
+        "lower_10_yen": 138736
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 339080,
-        "upper_90_yen": 651367,
-        "lower_10_yen": 184842
+        "median_yen": 338431,
+        "upper_90_yen": 649977,
+        "lower_10_yen": 184531
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 443529,
-        "upper_90_yen": 940753,
-        "lower_10_yen": 222605
+        "median_yen": 442413,
+        "upper_90_yen": 938066,
+        "lower_10_yen": 222127
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 543962,
-        "upper_90_yen": 1259271,
-        "lower_10_yen": 254316
+        "median_yen": 542270,
+        "upper_90_yen": 1254755,
+        "lower_10_yen": 253656
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 640534,
-        "upper_90_yen": 1604886,
-        "lower_10_yen": 281330
+        "median_yen": 638167,
+        "upper_90_yen": 1597951,
+        "lower_10_yen": 280481
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 733392,
-        "upper_90_yen": 1975979,
-        "lower_10_yen": 304587
+        "median_yen": 730260,
+        "upper_90_yen": 1965981,
+        "lower_10_yen": 303547
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 822681,
-        "upper_90_yen": 2371187,
-        "lower_10_yen": 324776
+        "median_yen": 818699,
+        "upper_90_yen": 2357431,
+        "lower_10_yen": 323544
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 908536,
-        "upper_90_yen": 2789316,
-        "lower_10_yen": 342418
+        "median_yen": 903631,
+        "upper_90_yen": 2771060,
+        "lower_10_yen": 340996
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 991090,
-        "upper_90_yen": 3229288,
-        "lower_10_yen": 357918
+        "median_yen": 985194,
+        "upper_90_yen": 3205747,
+        "lower_10_yen": 356309
       }
     ]
   },
   "seo": {
     "seo_title": "三菱自動車工業(7211)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "三菱自動車工業(7211)を1株(318円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "三菱自動車工業(7211)を1株(316円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小318円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは42.27%、幾何成長率は-7.07%",
-      "新NISAで月1万円の配当金を得るには12,000株（約3,806,400円）が必要"
+      "最小316円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは42.27%、幾何成長率は-7.21%",
+      "新NISAで月1万円の配当金を得るには12,000株（約3,792,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "三菱自動車工業は単元未満株（S株・かぶミニ等）を利用することで1株（約318円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は991,090円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り3.15%）です。月次95%VaR（最大想定損失率）は-19.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "三菱自動車工業は単元未満株（S株・かぶミニ等）を利用することで1株（約316円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は985,194円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り3.16%）です。月次95%VaR（最大想定損失率）は-19.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "三菱自動車工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約318円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約316円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約3,806,400円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約3,792,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 317.2
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 316.0
   }
 }

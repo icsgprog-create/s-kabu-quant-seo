@@ -3,16 +3,16 @@
     "code": "9218",
     "name": "メンタルヘルステクノロジーズ",
     "sector": "サービス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 784.0,
-    "min_s_kabu_yen": 784,
-    "unit_lot_yen": 78400,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 783.0,
+    "min_s_kabu_yen": 783,
+    "unit_lot_yen": 78300,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.28,
-    "raw_annual_return_pct": -2.6,
-    "capped_annual_return_pct": -2.6,
-    "geometric_growth_pct": -14.53,
-    "annual_volatility_pct": 48.85,
+    "raw_annual_return_pct": -2.63,
+    "capped_annual_return_pct": -2.63,
+    "geometric_growth_pct": -14.55,
+    "annual_volatility_pct": 48.83,
     "max_drawdown_pct": -65.28,
     "monthly_var_95_pct": -19.6,
     "sharpe_ratio": -0.29,
@@ -21,134 +21,134 @@
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 940800,
+        "nisa_required_capital_yen": 939600,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 1180704
+        "specific_required_capital_yen": 1179198
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 4704000,
+        "nisa_required_capital_yen": 4698000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 5903520
+        "specific_required_capital_yen": 5895990
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 9408000,
+        "nisa_required_capital_yen": 9396000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 11807040
+        "specific_required_capital_yen": 11791980
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 28224000,
+        "nisa_required_capital_yen": 28188000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 35419552
+        "specific_required_capital_yen": 35374374
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 47040000,
+        "nisa_required_capital_yen": 46980000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 59032848
+        "specific_required_capital_yen": 58957551
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 111767,
-        "upper_90_yen": 174310,
-        "lower_10_yen": 72995
+        "median_yen": 111759,
+        "upper_90_yen": 174263,
+        "lower_10_yen": 73004
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 209657,
-        "upper_90_yen": 386519,
-        "lower_10_yen": 118394
+        "median_yen": 209630,
+        "upper_90_yen": 386359,
+        "lower_10_yen": 118409
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 295394,
-        "upper_90_yen": 618616,
-        "lower_10_yen": 150167
+        "median_yen": 295340,
+        "upper_90_yen": 618281,
+        "lower_10_yen": 150185
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 370487,
-        "upper_90_yen": 862133,
-        "lower_10_yen": 173377
+        "median_yen": 370398,
+        "upper_90_yen": 861565,
+        "lower_10_yen": 173396
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 436256,
-        "upper_90_yen": 1111490,
-        "lower_10_yen": 190755
+        "median_yen": 436130,
+        "upper_90_yen": 1110634,
+        "lower_10_yen": 190774
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 493860,
-        "upper_90_yen": 1362643,
-        "lower_10_yen": 203986
+        "median_yen": 493693,
+        "upper_90_yen": 1361449,
+        "lower_10_yen": 204004
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 544313,
-        "upper_90_yen": 1612543,
-        "lower_10_yen": 214185
+        "median_yen": 544103,
+        "upper_90_yen": 1610968,
+        "lower_10_yen": 214201
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 588501,
-        "upper_90_yen": 1858859,
-        "lower_10_yen": 222120
+        "median_yen": 588249,
+        "upper_90_yen": 1856865,
+        "lower_10_yen": 222135
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 627204,
-        "upper_90_yen": 2099799,
-        "lower_10_yen": 228343
+        "median_yen": 626910,
+        "upper_90_yen": 2097352,
+        "lower_10_yen": 228356
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 661101,
-        "upper_90_yen": 2333998,
-        "lower_10_yen": 233254
+        "median_yen": 660766,
+        "upper_90_yen": 2331071,
+        "lower_10_yen": 233265
       }
     ]
   },
   "seo": {
     "seo_title": "メンタルヘルステクノロジーズ(9218)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "メンタルヘルステクノロジーズ(9218)を1株(784円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "メンタルヘルステクノロジーズ(9218)を1株(783円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小784円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは48.85%、幾何成長率は-14.53%",
-      "新NISAで月1万円の配当金を得るには12,000株（約9,408,000円）が必要"
+      "最小783円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは48.83%、幾何成長率は-14.55%",
+      "新NISAで月1万円の配当金を得るには12,000株（約9,396,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "メンタルヘルステクノロジーズは単元未満株（S株・かぶミニ等）を利用することで1株（約784円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は661,101円となっています。",
+    "accumulation_strategy_analysis": "メンタルヘルステクノロジーズは単元未満株（S株・かぶミニ等）を利用することで1株（約783円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は660,766円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.28%）です。月次95%VaR（最大想定損失率）は-19.6%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "メンタルヘルステクノロジーズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約784円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約783円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約9,408,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約9,396,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 784.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 783.0
   }
 }

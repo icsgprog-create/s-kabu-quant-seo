@@ -3,152 +3,152 @@
     "code": "1383",
     "name": "ベルグアース",
     "sector": "水産・農林業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3075.0,
-    "min_s_kabu_yen": 3075,
-    "unit_lot_yen": 307500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3090.0,
+    "min_s_kabu_yen": 3090,
+    "unit_lot_yen": 309000,
     "dps_yen": 10.0,
-    "dividend_yield_pct": 0.33,
-    "raw_annual_return_pct": 3.23,
-    "capped_annual_return_pct": 3.23,
-    "geometric_growth_pct": 2.1,
-    "annual_volatility_pct": 15.05,
+    "dividend_yield_pct": 0.32,
+    "raw_annual_return_pct": 3.05,
+    "capped_annual_return_pct": 3.05,
+    "geometric_growth_pct": 1.92,
+    "annual_volatility_pct": 15.04,
     "max_drawdown_pct": -19.19,
     "monthly_var_95_pct": -10.11,
-    "sharpe_ratio": 0.09,
-    "quant_score": 39.9,
+    "sharpe_ratio": 0.08,
+    "quant_score": 39.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 3690000,
+        "nisa_required_capital_yen": 3708000,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 4630950
+        "specific_required_capital_yen": 4653540
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 18450000,
+        "nisa_required_capital_yen": 18540000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 23154750
+        "specific_required_capital_yen": 23267700
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 36900000,
+        "nisa_required_capital_yen": 37080000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 46309500
+        "specific_required_capital_yen": 46535400
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 110700000,
+        "nisa_required_capital_yen": 111240000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 138922350
+        "specific_required_capital_yen": 139600020
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 184500000,
+        "nisa_required_capital_yen": 185400000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 231538275
+        "specific_required_capital_yen": 232667730
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121589,
-        "upper_90_yen": 139420,
-        "lower_10_yen": 106222
+        "median_yen": 121471,
+        "upper_90_yen": 139267,
+        "lower_10_yen": 106131
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246162,
-        "upper_90_yen": 297595,
-        "lower_10_yen": 204381
+        "median_yen": 245699,
+        "upper_90_yen": 296975,
+        "lower_10_yen": 204037
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 373792,
-        "upper_90_yen": 471129,
-        "lower_10_yen": 298278
+        "median_yen": 372747,
+        "upper_90_yen": 469679,
+        "lower_10_yen": 297528
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 504553,
-        "upper_90_yen": 659090,
-        "lower_10_yen": 389266
+        "median_yen": 502680,
+        "upper_90_yen": 656398,
+        "lower_10_yen": 387965
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 638523,
-        "upper_90_yen": 861155,
-        "lower_10_yen": 478105
+        "median_yen": 635563,
+        "upper_90_yen": 856761,
+        "lower_10_yen": 476109
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 775781,
-        "upper_90_yen": 1077281,
-        "lower_10_yen": 565287
+        "median_yen": 771463,
+        "upper_90_yen": 1070676,
+        "lower_10_yen": 562457
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 916407,
-        "upper_90_yen": 1307582,
-        "lower_10_yen": 651166
+        "median_yen": 910447,
+        "upper_90_yen": 1298206,
+        "lower_10_yen": 647365
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1060484,
-        "upper_90_yen": 1552274,
-        "lower_10_yen": 736008
+        "median_yen": 1052587,
+        "upper_90_yen": 1539514,
+        "lower_10_yen": 731099
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1208096,
-        "upper_90_yen": 1811648,
-        "lower_10_yen": 820023
+        "median_yen": 1197954,
+        "upper_90_yen": 1794836,
+        "lower_10_yen": 813871
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1359331,
-        "upper_90_yen": 2086051,
-        "lower_10_yen": 903381
+        "median_yen": 1346621,
+        "upper_90_yen": 2064462,
+        "lower_10_yen": 895850
       }
     ]
   },
   "seo": {
     "seo_title": "ベルグアース(1383)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ベルグアース(1383)を1株(3,075円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ベルグアース(1383)を1株(3,090円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,075円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは15.05%、幾何成長率は2.1%",
-      "新NISAで月1万円の配当金を得るには12,000株（約36,900,000円）が必要"
+      "最小3,090円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは15.04%、幾何成長率は1.92%",
+      "新NISAで月1万円の配当金を得るには12,000株（約37,080,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ベルグアースは単元未満株（S株・かぶミニ等）を利用することで1株（約3,075円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,359,331円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.33%）です。月次95%VaR（最大想定損失率）は-10.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "ベルグアースは単元未満株（S株・かぶミニ等）を利用することで1株（約3,090円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,346,621円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り0.32%）です。月次95%VaR（最大想定損失率）は-10.11%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ベルグアースは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,075円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,090円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約36,900,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約37,080,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3075.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3090.0
   }
 }

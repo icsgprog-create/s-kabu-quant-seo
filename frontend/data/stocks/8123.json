@@ -3,152 +3,152 @@
     "code": "8123",
     "name": "川辺",
     "sector": "卸売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1380.0,
-    "min_s_kabu_yen": 1380,
-    "unit_lot_yen": 138000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1392.0,
+    "min_s_kabu_yen": 1392,
+    "unit_lot_yen": 139200,
     "dps_yen": 50.0,
-    "dividend_yield_pct": 3.62,
-    "raw_annual_return_pct": 12.34,
-    "capped_annual_return_pct": 12.34,
-    "geometric_growth_pct": 8.89,
+    "dividend_yield_pct": 3.59,
+    "raw_annual_return_pct": 12.72,
+    "capped_annual_return_pct": 12.72,
+    "geometric_growth_pct": 9.28,
     "annual_volatility_pct": 26.25,
     "max_drawdown_pct": -30.55,
     "monthly_var_95_pct": -6.37,
-    "sharpe_ratio": 0.44,
-    "quant_score": 63.7,
+    "sharpe_ratio": 0.45,
+    "quant_score": 63.8,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 240,
-        "nisa_required_capital_yen": 331200,
+        "nisa_required_capital_yen": 334080,
         "specific_required_shares": 302,
-        "specific_required_capital_yen": 416760
+        "specific_required_capital_yen": 420384
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 1656000,
+        "nisa_required_capital_yen": 1670400,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 2078280
+        "specific_required_capital_yen": 2096352
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 3312000,
+        "nisa_required_capital_yen": 3340800,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 4156560
+        "specific_required_capital_yen": 4192704
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 7200,
-        "nisa_required_capital_yen": 9936000,
+        "nisa_required_capital_yen": 10022400,
         "specific_required_shares": 9036,
-        "specific_required_capital_yen": 12469680
+        "specific_required_capital_yen": 12578112
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 16560000,
+        "nisa_required_capital_yen": 16704000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 20782800
+        "specific_required_capital_yen": 20963520
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 128499,
-        "upper_90_yen": 163662,
-        "lower_10_yen": 101418
+        "median_yen": 128752,
+        "upper_90_yen": 163994,
+        "lower_10_yen": 101612
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 274125,
-        "upper_90_yen": 384874,
-        "lower_10_yen": 197434
+        "median_yen": 275187,
+        "upper_90_yen": 386435,
+        "lower_10_yen": 198161
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 439164,
-        "upper_90_yen": 667254,
-        "lower_10_yen": 293980
+        "median_yen": 441735,
+        "upper_90_yen": 671393,
+        "lower_10_yen": 295592
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 626201,
-        "upper_90_yen": 1019811,
-        "lower_10_yen": 393272
+        "median_yen": 631157,
+        "upper_90_yen": 1028436,
+        "lower_10_yen": 396153
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 838169,
-        "upper_90_yen": 1454296,
-        "lower_10_yen": 496737
+        "median_yen": 846596,
+        "upper_90_yen": 1470018,
+        "lower_10_yen": 501315
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1078392,
-        "upper_90_yen": 1985036,
-        "lower_10_yen": 605512
+        "median_yen": 1091624,
+        "upper_90_yen": 2011350,
+        "lower_10_yen": 612271
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1350635,
-        "upper_90_yen": 2629146,
-        "lower_10_yen": 720621
+        "median_yen": 1370305,
+        "upper_90_yen": 2670657,
+        "lower_10_yen": 730108
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1659167,
-        "upper_90_yen": 3406893,
-        "lower_10_yen": 843053
+        "median_yen": 1687262,
+        "upper_90_yen": 3469595,
+        "lower_10_yen": 855892
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2008825,
-        "upper_90_yen": 4342181,
-        "lower_10_yen": 973809
+        "median_yen": 2047752,
+        "upper_90_yen": 4433793,
+        "lower_10_yen": 990707
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 2405091,
-        "upper_90_yen": 5463125,
-        "lower_10_yen": 1113928
+        "median_yen": 2457753,
+        "upper_90_yen": 5593508,
+        "lower_10_yen": 1135693
       }
     ]
   },
   "seo": {
     "seo_title": "川辺(8123)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "川辺(8123)を1株(1,380円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "川辺(8123)を1株(1,392円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,380円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは26.25%、幾何成長率は8.89%",
-      "新NISAで月1万円の配当金を得るには2,400株（約3,312,000円）が必要"
+      "最小1,392円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは26.25%、幾何成長率は9.28%",
+      "新NISAで月1万円の配当金を得るには2,400株（約3,340,800円）が必要"
     ],
-    "accumulation_strategy_analysis": "川辺は単元未満株（S株・かぶミニ等）を利用することで1株（約1,380円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,405,091円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.62%）です。月次95%VaR（最大想定損失率）は-6.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "川辺は単元未満株（S株・かぶミニ等）を利用することで1株（約1,392円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は2,457,753円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり50.0円（利回り3.59%）です。月次95%VaR（最大想定損失率）は-6.37%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "川辺は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,380円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,392円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約3,312,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、2,400株（元本目安：約3,340,800円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1380.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1392.0
   }
 }

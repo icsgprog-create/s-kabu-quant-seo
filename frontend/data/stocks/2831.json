@@ -3,152 +3,152 @@
     "code": "2831",
     "name": "はごろもフーズ",
     "sector": "食料品",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 3795.0,
-    "min_s_kabu_yen": 3795,
-    "unit_lot_yen": 379500,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 3830.0,
+    "min_s_kabu_yen": 3830,
+    "unit_lot_yen": 383000,
     "dps_yen": 75.0,
-    "dividend_yield_pct": 1.98,
-    "raw_annual_return_pct": 6.27,
-    "capped_annual_return_pct": 6.27,
-    "geometric_growth_pct": 5.26,
+    "dividend_yield_pct": 1.96,
+    "raw_annual_return_pct": 6.29,
+    "capped_annual_return_pct": 6.29,
+    "geometric_growth_pct": 5.28,
     "annual_volatility_pct": 14.17,
     "max_drawdown_pct": -15.05,
     "monthly_var_95_pct": -3.28,
     "sharpe_ratio": 0.44,
-    "quant_score": 61.8,
+    "quant_score": 61.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 160,
-        "nisa_required_capital_yen": 607200,
+        "nisa_required_capital_yen": 612800,
         "specific_required_shares": 201,
-        "specific_required_capital_yen": 762795
+        "specific_required_capital_yen": 769830
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 800,
-        "nisa_required_capital_yen": 3036000,
+        "nisa_required_capital_yen": 3064000,
         "specific_required_shares": 1004,
-        "specific_required_capital_yen": 3810180
+        "specific_required_capital_yen": 3845320
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1600,
-        "nisa_required_capital_yen": 6072000,
+        "nisa_required_capital_yen": 6128000,
         "specific_required_shares": 2008,
-        "specific_required_capital_yen": 7620360
+        "specific_required_capital_yen": 7690640
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 4800,
-        "nisa_required_capital_yen": 18216000,
+        "nisa_required_capital_yen": 18384000,
         "specific_required_shares": 6024,
-        "specific_required_capital_yen": 22861080
+        "specific_required_capital_yen": 23071920
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8000,
-        "nisa_required_capital_yen": 30360000,
+        "nisa_required_capital_yen": 30640000,
         "specific_required_shares": 10040,
-        "specific_required_capital_yen": 38101800
+        "specific_required_capital_yen": 38453200
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 124827,
-        "upper_90_yen": 142059,
+        "median_yen": 124828,
+        "upper_90_yen": 142061,
         "lower_10_yen": 109853
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 259028,
-        "upper_90_yen": 310137,
-        "lower_10_yen": 217054
+        "median_yen": 259032,
+        "upper_90_yen": 310146,
+        "lower_10_yen": 217053
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 403307,
-        "upper_90_yen": 502849,
-        "lower_10_yen": 325100
+        "median_yen": 403316,
+        "upper_90_yen": 502870,
+        "lower_10_yen": 325101
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 558420,
-        "upper_90_yen": 721163,
-        "lower_10_yen": 435330
+        "median_yen": 558436,
+        "upper_90_yen": 721201,
+        "lower_10_yen": 435334
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 725181,
-        "upper_90_yen": 966740,
-        "lower_10_yen": 548588
+        "median_yen": 725208,
+        "upper_90_yen": 966802,
+        "lower_10_yen": 548595
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 904465,
-        "upper_90_yen": 1241669,
-        "lower_10_yen": 665515
+        "median_yen": 904506,
+        "upper_90_yen": 1241762,
+        "lower_10_yen": 665527
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1097212,
-        "upper_90_yen": 1548375,
-        "lower_10_yen": 786659
+        "median_yen": 1097271,
+        "upper_90_yen": 1548507,
+        "lower_10_yen": 786677
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1304434,
-        "upper_90_yen": 1889594,
-        "lower_10_yen": 912515
+        "median_yen": 1304514,
+        "upper_90_yen": 1889777,
+        "lower_10_yen": 912541
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1527216,
-        "upper_90_yen": 2268376,
-        "lower_10_yen": 1043556
+        "median_yen": 1527323,
+        "upper_90_yen": 2268620,
+        "lower_10_yen": 1043592
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1766729,
-        "upper_90_yen": 2688087,
-        "lower_10_yen": 1180246
+        "median_yen": 1766867,
+        "upper_90_yen": 2688407,
+        "lower_10_yen": 1180294
       }
     ]
   },
   "seo": {
     "seo_title": "はごろもフーズ(2831)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "はごろもフーズ(2831)を1株(3,795円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "はごろもフーズ(2831)を1株(3,830円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小3,795円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは14.17%、幾何成長率は5.26%",
-      "新NISAで月1万円の配当金を得るには1,600株（約6,072,000円）が必要"
+      "最小3,830円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは14.17%、幾何成長率は5.28%",
+      "新NISAで月1万円の配当金を得るには1,600株（約6,128,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "はごろもフーズは単元未満株（S株・かぶミニ等）を利用することで1株（約3,795円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,766,729円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.98%）です。月次95%VaR（最大想定損失率）は-3.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "はごろもフーズは単元未満株（S株・かぶミニ等）を利用することで1株（約3,830円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,766,867円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり75.0円（利回り1.96%）です。月次95%VaR（最大想定損失率）は-3.28%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "はごろもフーズは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約3,795円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約3,830円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約6,072,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,600株（元本目安：約6,128,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 3795.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 3830.0
   }
 }

@@ -3,152 +3,152 @@
     "code": "3172",
     "name": "ティーライフ",
     "sector": "小売業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1131.0,
-    "min_s_kabu_yen": 1131,
-    "unit_lot_yen": 113100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1130.0,
+    "min_s_kabu_yen": 1130,
+    "unit_lot_yen": 113000,
     "dps_yen": 30.0,
     "dividend_yield_pct": 2.65,
-    "raw_annual_return_pct": -0.49,
-    "capped_annual_return_pct": -0.49,
-    "geometric_growth_pct": -2.06,
-    "annual_volatility_pct": 17.77,
+    "raw_annual_return_pct": 0.03,
+    "capped_annual_return_pct": 0.03,
+    "geometric_growth_pct": -1.54,
+    "annual_volatility_pct": 17.73,
     "max_drawdown_pct": -31.1,
     "monthly_var_95_pct": -7.94,
-    "sharpe_ratio": -0.02,
-    "quant_score": 52.9,
+    "sharpe_ratio": 0.01,
+    "quant_score": 53.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 400,
-        "nisa_required_capital_yen": 452400,
+        "nisa_required_capital_yen": 452000,
         "specific_required_shares": 502,
-        "specific_required_capital_yen": 567762
+        "specific_required_capital_yen": 567260
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2000,
-        "nisa_required_capital_yen": 2262000,
+        "nisa_required_capital_yen": 2260000,
         "specific_required_shares": 2510,
-        "specific_required_capital_yen": 2838810
+        "specific_required_capital_yen": 2836300
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4000,
-        "nisa_required_capital_yen": 4524000,
+        "nisa_required_capital_yen": 4520000,
         "specific_required_shares": 5020,
-        "specific_required_capital_yen": 5677620
+        "specific_required_capital_yen": 5672600
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 13572000,
+        "nisa_required_capital_yen": 13560000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 17032860
+        "specific_required_capital_yen": 17017800
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 20000,
-        "nisa_required_capital_yen": 22620000,
+        "nisa_required_capital_yen": 22600000,
         "specific_required_shares": 25099,
-        "specific_required_capital_yen": 28386969
+        "specific_required_capital_yen": 28361870
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 120383,
-        "upper_90_yen": 141482,
-        "lower_10_yen": 102678
+        "median_yen": 120727,
+        "upper_90_yen": 141844,
+        "lower_10_yen": 103000
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 241475,
-        "upper_90_yen": 302002,
-        "lower_10_yen": 194092
+        "median_yen": 242805,
+        "upper_90_yen": 303575,
+        "lower_10_yen": 195212
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 363282,
-        "upper_90_yen": 477058,
-        "lower_10_yen": 278882
+        "median_yen": 366250,
+        "upper_90_yen": 480847,
+        "lower_10_yen": 281211
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 485806,
-        "upper_90_yen": 665098,
-        "lower_10_yen": 358742
+        "median_yen": 491077,
+        "upper_90_yen": 672241,
+        "lower_10_yen": 362648
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 609053,
-        "upper_90_yen": 865303,
-        "lower_10_yen": 434630
+        "median_yen": 617302,
+        "upper_90_yen": 877066,
+        "lower_10_yen": 440453
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 733026,
-        "upper_90_yen": 1077185,
-        "lower_10_yen": 507182
+        "median_yen": 744940,
+        "upper_90_yen": 1094952,
+        "lower_10_yen": 515238
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 857730,
-        "upper_90_yen": 1300434,
-        "lower_10_yen": 576851
+        "median_yen": 874007,
+        "upper_90_yen": 1325714,
+        "lower_10_yen": 587438
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 983169,
-        "upper_90_yen": 1534853,
-        "lower_10_yen": 643984
+        "median_yen": 1004519,
+        "upper_90_yen": 1569275,
+        "lower_10_yen": 657383
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1109347,
-        "upper_90_yen": 1780321,
-        "lower_10_yen": 708852
+        "median_yen": 1136492,
+        "upper_90_yen": 1825637,
+        "lower_10_yen": 725330
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1236270,
-        "upper_90_yen": 2036769,
-        "lower_10_yen": 771676
+        "median_yen": 1269943,
+        "upper_90_yen": 2094854,
+        "lower_10_yen": 791489
       }
     ]
   },
   "seo": {
     "seo_title": "ティーライフ(3172)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "ティーライフ(3172)を1株(1,131円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "ティーライフ(3172)を1株(1,130円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,131円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは17.77%、幾何成長率は-2.06%",
-      "新NISAで月1万円の配当金を得るには4,000株（約4,524,000円）が必要"
+      "最小1,130円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは17.73%、幾何成長率は-1.54%",
+      "新NISAで月1万円の配当金を得るには4,000株（約4,520,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "ティーライフは単元未満株（S株・かぶミニ等）を利用することで1株（約1,131円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,236,270円となっています。",
+    "accumulation_strategy_analysis": "ティーライフは単元未満株（S株・かぶミニ等）を利用することで1株（約1,130円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,269,943円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり30.0円（利回り2.65%）です。月次95%VaR（最大想定損失率）は-7.94%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "ティーライフは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,131円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,130円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約4,524,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,000株（元本目安：約4,520,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1131.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1130.0
   }
 }

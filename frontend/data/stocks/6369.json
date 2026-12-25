@@ -3,152 +3,153 @@
     "code": "6369",
     "name": "トーヨーカネツ",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 2170.0,
-    "min_s_kabu_yen": 2170,
-    "unit_lot_yen": 217000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 2164.0,
+    "min_s_kabu_yen": 2164,
+    "unit_lot_yen": 216400,
     "dps_yen": 103.0,
-    "dividend_yield_pct": 4.75,
-    "raw_annual_return_pct": 16.92,
-    "capped_annual_return_pct": 16.92,
-    "geometric_growth_pct": 13.06,
-    "annual_volatility_pct": 27.82,
+    "dividend_yield_pct": 4.76,
+    "raw_annual_return_pct": 17.12,
+    "capped_annual_return_pct": 17.12,
+    "geometric_growth_pct": 13.25,
+    "annual_volatility_pct": 27.81,
     "max_drawdown_pct": -33.39,
     "monthly_var_95_pct": -10.32,
-    "sharpe_ratio": 0.6,
-    "quant_score": 75.3,
+    "sharpe_ratio": 0.61,
+    "quant_score": 75.6,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 117,
-        "nisa_required_capital_yen": 253890,
+        "nisa_required_capital_yen": 253188,
         "specific_required_shares": 147,
-        "specific_required_capital_yen": 318990
+        "specific_required_capital_yen": 318108
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 583,
-        "nisa_required_capital_yen": 1265110,
+        "nisa_required_capital_yen": 1261612,
         "specific_required_shares": 732,
-        "specific_required_capital_yen": 1588440
+        "specific_required_capital_yen": 1584048
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1166,
-        "nisa_required_capital_yen": 2530220,
+        "nisa_required_capital_yen": 2523224,
         "specific_required_shares": 1463,
-        "specific_required_capital_yen": 3174710
+        "specific_required_capital_yen": 3165932
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 3496,
-        "nisa_required_capital_yen": 7586320,
+        "nisa_required_capital_yen": 7565344,
         "specific_required_shares": 4387,
-        "specific_required_capital_yen": 9519790
+        "specific_required_capital_yen": 9493468
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 5826,
-        "nisa_required_capital_yen": 12642420,
+        "nisa_required_capital_yen": 12607464,
         "specific_required_shares": 7311,
-        "specific_required_capital_yen": 15864870
+        "specific_required_capital_yen": 15821004
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 132321,
-        "upper_90_yen": 171199,
-        "lower_10_yen": 102870
+        "median_yen": 132477,
+        "upper_90_yen": 171399,
+        "lower_10_yen": 102992
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 290425,
-        "upper_90_yen": 417589,
-        "lower_10_yen": 204498
+        "median_yen": 291102,
+        "upper_90_yen": 418584,
+        "lower_10_yen": 204961
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 479336,
-        "upper_90_yen": 751499,
-        "lower_10_yen": 311486
+        "median_yen": 481037,
+        "upper_90_yen": 754269,
+        "lower_10_yen": 312540
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 705057,
-        "upper_90_yen": 1193543,
-        "lower_10_yen": 426831
+        "median_yen": 708461,
+        "upper_90_yen": 1199593,
+        "lower_10_yen": 428771
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 974760,
-        "upper_90_yen": 1770745,
-        "lower_10_yen": 552925
+        "median_yen": 980774,
+        "upper_90_yen": 1782296,
+        "lower_10_yen": 556104
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1297015,
-        "upper_90_yen": 2517418,
-        "lower_10_yen": 692072
+        "median_yen": 1306837,
+        "upper_90_yen": 2537666,
+        "lower_10_yen": 696919
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1682062,
-        "upper_90_yen": 3476682,
-        "lower_10_yen": 846692
+        "median_yen": 1697258,
+        "upper_90_yen": 3510141,
+        "lower_10_yen": 853724
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2142136,
-        "upper_90_yen": 4702481,
-        "lower_10_yen": 1019430
+        "median_yen": 2164741,
+        "upper_90_yen": 4755434,
+        "lower_10_yen": 1029278
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2691857,
-        "upper_90_yen": 6262120,
-        "lower_10_yen": 1213247
+        "median_yen": 2724495,
+        "upper_90_yen": 6343205,
+        "lower_10_yen": 1226675
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3348691,
-        "upper_90_yen": 8239428,
-        "lower_10_yen": 1431499
+        "median_yen": 3394735,
+        "upper_90_yen": 8360413,
+        "lower_10_yen": 1449431
       }
     ]
   },
   "seo": {
-    "seo_title": "トーヨーカネツ(6369)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "トーヨーカネツ(6369)を1株(2,170円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "code": "6369",
+    "seo_title": "トーヨーカネツ(6369)の配当利回りと新NISA1株積立データ",
+    "meta_description": "トーヨーカネツ(6369)の1株投資データ（2,164円）。配当利回り4.76%、10年運用中央値339.4万円、月次VaR-10.32%のリスク要因を客観解説。",
     "summary_points": [
-      "最小2,170円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは27.82%、幾何成長率は13.06%",
-      "新NISAで月1万円の配当金を得るには1,166株（約2,530,220円）が必要"
+      "1株2,164円から単元未満株で積立可能",
+      "配当利回り4.76%、年間配当金103.0円",
+      "幾何平均成長率13.25%、月次VaR(95%)-10.32%"
     ],
-    "accumulation_strategy_analysis": "トーヨーカネツは単元未満株（S株・かぶミニ等）を利用することで1株（約2,170円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,348,691円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり103.0円（利回り4.75%）です。月次95%VaR（最大想定損失率）は-10.32%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "トーヨーカネツ(6369)は1株あたり2,164円で単元未満株の購入が可能です。月1万円の積立プランでは、元本2,523,224円で約1,166株の積み上げが試算されます。幾何平均成長率は13.25%で、10年後の資産額中央値は3,394,735円となっています。",
+    "dividend_and_risk_commentary": "配当利回りは4.76%、年間配当は103.0円です。年率ボラティリティは27.81%、月次VaR（95%）は-10.32%と下振れリスクが二桁に達しており、機械セクターの需要サイクルに応じたリスク管理が求められます。",
     "faqs": [
       {
-        "question": "トーヨーカネツは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約2,170円から購入可能です。"
+        "question": "トーヨーカネツの1株投資に必要な金額は？",
+        "answer": "最低単元未満株価格は約2,164円となっています。"
       },
       {
-        "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,166株（元本目安：約2,530,220円）が必要です。"
+        "question": "月次VaR（95%）の値はどのくらいですか？",
+        "answer": "月次VaR（95%信頼水準）は-10.32%と算出されています。"
       }
     ],
-    "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 2170.0
+    "is_ai_generated": true,
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 2164.0
   }
 }

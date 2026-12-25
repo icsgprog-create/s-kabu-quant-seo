@@ -3,152 +3,152 @@
     "code": "9539",
     "name": "京葉瓦斯",
     "sector": "電気・ガス業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1300.0,
-    "min_s_kabu_yen": 1300,
-    "unit_lot_yen": 130000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1289.0,
+    "min_s_kabu_yen": 1289,
+    "unit_lot_yen": 128900,
     "dps_yen": 26.0,
-    "dividend_yield_pct": 2.0,
-    "raw_annual_return_pct": 4.49,
-    "capped_annual_return_pct": 4.49,
-    "geometric_growth_pct": 2.14,
+    "dividend_yield_pct": 2.02,
+    "raw_annual_return_pct": 4.04,
+    "capped_annual_return_pct": 4.04,
+    "geometric_growth_pct": 1.68,
     "annual_volatility_pct": 21.7,
     "max_drawdown_pct": -39.14,
     "monthly_var_95_pct": -7.48,
-    "sharpe_ratio": 0.14,
-    "quant_score": 47.9,
+    "sharpe_ratio": 0.12,
+    "quant_score": 47.5,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 462,
-        "nisa_required_capital_yen": 600600,
+        "nisa_required_capital_yen": 595518,
         "specific_required_shares": 580,
-        "specific_required_capital_yen": 754000
+        "specific_required_capital_yen": 747620
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 2308,
-        "nisa_required_capital_yen": 3000400,
+        "nisa_required_capital_yen": 2975012,
         "specific_required_shares": 2897,
-        "specific_required_capital_yen": 3766100
+        "specific_required_capital_yen": 3734233
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 4616,
-        "nisa_required_capital_yen": 6000800,
+        "nisa_required_capital_yen": 5950024,
         "specific_required_shares": 5793,
-        "specific_required_capital_yen": 7530900
+        "specific_required_capital_yen": 7467177
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 13847,
-        "nisa_required_capital_yen": 18001100,
+        "nisa_required_capital_yen": 17848783,
         "specific_required_shares": 17377,
-        "specific_required_capital_yen": 22590100
+        "specific_required_capital_yen": 22398953
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 23077,
-        "nisa_required_capital_yen": 30000100,
+        "nisa_required_capital_yen": 29746253,
         "specific_required_shares": 28961,
-        "specific_required_capital_yen": 37649300
+        "specific_required_capital_yen": 37330729
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 122728,
-        "upper_90_yen": 149631,
-        "lower_10_yen": 101024
+        "median_yen": 122435,
+        "upper_90_yen": 149256,
+        "lower_10_yen": 100796
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 250639,
-        "upper_90_yen": 330196,
-        "lower_10_yen": 191731
+        "median_yen": 249484,
+        "upper_90_yen": 328579,
+        "lower_10_yen": 190903
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 383952,
-        "upper_90_yen": 537889,
-        "lower_10_yen": 277357
+        "median_yen": 381319,
+        "upper_90_yen": 533939,
+        "lower_10_yen": 275592
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 522896,
-        "upper_90_yen": 772420,
-        "lower_10_yen": 359708
+        "median_yen": 518122,
+        "upper_90_yen": 764820,
+        "lower_10_yen": 356688
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 667708,
-        "upper_90_yen": 1034416,
-        "lower_10_yen": 439778
+        "median_yen": 660080,
+        "upper_90_yen": 1021605,
+        "lower_10_yen": 435193
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 818636,
-        "upper_90_yen": 1324954,
-        "lower_10_yen": 518205
+        "median_yen": 807387,
+        "upper_90_yen": 1305117,
+        "lower_10_yen": 511753
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 975939,
-        "upper_90_yen": 1645409,
-        "lower_10_yen": 595439
+        "median_yen": 960243,
+        "upper_90_yen": 1616452,
+        "lower_10_yen": 586820
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1139885,
-        "upper_90_yen": 1997383,
-        "lower_10_yen": 671819
+        "median_yen": 1118860,
+        "upper_90_yen": 1956910,
+        "lower_10_yen": 660733
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1310755,
-        "upper_90_yen": 2382672,
-        "lower_10_yen": 747612
+        "median_yen": 1283453,
+        "upper_90_yen": 2327960,
+        "lower_10_yen": 733758
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1488841,
-        "upper_90_yen": 2803250,
-        "lower_10_yen": 823032
+        "median_yen": 1454247,
+        "upper_90_yen": 2731219,
+        "lower_10_yen": 806108
       }
     ]
   },
   "seo": {
     "seo_title": "京葉瓦斯(9539)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "京葉瓦斯(9539)を1株(1,300円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "京葉瓦斯(9539)を1株(1,289円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,300円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.7%、幾何成長率は2.14%",
-      "新NISAで月1万円の配当金を得るには4,616株（約6,000,800円）が必要"
+      "最小1,289円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.7%、幾何成長率は1.68%",
+      "新NISAで月1万円の配当金を得るには4,616株（約5,950,024円）が必要"
     ],
-    "accumulation_strategy_analysis": "京葉瓦斯は単元未満株（S株・かぶミニ等）を利用することで1株（約1,300円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,488,841円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り2.0%）です。月次95%VaR（最大想定損失率）は-7.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "京葉瓦斯は単元未満株（S株・かぶミニ等）を利用することで1株（約1,289円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,454,247円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり26.0円（利回り2.02%）です。月次95%VaR（最大想定損失率）は-7.48%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "京葉瓦斯は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,300円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,289円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、4,616株（元本目安：約6,000,800円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、4,616株（元本目安：約5,950,024円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1300.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1289.0
   }
 }

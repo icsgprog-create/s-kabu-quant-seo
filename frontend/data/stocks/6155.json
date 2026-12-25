@@ -3,152 +3,152 @@
     "code": "6155",
     "name": "高松機械工業",
     "sector": "機械",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 563.0,
-    "min_s_kabu_yen": 563,
-    "unit_lot_yen": 56300,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 561.0,
+    "min_s_kabu_yen": 561,
+    "unit_lot_yen": 56100,
     "dps_yen": 10.0,
     "dividend_yield_pct": 1.78,
-    "raw_annual_return_pct": -3.1,
-    "capped_annual_return_pct": -3.1,
-    "geometric_growth_pct": -5.37,
+    "raw_annual_return_pct": -3.12,
+    "capped_annual_return_pct": -3.12,
+    "geometric_growth_pct": -5.38,
     "annual_volatility_pct": 21.28,
     "max_drawdown_pct": -39.71,
     "monthly_var_95_pct": -6.66,
     "sharpe_ratio": -0.22,
-    "quant_score": 37.9,
+    "quant_score": 38.0,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 1200,
-        "nisa_required_capital_yen": 675600,
+        "nisa_required_capital_yen": 673200,
         "specific_required_shares": 1506,
-        "specific_required_capital_yen": 847878
+        "specific_required_capital_yen": 844866
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 6000,
-        "nisa_required_capital_yen": 3378000,
+        "nisa_required_capital_yen": 3366000,
         "specific_required_shares": 7530,
-        "specific_required_capital_yen": 4239390
+        "specific_required_capital_yen": 4224330
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 6756000,
+        "nisa_required_capital_yen": 6732000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 8478780
+        "specific_required_capital_yen": 8448660
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 36000,
-        "nisa_required_capital_yen": 20268000,
+        "nisa_required_capital_yen": 20196000,
         "specific_required_shares": 45178,
-        "specific_required_capital_yen": 25435214
+        "specific_required_capital_yen": 25344858
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 60000,
-        "nisa_required_capital_yen": 33780000,
+        "nisa_required_capital_yen": 33660000,
         "specific_required_shares": 75297,
-        "specific_required_capital_yen": 42392211
+        "specific_required_capital_yen": 42241617
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 117695,
-        "upper_90_yen": 142751,
-        "lower_10_yen": 97375
+        "median_yen": 117689,
+        "upper_90_yen": 142744,
+        "lower_10_yen": 97369
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 231241,
-        "upper_90_yen": 301843,
-        "lower_10_yen": 178495
+        "median_yen": 231216,
+        "upper_90_yen": 301811,
+        "lower_10_yen": 178477
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 340782,
-        "upper_90_yen": 470931,
-        "lower_10_yen": 249504
+        "median_yen": 340729,
+        "upper_90_yen": 470856,
+        "lower_10_yen": 249467
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 446460,
-        "upper_90_yen": 647409,
-        "lower_10_yen": 312814
+        "median_yen": 446370,
+        "upper_90_yen": 647271,
+        "lower_10_yen": 312754
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 548413,
-        "upper_90_yen": 829656,
-        "lower_10_yen": 369867
+        "median_yen": 548275,
+        "upper_90_yen": 829435,
+        "lower_10_yen": 369780
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 646770,
-        "upper_90_yen": 1016510,
-        "lower_10_yen": 421655
+        "median_yen": 646577,
+        "upper_90_yen": 1016186,
+        "lower_10_yen": 421539
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 741658,
-        "upper_90_yen": 1207075,
-        "lower_10_yen": 468914
+        "median_yen": 741403,
+        "upper_90_yen": 1206625,
+        "lower_10_yen": 468767
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 833201,
-        "upper_90_yen": 1400625,
-        "lower_10_yen": 512220
+        "median_yen": 832875,
+        "upper_90_yen": 1400029,
+        "lower_10_yen": 512039
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 921516,
-        "upper_90_yen": 1596557,
-        "lower_10_yen": 552034
+        "median_yen": 921114,
+        "upper_90_yen": 1595792,
+        "lower_10_yen": 551818
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1006717,
-        "upper_90_yen": 1794354,
-        "lower_10_yen": 588740
+        "median_yen": 1006232,
+        "upper_90_yen": 1793400,
+        "lower_10_yen": 588488
       }
     ]
   },
   "seo": {
     "seo_title": "高松機械工業(6155)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "高松機械工業(6155)を1株(563円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "高松機械工業(6155)を1株(561円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小563円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは21.28%、幾何成長率は-5.37%",
-      "新NISAで月1万円の配当金を得るには12,000株（約6,756,000円）が必要"
+      "最小561円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは21.28%、幾何成長率は-5.38%",
+      "新NISAで月1万円の配当金を得るには12,000株（約6,732,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "高松機械工業は単元未満株（S株・かぶミニ等）を利用することで1株（約563円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,006,717円となっています。",
+    "accumulation_strategy_analysis": "高松機械工業は単元未満株（S株・かぶミニ等）を利用することで1株（約561円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,006,232円となっています。",
     "dividend_and_risk_commentary": "年間予想配当金は1株あたり10.0円（利回り1.78%）です。月次95%VaR（最大想定損失率）は-6.66%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "高松機械工業は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約563円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約561円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,756,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、12,000株（元本目安：約6,732,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 563.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 561.0
   }
 }

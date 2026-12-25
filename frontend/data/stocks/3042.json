@@ -3,152 +3,152 @@
     "code": "3042",
     "name": "セキュアヴェイル",
     "sector": "情報・通信業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 810.0,
-    "min_s_kabu_yen": 810,
-    "unit_lot_yen": 81000,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 936.0,
+    "min_s_kabu_yen": 936,
+    "unit_lot_yen": 93600,
     "dps_yen": 5.0,
-    "dividend_yield_pct": 0.62,
-    "raw_annual_return_pct": 20.31,
+    "dividend_yield_pct": 0.53,
+    "raw_annual_return_pct": 23.54,
     "capped_annual_return_pct": 20.0,
-    "geometric_growth_pct": 1.75,
-    "annual_volatility_pct": 60.42,
+    "geometric_growth_pct": 1.54,
+    "annual_volatility_pct": 60.76,
     "max_drawdown_pct": -66.53,
     "monthly_var_95_pct": -16.42,
     "sharpe_ratio": 0.02,
-    "quant_score": 10.5,
+    "quant_score": 9.7,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 2400,
-        "nisa_required_capital_yen": 1944000,
+        "nisa_required_capital_yen": 2246400,
         "specific_required_shares": 3012,
-        "specific_required_capital_yen": 2439720
+        "specific_required_capital_yen": 2819232
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 12000,
-        "nisa_required_capital_yen": 9720000,
+        "nisa_required_capital_yen": 11232000,
         "specific_required_shares": 15060,
-        "specific_required_capital_yen": 12198600
+        "specific_required_capital_yen": 14096160
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 24000,
-        "nisa_required_capital_yen": 19440000,
+        "nisa_required_capital_yen": 22464000,
         "specific_required_shares": 30119,
-        "specific_required_capital_yen": 24396390
+        "specific_required_capital_yen": 28191384
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 72000,
-        "nisa_required_capital_yen": 58320000,
+        "nisa_required_capital_yen": 67392000,
         "specific_required_shares": 90356,
-        "specific_required_capital_yen": 73188360
+        "specific_required_capital_yen": 84573216
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 120000,
-        "nisa_required_capital_yen": 97200000,
+        "nisa_required_capital_yen": 112320000,
         "specific_required_shares": 150593,
-        "specific_required_capital_yen": 121980330
+        "specific_required_capital_yen": 140955048
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 121549,
-        "upper_90_yen": 212694,
-        "lower_10_yen": 71422
+        "median_yen": 121360,
+        "upper_90_yen": 213013,
+        "lower_10_yen": 71115
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 246006,
-        "upper_90_yen": 538339,
-        "lower_10_yen": 119378
+        "median_yen": 245265,
+        "upper_90_yen": 538945,
+        "lower_10_yen": 118610
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 373440,
-        "upper_90_yen": 976683,
-        "lower_10_yen": 156608
+        "median_yen": 371771,
+        "upper_90_yen": 977088,
+        "lower_10_yen": 155318
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 503923,
-        "upper_90_yen": 1537508,
-        "lower_10_yen": 187073
+        "median_yen": 500931,
+        "upper_90_yen": 1536745,
+        "lower_10_yen": 185232
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 637527,
-        "upper_90_yen": 2233921,
-        "lower_10_yen": 212774
+        "median_yen": 632802,
+        "upper_90_yen": 2230462,
+        "lower_10_yen": 210369
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 774326,
-        "upper_90_yen": 3081307,
-        "lower_10_yen": 234909
+        "median_yen": 767439,
+        "upper_90_yen": 3072957,
+        "lower_10_yen": 231934
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 914399,
-        "upper_90_yen": 4097056,
-        "lower_10_yen": 254261
+        "median_yen": 904901,
+        "upper_90_yen": 4080833,
+        "lower_10_yen": 250718
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 1057822,
-        "upper_90_yen": 5300519,
-        "lower_10_yen": 271382
+        "median_yen": 1045247,
+        "upper_90_yen": 5272513,
+        "lower_10_yen": 267275
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 1204676,
-        "upper_90_yen": 6713058,
-        "lower_10_yen": 286672
+        "median_yen": 1188539,
+        "upper_90_yen": 6668273,
+        "lower_10_yen": 282007
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 1355043,
-        "upper_90_yen": 8358145,
-        "lower_10_yen": 300434
+        "median_yen": 1334836,
+        "upper_90_yen": 8290320,
+        "lower_10_yen": 295219
       }
     ]
   },
   "seo": {
     "seo_title": "セキュアヴェイル(3042)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "セキュアヴェイル(3042)を1株(810円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "セキュアヴェイル(3042)を1株(936円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小810円（1株）から単元未満株で購入可能",
-      "過去5年の年率ボラティリティは60.42%、幾何成長率は1.75%",
-      "新NISAで月1万円の配当金を得るには24,000株（約19,440,000円）が必要"
+      "最小936円（1株）から単元未満株で購入可能",
+      "過去5年の年率ボラティリティは60.76%、幾何成長率は1.54%",
+      "新NISAで月1万円の配当金を得るには24,000株（約22,464,000円）が必要"
     ],
-    "accumulation_strategy_analysis": "セキュアヴェイルは単元未満株（S株・かぶミニ等）を利用することで1株（約810円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,355,043円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.62%）です。月次95%VaR（最大想定損失率）は-16.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "セキュアヴェイルは単元未満株（S株・かぶミニ等）を利用することで1株（約936円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は1,334,836円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり5.0円（利回り0.53%）です。月次95%VaR（最大想定損失率）は-16.42%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "セキュアヴェイルは1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約810円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約936円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約19,440,000円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、24,000株（元本目安：約22,464,000円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 810.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 936.0
   }
 }

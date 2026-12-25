@@ -3,152 +3,152 @@
     "code": "1662",
     "name": "石油資源開発",
     "sector": "鉱業",
-    "updated_at": "2026-12-24",
-    "current_price_yen": 1541.0,
-    "min_s_kabu_yen": 1541,
-    "unit_lot_yen": 154100,
+    "updated_at": "2026-12-25",
+    "current_price_yen": 1547.0,
+    "min_s_kabu_yen": 1547,
+    "unit_lot_yen": 154700,
     "dps_yen": 67.5,
-    "dividend_yield_pct": 4.38,
-    "raw_annual_return_pct": 27.4,
+    "dividend_yield_pct": 4.36,
+    "raw_annual_return_pct": 27.56,
     "capped_annual_return_pct": 20.0,
     "geometric_growth_pct": 12.87,
     "annual_volatility_pct": 37.75,
     "max_drawdown_pct": -46.27,
     "monthly_var_95_pct": -14.33,
     "sharpe_ratio": 0.43,
-    "quant_score": 58.1,
+    "quant_score": 57.9,
     "dividend_roadmap": [
       {
         "target_monthly_yen": 1000,
         "nisa_required_shares": 178,
-        "nisa_required_capital_yen": 274298,
+        "nisa_required_capital_yen": 275366,
         "specific_required_shares": 224,
-        "specific_required_capital_yen": 345184
+        "specific_required_capital_yen": 346528
       },
       {
         "target_monthly_yen": 5000,
         "nisa_required_shares": 889,
-        "nisa_required_capital_yen": 1369949,
+        "nisa_required_capital_yen": 1375283,
         "specific_required_shares": 1116,
-        "specific_required_capital_yen": 1719756
+        "specific_required_capital_yen": 1726452
       },
       {
         "target_monthly_yen": 10000,
         "nisa_required_shares": 1778,
-        "nisa_required_capital_yen": 2739898,
+        "nisa_required_capital_yen": 2750566,
         "specific_required_shares": 2232,
-        "specific_required_capital_yen": 3439512
+        "specific_required_capital_yen": 3452904
       },
       {
         "target_monthly_yen": 30000,
         "nisa_required_shares": 5334,
-        "nisa_required_capital_yen": 8219694,
+        "nisa_required_capital_yen": 8251698,
         "specific_required_shares": 6694,
-        "specific_required_capital_yen": 10315454
+        "specific_required_capital_yen": 10355618
       },
       {
         "target_monthly_yen": 50000,
         "nisa_required_shares": 8889,
-        "nisa_required_capital_yen": 13697949,
+        "nisa_required_capital_yen": 13751283,
         "specific_required_shares": 11156,
-        "specific_required_capital_yen": 17191396
+        "specific_required_capital_yen": 17258332
       }
     ],
     "default_10y_projection": [
       {
         "year": 1,
         "principal_yen": 120000,
-        "median_yen": 131919,
-        "upper_90_yen": 187351,
-        "lower_10_yen": 93890
+        "median_yen": 131906,
+        "upper_90_yen": 187332,
+        "lower_10_yen": 93882
       },
       {
         "year": 2,
         "principal_yen": 240000,
-        "median_yen": 288680,
-        "upper_90_yen": 473684,
-        "lower_10_yen": 179987
+        "median_yen": 288627,
+        "upper_90_yen": 473587,
+        "lower_10_yen": 179958
       },
       {
         "year": 3,
         "principal_yen": 360000,
-        "median_yen": 474964,
-        "upper_90_yen": 877300,
-        "lower_10_yen": 266128
+        "median_yen": 474831,
+        "upper_90_yen": 877025,
+        "lower_10_yen": 266063
       },
       {
         "year": 4,
         "principal_yen": 480000,
-        "median_yen": 696330,
-        "upper_90_yen": 1428485,
-        "lower_10_yen": 355154
+        "median_yen": 696064,
+        "upper_90_yen": 1427873,
+        "lower_10_yen": 355037
       },
       {
         "year": 5,
         "principal_yen": 600000,
-        "median_yen": 959384,
-        "upper_90_yen": 2167295,
-        "lower_10_yen": 448915
+        "median_yen": 958917,
+        "upper_90_yen": 2166106,
+        "lower_10_yen": 448727
       },
       {
         "year": 6,
         "principal_yen": 720000,
-        "median_yen": 1271977,
-        "upper_90_yen": 3145124,
-        "lower_10_yen": 548932
+        "median_yen": 1271218,
+        "upper_90_yen": 3143007,
+        "lower_10_yen": 548653
       },
       {
         "year": 7,
         "principal_yen": 840000,
-        "median_yen": 1643438,
-        "upper_90_yen": 4427257,
-        "lower_10_yen": 656632
+        "median_yen": 1642271,
+        "upper_90_yen": 4423706,
+        "lower_10_yen": 656236
       },
       {
         "year": 8,
         "principal_yen": 960000,
-        "median_yen": 2084855,
-        "upper_90_yen": 6096218,
-        "lower_10_yen": 773455
+        "median_yen": 2083127,
+        "upper_90_yen": 6090518,
+        "lower_10_yen": 772913
       },
       {
         "year": 9,
         "principal_yen": 1080000,
-        "median_yen": 2609401,
-        "upper_90_yen": 8256023,
-        "lower_10_yen": 900923
+        "median_yen": 2606920,
+        "upper_90_yen": 8247178,
+        "lower_10_yen": 900200
       },
       {
         "year": 10,
         "principal_yen": 1200000,
-        "median_yen": 3232731,
-        "upper_90_yen": 11037488,
-        "lower_10_yen": 1040683
+        "median_yen": 3229250,
+        "upper_90_yen": 11024123,
+        "lower_10_yen": 1039738
       }
     ]
   },
   "seo": {
     "seo_title": "石油資源開発(1662)の単元未満株・NISA積立と配当金シミュレーション",
-    "meta_description": "石油資源開発(1662)を1株(1,541円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
+    "meta_description": "石油資源開発(1662)を1株(1,547円)から単元未満株で積立投資した場合の10年後資産推移を定量計算。",
     "summary_points": [
-      "最小1,541円（1株）から単元未満株で購入可能",
+      "最小1,547円（1株）から単元未満株で購入可能",
       "過去5年の年率ボラティリティは37.75%、幾何成長率は12.87%",
-      "新NISAで月1万円の配当金を得るには1,778株（約2,739,898円）が必要"
+      "新NISAで月1万円の配当金を得るには1,778株（約2,750,566円）が必要"
     ],
-    "accumulation_strategy_analysis": "石油資源開発は単元未満株（S株・かぶミニ等）を利用することで1株（約1,541円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,232,731円となっています。",
-    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.5円（利回り4.38%）です。月次95%VaR（最大想定損失率）は-14.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
+    "accumulation_strategy_analysis": "石油資源開発は単元未満株（S株・かぶミニ等）を利用することで1株（約1,547円）から定額積立が可能です。対数正規分布モデルに基づく月1万円積立時の10年後中央値予測は3,229,250円となっています。",
+    "dividend_and_risk_commentary": "年間予想配当金は1株あたり67.5円（利回り4.36%）です。月次95%VaR（最大想定損失率）は-14.33%となっており、一括投資よりも時間分散を効かせた積立投資がリスク緩和に有効です。",
     "faqs": [
       {
         "question": "石油資源開発は1株いくらから買えますか？",
-        "answer": "単元未満株制度を利用すれば、1株あたり約1,541円から購入可能です。"
+        "answer": "単元未満株制度を利用すれば、1株あたり約1,547円から購入可能です。"
       },
       {
         "question": "配当金で毎月1万円を得るにはいくら必要ですか？",
-        "answer": "新NISA（非課税）口座で保有する場合、1,778株（元本目安：約2,739,898円）が必要です。"
+        "answer": "新NISA（非課税）口座で保有する場合、1,778株（元本目安：約2,750,566円）が必要です。"
       }
     ],
     "is_ai_generated": false,
-    "generated_at": "2026-12-24",
-    "snapshot_price_yen": 1541.0
+    "generated_at": "2026-12-25",
+    "snapshot_price_yen": 1547.0
   }
 }
